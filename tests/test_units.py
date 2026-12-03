@@ -99,6 +99,18 @@ def test_calc_blocks_facts_after_as_of(ctx):
         calc(ctx, "미래 값", "a * 1", [ref("a", 6)])
 
 
+def test_find_value_diagnoses_period_and_unit_confusion(ctx):
+    from redline.tools.facts import xbrl_facts
+    # 메모가 '연간 매출 330'이라고 썼다면: 330 은 4분기 값
+    r = xbrl_facts(ctx, "ACME", "revenue", "FY", 2, "", find_value=330)
+    assert [(m["period"], m["match"]) for m in r["value_matches"]] == [("FY2025 Q4", "값이 일치")]
+    # 1,000배 어긋난 값은 단위 오류 후보로
+    r = xbrl_facts(ctx, "ACME", "revenue", "FY", 2, "", find_value=1.22)
+    assert r["value_matches"][0]["period"] == "FY2025" and "1,000배" in r["value_matches"][0]["match"]
+    # 기준일 이후 접수된 값(FY2026 1500)은 후보에 나오지 않음
+    assert xbrl_facts(ctx, "ACME", "revenue", "FY", 2, "", find_value=1500)["value_matches"] == []
+
+
 @pytest.mark.parametrize("expr", ["__import__('os').system('x')", "a.real", "a if a else b", "[a][0]", "lambda: a",
                                    "a ** 2", "open('x')", "a; b"])
 def test_calc_rejects_arbitrary_code(ctx, expr):

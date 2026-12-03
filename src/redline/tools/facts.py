@@ -105,11 +105,11 @@ def _derive_quarters(ctx: ToolContext, pts: list[Point], ticker: str, metric: st
         for qn, hi, lo in plan:
             if (fy, qn) in out or hi is None or lo is None:
                 continue
-            did = ctx.new_id("D", ctx.derived)
+            did, _ = ctx.new_id("D", ctx.derived, key=("D", hi.id, lo.id))   # 같은 값은 같은 ID
             p = Point(did, hi.value - lo.value, hi.unit, "Q", None, hi.end, fy, qn, hi.tag, filed=max(hi.filed, lo.filed),
                       derived_from=[hi.id, lo.id])
             ctx.derived[did] = Val(p.value, p.unit, "Q", None, p.end, f"{ticker} {metric} {p.label} (누적 차이로 계산)", did,
-                                   ticker, {"derived_from": p.derived_from})
+                                   ticker, {"derived_from": p.derived_from, "filed": p.filed, "tag": p.tag})
             out[(fy, qn)] = p
     return list(out.values())
 
@@ -154,8 +154,37 @@ def _row(p: Point) -> dict:
     return {k: v for k, v in d.items() if v not in (None, "")}
 
 
+SCALES = [(1.0, ""), (1000.0, "메모 값이 1,000배 작음 (million↔billion 등 단위 오류 가능)"),
+          (0.001, "메모 값이 1,000배 큼 (단위 오류 가능)"), (10.0, "메모 값이 10배 작음 (자릿수 오류 가능)"),
+          (0.1, "메모 값이 10배 큼 (자릿수 오류 가능)")]
+
+
+def value_matches(ctx: ToolContext, ticker: str, metric: str, target: float, tol: float = 0.015, limit: int = 6) -> list[dict]:
+    """메모에 적힌 값(target)과 같은 값을 가진 기간을 모든 기간 종류에서 찾습니다. 기간 혼동·낡은 정보·단위 오류 진단용."""
+    pts = load_points(ctx, ticker, metric)
+    allp = {p.id: p for p in pts}
+    for p in _derive_quarters(ctx, pts, ticker, metric):
+        allp.setdefault(p.id, p)
+    latest = max((p.end for p in allp.values()), default="")
+    out = []
+    for p in allp.values():
+        if p.value == 0 or p.kind == "other" or (latest and int(p.end[:4]) < int(latest[:4]) - 3):
+            continue
+        for scale, why in SCALES:
+            gap = abs(target * scale - p.value) / abs(p.value)
+            if gap <= tol:
+                row = _row(p)
+                row["match"] = why or "값이 일치"
+                row["gap_pct"] = round(gap * 100, 2)
+                out.append((scale != 1.0, gap, p.end, row))
+                break
+    out.sort(key=lambda t: (t[0], t[1], t[2]))
+    return [r for *_, r in out[:limit]]
+
+
 # ── 도구: xbrl_facts ─────────────────────────────────────────────────────────
-def xbrl_facts(ctx: ToolContext, company: str, metric: str, period_type: str, n_periods: int, search: str) -> dict:
+def xbrl_facts(ctx: ToolContext, company: str, metric: str, period_type: str, n_periods: int, search: str,
+               find_value: float = 0) -> dict:
     co = ctx.company(company)
     if search.strip():
         kws = [k for k in search.lower().split() if k]
@@ -169,8 +198,14 @@ def xbrl_facts(ctx: ToolContext, company: str, metric: str, period_type: str, n_
         return {"company": co["ticker"], "metric": metric, "rows": [],
                 "note": f"기준일 {ctx.as_of} 이전에 접수된 '{metric}' ({period_type}) 값이 없습니다. search 로 다른 태그를 찾거나, "
                         "없으면 '검증 불가'로 처리하세요."}
-    return {"company": co["ticker"], "metric": metric, "fiscal_year_end": co["fye"], "as_of": ctx.as_of,
-            "rows": [_row(p) for p in pts]}
+    out = {"company": co["ticker"], "metric": metric, "fiscal_year_end": co["fye"], "as_of": ctx.as_of,
+           "rows": [_row(p) for p in pts]}
+    if find_value:
+        hits = value_matches(ctx, co["ticker"], metric, float(find_value))
+        out["value_matches"] = hits
+        out["value_matches_note"] = ("find_value 와 같은 값을 가진 기간 (연간·분기·누적·시점 전체에서 탐색). 메모가 말한 기간과 다르면 "
+                                     "기간 혼동이나 낡은 정보일 수 있습니다.") if hits else "find_value 와 일치하는 기간이 없습니다."
+    return out
 
 
 # ── 도구: peer_frames ────────────────────────────────────────────────────────

@@ -41,6 +41,7 @@ class ToolContext:
     on_event: Callable[[dict], None] | None = None
     _lock: threading.Lock = field(default_factory=threading.Lock)
     _company_cache: dict[str, Any] = field(default_factory=dict)
+    _keys: dict[tuple, str] = field(default_factory=dict)
 
     def company(self, ticker: str) -> sqlite3.Row:
         t = (ticker or self.ticker).upper().strip()
@@ -59,10 +60,20 @@ class ToolContext:
             "SELECT c.*, p.same_sic, p.mentioned, p.basis FROM peers p JOIN companies c ON c.cik=p.peer_cik"
             " WHERE p.cik=? ORDER BY c.ticker", (co["cik"],)).fetchall()
 
-    def new_id(self, prefix: str, store: dict) -> str:
+    def new_id(self, prefix: str, store: dict, key: tuple | None = None) -> tuple[str, bool] | str:
+        """새 ID 를 예약합니다 (병렬 실행에서도 겹치지 않도록 잠금 안에서 자리까지 잡음).
+
+        key 를 주면 같은 key 에 대해 같은 ID 를 돌려주고 (id, 새로 만들었는지) 를 반환합니다.
+        """
         with self._lock:
-            i = len(store) + 1
-            return f"{prefix}{i}"
+            if key is not None and key in self._keys:
+                return self._keys[key], False
+            new = f"{prefix}{len(store) + 1}"
+            store[new] = None
+            if key is not None:
+                self._keys[key] = new
+                return new, True
+            return new
 
     def emit(self, event: dict):
         if self.on_event:

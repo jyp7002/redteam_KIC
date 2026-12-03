@@ -46,7 +46,8 @@ TOOLS: dict[str, dict[str, Any]] = {
             "기업이 SEC에 보고한 표준 재무수치(XBRL)를 기간별로 조회합니다. 수치가 들어간 주장은 반드시 이 값으로 확인하세요. "
             f"metric 은 표준 지표 이름 [{_METRIC_DOC}] 또는 XBRL 태그 이름입니다. 결과의 id(F…/D…)를 calc 의 피연산자로 넘깁니다. "
             "기간 라벨은 회사의 회계연도 기준입니다(예: NVDA 의 FY2026 은 2026년 1월에 끝남). "
-            "restated 가 있으면 그 기간의 값이 나중에 수정된 것입니다. search 에 키워드를 넣으면 값 대신 태그 목록을 돌려줍니다."),
+            "restated 가 있으면 그 기간의 값이 나중에 수정된 것입니다. search 에 키워드를 넣으면 값 대신 태그 목록을 돌려줍니다. "
+            "find_value 에 메모의 숫자를 넣으면 그 숫자와 같은 값을 가진 다른 기간을 찾아 줍니다 (기간 혼동·낡은 정보·단위 오류 진단)."),
         "input_schema": _schema({
             "company": {"type": "string", "description": "티커 (대상 기업 또는 peer)"},
             "metric": {"type": "string", "description": "표준 지표 이름 또는 XBRL 태그. search 를 쓸 때는 빈 문자열"},
@@ -54,6 +55,10 @@ TOOLS: dict[str, dict[str, Any]] = {
                             "description": "FY=연간, Q=분기 단독, YTD=누적(6M·9M), instant=시점 잔액(재무상태표)"},
             "n_periods": {"type": "integer", "description": "최근 몇 개 기간 (1–12)"},
             "search": {"type": "string", "description": "태그 검색 키워드(영어). 값 조회 시에는 빈 문자열"},
+            "find_value": {"type": "number", "description": (
+                "메모의 숫자가 조회한 기간의 값과 다를 때, 그 숫자가 어느 기간의 값인지 찾습니다. 지표의 기본 단위로 입력 "
+                "(금액은 달러: 240억 달러 = 24000000000). 연간·분기·누적·시점 전체와 단위 1,000배·10배 차이까지 찾아 "
+                "value_matches 로 돌려줍니다. 쓰지 않으면 0")},
         }),
         "fn": facts.xbrl_facts,
     },
@@ -146,7 +151,10 @@ def summarize(name: str, res: dict) -> str:
         if name == "xbrl_facts":
             if "concepts" in res:
                 return f"태그 {len(res['concepts'])}개"
-            return " · ".join(f"{r['period']} {r['display']}" for r in res["rows"][:3]) or "값 없음"
+            head = " · ".join(f"{r['period']} {r['display']}" for r in res["rows"][:3]) or "값 없음"
+            if res.get("value_matches"):
+                head += " | 같은 값의 기간: " + ", ".join(m["period"] for m in res["value_matches"][:3])
+            return head
         if name == "calc":
             return res["steps"][:140]
         if name == "peer_frames":

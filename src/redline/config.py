@@ -77,6 +77,7 @@ def model_roles() -> dict[str, ModelSpec]:
         "challenger": _spec("REDLINE_MODEL_CHALLENGER", "claude-sonnet-5-5", "medium"),
         "judge": _spec("REDLINE_MODEL_JUDGE", "claude-opus-5-5", "high"),            # 검증 모델과 분리
         "premortem": _spec("REDLINE_MODEL_PREMORTEM", "claude-opus-5-5", "high"),
+        "monitor": _spec("REDLINE_MODEL_MONITOR", "claude-sonnet-5-5", "medium"),    # 새 공시에서 레드라인 관련 문단 읽기
     }
 
 
@@ -88,6 +89,12 @@ class Limits:
     max_usd: float = 3.0
     max_research_rounds: int = 2   # 주장당 재탐색 횟수
     max_tool_turns: int = 6        # 도구 루프 1회의 최대 턴
+    # 조사 단계가 판정·사전 부검 몫으로 남겨 두는 여유
+    reserve_calls: int = 5
+    reserve_seconds: float = 150.0
+    reserve_usd: float = 0.7
+    batch_size: int = 6            # 도구 루프 1회가 맡는 주장 수
+    max_claims: int = 24           # 메모 1건에서 다루는 주장 수 상한 (중요도 순)
 
 
 @dataclass

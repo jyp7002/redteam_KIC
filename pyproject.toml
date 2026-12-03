@@ -1,0 +1,37 @@
+[project]
+name = "redline-agent"
+version = "0.1.0"
+description = "REDLINE — 투자 메모를 반박하는 레드팀 AI Agent (KIC AI 에이전트 공모전 본선 MVP)"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=2.16",
+    "langgraph>=1.2",
+    "langgraph-checkpoint-sqlite>=3.1",
+    "streamlit>=1.68",
+    "pydantic>=2.14",
+    "httpx>=0.29",
+    "beautifulsoup4>=4.15",
+    "lxml>=6.2",
+    "numpy>=2.5",
+    "onnxruntime>=1.32",
+    "tokenizers>=0.23",
+    "huggingface_hub>=1.0",
+    "pypdf>=7.2",
+    "python-docx>=1.2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=9"]
+
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+markers = ["corpus: needs the ingested SEC snapshot in data/redline.db"]

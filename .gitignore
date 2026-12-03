@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# SEC 원문·수집 스냅샷은 저장소에 올리지 않습니다 (scripts/ingest.py 로 재생성)
+data/
+models/
+
+# 비밀값
+.env
+.streamlit/secrets.toml

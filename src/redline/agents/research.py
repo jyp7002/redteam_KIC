@@ -10,7 +10,8 @@ import json
 from .. import evidence
 from ..llm import BudgetExceeded
 from ..runtime import Runtime
-from ..tools import RESEARCH_TOOLS, execute, tool_defs
+from ..tools import RESEARCH_TOOLS, ToolError, execute, tool_defs
+from ..tools import facts
 from . import prompts, schemas
 
 SUBMIT = "submit_findings"
@@ -41,6 +42,7 @@ def _task_text(role: str, claims: list[dict], memo_text: str, probe: list[str], 
         parts.append(
             "이번 작업은 주장 하나하나가 아니라 메모 전체를 봅니다. 기준일 시점의 공시에 적힌 중대한 리스크나 최신 사실 가운데 "
             "메모가 다루지 않았거나 가볍게 넘긴 것을 찾아 omissions 에 적어 주세요.\n"
+            "아래 주장 목록에 이미 있는 내용의 오류는 다른 작업이 맡으니 여기서는 다루지 않습니다. 메모에 아예 없는 것만, 중요한 순으로 최대 4개 적습니다.\n"
             "살펴볼 주제 후보: " + (", ".join(probe) or "리스크 요인의 전기 대비 변화, 고객·공급 집중, 소송, 최근 8-K"))
         parts.append("메모의 주장 목록 (참고용):\n" + "\n".join(f"- {c['id']} {c['text']}" for c in claims))
         return "\n\n".join(parts)
@@ -136,15 +138,44 @@ def run_loop(rt: Runtime, role: str, system: str, task: str, label: str, memo_le
     return None, stats
 
 
+def _diagnose(rt: Runtime, raw: dict, ok: list[dict]) -> str:
+    """메모의 수치가 공시와 어긋날 때, 그 숫자가 실제로는 어느 기간의 값인지 코드가 역추적합니다.
+
+    일치하는 기간을 찾으면 그 수치를 근거 목록에 더하고 진단 문장을 돌려줍니다 (기간 혼동·낡은 정보·단위 오류의 단서).
+    """
+    metric, value = (raw.get("claimed_metric") or "").strip(), raw.get("claimed_value") or 0
+    if raw.get("status") == "supported" or not metric or not value:
+        return ""
+    try:
+        hits = facts.value_matches(rt.ctx, rt.ctx.ticker, metric, float(value), limit=2)
+    except ToolError:
+        return ""
+    notes = []
+    have = {e.get("ref") for e in ok}
+    for h in hits:
+        if h["id"] not in have:
+            item = evidence.resolve_fact(rt.ctx, h["id"])
+            if item:
+                ok.append(item)
+        notes.append(f"{h['period']} 값 {h['display']} ({h['match']})")
+    rt.emit({"type": "tool", "agent": "verifier", "name": "xbrl_facts", "ok": True, "ms": 0,
+             "args": {"metric": metric, "find_value": value, "by": "code"},
+             "summary": "코드 역추적: 메모 값과 같은 기간 " + (", ".join(h["period"] for h in hits) or "없음")})
+    return ("메모에 적힌 값은 " + "; ".join(notes) + " 과 일치합니다.") if notes else \
+        "메모에 적힌 값과 일치하는 기간을 연간·분기·누적·시점 전체에서 찾지 못했습니다."
+
+
 def _finding(rt: Runtime, role: str, raw: dict, cid: str, round_no: int, offset: int) -> dict:
     ok, bad = evidence.validate(rt.ctx, raw, agent=role)
+    diagnosis = _diagnose(rt, raw, ok) if role == "verifier" else ""
     tag = "V" if role == "verifier" else "R"
     for i, item in enumerate(ok, offset + 1):
         item["id"] = f"{cid}.{tag}{i}"
     base = {"claim_id": cid, "side": role, "round": round_no, "error_type": raw.get("error_type", "없음"),
             "evidence": ok, "discarded": bad}
     if role == "verifier":
-        base.update(status=raw["status"], claimed=raw.get("claimed", ""), actual=raw.get("actual", ""), summary=raw["summary"])
+        base.update(status=raw["status"], claimed=raw.get("claimed", ""), actual=raw.get("actual", ""), summary=raw["summary"],
+                    diagnosis=diagnosis)
     else:
         base.update(strength=raw["strength"], summary=raw["counter"])
     return base

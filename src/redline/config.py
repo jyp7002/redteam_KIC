@@ -71,7 +71,7 @@ def _spec(env: str, default_model: str, effort: str) -> ModelSpec:
 
 def model_roles() -> dict[str, ModelSpec]:
     return {
-        "extract": _spec("REDLINE_MODEL_EXTRACT", "claude-haiku-5-5", "medium"),     # 주장 추출·분류
+        "extract": _spec("REDLINE_MODEL_EXTRACT", "claude-haiku-5-5", "low"),     # 주장 추출·분류
         "planner": _spec("REDLINE_MODEL_PLANNER", "claude-sonnet-5-5", "medium"),    # 검증 계획
         "verifier": _spec("REDLINE_MODEL_VERIFIER", "claude-sonnet-5-5", "medium"),  # 도구 호출 루프
         "challenger": _spec("REDLINE_MODEL_CHALLENGER", "claude-sonnet-5-5", "medium"),

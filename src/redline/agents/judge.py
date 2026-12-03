@@ -32,7 +32,7 @@ def claim_block(c: dict, v_rounds: list[dict], r_rounds: list[dict]) -> str:
             head = "[사실 검증]" + (f" 재탐색 {f['round']}회차" if f["round"] else "")
             out.append(f"{head} 상태: {STATUS_KO.get(f['status'], f['status'])} · 메모: {f.get('claimed') or '-'} · "
                        f"공시: {f.get('actual') or '-'} · 추정 원인: {f.get('error_type', '없음')}\n  요약: {f['summary']}\n"
-                       + evidence_lines(f["evidence"]))
+                       + (f"  코드 진단: {f['diagnosis']}\n" if f.get("diagnosis") else "") + evidence_lines(f["evidence"]))
     else:
         out.append("[사실 검증] 수행되지 않음")
     if r_rounds:

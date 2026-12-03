@@ -12,6 +12,7 @@ from redline.llm import LLM, Budget
 SEARCH = {"company": "ACME", "query": "customers accounted for total revenue", "forms": [], "topics": [], "scope": "all",
           "filing_key": "", "top_k": 3}
 EMPTY = {"evidence": [], "fact_ids": [], "calc_ids": []}
+NOVAL = {"claimed_metric": "", "claimed_value": 0}
 
 
 def LIM(**kw):
@@ -37,13 +38,13 @@ def handler(kw):
                 return tool_msg([("filing_search", SEARCH)])
             hit = tool_results(kw)[0]["hits"][0]
             return tool_msg([("submit_findings", {"findings": [
-                {"claim_id": c, "status": "contradicted", "claimed": "낮음", "actual": "상위 2개 고객 비중 높음",
+                {"claim_id": c, "status": "contradicted", "claimed": "낮음", "actual": "상위 2개 고객 비중 높음", **NOVAL,
                  "error_type": "누락된 리스크", "summary": "주석이 고객 집중을 명시합니다.",
                  "evidence": [{"chunk_id": hit["chunk_id"], "quote": hit["text"][:48]}], "fact_ids": [], "calc_ids": []}
                 for c in ids]})])
         if ids == ["C3"]:
             return tool_msg([("submit_findings", {"findings": [
-                {"claim_id": "C3", "status": "not_verifiable", "claimed": "제한적", "actual": "", "error_type": "근거 없음",
+                {"claim_id": "C3", "status": "not_verifiable", "claimed": "제한적", "actual": "", **NOVAL, "error_type": "근거 없음",
                  "summary": "경쟁사 계획은 이 공시로 확인되지 않습니다.", **EMPTY}]})])
         if turn == 0:
             return tool_msg([("xbrl_facts", {"company": "ACME", "metric": "revenue", "period_type": "FY", "n_periods": 2, "search": "", "find_value": 0}),
@@ -55,10 +56,10 @@ def handler(kw):
                 {"name": "b", "ref": rows[1]["id"], "value": 0, "unit": "-", "note": ""}]})])
         kid = tool_results(kw)[0]["calc_id"]
         return tool_msg([("submit_findings", {"findings": [
-            {"claim_id": "C1", "status": "supported", "claimed": "22%", "actual": "22.0%", "error_type": "없음",
+            {"claim_id": "C1", "status": "supported", "claimed": "22%", "actual": "22.0%", **NOVAL, "error_type": "없음",
              "summary": "매출 증감률을 계산하니 22%입니다.", "calc_ids": [kid], "fact_ids": ["F2", "F1", "F999"],
              "evidence": [{"chunk_id": "ACME-10K-FY2025#2", "quote": "an increase of 22% from fiscal 2024"}]},
-            {"claim_id": "C2", "status": "not_verifiable", "claimed": "낮음", "actual": "", "error_type": "없음",
+            {"claim_id": "C2", "status": "not_verifiable", "claimed": "낮음", "actual": "", **NOVAL, "error_type": "없음",
              "summary": "분산을 뒷받침하는 문단을 찾지 못했습니다.", **EMPTY}]})])
     if role == "challenger":
         if "메모 전체를 봅니다" in first:
@@ -206,3 +207,16 @@ def test_rejection_writes_nothing(env):
     done = graph.resume_run(st["run_id"], {"approved": False, "approver": "tester"}, graph=env["graph"])
     assert done["status"] == "rejected" and "ledger" not in done
     assert store.ledger().execute("SELECT COUNT(*) FROM ledger_versions").fetchone()[0] == 0
+
+
+def test_code_diagnoses_which_period_a_wrong_number_belongs_to(env):
+    """메모가 '연간 매출 3억 달러'라고 틀리게 썼다면, 코드가 그 값이 FY2026 Q1 값임을 찾아 근거에 더합니다."""
+    from redline.agents import research
+    rt = runtime.create("ACME", "2026-05-31", persist=False, llm=env["llm"]())
+    raw = {"claim_id": "C1", "status": "contradicted", "claimed": "3억 달러", "actual": "12.2억 달러", "claimed_metric": "revenue",
+           "claimed_value": 300e6, "error_type": "수치 오류", "summary": "연간 매출과 다릅니다.", "fact_ids": ["F2"], **{"evidence": [], "calc_ids": []}}
+    f = research._finding(rt, "verifier", raw, "C1", 0, 0)
+    assert "FY2026 Q1" in f["diagnosis"] and [e["ref"] for e in f["evidence"]] == ["F2", "F6"]
+    assert all(e["id"].startswith("C1.V") for e in f["evidence"])
+    # 일치한 주장에는 진단을 붙이지 않음
+    assert research._finding(rt, "verifier", {**raw, "status": "supported"}, "C1", 0, 0)["diagnosis"] == ""

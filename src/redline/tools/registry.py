@@ -172,6 +172,17 @@ def summarize(name: str, res: dict) -> str:
     return "완료"
 
 
+def _clean(v):
+    """모델이 '지정 안 함'을 \"\" 같은 글자로 보낸 경우 빈 문자열로 바로잡습니다."""
+    if isinstance(v, str):
+        return "" if v.strip() in ('""', "''", "null", "None") else v
+    if isinstance(v, list):
+        return [_clean(x) for x in v]
+    if isinstance(v, dict):
+        return {k: _clean(x) for k, x in v.items()}
+    return v
+
+
 def execute(ctx: ToolContext, name: str, args: dict, agent: str = "") -> tuple[str, bool]:
     """(결과 JSON 문자열, is_error). 예외는 모델에게 설명 가능한 오류 메시지로 바꿉니다."""
     t0 = time.time()
@@ -181,6 +192,7 @@ def execute(ctx: ToolContext, name: str, args: dict, agent: str = "") -> tuple[s
         if spec is None:
             raise ToolError(f"알 수 없는 도구 '{name}'.")
         fn: Callable = spec["fn"]
+        args = _clean(args)
         res = fn(ctx, **args)
         out = json.dumps(res, ensure_ascii=False)
         summary = summarize(name, res)

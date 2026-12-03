@@ -66,6 +66,9 @@ VERIFIER_SUBMIT = obj({
                     ["supported", "contradicted", "partially_supported", "not_verifiable"]),
         "claimed": s("메모가 말한 값·내용 (짧게)"),
         "actual": s("공시가 말하는 값·내용 (짧게). 찾지 못했으면 빈 문자열"),
+        "claimed_metric": s("주장이 표준 재무지표 하나의 값을 말한다면 그 지표 이름 (xbrl_facts 의 metric). 아니면 빈 문자열"),
+        "claimed_value": {"type": "number", "description": "그 지표에 대해 메모가 적은 값을 기본 단위로 (금액은 달러: 240억 달러 = 24000000000). "
+                                                         "비율·증감률 주장이거나 해당 없으면 0"},
         "error_type": s("어긋났다면 그 원인", ERROR_TYPES),
         "summary": s("한국어 2~3문장: 무엇을 조회했고 공시가 무엇을 말하는지"),
         "evidence": EVIDENCE, "fact_ids": FACT_IDS, "calc_ids": CALC_IDS,

@@ -87,7 +87,7 @@ def _read_disclosure(rt: runtime.Runtime, line: dict, spec: dict, filings: list[
 
 
 def check(version_id: str, new_as_of: str, *, llm: Any = None, recheck: bool = True, persist: bool = True,
-          echo: Callable[[dict], None] | None = None) -> dict:
+          echo: Callable[[dict], None] | None = None, rt: runtime.Runtime | None = None) -> dict:
     """승인된 원장 버전의 레드라인을 new_as_of 시점의 공시로 재점검합니다."""
     led = store.ledger()
     ver = led.execute("SELECT * FROM ledger_versions WHERE version_id=?", (version_id,)).fetchone()
@@ -101,7 +101,8 @@ def check(version_id: str, new_as_of: str, *, llm: Any = None, recheck: bool = T
     if new_as_of <= base_as_of:
         led.close()
         raise ValueError(f"새 기준일({new_as_of})은 승인 당시 기준일({base_as_of}) 이후여야 합니다.")
-    rt = runtime.create(ticker, new_as_of, run_id=f"M-{version_id}-{new_as_of}", llm=llm, persist=persist, echo=echo)
+    rt = rt or runtime.create(ticker, new_as_of, run_id=f"M-{version_id}-{new_as_of}", llm=llm, persist=persist, echo=echo)
+    started = runtime.now_iso()
     filings = new_filings(rt.ctx.con, ticker, base_as_of, new_as_of)
     rt.stage("monitor", "start", text=f"{ticker} · {base_as_of} → {new_as_of} · 새 공시 {len(filings)}건 · 레드라인 {len(lines)}건")
     results = []
@@ -159,4 +160,20 @@ def check(version_id: str, new_as_of: str, *, llm: Any = None, recheck: bool = T
               "results": results, "rechecks": rechecks, "n_breached": len(hit), "usage": rt.budget.snapshot(),
               "monitor_run_id": rt.run_id}
     rt.stage("monitor", "done", text=f"레드라인 {len(results)}건 점검 · 도달 {len(hit)}건 · 재검증 {len(rechecks)}건")
+    if persist:                              # 재점검 결과도 실행 기록으로 남깁니다 (화면의 이력·재현용).
+        con = store.ledger()
+        with con:
+            con.execute("INSERT OR REPLACE INTO runs VALUES (?,?,?,?,?,?,?,?,?,?,?)",
+                        (rt.run_id, f"레드라인 재점검 {version_id}", ticker, new_as_of, "", "", started, runtime.now_iso(),
+                         "monitor", json.dumps(report["usage"]), json.dumps(report, ensure_ascii=False, default=str)))
+        con.close()
     return report
+
+
+def reports(version_id: str) -> list[dict]:
+    """이 원장 버전에 대해 지금까지 수행한 재점검 결과 (최신순)."""
+    con = store.ledger()
+    rows = con.execute("SELECT state_json FROM runs WHERE status='monitor' AND run_id LIKE ? ORDER BY as_of DESC",
+                       (f"M-{version_id}-%",)).fetchall()
+    con.close()
+    return [json.loads(r["state_json"]) for r in rows]

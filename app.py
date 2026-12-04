@@ -4,6 +4,7 @@
 """
 from __future__ import annotations
 
+import hmac
 import html
 import json
 import os
@@ -115,10 +116,38 @@ def recent_filings(ticker: str, as_of: str) -> list[dict]:
     return [dict(r) for r in rows]
 
 
+def spent_today() -> float:
+    """오늘(UTC) 시작한 실행의 API 비용 합계. 원장의 실행 기록에서 읽습니다."""
+    if not config.LEDGER_DB.exists():
+        return 0.0
+    con = store.ledger()
+    rows = con.execute("SELECT usage_json FROM runs WHERE started_at >= ?", (time.strftime("%Y-%m-%dT00:00:00", time.gmtime()),)).fetchall()
+    con.close()
+    return sum((json.loads(r[0]) if r[0] else {}).get("usd", 0) for r in rows)
+
+
 def live_ready() -> tuple[bool, str]:
     if not (config.anthropic_api_key() or os.environ.get("ANTHROPIC_AUTH_TOKEN")):
         return False, "Claude API 키가 설정되지 않아 새 실행은 할 수 없습니다. 저장된 실행은 그대로 볼 수 있습니다 (재현 모드)."
+    cap = float(os.environ.get("REDLINE_DAILY_USD_CAP") or 0)
+    if cap and spent_today() >= cap:
+        return False, f"오늘의 API 사용 한도(${cap:.0f})에 도달해 새 실행을 받지 않습니다. 저장된 실행은 그대로 볼 수 있습니다."
     return True, ""
+
+
+def gate(where: str) -> bool:
+    """공개 데모 보호: REDLINE_ACCESS_CODE 가 설정돼 있으면 코드를 넣어야 모델을 호출하는 실행을 시작할 수 있습니다."""
+    need = os.environ.get("REDLINE_ACCESS_CODE", "")
+    if not need or ss.get("unlocked"):
+        return True
+    code = st.text_input("실행 코드", type="password", key=f"code_{where}",
+                         help="공개 데모에서는 안내받은 코드가 있어야 새 실행을 시작할 수 있습니다. 저장된 실행은 코드 없이 볼 수 있습니다.")
+    if code and hmac.compare_digest(code.encode(), need.encode()):
+        ss.unlocked = True
+        return True
+    if code:
+        st.error("실행 코드가 맞지 않습니다.")
+    return False
 
 
 # ── 작은 그리기 도구 ─────────────────────────────────────────────────────────
@@ -348,16 +377,11 @@ def page_run():
         st.markdown(f"<span class='small'>메모당 한도: LLM {lim.max_llm_calls}회 · {lim.max_seconds / 60:.0f}분 · ${lim.max_usd:.0f}. "
                     "도달하면 미완 항목을 명시하고 끝냅니다.</span>", unsafe_allow_html=True)
         ok, why = live_ready()
-        code_needed = os.environ.get("REDLINE_ACCESS_CODE", "")
-        code = st.text_input("실행 코드", type="password", help="공개 데모에서는 발표자가 안내한 코드가 있어야 새 실행을 시작할 수 있습니다.") if code_needed else ""
+        allowed = gate("run") if ok else False
         if not ok:
             st.info(why)
-        go = st.button("검토 시작", type="primary", disabled=not ok or not ss.memo_text.strip(), use_container_width=True)
-        if go:
-            if code_needed and code != code_needed:
-                st.error("실행 코드가 맞지 않습니다.")
-            else:
-                start_run(ss.memo_text, ticker, as_of.isoformat(), mode)
+        if st.button("검토 시작", type="primary", disabled=not (ok and allowed) or not ss.memo_text.strip(), use_container_width=True):
+            start_run(ss.memo_text, ticker, as_of.isoformat(), mode)
 
 
 def start_run(text: str, ticker: str, as_of: str, mode: str):
@@ -569,7 +593,8 @@ def page_monitor():
         opt = c1.selectbox("새 공시 투입 (스냅샷에 들어 있는, 승인 이후 접수된 공시)", nxt,
                            format_func=lambda f: f"{f['filing_key']} · {f['filed_date']} 접수 (이 날짜까지의 공시로 재점검)")
         ok, why = live_ready()
-        if c2.button("재점검 실행", type="primary", disabled=not ok, use_container_width=True):
+        allowed = gate("monitor") if ok else False
+        if c2.button("재점검 실행", type="primary", disabled=not (ok and allowed), use_container_width=True):
             as_of = opt["filed_date"]
             rt = runtime.create(state["ticker"], as_of, run_id=f"M-{vid}-{as_of}")
             ss.mon_job = jobs.start(rt.run_id, "monitor", lambda: monitor.check(vid, as_of, rt=rt), events=rt.sink.events).job_id

@@ -217,6 +217,7 @@ def test_code_diagnoses_which_period_a_wrong_number_belongs_to(env):
            "claimed_value": 300e6, "error_type": "수치 오류", "summary": "연간 매출과 다릅니다.", "fact_ids": ["F2"], **{"evidence": [], "calc_ids": []}}
     f = research._finding(rt, "verifier", raw, "C1", 0, 0)
     assert "FY2026 Q1" in f["diagnosis"] and [e["ref"] for e in f["evidence"]] == ["F2", "F6"]
+    assert "기간 혼동" in f["diagnosis"]
     assert all(e["id"].startswith("C1.V") for e in f["evidence"])
     # 일치한 주장에는 진단을 붙이지 않음
     assert research._finding(rt, "verifier", {**raw, "status": "supported"}, "C1", 0, 0)["diagnosis"] == ""

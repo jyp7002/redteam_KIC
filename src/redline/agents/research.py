@@ -159,7 +159,13 @@ def _diagnose(rt: Runtime, raw: dict, ok: list[dict]) -> str:
             item = evidence.resolve_fact(rt.ctx, h["id"])
             if item:
                 ok.append(item)
-        notes.append(f"{h['period']} 값 {h['display']} ({h['match']})")
+        if h["match"] != "값이 일치":
+            kind = "단위·통화 오류에 해당"
+        elif "start" not in h:               # 시점 잔액: 더 새 잔액이 공시돼 있는데 이전 잔액을 쓴 경우
+            kind = "이전 시점의 잔액이므로 낡은 정보에 해당"
+        else:
+            kind = "다른 기간의 값이므로 기간 혼동에 해당"
+        notes.append(f"{h['period']} 값 {h['display']} ({h['match']}, {kind})")
     rt.emit({"type": "tool", "agent": "verifier", "name": "xbrl_facts", "ok": True, "ms": 0,
              "args": {"metric": metric, "find_value": value, "by": "code"},
              "summary": "코드 역추적: 메모 값과 같은 기간 " + (", ".join(h["period"] for h in hits) or "없음")})

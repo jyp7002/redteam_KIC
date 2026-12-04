@@ -303,10 +303,15 @@ seed_demo_runs()
 snap = snapshot_info()
 runs = list_runs()
 
-# 주소로 바로 열기: ?run=<실행 ID 또는 latest>&view=<1~6>&claim=C3
+# 주소로 바로 열기: ?run=<실행 ID 또는 latest>&view=<1~6>&claim=C3, 또는 ?example=<dev 메모 ID> (예시 메모를 채운 새 검토)
 if "linked" not in ss:
     ss.linked = True
     qp = st.query_params
+    ex_key = ROOT / "eval" / "memos" / "dev" / f"{qp.get('example', '')}.key.json"
+    if qp.get("example") and ex_key.is_file() and ex_key.parent.resolve() == (ROOT / "eval" / "memos" / "dev").resolve():
+        k = json.loads(ex_key.read_text(encoding="utf-8"))
+        ss.memo_text, ss.memo_name = memo_mod.load_memo((ex_key.parent / k["memo"]).read_bytes(), k["memo"]), k["memo"]
+        ss.ticker, ss.as_of = k["ticker"], date.fromisoformat(k["as_of"])
     want = qp.get("run", "")
     if want == "latest" and runs:
         want = runs[0]["run_id"]

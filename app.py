@@ -6,9 +6,11 @@ from __future__ import annotations
 
 import hmac
 import html
+import importlib
 import json
 import os
 import sys
+import threading
 import time
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
@@ -312,7 +314,15 @@ def seed_demo_runs() -> list[str]:
     return demo.seed()
 
 
+@st.cache_resource(show_spinner=False)
+def warm_tables() -> bool:
+    """표를 처음 그릴 때 pandas 를 불러오느라 몇 초 멈추지 않도록, 서버가 켜질 때 뒤에서 미리 불러옵니다. 프로세스에서 한 번만."""
+    threading.Thread(target=importlib.import_module, args=("pandas",), daemon=True).start()
+    return True
+
+
 seed_demo_runs()
+warm_tables()
 snap = snapshot_info()
 runs = list_runs()
 

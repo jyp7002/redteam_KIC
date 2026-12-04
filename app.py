@@ -27,12 +27,14 @@ VERDICT_COLOR = {"확인": "#3aa37a", "약함": "#e0a23a", "반박": "#d7263d", 
 AGENT_KO = {"planner": "① Planner", "extract": "① Planner", "verifier": "② Verifier", "challenger": "③ Challenger",
             "judge": "④ Judge", "premortem": "⑤ Pre-mortem", "approval": "사람 · 승인", "ledger": "원장", "monitor": "⑥ Monitor",
             "run": "실행"}
+STATUS_KO = {"running": "실행 중", "awaiting_approval": "승인 대기", "done": "승인 완료", "rejected": "반려", "error": "오류"}
+UNIT_KO = {"percent": "%", "USD_billions": "십억 달러", "USD_millions": "백만 달러", "ratio": "배", "count": "건"}
 PAGES = ["메모 · 실행", "판정 보드", "반박 리포트 · 질문지", "레드라인 · 승인", "감시", "실행 기록"]
 
 CSS = """
 <style>
 :root{--navy:#14223f;--red:#d7263d;--ink2:#414b5b;--muted:#7a8496;--line:#e1e5eb;--g50:#eff1f4}
-.block-container{padding-top:2.2rem;max-width:1500px}
+.block-container{padding-top:3.4rem;max-width:1500px}
 .brand{font-weight:800;font-size:1.55rem;letter-spacing:.04em;color:var(--navy)}
 .brand i{display:inline-block;width:.62em;height:.62em;background:var(--red);margin-right:.4em}
 .tag{color:var(--muted);font-size:.86rem;margin-top:-.2rem}
@@ -292,11 +294,25 @@ ss.setdefault("memo_name", "")
 snap = snapshot_info()
 runs = list_runs()
 
+# 주소로 바로 열기: ?run=<실행 ID 또는 latest>&view=<1~6>&claim=C3
+if "linked" not in ss:
+    ss.linked = True
+    qp = st.query_params
+    want = qp.get("run", "")
+    if want == "latest" and runs:
+        want = runs[0]["run_id"]
+    if want and any(r["run_id"] == want for r in runs):
+        ss.run_id, ss.page = want, PAGES[1]
+    if qp.get("view", "").isdigit() and 1 <= int(qp["view"]) <= len(PAGES):
+        ss.page = PAGES[int(qp["view"]) - 1]
+    if qp.get("claim"):
+        ss.sel_claim = qp["claim"]
+
 with st.sidebar:
     st.html('<div class="brand"><i></i>REDLINE</div><div class="tag">투자 메모를 반박하는 레드팀 AI Agent</div>')
     st.divider()
     options = [None] + [r["run_id"] for r in runs]
-    labels = {None: "＋ 새 검토"} | {r["run_id"]: f"{r['ticker']} · {r['as_of']} · {r['memo_title'][:18]} ({r['status']})" for r in runs}
+    labels = {None: "＋ 새 검토"} | {r["run_id"]: f"{r['ticker']} · {r['as_of']} · {STATUS_KO.get(r['status'], r['status'])} · {r['started_at'][5:16].replace('T', ' ')}" for r in runs}
     if ss.run_id not in options:
         options.insert(1, ss.run_id)
         labels[ss.run_id] = f"{ss.run_id} (진행 중)"
@@ -337,7 +353,7 @@ def page_run():
         st.subheader(state["memo"]["title"])
         c = report.counts(state)
         st.html(f"<span class='chip line'>{esc(state['ticker'])}</span> <span class='chip line'>기준일 {esc(state['as_of'])}</span> "
-                f"<span class='chip line'>{esc(state.get('status', ''))}</span>" + verdict_bar(c))
+                f"<span class='chip line'>{esc(STATUS_KO.get(state.get('status', ''), state.get('status', '')))}</span>" + verdict_bar(c))
         st.caption("저장된 실행의 진행 기록입니다 (재현 모드: 모델을 다시 호출하지 않습니다).")
         progress_block(load_events(ss.run_id), live=False)
         return
@@ -433,8 +449,9 @@ def page_board():
         shown = [i for i in ids if not pick or verdicts.get(i, {}).get("verdict") in pick] or ids
         if ss.get("sel_claim") not in shown:
             ss.sel_claim = shown[0]
-        sel = st.radio("주장", shown, label_visibility="collapsed", key="sel_claim",
-                       format_func=lambda i: f"{report.MARK.get(verdicts.get(i, {}).get('verdict', ''), '⚪')} {i} · {verdicts.get(i, {}).get('verdict', '-')} · {by_id[i]['text'][:58]}")
+        with st.container(height=300):
+            sel = st.radio("주장", shown, label_visibility="collapsed", key="sel_claim",
+                           format_func=lambda i: f"{report.MARK.get(verdicts.get(i, {}).get('verdict', ''), '⚪')} {i} · {verdicts.get(i, {}).get('verdict', '-')} · {by_id[i]['text'][:58]}")
     with left:
         st.html(memo_html(state["memo"]["text"], claims, verdicts, sel))
         st.caption("색 표시는 판정 등급입니다. 오른쪽에서 주장을 고르면 근거 원문의 위치, 수식, 반론을 한 화면에서 봅니다.")
@@ -546,17 +563,17 @@ def page_approval():
                          + (f"<br><span class='small' style='color:#d7263d'>주의: {esc(r['note'])}</span>" if r.get("note") else "") + "</div>")
             th = spec["threshold"]
             if spec.get("operator") in redlines.OPS:
-                th = cols[2].number_input(f"임계값 ({spec['operator']}, {spec['unit']})", value=float(spec["threshold"]), key=f"th_{r['id']}",
+                th = cols[2].number_input(f"임계값 ({spec['operator']} · {UNIT_KO.get(spec['unit'], spec['unit'])})", value=float(spec["threshold"]), key=f"th_{r['id']}",
                                           disabled=not editable)
             if keep:
                 edited.append({**r, "spec": {**spec, "threshold": th}})
         responses = {}
         if weak:
-            st.markdown("##### 반론에 대한 답변 <span class='small'>(선택)</span>", unsafe_allow_html=True)
-            for c in weak:
-                v = state["verdicts"][c["id"]]
-                responses[c["id"]] = st.text_input(f"{c['id']} · {v['verdict']} · {c['text'][:70]}", key=f"resp_{c['id']}", disabled=not editable,
-                                                   placeholder="수용 / 보완 예정 / 반론에 대한 답변")
+            with st.expander(f"반론에 대한 답변 남기기 (선택 · 반박·약함 {len(weak)}건)"):
+                for c in weak:
+                    v = state["verdicts"][c["id"]]
+                    responses[c["id"]] = st.text_input(f"{c['id']} · {v['verdict']} · {c['text'][:70]}", key=f"resp_{c['id']}", disabled=not editable,
+                                                       placeholder="수용 / 보완 예정 / 반론에 대한 답변")
         cc = st.columns([3, 2, 2])
         approver = cc[0].text_input("승인자", value="", placeholder="이름 또는 직함", disabled=not editable)
         ok_ = cc[1].form_submit_button("승인하고 감시 시작", type="primary", disabled=not editable, use_container_width=True)

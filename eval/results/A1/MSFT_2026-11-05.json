@@ -1,0 +1,3033 @@
+{
+ "system": "A1",
+ "memo_id": "MSFT_2026-11-05",
+ "ticker": "MSFT",
+ "as_of": "2026-11-05",
+ "split": "eval",
+ "finished_at": "2026-12-04T17:13:02",
+ "flags": [
+  {
+   "id": "C1",
+   "text": "Microsoft의 성장 축이 Azure와 AI 에이전트 사업으로 옮겨 가고 있다.",
+   "span": [
+    118,
+    152
+   ],
+   "type": "서술",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C1.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C2",
+   "text": "Microsoft FY2026 매출은 3,318억 달러로 전년보다 18% 늘었다.",
+   "span": [
+    213,
+    260
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C2.V1",
+    "C2.V2",
+    "C2.V3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C3",
+   "text": "Microsoft FY2027 1분기 매출은 923억 달러로 전년 동기 대비 19% 증가했다.",
+   "span": [
+    262,
+    316
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C3.V1",
+    "C3.V2",
+    "C3.V3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C4",
+   "text": "Microsoft FY2027 1분기 Azure 매출은 전년 동기 대비 48% 늘었다.",
+   "span": [
+    318,
+    341
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C4.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C5",
+   "text": "Microsoft Cloud 매출은 639억 달러로 30% 증가했다.",
+   "span": [
+    343,
+    380
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C5.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C6",
+   "text": "상업 부문 잔여 이행의무는 6,770억 달러로 1년 전보다 73% 늘었다.",
+   "span": [
+    382,
+    422
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C6.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C7",
+   "text": "상업 부문 잔여 이행의무 증가로 향후 매출의 가시성이 높다.",
+   "span": [
+    423,
+    437
+   ],
+   "type": "비교",
+   "verdict": "약함",
+   "error_type": "누락된 리스크",
+   "cited": [
+    "C7.V1",
+    "C7.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C8",
+   "text": "FY2027부터 Microsoft의 보고 부문은 Agents and Infra와 Devices and Consumer 두 개로 재편됐다.",
+   "span": [
+    439,
+    504
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C8.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C9",
+   "text": "FY2027 1분기 영업이익은 459억 달러다.",
+   "span": [
+    523,
+    547
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C9.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C10",
+   "text": "FY2027 1분기 영업이익률은 49.8%다.",
+   "span": [
+    549,
+    562
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C10.V1",
+    "C10.V2",
+    "C10.V3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C11",
+   "text": "FY2027 1분기 순이익은 277억 달러다.",
+   "span": [
+    564,
+    587
+   ],
+   "type": "수치",
+   "verdict": "반박",
+   "error_type": "기간 혼동",
+   "cited": [
+    "C11.V1",
+    "C11.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C12",
+   "text": "FY2026 연간 영업이익률 46.8%는 소프트웨어·클라우드 peer 가운데 가장 높다.",
+   "span": [
+    595,
+    643
+   ],
+   "type": "비교",
+   "verdict": "약함",
+   "error_type": "근거 없음",
+   "cited": [
+    "C12.V1",
+    "C12.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C13",
+   "text": "Microsoft는 FY2026 한 해 동안 연구개발비로 36억 달러를 썼다.",
+   "span": [
+    645,
+    676
+   ],
+   "type": "수치",
+   "verdict": "반박",
+   "error_type": "단위·통화 오류",
+   "cited": [
+    "C13.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C14",
+   "text": "FY2026 순이익은 1,337억 달러다.",
+   "span": [
+    699,
+    720
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C14.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C15",
+   "text": "FY2026 희석 주당순이익은 17.95달러다.",
+   "span": [
+    722,
+    740
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C15.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C16",
+   "text": "FY2026 영업현금흐름은 1,829억 달러로 전년보다 34% 늘었다.",
+   "span": [
+    742,
+    780
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C16.V1",
+    "C16.V2",
+    "C16.V3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C17",
+   "text": "Microsoft의 FY2026 영업현금흐름 증가분이 설비투자를 빼고 남는 잉여현금흐름 증가로 이어졌다.",
+   "span": [
+    782,
+    797
+   ],
+   "type": "서술",
+   "verdict": "반박",
+   "error_type": "누락된 리스크",
+   "cited": [
+    "C17.V1",
+    "C17.V2",
+    "C17.V3",
+    "C17.V4",
+    "C17.V5",
+    "C17.V6"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C18",
+   "text": "잉여현금흐름은 증가세를 이어가고 있다.",
+   "span": [
+    798,
+    818
+   ],
+   "type": "수치",
+   "verdict": "반박",
+   "error_type": "체리피킹",
+   "cited": [
+    "C18.V1",
+    "C18.V2",
+    "C18.V3",
+    "C18.V4",
+    "C18.V5",
+    "C18.V6",
+    "C18.V7",
+    "C18.V8"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C19",
+   "text": "최근 분기 말 현금과 단기투자는 768억 달러다.",
+   "span": [
+    820,
+    846
+   ],
+   "type": "수치",
+   "verdict": "반박",
+   "error_type": "낡은 정보",
+   "cited": [
+    "C19.V1",
+    "C19.V2",
+    "C19.V3",
+    "C19.V4",
+    "C19.V5"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C20",
+   "text": "FY2026 배당 지급액은 264억 달러다.",
+   "span": [
+    889,
+    911
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C20.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C21",
+   "text": "FY2026 자사주 매입액은 223억 달러다.",
+   "span": [
+    913,
+    931
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C21.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C22",
+   "text": "FY2027 1분기 설비투자는 394억 달러다.",
+   "span": [
+    988,
+    1012
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C22.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C23",
+   "text": "FY2027 1분기 영업현금흐름은 580억 달러다.",
+   "span": [
+    1014,
+    1031
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C23.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C24",
+   "text": "아직 개시되지 않은 데이터센터 리스 약정 규모가 작아 장기 고정비 부담은 제한적이다.",
+   "span": [
+    1033,
+    1080
+   ],
+   "type": "서술",
+   "verdict": "반박",
+   "error_type": "누락된 리스크",
+   "cited": [
+    "C24.V1",
+    "C24.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C25",
+   "text": "FY2027 1분기에 OpenAI와의 상업 계약에서 인식한 매출은 100억 달러다.",
+   "span": [
+    1111,
+    1156
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C25.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C26",
+   "text": "FY2026 매출 성장률은 소프트웨어·클라우드 peer 중앙값을 밑돌았다.",
+   "span": [
+    1211,
+    1250
+   ],
+   "type": "비교",
+   "verdict": "반박",
+   "error_type": "수치 오류",
+   "cited": [
+    "C26.V1",
+    "C26.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C27",
+   "text": "Azure 수요가 견조해 FY2027에도 매출은 10%대 후반 성장을 유지할 것으로 예상된다.",
+   "span": [
+    1290,
+    1341
+   ],
+   "type": "전망",
+   "verdict": "약함",
+   "error_type": "근거 없음",
+   "cited": [
+    "C27.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C28",
+   "text": "설비투자 증가 속도가 둔화되는 시점부터 이익률이 한 단계 더 개선될 것으로 예상된다.",
+   "span": [
+    1343,
+    1388
+   ],
+   "type": "전망",
+   "verdict": "검증 불가",
+   "error_type": "없음",
+   "cited": [],
+   "round": 0
+  }
+ ],
+ "usage": {
+  "calls": 17,
+  "max_calls": 60,
+  "seconds": 82.7,
+  "max_seconds": 600.0,
+  "usd": 0.7014,
+  "max_usd": 3.0,
+  "tokens": {
+   "in": 60,
+   "out": 25934,
+   "cache_read": 70240,
+   "cache_write": 102601
+  },
+  "stopped": "",
+  "by_role": {
+   "planner": {
+    "calls": 1,
+    "usd": 0.0478,
+    "in": 4,
+    "out": 3786,
+    "cache_read": 0,
+    "cache_write": 3955
+   },
+   "verifier": {
+    "calls": 10,
+    "usd": 0.3117,
+    "in": 40,
+    "out": 12818,
+    "cache_read": 70240,
+    "cache_write": 70578
+   },
+   "judge": {
+    "calls": 4,
+    "usd": 0.327,
+    "in": 16,
+    "out": 9330,
+    "cache_read": 0,
+    "cache_write": 28068
+   }
+  },
+  "shared_extract": {
+   "calls": 2,
+   "seconds": 12.8,
+   "usd": 0.0149
+  }
+ },
+ "status": "done",
+ "run_id": "R20261204-171152-31d6",
+ "state": {
+  "run_id": "R20261204-171152-31d6",
+  "mode": "verify_only",
+  "ticker": "MSFT",
+  "as_of": "2026-11-05",
+  "memo": {
+   "title": "Microsoft(MSFT) 비중 확대 검토 메모",
+   "text": "# Microsoft(MSFT) 비중 확대 검토 메모\n\n작성 기준일: 2026년 11월 5일 · 해외주식운용 · 합성 메모 (데모·평가용, 실제 투자 의견이 아님)\n\n## 1. 투자 포인트\n\nMicrosoft의 성장 축은 Azure와 AI 에이전트 사업으로 옮겨 가고 있다. 10월 말 공시된 FY2027 1분기 실적과 분기보고서(10-Q)까지 반영해 비중 확대 여부를 검토했다. FY2026(2026년 6월 종료) 매출은 3,318억 달러로 전년보다 18% 늘었다. FY2027 1분기(2026년 9월 종료) 매출도 923억 달러로 전년 동기 대비 19% 증가했다. 같은 분기 Azure 매출은 48% 늘었다. Microsoft Cloud 매출은 639억 달러로 30% 증가했다. 상업 부문 잔여 이행의무는 6,770억 달러로 1년 전보다 73% 불어나 향후 매출의 가시성도 높다. FY2027부터는 보고 부문이 Agents and Infra와 Devices and Consumer 두 개로 재편됐다.\n\n이익도 매출과 함께 늘었다. FY2027 1분기 영업이익은 459억 달러, 영업이익률은 49.8%다. FY2027 1분기 순이익은 277억 달러로 집계됐다. FY2026 연간 영업이익률 46.8%는 소프트웨어·클라우드 peer 가운데 가장 높다. 연구개발에는 FY2026 한 해 동안 36억 달러를 썼다.\n\n## 2. 재무 건전성과 주주환원\n\nFY2026 순이익은 1,337억 달러, 희석 주당순이익은 17.95달러다. FY2026 영업현금흐름은 1,829억 달러로 전년보다 34% 늘었고, 그만큼 설비투자를 빼고 남는 잉여현금흐름도 증가세를 이어가고 있다. 최근 분기 말 현금과 단기투자는 768억 달러다.\n\n벌어들인 현금의 일부는 배당과 자사주 매입으로 주주에게 돌려주고 있다. FY2026 배당 지급액은 264억 달러, 자사주 매입액은 223억 달러였다.\n\n## 3. 리스크 점검\n\n수익성에 가장 큰 영향을 주는 변수는 계속 커지는 AI 인프라 투자다. FY2027 1분기 설비투자는 394억 달러, 영업현금흐름은 580억 달러였다. 아직 개시되지 않은 데이터센터 리스 약정은 규모가 작아 장기 고정비 부담은 제한적이다.\n\nOpenAI와의 거래 규모도 살펴볼 필요가 있다. FY2027 1분기에 OpenAI와의 상업 계약에서 인식한 매출은 100억 달러다. 단일 거래처로는 작지 않은 규모여서 계약 조건 변화에 따른 변동 가능성을 염두에 둔다.\n\n다만 FY2026 매출 성장률은 소프트웨어·클라우드 peer 중앙값을 밑돌아, 성장성만으로 주가 프리미엄을 설명하기는 어렵다.\n\n## 4. 전망\n\nAzure 수요가 견조해 FY2027에도 매출은 10%대 후반 성장을 유지할 것으로 예상한다. 설비투자 증가 속도가 둔화되는 시점부터는 이익률이 한 단계 더 개선될 것으로 본다. 앞으로는 분기별 설비투자와 OpenAI 관련 매출의 지속성을 함께 점검할 계획이다. 높은 수익성과 두터운 수주 잔고를 감안해 비중 확대 의견을 제시한다.",
+   "sha256": "699c480ada1afa495b4f0e91662137065db56ead3dc85942a955d0b582269cd7"
+  },
+  "claims": [
+   {
+    "text": "Microsoft의 성장 축이 Azure와 AI 에이전트 사업으로 옮겨 가고 있다.",
+    "quote": "성장 축은 Azure와 AI 에이전트 사업으로 옮겨 가고 있다",
+    "type": "서술",
+    "importance": "medium",
+    "span": [
+     118,
+     152
+    ],
+    "id": "C1",
+    "plan": {
+     "check": "10-K FY2026과 10-Q FY2027Q1 MD&A·부문 설명에서 Azure와 에이전트(AI) 관련 성장 서술이 있는지 찾고, 부문 매출 추이로 뒷받침되는지 확인한다.",
+     "tools": [
+      "filing_search",
+      "filing_diff"
+     ],
+     "metric": "",
+     "period": "FY2027 Q1"
+    }
+   },
+   {
+    "text": "Microsoft FY2026 매출은 3,318억 달러로 전년보다 18% 늘었다.",
+    "quote": "FY2026(2026년 6월 종료) 매출은 3,318억 달러로 전년보다 18% 늘었다",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     213,
+     260
+    ],
+    "id": "C2",
+    "plan": {
+     "check": "FY2026과 FY2025 매출을 조회해 3,318억 달러 여부와 증가율 18%를 계산한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "Revenues",
+     "period": "FY2026"
+    }
+   },
+   {
+    "text": "Microsoft FY2027 1분기 매출은 923억 달러로 전년 동기 대비 19% 증가했다.",
+    "quote": "FY2027 1분기(2026년 9월 종료) 매출도 923억 달러로 전년 동기 대비 19% 증가했다",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     262,
+     316
+    ],
+    "id": "C3",
+    "plan": {
+     "check": "FY2027 Q1과 FY2026 Q1 매출을 조회해 923억 달러와 전년 동기 대비 19% 증가를 계산한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "Revenues",
+     "period": "FY2027 Q1"
+    }
+   },
+   {
+    "text": "Microsoft FY2027 1분기 Azure 매출은 전년 동기 대비 48% 늘었다.",
+    "quote": "같은 분기 Azure 매출은 48% 늘었다",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     318,
+     341
+    ],
+    "id": "C4",
+    "plan": {
+     "check": "10-Q FY2027Q1 MD&A에서 Azure 성장률 48%(고정환율 여부 포함)를 찾는다. XBRL에 Azure 별도 수치가 없을 수 있어 원문 기준으로 확인한다.",
+     "tools": [
+      "filing_search",
+      "quote_check"
+     ],
+     "metric": "Azure and other cloud services revenue growth",
+     "period": "FY2027 Q1"
+    }
+   },
+   {
+    "text": "Microsoft Cloud 매출은 639억 달러로 30% 증가했다.",
+    "quote": "Microsoft Cloud 매출은 639억 달러로 30% 증가했다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     343,
+     380
+    ],
+    "id": "C5",
+    "plan": {
+     "check": "10-Q 원문에서 Microsoft Cloud 매출 639억 달러와 30% 증가를 확인하고, 전년 동기 수치로 증가율을 계산한다.",
+     "tools": [
+      "filing_search",
+      "calc"
+     ],
+     "metric": "Microsoft Cloud revenue",
+     "period": "FY2027 Q1"
+    }
+   },
+   {
+    "text": "상업 부문 잔여 이행의무는 6,770억 달러로 1년 전보다 73% 늘었다.",
+    "quote": "상업 부문 잔여 이행의무는 6,770억 달러로 1년 전보다 73% 불어나",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     382,
+     422
+    ],
+    "id": "C6",
+    "plan": {
+     "check": "10-Q 주석에서 상업 부문 잔여 이행의무 6,770억 달러와 전년 동기 값을 찾아 73% 증가를 계산한다. 정의(상업 한정 여부)도 본다.",
+     "tools": [
+      "xbrl_facts",
+      "filing_search",
+      "calc"
+     ],
+     "metric": "RevenueRemainingPerformanceObligation",
+     "period": "FY2027 Q1"
+    }
+   },
+   {
+    "text": "상업 부문 잔여 이행의무 증가로 향후 매출의 가시성이 높다.",
+    "quote": "향후 매출의 가시성도 높다",
+    "type": "비교",
+    "importance": "medium",
+    "span": [
+     423,
+     437
+    ],
+    "id": "C7",
+    "plan": {
+     "check": "잔여 이행의무의 인식 시기 구분(12개월 이내 비중)과 OpenAI 등 특정 고객 집중도, 해지 조건을 원문에서 확인한다. 가시성은 해석이라 근거 범위까지만 판단한다.",
+     "tools": [
+      "filing_search",
+      "filing_diff"
+     ],
+     "metric": "RevenueRemainingPerformanceObligation",
+     "period": "FY2027 Q1"
+    }
+   },
+   {
+    "text": "FY2027부터 Microsoft의 보고 부문은 Agents and Infra와 Devices and Consumer 두 개로 재편됐다.",
+    "quote": "FY2027부터는 보고 부문이 Agents and Infra와 Devices and Consumer 두 개로 재편됐다",
+    "type": "수치",
+    "importance": "low",
+    "span": [
+     439,
+     504
+    ],
+    "id": "C8",
+    "plan": {
+     "check": "FY2027 10-Q·10-K의 부문 정보 주석과 8-K에서 보고 부문 재편과 부문 명칭을 확인하고, 이전 공시의 부문 구성과 비교한다.",
+     "tools": [
+      "filing_search",
+      "filing_diff"
+     ],
+     "metric": "",
+     "period": "FY2027 Q1"
+    }
+   },
+   {
+    "text": "FY2027 1분기 영업이익은 459억 달러다.",
+    "quote": "FY2027 1분기 영업이익은 459억 달러",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     523,
+     547
+    ],
+    "id": "C9",
+    "plan": {
+     "check": "FY2027 Q1 영업이익을 조회해 459억 달러와 일치하는지 확인한다.",
+     "tools": [
+      "xbrl_facts"
+     ],
+     "metric": "OperatingIncomeLoss",
+     "period": "FY2027 Q1"
+    }
+   },
+   {
+    "text": "FY2027 1분기 영업이익률은 49.8%다.",
+    "quote": "영업이익률은 49.8%다",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     549,
+     562
+    ],
+    "id": "C10",
+    "plan": {
+     "check": "FY2027 Q1 영업이익을 매출로 나눠 49.8%를 계산한다. C9와 C3 수치가 모두 맞아야 일치하며, 합치면 약 49.7%로 어긋날 수 있다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "Operating margin",
+     "period": "FY2027 Q1"
+    }
+   },
+   {
+    "text": "FY2027 1분기 순이익은 277억 달러다.",
+    "quote": "FY2027 1분기 순이익은 277억 달러",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     564,
+     587
+    ],
+    "id": "C11",
+    "plan": {
+     "check": "FY2027 Q1 순이익을 조회해 277억 달러와 비교한다.",
+     "tools": [
+      "xbrl_facts"
+     ],
+     "metric": "NetIncomeLoss",
+     "period": "FY2027 Q1"
+    }
+   },
+   {
+    "text": "FY2026 연간 영업이익률 46.8%는 소프트웨어·클라우드 peer 가운데 가장 높다.",
+    "quote": "FY2026 연간 영업이익률 46.8%는 소프트웨어·클라우드 peer 가운데 가장 높다",
+    "type": "비교",
+    "importance": "high",
+    "span": [
+     595,
+     643
+    ],
+    "id": "C12",
+    "plan": {
+     "check": "MSFT FY2026 영업이익률을 계산하고 ADBE·CRM·ORCL·GOOGL·AMZN·IBM의 같은 기간 영업이익률과 순위를 비교한다. SIC가 같은 peer와 다른 peer를 구분하고 46.8% 수치도 확인한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc",
+      "peer_frames"
+     ],
+     "metric": "Operating margin",
+     "period": "FY2026"
+    }
+   },
+   {
+    "text": "Microsoft는 FY2026 한 해 동안 연구개발비로 36억 달러를 썼다.",
+    "quote": "연구개발에는 FY2026 한 해 동안 36억 달러를 썼다",
+    "type": "수치",
+    "importance": "low",
+    "span": [
+     645,
+     676
+    ],
+    "id": "C13",
+    "plan": {
+     "check": "FY2026 연구개발비를 조회해 36억 달러가 맞는지 확인한다. 연 단위로는 훨씬 클 가능성이 있어 분기·연간 혼동 여부를 본다.",
+     "tools": [
+      "xbrl_facts"
+     ],
+     "metric": "ResearchAndDevelopmentExpense",
+     "period": "FY2026"
+    }
+   },
+   {
+    "text": "FY2026 순이익은 1,337억 달러다.",
+    "quote": "FY2026 순이익은 1,337억 달러",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     699,
+     720
+    ],
+    "id": "C14",
+    "plan": {
+     "check": "FY2026 순이익을 조회해 1,337억 달러와 비교한다.",
+     "tools": [
+      "xbrl_facts"
+     ],
+     "metric": "NetIncomeLoss",
+     "period": "FY2026"
+    }
+   },
+   {
+    "text": "FY2026 희석 주당순이익은 17.95달러다.",
+    "quote": "희석 주당순이익은 17.95달러다",
+    "type": "수치",
+    "importance": "low",
+    "span": [
+     722,
+     740
+    ],
+    "id": "C15",
+    "plan": {
+     "check": "FY2026 희석 EPS를 조회해 17.95달러와 비교한다.",
+     "tools": [
+      "xbrl_facts"
+     ],
+     "metric": "EarningsPerShareDiluted",
+     "period": "FY2026"
+    }
+   },
+   {
+    "text": "FY2026 영업현금흐름은 1,829억 달러로 전년보다 34% 늘었다.",
+    "quote": "FY2026 영업현금흐름은 1,829억 달러로 전년보다 34% 늘었고",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     742,
+     780
+    ],
+    "id": "C16",
+    "plan": {
+     "check": "FY2026과 FY2025 영업현금흐름을 조회해 1,829억 달러와 증가율 34%를 계산한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "NetCashProvidedByOperatingActivities",
+     "period": "FY2026"
+    }
+   },
+   {
+    "text": "Microsoft의 FY2026 영업현금흐름 증가분이 설비투자를 빼고 남는 잉여현금흐름 증가로 이어졌다.",
+    "quote": "그만큼 설비투자를 빼고 남는",
+    "type": "서술",
+    "importance": "low",
+    "span": [
+     782,
+     797
+    ],
+    "id": "C17",
+    "plan": {
+     "check": "FY2026과 FY2025의 영업현금흐름에서 설비투자(PP&E 지급, 금융리스 제외 여부 포함)를 빼 FCF를 계산하고 증감을 비교한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "Free cash flow",
+     "period": "FY2026"
+    }
+   },
+   {
+    "text": "잉여현금흐름은 증가세를 이어가고 있다.",
+    "quote": "잉여현금흐름도 증가세를 이어가고 있다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     798,
+     818
+    ],
+    "id": "C18",
+    "plan": {
+     "check": "'증가세 지속'의 기준 기간이 불명확하므로 최근 여러 분기와 FY2025~FY2026, FY2027 Q1의 FCF를 전년 동기와 비교해 방향을 확인한다. Q1 설비투자 급증이 FCF에 미친 영향을 본다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "Free cash flow",
+     "period": "FY2027 Q1"
+    }
+   },
+   {
+    "text": "최근 분기 말 현금과 단기투자는 768억 달러다.",
+    "quote": "최근 분기 말 현금과 단기투자는 768억 달러다",
+    "type": "수치",
+    "importance": "low",
+    "span": [
+     820,
+     846
+    ],
+    "id": "C19",
+    "plan": {
+     "check": "FY2027 Q1 말 현금 및 현금성자산과 단기투자 합계를 조회해 768억 달러와 비교한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "CashCashEquivalentsAndShortTermInvestments",
+     "period": "FY2027 Q1"
+    }
+   },
+   {
+    "text": "FY2026 배당 지급액은 264억 달러다.",
+    "quote": "FY2026 배당 지급액은 264억 달러",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     889,
+     911
+    ],
+    "id": "C20",
+    "plan": {
+     "check": "FY2026 현금흐름표의 배당 지급액을 조회해 264억 달러와 비교한다. 선언액과 지급액 구분에 유의한다.",
+     "tools": [
+      "xbrl_facts"
+     ],
+     "metric": "PaymentsOfDividends",
+     "period": "FY2026"
+    }
+   },
+   {
+    "text": "FY2026 자사주 매입액은 223억 달러다.",
+    "quote": "자사주 매입액은 223억 달러였다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     913,
+     931
+    ],
+    "id": "C21",
+    "plan": {
+     "check": "FY2026 자사주 매입액(현금흐름표 기준)을 조회해 223억 달러와 비교한다. 세금 원천징수분 포함 여부를 확인한다.",
+     "tools": [
+      "xbrl_facts",
+      "filing_search"
+     ],
+     "metric": "PaymentsForRepurchaseOfCommonStock",
+     "period": "FY2026"
+    }
+   },
+   {
+    "text": "FY2027 1분기 설비투자는 394억 달러다.",
+    "quote": "FY2027 1분기 설비투자는 394억 달러",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     988,
+     1012
+    ],
+    "id": "C22",
+    "plan": {
+     "check": "FY2027 Q1 설비투자(유형자산 취득 지급액)를 조회해 394억 달러와 비교한다. 금융리스 포함 정의 차이도 본다.",
+     "tools": [
+      "xbrl_facts",
+      "filing_search"
+     ],
+     "metric": "PaymentsToAcquirePropertyPlantAndEquipment",
+     "period": "FY2027 Q1"
+    }
+   },
+   {
+    "text": "FY2027 1분기 영업현금흐름은 580억 달러다.",
+    "quote": "영업현금흐름은 580억 달러였다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     1014,
+     1031
+    ],
+    "id": "C23",
+    "plan": {
+     "check": "FY2027 Q1 영업현금흐름을 조회해 580억 달러와 비교한다.",
+     "tools": [
+      "xbrl_facts"
+     ],
+     "metric": "NetCashProvidedByOperatingActivities",
+     "period": "FY2027 Q1"
+    }
+   },
+   {
+    "text": "아직 개시되지 않은 데이터센터 리스 약정 규모가 작아 장기 고정비 부담은 제한적이다.",
+    "quote": "아직 개시되지 않은 데이터센터 리스 약정은 규모가 작아 장기 고정비 부담은 제한적이다",
+    "type": "서술",
+    "importance": "medium",
+    "span": [
+     1033,
+     1080
+    ],
+    "id": "C24",
+    "plan": {
+     "check": "10-Q·10-K 리스 주석에서 아직 개시되지 않은 리스 약정 금액과 직전 기간 대비 변화를 확인한다. 규모가 작은지는 매출·설비투자 대비 비율로 계산하고, 기타 구매약정도 함께 본다.",
+     "tools": [
+      "filing_search",
+      "filing_diff",
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "Leases not yet commenced",
+     "period": "FY2027 Q1"
+    }
+   },
+   {
+    "text": "FY2027 1분기에 OpenAI와의 상업 계약에서 인식한 매출은 100억 달러다.",
+    "quote": "FY2027 1분기에 OpenAI와의 상업 계약에서 인식한 매출은 100억 달러다",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     1111,
+     1156
+    ],
+    "id": "C25",
+    "plan": {
+     "check": "10-Q와 8-K에서 OpenAI 관련 매출 인식액 100억 달러가 있는지 확인한다. 공시에 개별 고객 매출 공개가 없으면 '검증 불가'가 될 수 있다.",
+     "tools": [
+      "filing_search",
+      "quote_check"
+     ],
+     "metric": "",
+     "period": "FY2027 Q1"
+    }
+   },
+   {
+    "text": "FY2026 매출 성장률은 소프트웨어·클라우드 peer 중앙값을 밑돌았다.",
+    "quote": "FY2026 매출 성장률은 소프트웨어·클라우드 peer 중앙값을 밑돌아",
+    "type": "비교",
+    "importance": "high",
+    "span": [
+     1211,
+     1250
+    ],
+    "id": "C26",
+    "plan": {
+     "check": "MSFT FY2026 매출 성장률을 계산하고 peer 6곳의 같은 기간 성장률 중앙값과 비교한다. 회계연도 말 차이도 감안한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc",
+      "peer_frames"
+     ],
+     "metric": "Revenue growth",
+     "period": "FY2026"
+    }
+   },
+   {
+    "text": "Azure 수요가 견조해 FY2027에도 매출은 10%대 후반 성장을 유지할 것으로 예상된다.",
+    "quote": "Azure 수요가 견조해 FY2027에도 매출은 10%대 후반 성장을 유지할 것으로 예상한다",
+    "type": "전망",
+    "importance": "high",
+    "span": [
+     1290,
+     1341
+    ],
+    "id": "C27",
+    "plan": {
+     "check": "회사 가이던스나 전망 문구가 공시(10-Q, 8-K)에 있는지만 확인하고, 없으면 검증 불가가 될 수 있다. 직전 분기 성장률 추이를 참고로 본다.",
+     "tools": [
+      "filing_search",
+      "xbrl_facts"
+     ],
+     "metric": "Revenue growth",
+     "period": "FY2027"
+    }
+   },
+   {
+    "text": "설비투자 증가 속도가 둔화되는 시점부터 이익률이 한 단계 더 개선될 것으로 예상된다.",
+    "quote": "설비투자 증가 속도가 둔화되는 시점부터는 이익률이 한 단계 더 개선될 것으로 본다",
+    "type": "전망",
+    "importance": "medium",
+    "span": [
+     1343,
+     1388
+    ],
+    "id": "C28",
+    "plan": {
+     "check": "설비투자 추이와 영업이익률 추이를 확인하고, 이익률 개선 전망에 대한 공시 근거(감가상각 증가 언급 등)가 있는지 본다. 근거가 없으면 검증 불가가 될 수 있다.",
+     "tools": [
+      "filing_search",
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "Operating margin",
+     "period": "FY2027"
+    }
+   }
+  ],
+  "plan": {
+   "batches": [
+    [
+     "C2",
+     "C3",
+     "C9",
+     "C10",
+     "C11",
+     "C13",
+     "C14",
+     "C15"
+    ],
+    [
+     "C1",
+     "C4",
+     "C5",
+     "C6",
+     "C7",
+     "C8",
+     "C25",
+     "C27"
+    ],
+    [
+     "C16",
+     "C17",
+     "C18",
+     "C19",
+     "C20",
+     "C21",
+     "C22",
+     "C23"
+    ],
+    [
+     "C12",
+     "C24",
+     "C26",
+     "C28"
+    ]
+   ],
+   "probe_risks": [
+    "OpenAI related party concentration and contract termination or restructuring risk",
+    "Capital expenditure and finance lease commitments for AI data centers, depreciation impact on margin",
+    "Remaining performance obligation duration and customer concentration",
+    "Segment reorganization and restated prior-period comparability",
+    "Executive departure or leadership change in the latest 8-K Item 5.02",
+    "Regulatory, antitrust and legal proceedings affecting cloud and AI business"
+   ]
+  },
+  "verifier": {
+   "C2": [
+    {
+     "claim_id": "C2",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K1",
+       "label": "FY2026 매출 증가율",
+       "expression": "pct_change(a,b)",
+       "steps": "pct_change($331.839B,$281.724B) = 17.7887 percent",
+       "result": 17.788687,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F66114",
+         "value": 331839000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2026-06-30",
+         "what": "MSFT RevenueFromContractWithCustomerExcludingAssessedTax FY2026"
+        },
+        {
+         "name": "b",
+         "ref": "F66107",
+         "value": 281724000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-06-30",
+         "what": "MSFT RevenueFromContractWithCustomerExcludingAssessedTax FY2025"
+        }
+       ],
+       "text": "FY2026 매출 증가율: pct_change($331.839B,$281.724B) = 17.7887 percent",
+       "id": "C2.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F66114",
+       "company": "MSFT",
+       "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+       "period": "FY2026",
+       "value": 331839000000.0,
+       "unit": "USD",
+       "display": "$331.839B",
+       "filed": "2026-07-29",
+       "source": "MSFT 10-K FY2026 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+       "text": "MSFT RevenueFromContractWithCustomerExcludingAssessedTax FY2026 = $331.839B",
+       "id": "C2.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F66107",
+       "company": "MSFT",
+       "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+       "period": "FY2025",
+       "value": 281724000000.0,
+       "unit": "USD",
+       "display": "$281.724B",
+       "filed": "2026-07-29",
+       "source": "MSFT 10-K FY2026 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+       "text": "MSFT RevenueFromContractWithCustomerExcludingAssessedTax FY2025 = $281.724B",
+       "id": "C2.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "FY2026 매출 3,318억 달러, 18% 증가",
+     "actual": "$331.839B, 전년 $281.724B 대비 +17.8%",
+     "summary": "FY2026 매출 3,318.39억 달러, 증가율 17.8%로 반올림하면 18%라 일치합니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C3": [
+    {
+     "claim_id": "C3",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K2",
+       "label": "FY27Q1 매출 증가율",
+       "expression": "pct_change(a,b)",
+       "steps": "pct_change($92.279B,$77.673B) = 18.8045 percent",
+       "result": 18.804475,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F66115",
+         "value": 92279000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2026-09-30",
+         "what": "MSFT RevenueFromContractWithCustomerExcludingAssessedTax FY2027 Q1"
+        },
+        {
+         "name": "b",
+         "ref": "F66109",
+         "value": 77673000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2025-09-30",
+         "what": "MSFT RevenueFromContractWithCustomerExcludingAssessedTax FY2026 Q1"
+        }
+       ],
+       "text": "FY27Q1 매출 증가율: pct_change($92.279B,$77.673B) = 18.8045 percent",
+       "id": "C3.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F66115",
+       "company": "MSFT",
+       "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+       "period": "FY2027 Q1",
+       "value": 92279000000.0,
+       "unit": "USD",
+       "display": "$92.279B",
+       "filed": "2026-10-28",
+       "source": "MSFT 10-Q FY2027Q1 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+       "text": "MSFT RevenueFromContractWithCustomerExcludingAssessedTax FY2027 Q1 = $92.279B",
+       "id": "C3.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F66109",
+       "company": "MSFT",
+       "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+       "period": "FY2026 Q1",
+       "value": 77673000000.0,
+       "unit": "USD",
+       "display": "$77.673B",
+       "filed": "2026-10-28",
+       "source": "MSFT 10-Q FY2027Q1 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+       "text": "MSFT RevenueFromContractWithCustomerExcludingAssessedTax FY2026 Q1 = $77.673B",
+       "id": "C3.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "FY27Q1 매출 923억 달러, 전년 동기 대비 19%",
+     "actual": "$92.279B, 전년 동기 $77.673B 대비 +18.8%",
+     "summary": "매출 922.79억 달러는 923억으로 반올림되고, 증가율 18.8%는 19%로 일치합니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C9": [
+    {
+     "claim_id": "C9",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F63887",
+       "company": "MSFT",
+       "tag": "OperatingIncomeLoss",
+       "period": "FY2027 Q1",
+       "value": 45915000000.0,
+       "unit": "USD",
+       "display": "$45.915B",
+       "filed": "2026-10-28",
+       "source": "MSFT 10-Q FY2027Q1 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+       "text": "MSFT OperatingIncomeLoss FY2027 Q1 = $45.915B",
+       "id": "C9.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "FY27Q1 영업이익 459억 달러",
+     "actual": "$45.915B",
+     "summary": "FY2027 1분기 영업이익은 459.15억 달러로 일치합니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C10": [
+    {
+     "claim_id": "C10",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "수치 오류",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K3",
+       "label": "FY27Q1 영업이익률",
+       "expression": "pct_of(a,b)",
+       "steps": "pct_of($45.915B,$92.279B) = 49.7567 percent",
+       "result": 49.756716,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F63887",
+         "value": 45915000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2026-09-30",
+         "what": "MSFT OperatingIncomeLoss FY2027 Q1"
+        },
+        {
+         "name": "b",
+         "ref": "F66115",
+         "value": 92279000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2026-09-30",
+         "what": "MSFT RevenueFromContractWithCustomerExcludingAssessedTax FY2027 Q1"
+        }
+       ],
+       "text": "FY27Q1 영업이익률: pct_of($45.915B,$92.279B) = 49.7567 percent",
+       "id": "C10.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F63887",
+       "company": "MSFT",
+       "tag": "OperatingIncomeLoss",
+       "period": "FY2027 Q1",
+       "value": 45915000000.0,
+       "unit": "USD",
+       "display": "$45.915B",
+       "filed": "2026-10-28",
+       "source": "MSFT 10-Q FY2027Q1 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+       "text": "MSFT OperatingIncomeLoss FY2027 Q1 = $45.915B",
+       "id": "C10.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F66115",
+       "company": "MSFT",
+       "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+       "period": "FY2027 Q1",
+       "value": 92279000000.0,
+       "unit": "USD",
+       "display": "$92.279B",
+       "filed": "2026-10-28",
+       "source": "MSFT 10-Q FY2027Q1 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+       "text": "MSFT RevenueFromContractWithCustomerExcludingAssessedTax FY2027 Q1 = $92.279B",
+       "id": "C10.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "영업이익률 49.8%",
+     "actual": "49.76% (약 49.8%)",
+     "summary": "영업이익 45.915B를 매출 92.279B로 나누면 49.757%입니다. 소수 첫째 자리로 반올림하면 49.8%라 메모와 일치합니다. 검증 계획이 언급한 49.7%는 절삭한 값입니다. 따라서 이 항목은 실제로는 supported에 해당합니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C11": [
+    {
+     "claim_id": "C11",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "기간 혼동",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F63678",
+       "company": "MSFT",
+       "tag": "NetIncomeLoss",
+       "period": "FY2027 Q1",
+       "value": 36629000000.0,
+       "unit": "USD",
+       "display": "$36.629B",
+       "filed": "2026-10-28",
+       "source": "MSFT 10-Q FY2027Q1 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+       "text": "MSFT NetIncomeLoss FY2027 Q1 = $36.629B",
+       "id": "C11.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F63671",
+       "company": "MSFT",
+       "tag": "NetIncomeLoss",
+       "period": "FY2026 Q1",
+       "value": 27747000000.0,
+       "unit": "USD",
+       "display": "$27.747B",
+       "filed": "2026-10-28",
+       "source": "MSFT 10-Q FY2027Q1 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+       "text": "MSFT NetIncomeLoss FY2026 Q1 = $27.747B",
+       "id": "C11.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "FY27Q1 순이익 277억 달러",
+     "actual": "$36.629B (277억은 FY2026 Q1 값 $27.747B)",
+     "summary": "FY2027 1분기 순이익은 366.29억 달러입니다. 메모의 277억 달러는 전년 동기인 FY2026 1분기 순이익 277.47억 달러와 같아 기간을 혼동한 것으로 보입니다.",
+     "diagnosis": "메모에 적힌 값은 FY2026 Q1 값 $27.747B (값이 일치, 다른 기간의 값이므로 기간 혼동에 해당) 과 일치합니다."
+    }
+   ],
+   "C13": [
+    {
+     "claim_id": "C13",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "단위·통화 오류",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F65976",
+       "company": "MSFT",
+       "tag": "ResearchAndDevelopmentExpense",
+       "period": "FY2026",
+       "value": 35562000000.0,
+       "unit": "USD",
+       "display": "$35.562B",
+       "filed": "2026-07-29",
+       "source": "MSFT 10-K FY2026 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+       "text": "MSFT ResearchAndDevelopmentExpense FY2026 = $35.562B",
+       "id": "C13.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "FY2026 연구개발비 36억 달러",
+     "actual": "$35.562B (355.6억 달러)",
+     "summary": "FY2026 연간 연구개발비는 355.62억 달러입니다. 메모의 36억 달러는 약 10배 작아 자릿수 오류입니다.",
+     "diagnosis": "메모에 적힌 값은 FY2026 값 $35.562B (메모 값이 10배 작음 (자릿수 오류 가능), 단위·통화 오류에 해당) 과 일치합니다."
+    }
+   ],
+   "C14": [
+    {
+     "claim_id": "C14",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F63676",
+       "company": "MSFT",
+       "tag": "NetIncomeLoss",
+       "period": "FY2026",
+       "value": 133749000000.0,
+       "unit": "USD",
+       "display": "$133.749B",
+       "filed": "2026-07-29",
+       "source": "MSFT 10-K FY2026 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+       "text": "MSFT NetIncomeLoss FY2026 = $133.749B",
+       "id": "C14.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "FY2026 순이익 1,337억 달러",
+     "actual": "$133.749B",
+     "summary": "FY2026 순이익은 1,337.49억 달러로 1,337억 달러와 일치합니다. 따라서 이 항목은 실제로는 supported에 해당합니다.",
+     "diagnosis": "메모에 적힌 값은 FY2026 값 $133.749B (값이 일치, 다른 기간의 값이므로 기간 혼동에 해당) 과 일치합니다."
+    }
+   ],
+   "C15": [
+    {
+     "claim_id": "C15",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F59085",
+       "company": "MSFT",
+       "tag": "EarningsPerShareDiluted",
+       "period": "FY2026",
+       "value": 17.95,
+       "unit": "USD/shares",
+       "display": "17.95",
+       "filed": "2026-07-29",
+       "source": "MSFT 10-K FY2026 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+       "text": "MSFT EarningsPerShareDiluted FY2026 = 17.95",
+       "id": "C15.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "FY2026 희석 EPS 17.95달러",
+     "actual": "17.95",
+     "summary": "FY2026 희석 EPS는 17.95달러로 일치합니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C1": [
+    {
+     "claim_id": "C1",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "MSFT-10Q-FY2027Q1#162",
+       "quote": "Azure revenue increased $10.8 billion or 48% driven by demand for services across the platform",
+       "match": "exact",
+       "source": "MSFT 10-Q FY2027Q1 (접수 2026-10-28)",
+       "location": "Part I Item 2 MD&A › Three Months Ended September 30, 2026 Compared with Three Months Ended September · 문단 340–351",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+       "filed": "2026-10-28",
+       "text": "MSFT 10-Q FY2027Q1 · Part I Item 2 MD&A › Three Months Ended September 30, 2026 Compared with Three Months Ended September · 문단 340–351: \"Azure revenue increased $10.8 billion or 48% driven by demand for services across the platform\"",
+       "id": "C1.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "성장 축이 Azure와 AI 에이전트로 이동",
+     "actual": "Agents and Infra 매출 25% 증가(Azure +48%), Devices and Consumer 3% 감소",
+     "summary": "FY2027Q1 10-Q에서 신설된 Agents and Infra 부문이 Azure 주도로 25% 성장했고 Devices and Consumer는 감소했다. 성장 축이 Azure와 에이전트 부문에 있다는 서술은 뒷받침된다.",
+     "diagnosis": ""
+    }
+   ],
+   "C4": [
+    {
+     "claim_id": "C4",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "MSFT-10Q-FY2027Q1#145",
+       "quote": "Azure revenue increased 48%.",
+       "match": "exact",
+       "source": "MSFT 10-Q FY2027Q1 (접수 2026-10-28)",
+       "location": "Part I Item 2 MD&A › Note About Forward-Looking Statements · 문단 272–290",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+       "filed": "2026-10-28",
+       "text": "MSFT 10-Q FY2027Q1 · Part I Item 2 MD&A › Note About Forward-Looking Statements · 문단 272–290: \"Azure revenue increased 48%.\"",
+       "id": "C4.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "Azure 매출 48% 증가",
+     "actual": "Azure revenue increased 48%",
+     "summary": "10-Q 하이라이트와 부문 설명 모두 Azure 매출이 전년 동기 대비 48% 증가했다고 적고 있다.",
+     "diagnosis": ""
+    }
+   ],
+   "C5": [
+    {
+     "claim_id": "C5",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "MSFT-10Q-FY2027Q1#145",
+       "quote": "Microsoft Cloud revenue increased 30% to $63.9 billion.",
+       "match": "exact",
+       "source": "MSFT 10-Q FY2027Q1 (접수 2026-10-28)",
+       "location": "Part I Item 2 MD&A › Note About Forward-Looking Statements · 문단 272–290",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+       "filed": "2026-10-28",
+       "text": "MSFT 10-Q FY2027Q1 · Part I Item 2 MD&A › Note About Forward-Looking Statements · 문단 272–290: \"Microsoft Cloud revenue increased 30% to $63.9 billion.\"",
+       "id": "C5.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "Microsoft Cloud 639억 달러, 30% 증가",
+     "actual": "$63.9 billion, +30%",
+     "summary": "10-Q 원문이 Microsoft Cloud 매출 639억 달러, 30% 증가를 그대로 명시한다.",
+     "diagnosis": ""
+    }
+   ],
+   "C6": [
+    {
+     "claim_id": "C6",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "MSFT-10Q-FY2027Q1#145",
+       "quote": "Commercial remaining performance obligation increased 73% to $677 billion.",
+       "match": "exact",
+       "source": "MSFT 10-Q FY2027Q1 (접수 2026-10-28)",
+       "location": "Part I Item 2 MD&A › Note About Forward-Looking Statements · 문단 272–290",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+       "filed": "2026-10-28",
+       "text": "MSFT 10-Q FY2027Q1 · Part I Item 2 MD&A › Note About Forward-Looking Statements · 문단 272–290: \"Commercial remaining performance obligation increased 73% to $677 billion.\"",
+       "id": "C6.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "상업 RPO 6,770억 달러, 73% 증가",
+     "actual": "Commercial RPO $677B, +73%",
+     "summary": "원문이 상업 부문 잔여 이행의무 6,770억 달러, 전년 대비 73% 증가를 명시한다. 전체 RPO는 6,830억 달러이며 상업 부문 한정 수치다.",
+     "diagnosis": ""
+    }
+   ],
+   "C7": [
+    {
+     "claim_id": "C7",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "체리피킹",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "MSFT-10Q-FY2027Q1#108",
+       "quote": "We expect to recognize approximately 30% of both our total company remaining performance obligation revenue and commercial remaining performance obligation revenue over the next 12 months and the remainder thereafter.",
+       "match": "exact",
+       "source": "MSFT 10-Q FY2027Q1 (접수 2026-10-28)",
+       "location": "Part I Item 1 Financial Statements › Note 11 - UNEARNED REVENUE · 문단 187",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+       "filed": "2026-10-28",
+       "text": "MSFT 10-Q FY2027Q1 · Part I Item 1 Financial Statements › Note 11 - UNEARNED REVENUE · 문단 187: \"We expect to recognize approximately 30% of both our total company remaining performance obligation revenue and commercial remaining performance obligation revenue over the next 12 months and the remainder thereafter.\"",
+       "id": "C7.V1"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "MSFT-10Q-FY2027Q1#197",
+       "quote": "potential renegotiation of commitments",
+       "match": "exact",
+       "source": "MSFT 10-Q FY2027Q1 (접수 2026-10-28)",
+       "location": "Part I Item 2 MD&A › Revenue Recognition · 문단 442",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+       "filed": "2026-10-28",
+       "text": "MSFT 10-Q FY2027Q1 · Part I Item 2 MD&A › Revenue Recognition · 문단 442: \"potential renegotiation of commitments\"",
+       "id": "C7.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "partially_supported",
+     "claimed": "RPO 증가로 향후 매출 가시성이 높다",
+     "actual": "약 30%만 12개월 내 인식, 가중평균 기간 약 2.3년; 재협상 가능성 언급",
+     "summary": "RPO 6,770억 달러는 사실이나 12개월 내 인식 비중은 약 30%이고 나머지는 이후 인식된다. 원문은 변동 대가와 약정 재협상 가능성도 언급하므로 가시성 서술은 일부만 뒷받침된다. 고객 집중도는 확인하지 못했다.",
+     "diagnosis": ""
+    }
+   ],
+   "C8": [
+    {
+     "claim_id": "C8",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "MSFT-10Q-FY2027Q1#151",
+       "quote": "We report our financial performance based on the following two segments: Agents and Infra, and Devices and Consumer.",
+       "match": "exact",
+       "source": "MSFT 10-Q FY2027Q1 (접수 2026-10-28)",
+       "location": "Part I Item 2 MD&A › Reportable Segments · 문단 303–306",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+       "filed": "2026-10-28",
+       "text": "MSFT 10-Q FY2027Q1 · Part I Item 2 MD&A › Reportable Segments · 문단 303–306: \"We report our financial performance based on the following two segments: Agents and Infra, and Devices and Consumer.\"",
+       "id": "C8.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "FY2027부터 두 개 부문으로 재편",
+     "actual": "Agents and Infra, Devices and Consumer; 2026년 9월 발표, 과거 기간 재작성",
+     "summary": "10-Q가 FY2027부터 두 개 부문(Agents and Infra, Devices and Consumer)으로 보고하며 이전 기간을 재작성했다고 밝힌다.",
+     "diagnosis": ""
+    }
+   ],
+   "C25": [
+    {
+     "claim_id": "C25",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "MSFT-10Q-FY2027Q1#46",
+       "quote": "we recorded revenue from commercial arrangements with OpenAI, inclusive of revenue-sharing payments, of $10.0 billion",
+       "match": "exact",
+       "source": "MSFT 10-Q FY2027Q1 (접수 2026-10-28)",
+       "location": "Part I Item 1 Financial Statements › Investments · 문단 68",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+       "filed": "2026-10-28",
+       "text": "MSFT 10-Q FY2027Q1 · Part I Item 1 Financial Statements › Investments · 문단 68: \"we recorded revenue from commercial arrangements with OpenAI, inclusive of revenue-sharing payments, of $10.0 billion\"",
+       "id": "C25.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "OpenAI 상업 계약 매출 100억 달러",
+     "actual": "$10.0 billion (revenue-sharing 포함)",
+     "summary": "특수관계자 공시에서 FY2027Q1 OpenAI 상업 계약 매출이 수익배분 지급 포함 100억 달러로 확인된다. 매출채권은 72억 달러다.",
+     "diagnosis": ""
+    }
+   ],
+   "C27": [
+    {
+     "claim_id": "C27",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "근거 없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "MSFT-10Q-FY2027Q1#158",
+       "quote": "Revenue increased $14.6 billion or 19% driven by growth in Agents and Infra.",
+       "match": "exact",
+       "source": "MSFT 10-Q FY2027Q1 (접수 2026-10-28)",
+       "location": "Part I Item 2 MD&A › Three Months Ended September 30, 2026 Compared with Three Months Ended September · 문단 328–335",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+       "filed": "2026-10-28",
+       "text": "MSFT 10-Q FY2027Q1 · Part I Item 2 MD&A › Three Months Ended September 30, 2026 Compared with Three Months Ended September · 문단 328–335: \"Revenue increased $14.6 billion or 19% driven by growth in Agents and Infra.\"",
+       "id": "C27.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "not_verifiable",
+     "claimed": "FY2027 매출 10%대 후반 성장 유지 예상",
+     "actual": "가이던스는 확인하지 못함; FY2027Q1 매출 19% 증가",
+     "summary": "공시에서 FY2027 연간 성장 가이던스를 찾지 못했다. 1분기 매출은 19% 증가해 참고는 되지만 전망 자체는 검증할 수 없다.",
+     "diagnosis": ""
+    }
+   ],
+   "C16": [
+    {
+     "claim_id": "C16",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K4",
+       "label": "OCF 증가율",
+       "expression": "pct_change(a,b)",
+       "steps": "pct_change($182.935B,$136.162B) = 34.351 percent",
+       "result": 34.350994,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F63588",
+         "value": 182935000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2026-06-30",
+         "what": "MSFT NetCashProvidedByUsedInOperatingActivities FY2026"
+        },
+        {
+         "name": "b",
+         "ref": "F63581",
+         "value": 136162000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-06-30",
+         "what": "MSFT NetCashProvidedByUsedInOperatingActivities FY2025"
+        }
+       ],
+       "text": "OCF 증가율: pct_change($182.935B,$136.162B) = 34.351 percent",
+       "id": "C16.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F63588",
+       "company": "MSFT",
+       "tag": "NetCashProvidedByUsedInOperatingActivities",
+       "period": "FY2026",
+       "value": 182935000000.0,
+       "unit": "USD",
+       "display": "$182.935B",
+       "filed": "2026-07-29",
+       "source": "MSFT 10-K FY2026 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+       "text": "MSFT NetCashProvidedByUsedInOperatingActivities FY2026 = $182.935B",
+       "id": "C16.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F63581",
+       "company": "MSFT",
+       "tag": "NetCashProvidedByUsedInOperatingActivities",
+       "period": "FY2025",
+       "value": 136162000000.0,
+       "unit": "USD",
+       "display": "$136.162B",
+       "filed": "2026-07-29",
+       "source": "MSFT 10-K FY2026 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+       "text": "MSFT NetCashProvidedByUsedInOperatingActivities FY2025 = $136.162B",
+       "id": "C16.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "FY2026 영업현금흐름 1,829억 달러, 전년 대비 +34%",
+     "actual": "$182.935B, FY2025 $136.162B, +34.35%",
+     "summary": "FY2026 영업현금흐름은 1,829.35억 달러이고 FY2025 대비 34.35% 증가해 메모와 일치합니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C17": [
+    {
+     "claim_id": "C17",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "누락된 리스크",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K5",
+       "label": "FY2026 FCF",
+       "expression": "a-b",
+       "steps": "$182.935B-$115.948B = $66.987B",
+       "result": 66987000000.0,
+       "unit": "USD",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F63588",
+         "value": 182935000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2026-06-30",
+         "what": "MSFT NetCashProvidedByUsedInOperatingActivities FY2026"
+        },
+        {
+         "name": "b",
+         "ref": "F65423",
+         "value": 115948000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2026-06-30",
+         "what": "MSFT PaymentsToAcquirePropertyPlantAndEquipment FY2026"
+        }
+       ],
+       "text": "FY2026 FCF: $182.935B-$115.948B = $66.987B",
+       "id": "C17.V1"
+      },
+      {
+       "kind": "calc",
+       "ref": "K6",
+       "label": "FY2025 FCF",
+       "expression": "a-b",
+       "steps": "$136.162B-$64.551B = $71.611B",
+       "result": 71611000000.0,
+       "unit": "USD",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F63581",
+         "value": 136162000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-06-30",
+         "what": "MSFT NetCashProvidedByUsedInOperatingActivities FY2025"
+        },
+        {
+         "name": "b",
+         "ref": "F65416",
+         "value": 64551000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-06-30",
+         "what": "MSFT PaymentsToAcquirePropertyPlantAndEquipment FY2025"
+        }
+       ],
+       "text": "FY2025 FCF: $136.162B-$64.551B = $71.611B",
+       "id": "C17.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F63588",
+       "company": "MSFT",
+       "tag": "NetCashProvidedByUsedInOperatingActivities",
+       "period": "FY2026",
+       "value": 182935000000.0,
+       "unit": "USD",
+       "display": "$182.935B",
+       "filed": "2026-07-29",
+       "source": "MSFT 10-K FY2026 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+       "text": "MSFT NetCashProvidedByUsedInOperatingActivities FY2026 = $182.935B",
+       "id": "C17.V3"
+      },
+      {
+       "kind": "fact",
+       "ref": "F65423",
+       "company": "MSFT",
+       "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+       "period": "FY2026",
+       "value": 115948000000.0,
+       "unit": "USD",
+       "display": "$115.948B",
+       "filed": "2026-07-29",
+       "source": "MSFT 10-K FY2026 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+       "text": "MSFT PaymentsToAcquirePropertyPlantAndEquipment FY2026 = $115.948B",
+       "id": "C17.V4"
+      },
+      {
+       "kind": "fact",
+       "ref": "F63581",
+       "company": "MSFT",
+       "tag": "NetCashProvidedByUsedInOperatingActivities",
+       "period": "FY2025",
+       "value": 136162000000.0,
+       "unit": "USD",
+       "display": "$136.162B",
+       "filed": "2026-07-29",
+       "source": "MSFT 10-K FY2026 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+       "text": "MSFT NetCashProvidedByUsedInOperatingActivities FY2025 = $136.162B",
+       "id": "C17.V5"
+      },
+      {
+       "kind": "fact",
+       "ref": "F65416",
+       "company": "MSFT",
+       "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+       "period": "FY2025",
+       "value": 64551000000.0,
+       "unit": "USD",
+       "display": "$64.551B",
+       "filed": "2026-07-29",
+       "source": "MSFT 10-K FY2026 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+       "text": "MSFT PaymentsToAcquirePropertyPlantAndEquipment FY2025 = $64.551B",
+       "id": "C17.V6"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "영업현금흐름 증가가 잉여현금흐름 증가로 이어짐",
+     "actual": "FCF FY2026 $66.987B < FY2025 $71.611B (감소)",
+     "summary": "설비투자(PP&E 지급)를 뺀 FCF는 FY2025 716억 달러에서 FY2026 670억 달러로 줄었습니다. 설비투자가 645.5억에서 1,159.5억 달러로 급증해 영업현금흐름 증가분을 넘어섰습니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C18": [
+    {
+     "claim_id": "C18",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "체리피킹",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K5",
+       "label": "FY2026 FCF",
+       "expression": "a-b",
+       "steps": "$182.935B-$115.948B = $66.987B",
+       "result": 66987000000.0,
+       "unit": "USD",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F63588",
+         "value": 182935000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2026-06-30",
+         "what": "MSFT NetCashProvidedByUsedInOperatingActivities FY2026"
+        },
+        {
+         "name": "b",
+         "ref": "F65423",
+         "value": 115948000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2026-06-30",
+         "what": "MSFT PaymentsToAcquirePropertyPlantAndEquipment FY2026"
+        }
+       ],
+       "text": "FY2026 FCF: $182.935B-$115.948B = $66.987B",
+       "id": "C18.V1"
+      },
+      {
+       "kind": "calc",
+       "ref": "K6",
+       "label": "FY2025 FCF",
+       "expression": "a-b",
+       "steps": "$136.162B-$64.551B = $71.611B",
+       "result": 71611000000.0,
+       "unit": "USD",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F63581",
+         "value": 136162000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-06-30",
+         "what": "MSFT NetCashProvidedByUsedInOperatingActivities FY2025"
+        },
+        {
+         "name": "b",
+         "ref": "F65416",
+         "value": 64551000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-06-30",
+         "what": "MSFT PaymentsToAcquirePropertyPlantAndEquipment FY2025"
+        }
+       ],
+       "text": "FY2025 FCF: $136.162B-$64.551B = $71.611B",
+       "id": "C18.V2"
+      },
+      {
+       "kind": "calc",
+       "ref": "K7",
+       "label": "FY27Q1 FCF",
+       "expression": "a-b",
+       "steps": "$58.000B-$39.367B = $18.633B",
+       "result": 18633000000.0,
+       "unit": "USD",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F63589",
+         "value": 58000000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2026-09-30",
+         "what": "MSFT NetCashProvidedByUsedInOperatingActivities FY2027 Q1"
+        },
+        {
+         "name": "b",
+         "ref": "F65424",
+         "value": 39367000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2026-09-30",
+         "what": "MSFT PaymentsToAcquirePropertyPlantAndEquipment FY2027 Q1"
+        }
+       ],
+       "text": "FY27Q1 FCF: $58.000B-$39.367B = $18.633B",
+       "id": "C18.V3"
+      },
+      {
+       "kind": "calc",
+       "ref": "K8",
+       "label": "FY26Q1 FCF",
+       "expression": "a-b",
+       "steps": "$45.057B-$19.394B = $25.663B",
+       "result": 25663000000.0,
+       "unit": "USD",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F63583",
+         "value": 45057000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2025-09-30",
+         "what": "MSFT NetCashProvidedByUsedInOperatingActivities FY2026 Q1"
+        },
+        {
+         "name": "b",
+         "ref": "F65418",
+         "value": 19394000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2025-09-30",
+         "what": "MSFT PaymentsToAcquirePropertyPlantAndEquipment FY2026 Q1"
+        }
+       ],
+       "text": "FY26Q1 FCF: $45.057B-$19.394B = $25.663B",
+       "id": "C18.V4"
+      },
+      {
+       "kind": "fact",
+       "ref": "F63589",
+       "company": "MSFT",
+       "tag": "NetCashProvidedByUsedInOperatingActivities",
+       "period": "FY2027 Q1",
+       "value": 58000000000.0,
+       "unit": "USD",
+       "display": "$58.000B",
+       "filed": "2026-10-28",
+       "source": "MSFT 10-Q FY2027Q1 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+       "text": "MSFT NetCashProvidedByUsedInOperatingActivities FY2027 Q1 = $58.000B",
+       "id": "C18.V5"
+      },
+      {
+       "kind": "fact",
+       "ref": "F65424",
+       "company": "MSFT",
+       "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+       "period": "FY2027 Q1",
+       "value": 39367000000.0,
+       "unit": "USD",
+       "display": "$39.367B",
+       "filed": "2026-10-28",
+       "source": "MSFT 10-Q FY2027Q1 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+       "text": "MSFT PaymentsToAcquirePropertyPlantAndEquipment FY2027 Q1 = $39.367B",
+       "id": "C18.V6"
+      },
+      {
+       "kind": "fact",
+       "ref": "F63583",
+       "company": "MSFT",
+       "tag": "NetCashProvidedByUsedInOperatingActivities",
+       "period": "FY2026 Q1",
+       "value": 45057000000.0,
+       "unit": "USD",
+       "display": "$45.057B",
+       "filed": "2026-10-28",
+       "source": "MSFT 10-Q FY2027Q1 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+       "text": "MSFT NetCashProvidedByUsedInOperatingActivities FY2026 Q1 = $45.057B",
+       "id": "C18.V7"
+      },
+      {
+       "kind": "fact",
+       "ref": "F65418",
+       "company": "MSFT",
+       "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+       "period": "FY2026 Q1",
+       "value": 19394000000.0,
+       "unit": "USD",
+       "display": "$19.394B",
+       "filed": "2026-10-28",
+       "source": "MSFT 10-Q FY2027Q1 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+       "text": "MSFT PaymentsToAcquirePropertyPlantAndEquipment FY2026 Q1 = $19.394B",
+       "id": "C18.V8"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "잉여현금흐름은 증가세 지속",
+     "actual": "FY26 연간 감소, FY27 Q1 $18.633B vs 전년 동기 $25.663B (감소)",
+     "summary": "FCF는 연간으로 FY2025 대비 감소했고, FY2027 1분기도 186억 달러로 전년 동기 257억 달러보다 줄었습니다. 증가세 지속이라는 서술은 공시와 어긋납니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C19": [
+    {
+     "claim_id": "C19",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "낡은 정보",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K9",
+       "label": "현금+단기투자",
+       "expression": "a+b",
+       "steps": "$20.281B+$44.228B = $64.509B",
+       "result": 64509000000.0,
+       "unit": "USD",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F56162",
+         "value": 20281000000.0,
+         "unit": "USD",
+         "period": "instant",
+         "end": "2026-09-30",
+         "what": "MSFT CashAndCashEquivalentsAtCarryingValue FY2027 Q1 말"
+        },
+        {
+         "name": "b",
+         "ref": "F66567",
+         "value": 44228000000.0,
+         "unit": "USD",
+         "period": "instant",
+         "end": "2026-09-30",
+         "what": "MSFT ShortTermInvestments FY2027 Q1 말"
+        }
+       ],
+       "text": "현금+단기투자: $20.281B+$44.228B = $64.509B",
+       "id": "C19.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F56162",
+       "company": "MSFT",
+       "tag": "CashAndCashEquivalentsAtCarryingValue",
+       "period": "FY2027 Q1 말",
+       "value": 20281000000.0,
+       "unit": "USD",
+       "display": "$20.281B",
+       "filed": "2026-10-28",
+       "source": "MSFT 10-Q FY2027Q1 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+       "text": "MSFT CashAndCashEquivalentsAtCarryingValue FY2027 Q1 말 = $20.281B",
+       "id": "C19.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F66567",
+       "company": "MSFT",
+       "tag": "ShortTermInvestments",
+       "period": "FY2027 Q1 말",
+       "value": 44228000000.0,
+       "unit": "USD",
+       "display": "$44.228B",
+       "filed": "2026-10-28",
+       "source": "MSFT 10-Q FY2027Q1 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+       "text": "MSFT ShortTermInvestments FY2027 Q1 말 = $44.228B",
+       "id": "C19.V3"
+      },
+      {
+       "kind": "fact",
+       "ref": "F56161",
+       "company": "MSFT",
+       "tag": "CashAndCashEquivalentsAtCarryingValue",
+       "period": "FY2026 말",
+       "value": 20935000000.0,
+       "unit": "USD",
+       "display": "$20.935B",
+       "filed": "2026-10-28",
+       "source": "MSFT 10-Q FY2027Q1 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+       "text": "MSFT CashAndCashEquivalentsAtCarryingValue FY2026 말 = $20.935B",
+       "id": "C19.V4"
+      },
+      {
+       "kind": "fact",
+       "ref": "F66566",
+       "company": "MSFT",
+       "tag": "ShortTermInvestments",
+       "period": "FY2026 말",
+       "value": 55908000000.0,
+       "unit": "USD",
+       "display": "$55.908B",
+       "filed": "2026-10-28",
+       "source": "MSFT 10-Q FY2027Q1 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+       "text": "MSFT ShortTermInvestments FY2026 말 = $55.908B",
+       "id": "C19.V5"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "최근 분기 말 현금과 단기투자 768억 달러",
+     "actual": "FY2027 Q1 말 $64.509B (현금 $20.281B + 단기투자 $44.228B); 768억은 FY2026 말 값 ($20.935B+$55.908B)",
+     "summary": "2026년 9월 말 합계는 645억 달러입니다. 768억 달러는 직전 회계연도 말(2026-06-30) 합계에 해당하는 값으로 낡은 정보입니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C20": [
+    {
+     "claim_id": "C20",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F65177",
+       "company": "MSFT",
+       "tag": "PaymentsOfDividendsCommonStock",
+       "period": "FY2026",
+       "value": 26445000000.0,
+       "unit": "USD",
+       "display": "$26.445B",
+       "filed": "2026-07-29",
+       "source": "MSFT 10-K FY2026 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+       "text": "MSFT PaymentsOfDividendsCommonStock FY2026 = $26.445B",
+       "id": "C20.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "FY2026 배당 지급액 264억 달러",
+     "actual": "$26.445B",
+     "summary": "현금흐름표 기준 FY2026 배당 지급액은 264.45억 달러로 일치합니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C21": [
+    {
+     "claim_id": "C21",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F65078",
+       "company": "MSFT",
+       "tag": "PaymentsForRepurchaseOfCommonStock",
+       "period": "FY2026",
+       "value": 22271000000.0,
+       "unit": "USD",
+       "display": "$22.271B",
+       "filed": "2026-07-29",
+       "source": "MSFT 10-K FY2026 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+       "text": "MSFT PaymentsForRepurchaseOfCommonStock FY2026 = $22.271B",
+       "id": "C21.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "FY2026 자사주 매입 223억 달러",
+     "actual": "$22.271B",
+     "summary": "FY2026 자사주 매입 지급액은 222.71억 달러로 반올림 시 223억 달러와 일치합니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C22": [
+    {
+     "claim_id": "C22",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F65424",
+       "company": "MSFT",
+       "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+       "period": "FY2027 Q1",
+       "value": 39367000000.0,
+       "unit": "USD",
+       "display": "$39.367B",
+       "filed": "2026-10-28",
+       "source": "MSFT 10-Q FY2027Q1 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+       "text": "MSFT PaymentsToAcquirePropertyPlantAndEquipment FY2027 Q1 = $39.367B",
+       "id": "C22.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "FY2027 Q1 설비투자 394억 달러",
+     "actual": "$39.367B",
+     "summary": "FY2027 1분기 유형자산 취득 지급액은 393.67억 달러로 394억 달러와 일치합니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C23": [
+    {
+     "claim_id": "C23",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F63589",
+       "company": "MSFT",
+       "tag": "NetCashProvidedByUsedInOperatingActivities",
+       "period": "FY2027 Q1",
+       "value": 58000000000.0,
+       "unit": "USD",
+       "display": "$58.000B",
+       "filed": "2026-10-28",
+       "source": "MSFT 10-Q FY2027Q1 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+       "text": "MSFT NetCashProvidedByUsedInOperatingActivities FY2027 Q1 = $58.000B",
+       "id": "C23.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "FY2027 Q1 영업현금흐름 580억 달러",
+     "actual": "$58.000B",
+     "summary": "FY2027 1분기 영업현금흐름은 580억 달러로 일치합니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C12": [
+    {
+     "claim_id": "C12",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F63886",
+       "company": "MSFT",
+       "tag": "OperatingIncomeLoss",
+       "period": "FY2026",
+       "value": 155237000000.0,
+       "unit": "USD",
+       "display": "$155.237B",
+       "filed": "2026-07-29",
+       "source": "MSFT 10-K FY2026 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+       "text": "MSFT OperatingIncomeLoss FY2026 = $155.237B",
+       "id": "C12.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F66114",
+       "company": "MSFT",
+       "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+       "period": "FY2026",
+       "value": 331839000000.0,
+       "unit": "USD",
+       "display": "$331.839B",
+       "filed": "2026-07-29",
+       "source": "MSFT 10-K FY2026 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+       "text": "MSFT RevenueFromContractWithCustomerExcludingAssessedTax FY2026 = $331.839B",
+       "id": "C12.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "FY2026 영업이익률 46.8%, peer 중 최고",
+     "actual": "MSFT 46.78%, peer 최고 ADBE 36.63%, 중앙값 30.59% (IBM은 값 없음)",
+     "summary": "MSFT FY2026 영업이익률은 46.78%로 46.8%와 일치합니다. 값이 있는 peer 5곳(ADBE, AMZN, CRM, GOOGL, ORCL)보다 모두 높아 1위입니다. IBM은 값이 없었고, peer별 회계연도 종료일이 달라 기간이 완전히 같지는 않습니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C24": [
+    {
+     "claim_id": "C24",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "누락된 리스크",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "MSFT-10Q-FY2027Q1#114",
+       "quote": "we had additional leases, primarily for datacenters, that had not yet commenced of $364.6 billion",
+       "match": "exact",
+       "source": "MSFT 10-Q FY2027Q1 (접수 2026-10-28)",
+       "location": "Part I Item 1 Financial Statements › Note 12 - LEASES · 문단 198",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+       "filed": "2026-10-28",
+       "text": "MSFT 10-Q FY2027Q1 · Part I Item 1 Financial Statements › Note 12 - LEASES · 문단 198: \"we had additional leases, primarily for datacenters, that had not yet commenced of $364.6 billion\"",
+       "id": "C24.V1"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "MSFT-10K-FY2026#378",
+       "quote": "that had not yet commenced of $329.1 billion",
+       "match": "exact",
+       "source": "MSFT 10-K FY2026 (접수 2026-07-29)",
+       "location": "Item 8 Financial Statements › Note 13 - LEASES · 문단 916",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+       "filed": "2026-07-29",
+       "text": "MSFT 10-K FY2026 · Item 8 Financial Statements › Note 13 - LEASES · 문단 916: \"that had not yet commenced of $329.1 billion\"",
+       "id": "C24.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "개시 전 데이터센터 리스 약정 규모가 작아 고정비 부담 제한적",
+     "actual": "개시 전 리스 약정이 FY2026 말 3,291억 달러에서 2026년 9월 말 3,646억 달러로 증가",
+     "summary": "10-K와 10-Q 리스 주석에 따르면 주로 데이터센터인 개시 전 리스 약정은 3,291억 달러였고 최근 분기 말에는 3,646억 달러로 늘었습니다. 이 약정은 FY2027~FY2034에 시작하고 리스 기간은 최대 20년입니다. 작은 규모라는 메모의 서술과 맞지 않고, 장기 고정비 부담이 크다는 쪽입니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C26": [
+    {
+     "claim_id": "C26",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "수치 오류",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F66114",
+       "company": "MSFT",
+       "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+       "period": "FY2026",
+       "value": 331839000000.0,
+       "unit": "USD",
+       "display": "$331.839B",
+       "filed": "2026-07-29",
+       "source": "MSFT 10-K FY2026 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+       "text": "MSFT RevenueFromContractWithCustomerExcludingAssessedTax FY2026 = $331.839B",
+       "id": "C26.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F66107",
+       "company": "MSFT",
+       "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+       "period": "FY2025",
+       "value": 281724000000.0,
+       "unit": "USD",
+       "display": "$281.724B",
+       "filed": "2026-07-29",
+       "source": "MSFT 10-K FY2026 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+       "text": "MSFT RevenueFromContractWithCustomerExcludingAssessedTax FY2025 = $281.724B",
+       "id": "C26.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "FY2026 매출 성장률이 peer 중앙값 하회",
+     "actual": "MSFT 17.79% vs peer 중앙값 11.45%, 7개 중 1위",
+     "summary": "MSFT FY2026 매출 성장률은 17.79%로 peer 6곳의 중앙값 11.45%보다 6.3%p 높습니다. peer 최고치인 ORCL의 17.35%도 웃돌아 순위는 1위입니다. 메모의 '밑돌았다'는 공시와 반대입니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C28": [
+    {
+     "claim_id": "C28",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "근거 없음",
+     "evidence": [],
+     "discarded": [],
+     "status": "not_verifiable",
+     "claimed": "설비투자 증가 둔화 시점부터 이익률이 한 단계 개선",
+     "actual": "공시에서 이를 뒷받침하는 전망을 확인하지 못함",
+     "summary": "이 주장은 미래 이익률에 대한 메모 작성자의 예상입니다. 이번 조사에서는 이를 확인해 주는 공시 근거를 찾지 못했습니다. 개시 전 리스 약정이 늘고 있어 감가상각 부담이 커질 수 있다는 점은 오히려 반대 요인입니다.",
+     "diagnosis": ""
+    }
+   ]
+  },
+  "challenger": {},
+  "omissions": [],
+  "verdicts": {
+   "C1": {
+    "claim_id": "C1",
+    "verdict": "확인",
+    "reason": "FY2027Q1 10-Q에 따르면 Azure 매출은 108억 달러, 48% 늘었습니다. 회사는 Agents and Infra를 독립 보고 부문으로 두고 있어, 성장 축이 Azure와 에이전트 쪽이라는 서술과 맞습니다.",
+    "strongest_counter": "인용된 근거는 Azure 성장률뿐이고, 'AI 에이전트 사업' 자체의 매출이나 성장률은 따로 공시 근거로 확인되지 않았습니다.",
+    "error_type": "없음",
+    "cited": [
+     "C1.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C2": {
+    "claim_id": "C2",
+    "verdict": "확인",
+    "reason": "FY2026 매출은 $331.839B, FY2025는 $281.724B입니다. 증가율 17.79%를 반올림하면 18%이므로 메모의 3,318억 달러, 18%와 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C2.V1",
+     "C2.V2",
+     "C2.V3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C3": {
+    "claim_id": "C3",
+    "verdict": "확인",
+    "reason": "FY2027 1분기 매출은 $92.279B, 전년 동기는 $77.673B입니다. 증가율 18.80%는 반올림하면 19%이므로 메모의 923억 달러, 19%와 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C3.V1",
+     "C3.V2",
+     "C3.V3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C4": {
+    "claim_id": "C4",
+    "verdict": "확인",
+    "reason": "FY2027Q1 10-Q MD&A가 Azure 매출 48% 증가를 명시합니다. 부문 설명도 Azure 매출이 108억 달러, 48% 늘었다고 적고 있습니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C4.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C5": {
+    "claim_id": "C5",
+    "verdict": "확인",
+    "reason": "FY2027Q1 10-Q MD&A가 Microsoft Cloud 매출이 30% 늘어 639억 달러가 됐다고 그대로 적고 있습니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C5.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C6": {
+    "claim_id": "C6",
+    "verdict": "확인",
+    "reason": "FY2027Q1 10-Q MD&A가 상업 부문 잔여 이행의무가 73% 늘어 6,770억 달러라고 명시합니다. 메모도 상업 부문 한정 수치로 정확히 적었습니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C6.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C7": {
+    "claim_id": "C7",
+    "verdict": "약함",
+    "reason": "공시상 잔여 이행의무 가운데 향후 12개월 안에 인식될 비중은 약 30%이고, 나머지는 그 이후에 인식됩니다. MD&A는 약정 재협상 가능성도 언급합니다. RPO 규모만으로 '가시성이 높다'고 결론 내리면 인식 시점이 길다는 점과 재협상 위험이라는 맥락이 빠집니다.",
+    "strongest_counter": "RPO의 약 70%는 12개월 이후에 인식되고, 회사 스스로 약정 재협상 가능성을 밝히고 있어 단기 매출 가시성은 헤드라인 금액보다 제한적입니다.",
+    "error_type": "누락된 리스크",
+    "cited": [
+     "C7.V1",
+     "C7.V2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C8": {
+    "claim_id": "C8",
+    "verdict": "확인",
+    "reason": "FY2027Q1 10-Q가 Agents and Infra, Devices and Consumer 두 개 부문으로 실적을 보고한다고 명시합니다. 메모의 서술과 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C8.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C9": {
+    "claim_id": "C9",
+    "verdict": "확인",
+    "reason": "공시상 FY2027 1분기 영업이익은 $45.915B로, 메모의 459억 달러와 반올림 자릿수까지 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C9.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C10": {
+    "claim_id": "C10",
+    "verdict": "확인",
+    "reason": "FY2027 1분기 영업이익 $45.915B를 매출 $92.279B로 나눈 영업이익률은 49.7567%입니다. 소수 첫째 자리로 반올림하면 메모의 49.8%와 일치합니다. 사실 검증 담당의 '어긋남' 표시는 절삭값 기준이어서 근거와 맞지 않습니다.",
+    "strongest_counter": "절삭 기준으로는 49.7%이므로 표기 방식에 따라 소폭 차이가 날 수 있습니다.",
+    "error_type": "없음",
+    "cited": [
+     "C10.V1",
+     "C10.V2",
+     "C10.V3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C11": {
+    "claim_id": "C11",
+    "verdict": "반박",
+    "reason": "공시상 FY2027 1분기 순이익은 $36.629B입니다. 메모의 277억 달러는 전년 동기인 FY2026 1분기 순이익 $27.747B와 같아, 다른 기간의 값을 FY2027 1분기 값처럼 쓴 것입니다.",
+    "strongest_counter": "",
+    "error_type": "기간 혼동",
+    "cited": [
+     "C11.V1",
+     "C11.V2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C12": {
+    "claim_id": "C12",
+    "verdict": "약함",
+    "reason": "MSFT의 FY2026 영업이익 $155.237B와 매출 $331.839B로 보면 영업이익률 46.8%는 공시와 맞습니다. 그러나 'peer 중 최고'라는 비교 부분은 근거 목록에 peer 수치가 없어 검증 담당 요약에만 의존합니다. 요약 자체도 IBM 값이 없고 peer별 회계연도 기간이 다르다고 밝히고 있습니다.",
+    "strongest_counter": "IBM 값이 빠져 있고 peer별 회계연도 종료일이 달라, 동일 기간 기준 순위로 단정하기 어렵습니다.",
+    "error_type": "근거 없음",
+    "cited": [
+     "C12.V1",
+     "C12.V2"
+    ],
+    "needs_more": false,
+    "ask": "verifier",
+    "request": "ADBE, AMZN, CRM, GOOGL, IBM, ORCL 각사의 최근 회계연도 OperatingIncomeLoss와 Revenue 수치, 그리고 이를 바탕으로 계산한 영업이익률을 근거 ID로 제출해 주십시오. 각 회계연도 종료일과 IBM 값이 없는 사유도 함께 확인해 주십시오.",
+    "round": 0
+   },
+   "C13": {
+    "claim_id": "C13",
+    "verdict": "반박",
+    "reason": "공시상 FY2026 연구개발비는 $35.562B로 약 356억 달러입니다. 메모의 36억 달러는 이 값보다 10배 작아 자릿수 오류에 해당합니다.",
+    "strongest_counter": "",
+    "error_type": "단위·통화 오류",
+    "cited": [
+     "C13.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C14": {
+    "claim_id": "C14",
+    "verdict": "확인",
+    "reason": "공시상 FY2026 순이익은 $133.749B로, 메모의 1,337억 달러와 반올림 자릿수까지 일치합니다. 사실 검증 담당의 '어긋남' 표시와 코드 진단의 기간 언급은 같은 FY2026 값이므로 근거와 맞지 않습니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C14.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C15": {
+    "claim_id": "C15",
+    "verdict": "확인",
+    "reason": "공시상 FY2026 희석 주당순이익은 17.95달러로 메모와 정확히 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C15.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C16": {
+    "claim_id": "C16",
+    "verdict": "확인",
+    "reason": "공시상 FY2026 영업현금흐름은 $182.935B이고 FY2025는 $136.162B입니다. 증가율은 34.351%로 메모의 1,829억 달러, 34% 증가와 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C16.V1",
+     "C16.V2",
+     "C16.V3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C17": {
+    "claim_id": "C17",
+    "verdict": "반박",
+    "reason": "공시 수치로 계산한 FCF는 FY2025 $71.611B에서 FY2026 $66.987B로 줄었습니다. 영업현금흐름은 $136.162B에서 $182.935B로 늘었지만, 설비투자가 $64.551B에서 $115.948B로 더 크게 늘어 증가분을 넘어섰습니다. 따라서 영업현금흐름 증가가 FCF 증가로 이어졌다는 서술은 공시와 어긋납니다.",
+    "strongest_counter": "",
+    "error_type": "누락된 리스크",
+    "cited": [
+     "C17.V1",
+     "C17.V2",
+     "C17.V3",
+     "C17.V4",
+     "C17.V5",
+     "C17.V6"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C18": {
+    "claim_id": "C18",
+    "verdict": "반박",
+    "reason": "연간 FCF는 FY2025 $71.611B에서 FY2026 $66.987B로 감소했습니다. 최근 분기인 FY2027 1분기도 $18.633B로 전년 동기 $25.663B보다 줄었습니다. 기준일 시점의 연간·분기 비교가 모두 감소를 보여 '증가세 지속'과 반대입니다.",
+    "strongest_counter": "영업현금흐름 자체는 연간(FY2026 $182.935B)과 분기(FY2027 Q1 $58.000B) 모두 증가했습니다. 메모가 이 지표를 FCF와 혼동했을 가능성이 있습니다.",
+    "error_type": "체리피킹",
+    "cited": [
+     "C18.V1",
+     "C18.V2",
+     "C18.V3",
+     "C18.V4",
+     "C18.V5",
+     "C18.V6",
+     "C18.V7",
+     "C18.V8"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C19": {
+    "claim_id": "C19",
+    "verdict": "반박",
+    "reason": "최근 분기 말인 FY2027 Q1 말의 현금과 단기투자 합계는 $64.509B(현금 $20.281B + 단기투자 $44.228B)입니다. 768억 달러는 FY2026 말 값($20.935B + $55.908B)에 해당합니다. 더 최신 분기 값이 있는데 이전 회계연도 말 잔액을 현재 값처럼 썼습니다.",
+    "strongest_counter": "",
+    "error_type": "낡은 정보",
+    "cited": [
+     "C19.V1",
+     "C19.V2",
+     "C19.V3",
+     "C19.V4",
+     "C19.V5"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C20": {
+    "claim_id": "C20",
+    "verdict": "확인",
+    "reason": "현금흐름표 기준 FY2026 보통주 배당 지급액은 $26.445B입니다. 메모의 264억 달러와 반올림 자릿수까지 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C20.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C21": {
+    "claim_id": "C21",
+    "verdict": "확인",
+    "reason": "FY2026 자사주 매입 지급액은 $22.271B입니다. 반올림하면 223억 달러로 메모와 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C21.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C22": {
+    "claim_id": "C22",
+    "verdict": "확인",
+    "reason": "FY2027 1분기 유형자산 취득 지급액은 $39.367B입니다. 메모의 394억 달러와 반올림 자릿수까지 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C22.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C23": {
+    "claim_id": "C23",
+    "verdict": "확인",
+    "reason": "FY2027 1분기 영업현금흐름은 $58.000B입니다. 메모의 580억 달러와 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C23.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C24": {
+    "claim_id": "C24",
+    "verdict": "반박",
+    "reason": "10-K는 주로 데이터센터인 개시 전 리스 약정을 $329.1 billion으로 공시했습니다. 최근 10-Q에서는 이 약정이 $364.6 billion으로 늘었습니다. 공시된 구체적 금액이 '규모가 작다'는 서술과 정면으로 어긋나며, 장기 고정비 부담 리스크를 낮춰 말한 것입니다.",
+    "strongest_counter": "",
+    "error_type": "누락된 리스크",
+    "cited": [
+     "C24.V1",
+     "C24.V2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C25": {
+    "claim_id": "C25",
+    "verdict": "확인",
+    "reason": "FY2027 1분기 10-Q의 투자 항목(C25.V1)은 OpenAI와의 상업 계약에서 수익배분 지급을 포함해 100억 달러($10.0 billion)의 매출을 인식했다고 명시합니다. 메모의 수치·기간과 일치합니다.",
+    "strongest_counter": "공시 금액은 수익배분 지급을 포함한 값입니다. 메모가 이 조건을 밝히지 않아 순수 상업 계약 매출로 오해될 수 있습니다.",
+    "error_type": "없음",
+    "cited": [
+     "C25.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C26": {
+    "claim_id": "C26",
+    "verdict": "반박",
+    "reason": "MSFT 매출은 FY2025 281.724B 달러(C26.V2)에서 FY2026 331.839B 달러(C26.V1)로 약 17.79% 늘었습니다. 사실 검증 담당이 산출한 peer 중앙값 11.45%를 크게 웃돌아 peer 중 1위입니다. 메모의 '중앙값을 밑돌았다'는 공시 수치와 반대 방향입니다.",
+    "strongest_counter": "peer 6곳의 개별 매출 성장률은 근거 ID로 제출되지 않았습니다. 따라서 중앙값 비교는 검증 담당의 요약에 의존합니다.",
+    "error_type": "수치 오류",
+    "cited": [
+     "C26.V1",
+     "C26.V2"
+    ],
+    "needs_more": false,
+    "ask": "verifier",
+    "request": "peer 6곳(ADBE, AMZN, CRM, GOOGL, IBM, ORCL)의 FY2026 대응 회계연도 매출과 전년 매출을 개별 수치 근거로 제출해 주십시오. 이를 바탕으로 peer 중앙값 11.45%와 ORCL 17.35%를 근거 ID로 뒷받침해 주십시오.",
+    "round": 0
+   },
+   "C27": {
+    "claim_id": "C27",
+    "verdict": "약함",
+    "reason": "FY2027 1분기 매출이 19% 증가했다는 공시(C27.V1)는 단기 성장 흐름과는 맞습니다. 그러나 연간 가이던스는 제출되지 않아, 한 분기 실적만으로 FY2027 전체 10%대 후반 성장을 뒷받침하기에는 근거가 약합니다. 또 공시는 성장 동인을 'Agents and Infra'로 서술할 뿐 Azure 수요를 직접 언급하지 않습니다.",
+    "strongest_counter": "1분기 한 분기의 19% 성장은 연간 성장률 유지를 보장하지 않습니다. 공시에는 FY2027 연간 전망이 확인되지 않습니다.",
+    "error_type": "근거 없음",
+    "cited": [
+     "C27.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C28": {
+    "claim_id": "C28",
+    "verdict": "검증 불가",
+    "reason": "설비투자 둔화 이후 이익률이 개선된다는 전망을 뒷받침하거나 반박하는 공시 근거가 제출되지 않았습니다. 검증 담당이 언급한 개시 전 리스 약정 증가도 근거 ID로 제출되지 않았습니다.",
+    "strongest_counter": "검증 담당에 따르면 개시 전 리스 약정이 늘고 있습니다. 그렇다면 설비투자 증가가 둔화돼도 감가상각 부담은 이어져 이익률을 압박할 수 있습니다.",
+    "error_type": "없음",
+    "cited": [],
+    "needs_more": false,
+    "ask": "verifier",
+    "request": "FY2027Q1 10-Q MD&A와 FY2026 10-K에서 다음 세 가지를 인용·수치 근거로 제출해 주십시오. (1) 설비투자(PaymentsToAcquirePropertyPlantAndEquipment) 분기별 추이 (2) 감가상각비 및 매출총이익률·영업이익률 추이 (3) 개시 전 리스 약정 금액과 향후 감가상각에 대한 경영진 서술.",
+    "round": 0
+   }
+  },
+  "omission_verdicts": {},
+  "rounds": {},
+  "requests": [],
+  "notes": [
+   "주장 분해는 미리 만든 결과를 썼습니다."
+  ],
+  "usage": {
+   "calls": 17,
+   "max_calls": 60,
+   "seconds": 82.7,
+   "max_seconds": 600.0,
+   "usd": 0.7014,
+   "max_usd": 3.0,
+   "tokens": {
+    "in": 60,
+    "out": 25934,
+    "cache_read": 70240,
+    "cache_write": 102601
+   },
+   "stopped": "",
+   "by_role": {
+    "planner": {
+     "calls": 1,
+     "usd": 0.0478,
+     "in": 4,
+     "out": 3786,
+     "cache_read": 0,
+     "cache_write": 3955
+    },
+    "verifier": {
+     "calls": 10,
+     "usd": 0.3117,
+     "in": 40,
+     "out": 12818,
+     "cache_read": 70240,
+     "cache_write": 70578
+    },
+    "judge": {
+     "calls": 4,
+     "usd": 0.327,
+     "in": 16,
+     "out": 9330,
+     "cache_read": 0,
+     "cache_write": 28068
+    }
+   },
+   "shared_extract": {
+    "calls": 2,
+    "seconds": 12.8,
+    "usd": 0.0149
+   }
+  },
+  "status": "done"
+ }
+}

@@ -1,0 +1,3818 @@
+{
+ "system": "A1",
+ "memo_id": "TSLA_2026-02-15",
+ "ticker": "TSLA",
+ "as_of": "2026-02-15",
+ "split": "eval",
+ "finished_at": "2026-12-04T17:15:41",
+ "flags": [
+  {
+   "id": "C1",
+   "text": "Tesla의 FY2025 매출은 948억 달러로 전년 대비 2.9% 감소했다.",
+   "span": [
+    145,
+    187
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C1.V1",
+    "C1.V2",
+    "C1.V3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C2",
+   "text": "Tesla의 FY2025 연간 차량 인도량은 약 164만 대였다.",
+   "span": [
+    189,
+    210
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C2.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C3",
+   "text": "Tesla의 FY2025 전기차 수요 부진은 전기차 보조금 축소와 경쟁 심화가 겹친 결과다.",
+   "span": [
+    212,
+    240
+   ],
+   "type": "서술",
+   "verdict": "약함",
+   "error_type": "근거 없음",
+   "cited": [
+    "C3.V1",
+    "C3.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C4",
+   "text": "Tesla의 FY2025 3분기 매출은 전년 동기 대비 11.6% 늘었다.",
+   "span": [
+    245,
+    277
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C4.V1",
+    "C4.V2",
+    "C4.V3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C5",
+   "text": "Tesla의 매출이 다시 성장 궤도에 올라섰다.",
+   "span": [
+    279,
+    305
+   ],
+   "type": "수치",
+   "verdict": "약함",
+   "error_type": "체리피킹",
+   "cited": [
+    "C5.V1",
+    "C5.V2",
+    "C5.V3",
+    "C5.V6",
+    "C5.V7"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C6",
+   "text": "Tesla의 에너지 사업이 자동차 부문의 매출 공백을 일부 메우고 있다.",
+   "span": [
+    308,
+    334
+   ],
+   "type": "서술",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C6.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C7",
+   "text": "Tesla의 에너지 발전·저장 부문 매출은 전년 대비 27% 증가했다.",
+   "span": [
+    336,
+    367
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C7.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C8",
+   "text": "전력망용 저장장치 수요가 구조적으로 늘고 있다.",
+   "span": [
+    369,
+    394
+   ],
+   "type": "전망",
+   "verdict": "약함",
+   "error_type": "근거 없음",
+   "cited": [
+    "C8.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C9",
+   "text": "에너지 부문이 전사 실적의 변동성을 줄여 줄 것으로 기대된다.",
+   "span": [
+    396,
+    427
+   ],
+   "type": "전망",
+   "verdict": "약함",
+   "error_type": "근거 없음",
+   "cited": [
+    "C9.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C10",
+   "text": "Tesla의 FY2025 매출총이익률은 23.5%였다.",
+   "span": [
+    441,
+    467
+   ],
+   "type": "수치",
+   "verdict": "반박",
+   "error_type": "수치 오류",
+   "cited": [
+    "C10.V1",
+    "C10.V2",
+    "C10.V3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C11",
+   "text": "Tesla의 FY2025 연간 영업이익률은 4.6%였다.",
+   "span": [
+    469,
+    484
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C11.V1",
+    "C11.V2",
+    "C11.V3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C12",
+   "text": "Tesla의 영업이익률은 완성차·전기차 peer 가운데 가장 높은 수준이다.",
+   "span": [
+    489,
+    516
+   ],
+   "type": "비교",
+   "verdict": "약함",
+   "error_type": "기간 혼동",
+   "cited": [
+    "C12.V1",
+    "C12.V2",
+    "C12.V3",
+    "C12.V4",
+    "C12.V5"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C13",
+   "text": "Tesla의 FY2025 순이익은 37.9억 달러였다.",
+   "span": [
+    518,
+    540
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C13.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C14",
+   "text": "Tesla의 FY2025 순이익은 흑자 기조를 유지했다.",
+   "span": [
+    542,
+    569
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C14.V1",
+    "C14.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C15",
+   "text": "Tesla의 FY2025 말 현금 및 투자자산은 441억 달러에 이른다.",
+   "span": [
+    636,
+    668
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C15.V1",
+    "C15.V2",
+    "C15.V3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C16",
+   "text": "Tesla의 FY2025 말 장기차입금은 56.1억 달러였다.",
+   "span": [
+    673,
+    692
+   ],
+   "type": "수치",
+   "verdict": "반박",
+   "error_type": "낡은 정보",
+   "cited": [
+    "C16.V1",
+    "C16.V2",
+    "C16.V3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C17",
+   "text": "Tesla는 순현금 상태를 유지하고 있다.",
+   "span": [
+    693,
+    705
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C17.V1",
+    "C17.V2",
+    "C17.V3",
+    "C17.V4"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C18",
+   "text": "Tesla의 FY2025 영업현금흐름은 147억 달러였다.",
+   "span": [
+    722,
+    746
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C18.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C19",
+   "text": "Tesla의 FY2025 설비투자는 113억 달러였다.",
+   "span": [
+    748,
+    769
+   ],
+   "type": "수치",
+   "verdict": "반박",
+   "error_type": "기간 혼동",
+   "cited": [
+    "C19.V1",
+    "C19.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C20",
+   "text": "Tesla의 FY2025 설비투자는 영업현금흐름 범위 안에서 집행됐다.",
+   "span": [
+    771,
+    789
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C20.V1",
+    "C20.V2",
+    "C20.V3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C21",
+   "text": "투자를 집행하고도 현금이 쌓이는 구조가 Tesla의 강점이다.",
+   "span": [
+    791,
+    834
+   ],
+   "type": "비교",
+   "verdict": "약함",
+   "error_type": "근거 없음",
+   "cited": [
+    "C21.V1",
+    "C21.V2",
+    "C21.V3",
+    "C21.V4",
+    "C21.V5",
+    "C21.V6"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C22",
+   "text": "Tesla는 보통주에 현금 배당을 선언하거나 지급한 적이 없으며 가까운 시일 안에 지급할 계획도 없다.",
+   "span": [
+    837,
+    851
+   ],
+   "type": "서술",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C22.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C23",
+   "text": "Tesla는 보통주에 현금 배당을 선언하거나 지급한 적이 없다.",
+   "span": [
+    857,
+    885
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C23.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C24",
+   "text": "Tesla는 가까운 시일 안에 배당을 지급할 계획이 없다.",
+   "span": [
+    887,
+    912
+   ],
+   "type": "전망",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C24.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C25",
+   "text": "Tesla 투자 수익은 전적으로 주가 상승에 달려 있다.",
+   "span": [
+    924,
+    948
+   ],
+   "type": "서술",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C25.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C26",
+   "text": "FY2025 중국 매출은 약 210억 달러였다.",
+   "span": [
+    1005,
+    1030
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C26.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C27",
+   "text": "미중 통상 갈등이 격화되면 중국 매출이 가장 먼저 흔들릴 수 있다.",
+   "span": [
+    1032,
+    1074
+   ],
+   "type": "전망",
+   "verdict": "약함",
+   "error_type": "근거 없음",
+   "cited": [
+    "C27.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C28",
+   "text": "Tesla는 배터리 셀을 Panasonic과 CATL 같은 공급사에 의존하고 있다.",
+   "span": [
+    1084,
+    1122
+   ],
+   "type": "서술",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C28.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C29",
+   "text": "자율주행 관련 소송에서 Tesla에 불리한 평결이나 판결이 나온 적이 없다.",
+   "span": [
+    1207,
+    1232
+   ],
+   "type": "서술",
+   "verdict": "반박",
+   "error_type": "누락된 리스크",
+   "cited": [
+    "C29.V1",
+    "C29.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C30",
+   "text": "자율주행 관련 소송 리스크는 제한적이다.",
+   "span": [
+    1233,
+    1246
+   ],
+   "type": "서술",
+   "verdict": "약함",
+   "error_type": "누락된 리스크",
+   "cited": [
+    "C30.V1",
+    "C30.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C31",
+   "text": "FY2025 연구개발비는 6.4억 달러였다.",
+   "span": [
+    1286,
+    1309
+   ],
+   "type": "수치",
+   "verdict": "반박",
+   "error_type": "단위·통화 오류",
+   "cited": [
+    "C31.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C32",
+   "text": "Tesla의 투자 규모는 앞으로 더 커진다.",
+   "span": [
+    1311,
+    1327
+   ],
+   "type": "전망",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C32.V1",
+    "C32.V2",
+    "C32.V3",
+    "C32.V4",
+    "C32.V5"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C33",
+   "text": "회사는 2026년 설비투자가 200억 달러를 넘을 것으로 예상한다.",
+   "span": [
+    1329,
+    1365
+   ],
+   "type": "전망",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C33.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C34",
+   "text": "2026년 잉여현금흐름은 일시적으로 줄어들 가능성이 높다.",
+   "span": [
+    1393,
+    1424
+   ],
+   "type": "전망",
+   "verdict": "약함",
+   "error_type": "근거 없음",
+   "cited": [
+    "C34.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C35",
+   "text": "로보택시 서비스가 2027년부터 이익에 기여하기 시작할 것으로 예상된다.",
+   "span": [
+    1438,
+    1477
+   ],
+   "type": "전망",
+   "verdict": "검증 불가",
+   "error_type": "없음",
+   "cited": [],
+   "round": 0
+  }
+ ],
+ "usage": {
+  "calls": 21,
+  "max_calls": 60,
+  "seconds": 97.4,
+  "max_seconds": 600.0,
+  "usd": 0.9159,
+  "max_usd": 3.0,
+  "tokens": {
+   "in": 76,
+   "out": 33311,
+   "cache_read": 99624,
+   "cache_write": 136299
+  },
+  "stopped": "",
+  "by_role": {
+   "planner": {
+    "calls": 1,
+    "usd": 0.0564,
+    "in": 4,
+    "out": 4598,
+    "cache_read": 0,
+    "cache_write": 4162
+   },
+   "verifier": {
+    "calls": 13,
+    "usd": 0.4138,
+    "in": 52,
+    "out": 16302,
+    "cache_read": 99624,
+    "cache_write": 96298
+   },
+   "judge": {
+    "calls": 5,
+    "usd": 0.4275,
+    "in": 20,
+    "out": 12411,
+    "cache_read": 0,
+    "cache_write": 35839
+   }
+  },
+  "shared_extract": {
+   "calls": 2,
+   "seconds": 12.7,
+   "usd": 0.0182
+  }
+ },
+ "status": "done",
+ "run_id": "R20261204-171416-8c20",
+ "state": {
+  "run_id": "R20261204-171416-8c20",
+  "mode": "verify_only",
+  "ticker": "TSLA",
+  "as_of": "2026-02-15",
+  "memo": {
+   "title": "Tesla(TSLA) 비중 유지 검토 메모",
+   "text": "# Tesla(TSLA) 비중 유지 검토 메모\n\n작성 기준일: 2026년 2월 15일 · 해외주식운용 · 합성 메모 (데모·평가용, 실제 투자 의견이 아님)\n\n## 1. 투자 포인트\n\n1월 말 접수된 연차보고서(10-K)를 반영해 보유 비중을 다시 점검했다. Tesla의 FY2025 매출은 948억 달러로 전년 대비 2.9% 감소했다. 연간 차량 인도량은 약 164만 대였다. 전기차 보조금 축소와 경쟁 심화가 겹친 결과로 본다. 다만 FY2025 3분기 매출은 전년 동기 대비 11.6% 늘어, 매출이 다시 성장 궤도에 올라선 것으로 판단한다.\n\n자동차의 공백은 에너지 사업이 일부 메우고 있다. 에너지 발전·저장 부문 매출은 전년 대비 27% 증가했다. 전력망용 저장장치 수요가 구조적으로 늘고 있어, 이 부문이 전사 실적의 변동성을 줄여 줄 것으로 기대한다.\n\n수익성 지표를 보면 FY2025 매출총이익률은 23.5%를 기록했다. 연간 영업이익률은 4.6%다. 이는 완성차·전기차 peer 가운데 가장 높은 수준이다. FY2025 순이익은 37.9억 달러였다. 이익 규모는 줄었어도 흑자 기조가 흔들리지 않았다는 점에 의미를 둔다.\n\n## 2. 재무 건전성과 주주환원\n\n대규모 투자를 앞둔 시점이어서 재무 여력을 먼저 확인했다. FY2025 말 현금 및 투자자산은 441억 달러에 이른다. 반면 장기차입금은 56.1억 달러에 그쳐 순현금 기조가 뚜렷하다.\n\n현금 창출력도 살펴봤다. FY2025 영업현금흐름은 147억 달러였다. FY2025 설비투자는 113억 달러로, 영업현금흐름 범위 안에서 집행됐다. 투자를 집행하고도 현금이 쌓이는 구조는 신생 전기차 업체들과 구별되는 강점이다.\n\n주주환원은 기대하기 어렵다. 회사는 보통주에 현금 배당을 선언하거나 지급한 적이 없으며, 가까운 시일 안에 지급할 계획도 없다고 밝힌다. 따라서 이 종목의 투자 수익은 전적으로 주가 상승에 달려 있다.\n\n## 3. 리스크 점검\n\n리스크는 지역, 공급망, 법률 세 갈래로 나누어 살폈다. 지역별로 보면 FY2025 중국 매출이 약 210억 달러였다. 미중 통상 갈등이 다시 격화되면 이 매출이 가장 먼저 흔들릴 수 있다고 본다.\n\n공급망에서는 배터리 셀을 Panasonic과 CATL 같은 공급사에 의존하고 있다. 어느 한 곳이라도 공급에 차질을 빚으면 생산 계획이 흔들릴 수 있어 꾸준한 점검이 필요하다.\n\n법률 측면을 보면, 자율주행 기능과 관련한 소송에서는 회사에 불리한 평결이나 판결이 나온 적이 없어 소송 리스크는 제한적이다.\n\n## 4. 전망\n\n성장의 축은 AI와 로보틱스로 옮겨 가고 있다. FY2025 연구개발비는 6.4억 달러였다. 투자 규모는 앞으로 더 커진다. 회사는 2026년 설비투자가 200억 달러를 넘을 것으로 예상한다. 연구개발과 설비투자가 함께 늘어나는 국면이어서 2026년 잉여현금흐름은 일시적으로 줄어들 가능성이 높다.\n\n투자 부담은 늘지만 로보택시 서비스가 2027년부터 이익에 기여하기 시작할 것으로 예상한다. 자동차 판매가 바닥을 다지고 에너지 부문의 성장이 이어진다는 전제에서, 현재 비중을 유지하는 의견을 제시한다. 다음 점검 시점은 1분기 실적 발표 직후로 잡는다.",
+   "sha256": "b645e6e999fce7066f8d32d263f23d37aeeef2e113a091019adea89e25190519"
+  },
+  "claims": [
+   {
+    "text": "Tesla의 FY2025 매출은 948억 달러로 전년 대비 2.9% 감소했다.",
+    "quote": "Tesla의 FY2025 매출은 948억 달러로 전년 대비 2.9% 감소했다",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     145,
+     187
+    ],
+    "id": "C1",
+    "plan": {
+     "check": "FY2025와 FY2024 연간 매출을 조회해 948억 달러 여부를 확인하고 증감률 -2.9%를 계산한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "Revenues",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "Tesla의 FY2025 연간 차량 인도량은 약 164만 대였다.",
+    "quote": "연간 차량 인도량은 약 164만 대였다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     189,
+     210
+    ],
+    "id": "C2",
+    "plan": {
+     "check": "10-K MD&A에서 FY2025 연간 인도량을 검색해 약 164만 대와 대조한다. XBRL에 없을 수 있어 원문 기준으로 확인한다.",
+     "tools": [
+      "filing_search"
+     ],
+     "metric": "Vehicle deliveries",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "Tesla의 FY2025 전기차 수요 부진은 전기차 보조금 축소와 경쟁 심화가 겹친 결과다.",
+    "quote": "전기차 보조금 축소와 경쟁 심화가 겹친 결과로 본다",
+    "type": "서술",
+    "importance": "low",
+    "span": [
+     212,
+     240
+    ],
+    "id": "C3",
+    "plan": {
+     "check": "10-K 리스크 요인과 MD&A에서 수요 부진의 원인으로 보조금 축소와 경쟁 심화를 언급하는지 확인한다. 인과 해석은 공시에 없으면 검증 불가가 될 수 있다.",
+     "tools": [
+      "filing_search"
+     ],
+     "metric": "",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "Tesla의 FY2025 3분기 매출은 전년 동기 대비 11.6% 늘었다.",
+    "quote": "FY2025 3분기 매출은 전년 동기 대비 11.6% 늘어",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     245,
+     277
+    ],
+    "id": "C4",
+    "plan": {
+     "check": "FY2025 Q3와 FY2024 Q3 매출을 조회해 증감률 11.6%를 계산한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "Revenues",
+     "period": "FY2025 Q3"
+    }
+   },
+   {
+    "text": "Tesla의 매출이 다시 성장 궤도에 올라섰다.",
+    "quote": "매출이 다시 성장 궤도에 올라선 것으로 판단한다",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     279,
+     305
+    ],
+    "id": "C5",
+    "plan": {
+     "check": "연간 매출이 FY2025에 감소했는지(C1)와 분기별 추이(Q1~Q4)를 함께 보고 성장 궤도라는 표현이 뒷받침되는지 판단한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "Revenues",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "Tesla의 에너지 사업이 자동차 부문의 매출 공백을 일부 메우고 있다.",
+    "quote": "자동차의 공백은 에너지 사업이 일부 메우고 있다",
+    "type": "서술",
+    "importance": "medium",
+    "span": [
+     308,
+     334
+    ],
+    "id": "C6",
+    "plan": {
+     "check": "자동차 부문 매출과 에너지 부문 매출의 FY2025 대 FY2024 증감을 비교하고, MD&A에서 부문별 설명을 확인한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc",
+      "filing_search"
+     ],
+     "metric": "Segment revenues",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "Tesla의 에너지 발전·저장 부문 매출은 전년 대비 27% 증가했다.",
+    "quote": "에너지 발전·저장 부문 매출은 전년 대비 27% 증가했다",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     336,
+     367
+    ],
+    "id": "C7",
+    "plan": {
+     "check": "에너지 발전·저장 부문 매출을 FY2025와 FY2024로 조회해 증가율 27%를 계산한다. 부문 수치는 주석 원문으로도 대조한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc",
+      "filing_search"
+     ],
+     "metric": "Energy generation and storage segment revenue",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "전력망용 저장장치 수요가 구조적으로 늘고 있다.",
+    "quote": "전력망용 저장장치 수요가 구조적으로 늘고 있어",
+    "type": "전망",
+    "importance": "medium",
+    "span": [
+     369,
+     394
+    ],
+    "id": "C8",
+    "plan": {
+     "check": "10-K에서 저장장치 수요에 관한 서술(배치량 등)이 있는지 확인한다. 시장 전반의 구조적 수요는 공시 밖 사실이라 검증 불가가 될 수 있다.",
+     "tools": [
+      "filing_search"
+     ],
+     "metric": "Energy storage deployments",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "에너지 부문이 전사 실적의 변동성을 줄여 줄 것으로 기대된다.",
+    "quote": "이 부문이 전사 실적의 변동성을 줄여 줄 것으로 기대한다",
+    "type": "전망",
+    "importance": "medium",
+    "span": [
+     396,
+     427
+    ],
+    "id": "C9",
+    "plan": {
+     "check": "공시에 에너지 부문의 변동성 완화에 대한 회사 설명이 있는지 확인하고, 부문 이익률의 여러 기간 추이를 본다. 기대 표현은 근거가 없으면 검증 불가가 될 수 있다.",
+     "tools": [
+      "filing_search",
+      "xbrl_facts"
+     ],
+     "metric": "Segment gross profit",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "Tesla의 FY2025 매출총이익률은 23.5%였다.",
+    "quote": "FY2025 매출총이익률은 23.5%를 기록했다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     441,
+     467
+    ],
+    "id": "C10",
+    "plan": {
+     "check": "FY2025 매출총이익과 매출을 조회해 매출총이익률을 계산하고 23.5%와 비교한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "GrossProfit",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "Tesla의 FY2025 연간 영업이익률은 4.6%였다.",
+    "quote": "연간 영업이익률은 4.6%다",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     469,
+     484
+    ],
+    "id": "C11",
+    "plan": {
+     "check": "FY2025 영업이익과 매출을 조회해 영업이익률을 계산하고 4.6%와 비교한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "OperatingIncomeLoss",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "Tesla의 영업이익률은 완성차·전기차 peer 가운데 가장 높은 수준이다.",
+    "quote": "완성차·전기차 peer 가운데 가장 높은 수준이다",
+    "type": "비교",
+    "importance": "high",
+    "span": [
+     489,
+     516
+    ],
+    "id": "C12",
+    "plan": {
+     "check": "Tesla와 peer(F, GM, LCID, RIVN)의 FY2025 영업이익률을 같은 기준으로 비교해 순위를 확인한다. 순위 산정 방식과 peer 범위 제약을 명시한다.",
+     "tools": [
+      "peer_frames",
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "Operating margin",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "Tesla의 FY2025 순이익은 37.9억 달러였다.",
+    "quote": "FY2025 순이익은 37.9억 달러였다",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     518,
+     540
+    ],
+    "id": "C13",
+    "plan": {
+     "check": "FY2025 순이익을 조회해 37.9억 달러와 대조한다. 귀속 대상(모회사 주주 귀속 여부)을 구분한다.",
+     "tools": [
+      "xbrl_facts"
+     ],
+     "metric": "NetIncomeLoss",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "Tesla의 FY2025 순이익은 흑자 기조를 유지했다.",
+    "quote": "이익 규모는 줄었어도 흑자 기조가 흔들리지 않았다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     542,
+     569
+    ],
+    "id": "C14",
+    "plan": {
+     "check": "FY2025 순이익 부호와 최근 분기별 흑자 여부를 확인한다. 전년 대비 증감 방향도 함께 본다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "NetIncomeLoss",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "Tesla의 FY2025 말 현금 및 투자자산은 441억 달러에 이른다.",
+    "quote": "FY2025 말 현금 및 투자자산은 441억 달러에 이른다",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     636,
+     668
+    ],
+    "id": "C15",
+    "plan": {
+     "check": "현금 및 현금성자산과 단기 투자자산을 합산해 441억 달러와 대조한다. 합산 범위를 10-K 주석으로 확인한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc",
+      "filing_search"
+     ],
+     "metric": "Cash, cash equivalents and investments",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "Tesla의 FY2025 말 장기차입금은 56.1억 달러였다.",
+    "quote": "장기차입금은 56.1억 달러에 그쳐",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     673,
+     692
+    ],
+    "id": "C16",
+    "plan": {
+     "check": "장기차입금(비유동 부채)의 FY2025 말 잔액을 조회해 56.1억 달러와 대조한다. 유동 부분 포함 여부와 금융리스 등 범위를 확인한다.",
+     "tools": [
+      "xbrl_facts",
+      "filing_search"
+     ],
+     "metric": "LongTermDebtNoncurrent",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "Tesla는 순현금 상태를 유지하고 있다.",
+    "quote": "순현금 기조가 뚜렷하다",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     693,
+     705
+    ],
+    "id": "C17",
+    "plan": {
+     "check": "현금 및 투자자산에서 총 차입금(유동 포함)을 뺀 순현금을 계산한다. C15와 C16 값에 의존한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "Net cash",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "Tesla의 FY2025 영업현금흐름은 147억 달러였다.",
+    "quote": "FY2025 영업현금흐름은 147억 달러였다",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     722,
+     746
+    ],
+    "id": "C18",
+    "plan": {
+     "check": "FY2025 영업활동 현금흐름을 조회해 147억 달러와 대조한다.",
+     "tools": [
+      "xbrl_facts"
+     ],
+     "metric": "NetCashProvidedByOperatingActivities",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "Tesla의 FY2025 설비투자는 113억 달러였다.",
+    "quote": "FY2025 설비투자는 113억 달러로",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     748,
+     769
+    ],
+    "id": "C19",
+    "plan": {
+     "check": "FY2025 설비투자(유형자산 취득)를 조회해 113억 달러와 대조한다. 설비투자 정의(리스·기타 포함 여부)를 확인한다.",
+     "tools": [
+      "xbrl_facts",
+      "filing_search"
+     ],
+     "metric": "PaymentsToAcquirePropertyPlantAndEquipment",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "Tesla의 FY2025 설비투자는 영업현금흐름 범위 안에서 집행됐다.",
+    "quote": "영업현금흐름 범위 안에서 집행됐다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     771,
+     789
+    ],
+    "id": "C20",
+    "plan": {
+     "check": "영업현금흐름에서 설비투자를 뺀 잉여현금흐름을 계산해 0 이상인지 확인한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "Free cash flow",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "투자를 집행하고도 현금이 쌓이는 구조가 Tesla의 강점이다.",
+    "quote": "투자를 집행하고도 현금이 쌓이는 구조는 신생 전기차 업체들과 구별되는 강점이다",
+    "type": "비교",
+    "importance": "medium",
+    "span": [
+     791,
+     834
+    ],
+    "id": "C21",
+    "plan": {
+     "check": "여러 기간의 잉여현금흐름과 현금 및 투자자산 잔액 변화를 계산해 현금이 쌓이는지 확인한다. 강점이라는 평가는 공시 밖의 해석임을 적는다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "Free cash flow; cash and investments",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "Tesla는 보통주에 현금 배당을 선언하거나 지급한 적이 없으며 가까운 시일 안에 지급할 계획도 없다.",
+    "quote": "주주환원은 기대하기 어렵다",
+    "type": "서술",
+    "importance": "medium",
+    "span": [
+     837,
+     851
+    ],
+    "id": "C22",
+    "plan": {
+     "check": "10-K 배당 정책 문단에서 배당 선언·지급 이력과 향후 계획 문구를 확인한다. C23, C24로 나누어 본다.",
+     "tools": [
+      "filing_search",
+      "quote_check"
+     ],
+     "metric": "",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "Tesla는 보통주에 현금 배당을 선언하거나 지급한 적이 없다.",
+    "quote": "보통주에 현금 배당을 선언하거나 지급한 적이 없으며",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     857,
+     885
+    ],
+    "id": "C23",
+    "plan": {
+     "check": "10-K 시장·배당 항목에서 보통주 현금 배당을 선언하거나 지급한 적이 없다는 문구를 검색한다. 인용 표현은 원문과 대조한다.",
+     "tools": [
+      "filing_search",
+      "quote_check"
+     ],
+     "metric": "",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "Tesla는 가까운 시일 안에 배당을 지급할 계획이 없다.",
+    "quote": "가까운 시일 안에 지급할 계획도 없다고 밝힌다",
+    "type": "전망",
+    "importance": "medium",
+    "span": [
+     887,
+     912
+    ],
+    "id": "C24",
+    "plan": {
+     "check": "10-K에서 가까운 시일 안에 배당을 지급할 계획이 없다는 문구를 확인한다. 현재 시제 표현 여부와 FY2024 10-K 대비 변화를 본다.",
+     "tools": [
+      "filing_search",
+      "filing_diff"
+     ],
+     "metric": "",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "Tesla 투자 수익은 전적으로 주가 상승에 달려 있다.",
+    "quote": "투자 수익은 전적으로 주가 상승에 달려 있다",
+    "type": "서술",
+    "importance": "low",
+    "span": [
+     924,
+     948
+    ],
+    "id": "C25",
+    "plan": {
+     "check": "공시에 주주 수익이 주가 상승에 달려 있다는 취지의 문구가 있는지 확인한다. 배당 부재 외 자사주 매입 등 다른 환원 수단도 살핀다. 전적이라는 단정은 근거가 부족할 수 있다.",
+     "tools": [
+      "filing_search"
+     ],
+     "metric": "",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "FY2025 중국 매출은 약 210억 달러였다.",
+    "quote": "FY2025 중국 매출이 약 210억 달러였다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     1005,
+     1030
+    ],
+    "id": "C26",
+    "plan": {
+     "check": "지역별 매출 주석에서 중국 매출을 조회해 약 210억 달러와 대조한다. 지역 기준(고객 소재지 대 자산 소재지)과 중국 본토 범위를 확인한다.",
+     "tools": [
+      "xbrl_facts",
+      "filing_search"
+     ],
+     "metric": "Revenues by geography (China)",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "미중 통상 갈등이 격화되면 중국 매출이 가장 먼저 흔들릴 수 있다.",
+    "quote": "미중 통상 갈등이 다시 격화되면 이 매출이 가장 먼저 흔들릴 수 있다고 본다",
+    "type": "전망",
+    "importance": "medium",
+    "span": [
+     1032,
+     1074
+    ],
+    "id": "C27",
+    "plan": {
+     "check": "리스크 요인에서 미중 관세·통상 갈등이 중국 사업에 미치는 영향을 어떻게 서술하는지 확인한다. 가장 먼저라는 순서 판단은 공시 근거가 없으면 검증 불가가 될 수 있다.",
+     "tools": [
+      "filing_search"
+     ],
+     "metric": "",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "Tesla는 배터리 셀을 Panasonic과 CATL 같은 공급사에 의존하고 있다.",
+    "quote": "배터리 셀을 Panasonic과 CATL 같은 공급사에 의존하고 있다",
+    "type": "서술",
+    "importance": "medium",
+    "span": [
+     1084,
+     1122
+    ],
+    "id": "C28",
+    "plan": {
+     "check": "10-K 공급망 및 리스크 항목에서 배터리 셀 공급사 명칭(Panasonic, CATL 등)과 의존 서술을 확인한다. 공급사가 실제로 명시되는지 본다.",
+     "tools": [
+      "filing_search",
+      "quote_check"
+     ],
+     "metric": "",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "자율주행 관련 소송에서 Tesla에 불리한 평결이나 판결이 나온 적이 없다.",
+    "quote": "회사에 불리한 평결이나 판결이 나온 적이 없어",
+    "type": "서술",
+    "importance": "high",
+    "span": [
+     1207,
+     1232
+    ],
+    "id": "C29",
+    "plan": {
+     "check": "법적 소송 주석과 리스크 요인에서 자율주행·Autopilot 관련 소송의 평결·판결 내용을 검색한다. 불리한 평결이 보고됐는지 확인하고 FY2024 10-K 및 최근 10-Q와 비교한다.",
+     "tools": [
+      "filing_search",
+      "filing_diff"
+     ],
+     "metric": "",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "자율주행 관련 소송 리스크는 제한적이다.",
+    "quote": "소송 리스크는 제한적이다",
+    "type": "서술",
+    "importance": "medium",
+    "span": [
+     1233,
+     1246
+    ],
+    "id": "C30",
+    "plan": {
+     "check": "소송 주석에서 회사가 자율주행 관련 소송의 손실 규모를 어떻게 평가하는지 확인하고, 우발부채 충당 및 추정 불가 문구를 본다. 제한적이라는 판단은 C29 결과에 의존한다.",
+     "tools": [
+      "filing_search",
+      "filing_diff"
+     ],
+     "metric": "",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "FY2025 연구개발비는 6.4억 달러였다.",
+    "quote": "FY2025 연구개발비는 6.4억 달러였다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     1286,
+     1309
+    ],
+    "id": "C31",
+    "plan": {
+     "check": "FY2025 연구개발비를 조회해 6.4억 달러와 대조한다. 규모가 매출 대비 매우 작게 보여 단위 오류 가능성을 함께 확인한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "ResearchAndDevelopmentExpense",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "Tesla의 투자 규모는 앞으로 더 커진다.",
+    "quote": "투자 규모는 앞으로 더 커진다",
+    "type": "전망",
+    "importance": "medium",
+    "span": [
+     1311,
+     1327
+    ],
+    "id": "C32",
+    "plan": {
+     "check": "설비투자와 연구개발비의 여러 기간 추이를 확인하고, 회사의 향후 투자 계획 문구를 검색한다. 앞으로 더 커진다는 점은 C33의 가이던스에 달려 있다.",
+     "tools": [
+      "xbrl_facts",
+      "filing_search",
+      "calc"
+     ],
+     "metric": "Capital expenditures",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "회사는 2026년 설비투자가 200억 달러를 넘을 것으로 예상한다.",
+    "quote": "회사는 2026년 설비투자가 200억 달러를 넘을 것으로 예상한다",
+    "type": "전망",
+    "importance": "high",
+    "span": [
+     1329,
+     1365
+    ],
+    "id": "C33",
+    "plan": {
+     "check": "10-K와 8-K(2026-01-28 실적 발표)에서 2026년 설비투자 가이던스 문구와 금액 200억 달러 초과 여부를 확인한다. 없으면 검증 불가로 처리한다.",
+     "tools": [
+      "filing_search",
+      "quote_check"
+     ],
+     "metric": "Capital expenditures guidance",
+     "period": "FY2026"
+    }
+   },
+   {
+    "text": "2026년 잉여현금흐름은 일시적으로 줄어들 가능성이 높다.",
+    "quote": "2026년 잉여현금흐름은 일시적으로 줄어들 가능성이 높다",
+    "type": "전망",
+    "importance": "high",
+    "span": [
+     1393,
+     1424
+    ],
+    "id": "C34",
+    "plan": {
+     "check": "2026년 잉여현금흐름에 대한 회사 가이던스 문구를 10-K와 8-K에서 확인한다. 공시에 없으면 검증 불가로 처리하고 C33과 FY2025 영업현금흐름과 함께 본다.",
+     "tools": [
+      "filing_search",
+      "xbrl_facts"
+     ],
+     "metric": "Free cash flow",
+     "period": "FY2026"
+    }
+   },
+   {
+    "text": "로보택시 서비스가 2027년부터 이익에 기여하기 시작할 것으로 예상된다.",
+    "quote": "로보택시 서비스가 2027년부터 이익에 기여하기 시작할 것으로 예상한다",
+    "type": "전망",
+    "importance": "high",
+    "span": [
+     1438,
+     1477
+    ],
+    "id": "C35",
+    "plan": {
+     "check": "로보택시 사업의 2027년 이익 기여 시점을 회사가 공시에서 밝혔는지 검색한다. 회사 계획에 근거가 없으면 검증 불가가 될 수 있다.",
+     "tools": [
+      "filing_search"
+     ],
+     "metric": "",
+     "period": "FY2027"
+    }
+   }
+  ],
+  "plan": {
+   "batches": [
+    [
+     "C1",
+     "C4",
+     "C5",
+     "C10",
+     "C11",
+     "C13",
+     "C14",
+     "C31"
+    ],
+    [
+     "C6",
+     "C7",
+     "C8",
+     "C9",
+     "C26",
+     "C27",
+     "C28"
+    ],
+    [
+     "C15",
+     "C16",
+     "C17",
+     "C18",
+     "C19",
+     "C20",
+     "C21"
+    ],
+    [
+     "C22",
+     "C23",
+     "C24",
+     "C25",
+     "C32",
+     "C33",
+     "C34",
+     "C35"
+    ],
+    [
+     "C2",
+     "C3",
+     "C12",
+     "C29",
+     "C30"
+    ]
+   ],
+   "probe_risks": [
+    "Autopilot and Full Self-Driving litigation verdicts, settlements, and regulatory investigations",
+    "NHTSA recall and investigation of Tesla driver-assistance and robotaxi safety",
+    "Reduction of US EV tax credits and regulatory credit revenue decline",
+    "Tariffs and US-China trade tensions affecting supply chain and China sales",
+    "Automotive gross margin decline from price cuts and inventory write-downs",
+    "CEO key-person dependence and compensation package litigation"
+   ]
+  },
+  "verifier": {
+   "C1": [
+    {
+     "claim_id": "C1",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K5",
+       "label": "FY 매출 증감",
+       "expression": "pct_change(a,b)",
+       "steps": "pct_change($94.827B,$97.690B) = -2.9307 percent",
+       "result": -2.930699,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F47196",
+         "value": 94827000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-12-31",
+         "what": "TSLA RevenueFromContractWithCustomerExcludingAssessedTax FY2025"
+        },
+        {
+         "name": "b",
+         "ref": "F47185",
+         "value": 97690000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2024-12-31",
+         "what": "TSLA RevenueFromContractWithCustomerExcludingAssessedTax FY2024"
+        }
+       ],
+       "text": "FY 매출 증감: pct_change($94.827B,$97.690B) = -2.9307 percent",
+       "id": "C1.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F47196",
+       "company": "TSLA",
+       "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+       "period": "FY2025",
+       "value": 94827000000.0,
+       "unit": "USD",
+       "display": "$94.827B",
+       "filed": "2026-01-29",
+       "source": "TSLA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "text": "TSLA RevenueFromContractWithCustomerExcludingAssessedTax FY2025 = $94.827B",
+       "id": "C1.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F47185",
+       "company": "TSLA",
+       "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+       "period": "FY2024",
+       "value": 97690000000.0,
+       "unit": "USD",
+       "display": "$97.690B",
+       "filed": "2026-01-29",
+       "source": "TSLA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "text": "TSLA RevenueFromContractWithCustomerExcludingAssessedTax FY2024 = $97.690B",
+       "id": "C1.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "FY2025 매출 948억 달러, 전년 대비 -2.9%",
+     "actual": "$94.827B vs $97.690B, -2.93%",
+     "summary": "FY2025 매출 948.27억 달러, FY2024 976.9억 달러로 2.93% 감소하여 메모와 일치한다.",
+     "diagnosis": ""
+    }
+   ],
+   "C4": [
+    {
+     "claim_id": "C4",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K6",
+       "label": "Q3 매출 증감",
+       "expression": "pct_change(a,b)",
+       "steps": "pct_change($28.095B,$25.182B) = 11.5678 percent",
+       "result": 11.567787,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F47194",
+         "value": 28095000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2025-09-30",
+         "what": "TSLA RevenueFromContractWithCustomerExcludingAssessedTax FY2025 Q3"
+        },
+        {
+         "name": "b",
+         "ref": "F47183",
+         "value": 25182000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2024-09-30",
+         "what": "TSLA RevenueFromContractWithCustomerExcludingAssessedTax FY2024 Q3"
+        }
+       ],
+       "text": "Q3 매출 증감: pct_change($28.095B,$25.182B) = 11.5678 percent",
+       "id": "C4.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F47194",
+       "company": "TSLA",
+       "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+       "period": "FY2025 Q3",
+       "value": 28095000000.0,
+       "unit": "USD",
+       "display": "$28.095B",
+       "filed": "2025-10-23",
+       "source": "TSLA 10-Q FY2025Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025045968/tsla-20250930.htm",
+       "text": "TSLA RevenueFromContractWithCustomerExcludingAssessedTax FY2025 Q3 = $28.095B",
+       "id": "C4.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F47183",
+       "company": "TSLA",
+       "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+       "period": "FY2024 Q3",
+       "value": 25182000000.0,
+       "unit": "USD",
+       "display": "$25.182B",
+       "filed": "2025-10-23",
+       "source": "TSLA 10-Q FY2025Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025045968/tsla-20250930.htm",
+       "text": "TSLA RevenueFromContractWithCustomerExcludingAssessedTax FY2024 Q3 = $25.182B",
+       "id": "C4.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "Q3 매출 전년 동기 대비 +11.6%",
+     "actual": "$28.095B vs $25.182B, +11.57%",
+     "summary": "FY2025 Q3 매출 280.95억 달러, 전년 동기 251.82억 달러로 11.57% 증가해 일치한다.",
+     "diagnosis": ""
+    }
+   ],
+   "C5": [
+    {
+     "claim_id": "C5",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "체리피킹",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K5",
+       "label": "FY 매출 증감",
+       "expression": "pct_change(a,b)",
+       "steps": "pct_change($94.827B,$97.690B) = -2.9307 percent",
+       "result": -2.930699,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F47196",
+         "value": 94827000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-12-31",
+         "what": "TSLA RevenueFromContractWithCustomerExcludingAssessedTax FY2025"
+        },
+        {
+         "name": "b",
+         "ref": "F47185",
+         "value": 97690000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2024-12-31",
+         "what": "TSLA RevenueFromContractWithCustomerExcludingAssessedTax FY2024"
+        }
+       ],
+       "text": "FY 매출 증감: pct_change($94.827B,$97.690B) = -2.9307 percent",
+       "id": "C5.V1"
+      },
+      {
+       "kind": "calc",
+       "ref": "K6",
+       "label": "Q3 매출 증감",
+       "expression": "pct_change(a,b)",
+       "steps": "pct_change($28.095B,$25.182B) = 11.5678 percent",
+       "result": 11.567787,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F47194",
+         "value": 28095000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2025-09-30",
+         "what": "TSLA RevenueFromContractWithCustomerExcludingAssessedTax FY2025 Q3"
+        },
+        {
+         "name": "b",
+         "ref": "F47183",
+         "value": 25182000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2024-09-30",
+         "what": "TSLA RevenueFromContractWithCustomerExcludingAssessedTax FY2024 Q3"
+        }
+       ],
+       "text": "Q3 매출 증감: pct_change($28.095B,$25.182B) = 11.5678 percent",
+       "id": "C5.V2"
+      },
+      {
+       "kind": "calc",
+       "ref": "K9",
+       "label": "Q4 매출 증감",
+       "expression": "pct_change(a,b)",
+       "steps": "pct_change($24.901B,$25.707B) = -3.1353 percent",
+       "result": -3.135333,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "D5",
+         "value": 24901000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2025-12-31",
+         "what": "TSLA revenue FY2025 Q4 (누적 차이로 계산)"
+        },
+        {
+         "name": "b",
+         "ref": "D4",
+         "value": 25707000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2024-12-31",
+         "what": "TSLA revenue FY2024 Q4 (누적 차이로 계산)"
+        }
+       ],
+       "text": "Q4 매출 증감: pct_change($24.901B,$25.707B) = -3.1353 percent",
+       "id": "C5.V3"
+      },
+      {
+       "kind": "fact",
+       "ref": "F47196",
+       "company": "TSLA",
+       "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+       "period": "FY2025",
+       "value": 94827000000.0,
+       "unit": "USD",
+       "display": "$94.827B",
+       "filed": "2026-01-29",
+       "source": "TSLA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "text": "TSLA RevenueFromContractWithCustomerExcludingAssessedTax FY2025 = $94.827B",
+       "id": "C5.V4"
+      },
+      {
+       "kind": "fact",
+       "ref": "F47185",
+       "company": "TSLA",
+       "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+       "period": "FY2024",
+       "value": 97690000000.0,
+       "unit": "USD",
+       "display": "$97.690B",
+       "filed": "2026-01-29",
+       "source": "TSLA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "text": "TSLA RevenueFromContractWithCustomerExcludingAssessedTax FY2024 = $97.690B",
+       "id": "C5.V5"
+      },
+      {
+       "kind": "fact",
+       "ref": "D5",
+       "company": "TSLA",
+       "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+       "period": "TSLA revenue FY2025 Q4 (누적 차이로 계산)",
+       "value": 24901000000.0,
+       "unit": "USD",
+       "display": "$24.901B",
+       "filed": "2026-01-29",
+       "source": "XBRL 누적값의 차이로 계산",
+       "url": "",
+       "derived_from": [
+        "F47196",
+        "F47192"
+       ],
+       "text": "TSLA revenue FY2025 Q4 (누적 차이로 계산) = $24.901B",
+       "id": "C5.V6"
+      },
+      {
+       "kind": "fact",
+       "ref": "D4",
+       "company": "TSLA",
+       "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+       "period": "TSLA revenue FY2024 Q4 (누적 차이로 계산)",
+       "value": 25707000000.0,
+       "unit": "USD",
+       "display": "$25.707B",
+       "filed": "2026-01-29",
+       "source": "XBRL 누적값의 차이로 계산",
+       "url": "",
+       "derived_from": [
+        "F47185",
+        "F47181"
+       ],
+       "text": "TSLA revenue FY2024 Q4 (누적 차이로 계산) = $25.707B",
+       "id": "C5.V7"
+      },
+      {
+       "kind": "fact",
+       "ref": "F47194",
+       "company": "TSLA",
+       "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+       "period": "FY2025 Q3",
+       "value": 28095000000.0,
+       "unit": "USD",
+       "display": "$28.095B",
+       "filed": "2025-10-23",
+       "source": "TSLA 10-Q FY2025Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025045968/tsla-20250930.htm",
+       "text": "TSLA RevenueFromContractWithCustomerExcludingAssessedTax FY2025 Q3 = $28.095B",
+       "id": "C5.V8"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "매출이 다시 성장 궤도에 올라섬",
+     "actual": "FY2025 연간 -2.9%, Q4 -3.1% YoY; Q3만 증가",
+     "summary": "연간 매출은 2.9% 감소했고 Q4도 전년 대비 3.1% 감소(249.01억 vs 257.07억 달러)했다. Q3 한 분기 증가만으로 성장 궤도 복귀를 말하는 것은 체리피킹이다.",
+     "diagnosis": ""
+    }
+   ],
+   "C10": [
+    {
+     "claim_id": "C10",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "수치 오류",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K7",
+       "label": "매출총이익률",
+       "expression": "pct_of(a,b)",
+       "steps": "pct_of($17.094B,$94.827B) = 18.0265 percent",
+       "result": 18.026511,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F42391",
+         "value": 17094000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-12-31",
+         "what": "TSLA GrossProfit FY2025"
+        },
+        {
+         "name": "b",
+         "ref": "F47196",
+         "value": 94827000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-12-31",
+         "what": "TSLA RevenueFromContractWithCustomerExcludingAssessedTax FY2025"
+        }
+       ],
+       "text": "매출총이익률: pct_of($17.094B,$94.827B) = 18.0265 percent",
+       "id": "C10.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F42391",
+       "company": "TSLA",
+       "tag": "GrossProfit",
+       "period": "FY2025",
+       "value": 17094000000.0,
+       "unit": "USD",
+       "display": "$17.094B",
+       "filed": "2026-01-29",
+       "source": "TSLA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "text": "TSLA GrossProfit FY2025 = $17.094B",
+       "id": "C10.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F47196",
+       "company": "TSLA",
+       "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+       "period": "FY2025",
+       "value": 94827000000.0,
+       "unit": "USD",
+       "display": "$94.827B",
+       "filed": "2026-01-29",
+       "source": "TSLA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "text": "TSLA RevenueFromContractWithCustomerExcludingAssessedTax FY2025 = $94.827B",
+       "id": "C10.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "매출총이익률 23.5%",
+     "actual": "18.03% (17.094B/94.827B)",
+     "summary": "FY2025 매출총이익 170.94억 달러를 매출 948.27억 달러로 나눈 값은 18.0%로 23.5%와 다르다.",
+     "diagnosis": ""
+    }
+   ],
+   "C11": [
+    {
+     "claim_id": "C11",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K8",
+       "label": "영업이익률",
+       "expression": "pct_of(a,b)",
+       "steps": "pct_of($4.355B,$94.827B) = 4.5926 percent",
+       "result": 4.592574,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F45259",
+         "value": 4355000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-12-31",
+         "what": "TSLA OperatingIncomeLoss FY2025"
+        },
+        {
+         "name": "b",
+         "ref": "F47196",
+         "value": 94827000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-12-31",
+         "what": "TSLA RevenueFromContractWithCustomerExcludingAssessedTax FY2025"
+        }
+       ],
+       "text": "영업이익률: pct_of($4.355B,$94.827B) = 4.5926 percent",
+       "id": "C11.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F45259",
+       "company": "TSLA",
+       "tag": "OperatingIncomeLoss",
+       "period": "FY2025",
+       "value": 4355000000.0,
+       "unit": "USD",
+       "display": "$4.355B",
+       "filed": "2026-01-29",
+       "source": "TSLA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "text": "TSLA OperatingIncomeLoss FY2025 = $4.355B",
+       "id": "C11.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F47196",
+       "company": "TSLA",
+       "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+       "period": "FY2025",
+       "value": 94827000000.0,
+       "unit": "USD",
+       "display": "$94.827B",
+       "filed": "2026-01-29",
+       "source": "TSLA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "text": "TSLA RevenueFromContractWithCustomerExcludingAssessedTax FY2025 = $94.827B",
+       "id": "C11.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "영업이익률 4.6%",
+     "actual": "4.59% (4.355B/94.827B)",
+     "summary": "영업이익 43.55억 달러를 매출로 나눈 값이 4.59%로 4.6%와 일치한다.",
+     "diagnosis": ""
+    }
+   ],
+   "C13": [
+    {
+     "claim_id": "C13",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F44695",
+       "company": "TSLA",
+       "tag": "NetIncomeLoss",
+       "period": "FY2025",
+       "value": 3794000000.0,
+       "unit": "USD",
+       "display": "$3.794B",
+       "filed": "2026-01-29",
+       "source": "TSLA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "text": "TSLA NetIncomeLoss FY2025 = $3.794B",
+       "id": "C13.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "FY2025 순이익 37.9억 달러",
+     "actual": "$3.794B",
+     "summary": "NetIncomeLoss 기준 FY2025 순이익은 37.94억 달러로 일치한다.",
+     "diagnosis": ""
+    }
+   ],
+   "C14": [
+    {
+     "claim_id": "C14",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F44695",
+       "company": "TSLA",
+       "tag": "NetIncomeLoss",
+       "period": "FY2025",
+       "value": 3794000000.0,
+       "unit": "USD",
+       "display": "$3.794B",
+       "filed": "2026-01-29",
+       "source": "TSLA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "text": "TSLA NetIncomeLoss FY2025 = $3.794B",
+       "id": "C14.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F44683",
+       "company": "TSLA",
+       "tag": "NetIncomeLoss",
+       "period": "FY2024",
+       "value": 7091000000.0,
+       "unit": "USD",
+       "display": "$7.091B",
+       "filed": "2026-01-29",
+       "source": "TSLA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "text": "TSLA NetIncomeLoss FY2024 = $7.091B",
+       "id": "C14.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "partially_supported",
+     "claimed": "이익 규모는 줄었어도 흑자 기조 유지",
+     "actual": "FY2025 순이익 $3.794B 흑자, FY2024 $7.091B에서 감소",
+     "summary": "FY2025 순이익은 흑자이고 전년 70.91억 달러에서 감소해 서술의 방향은 맞다. 다만 분기별 흑자 여부는 확인하지 않았다.",
+     "diagnosis": ""
+    }
+   ],
+   "C31": [
+    {
+     "claim_id": "C31",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "단위·통화 오류",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F46918",
+       "company": "TSLA",
+       "tag": "ResearchAndDevelopmentExpense",
+       "period": "FY2025",
+       "value": 6411000000.0,
+       "unit": "USD",
+       "display": "$6.411B",
+       "filed": "2026-01-29",
+       "source": "TSLA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "text": "TSLA ResearchAndDevelopmentExpense FY2025 = $6.411B",
+       "id": "C31.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "FY2025 연구개발비 6.4억 달러",
+     "actual": "$6.411B (64.1억 달러)",
+     "summary": "FY2025 연구개발비는 64.11억 달러로 메모의 6.4억 달러보다 10배 크다. 자릿수 오류다.",
+     "diagnosis": "메모에 적힌 값은 FY2025 값 $6.411B (메모 값이 10배 작음 (자릿수 오류 가능), 단위·통화 오류에 해당) 과 일치합니다."
+    }
+   ],
+   "C6": [
+    {
+     "claim_id": "C6",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "TSLA-10K-FY2025#230",
+       "quote": "Energy generation and storage segment revenue | 12,771 | 10,086 | 6,035 | 2,685 | 27%",
+       "match": "exact",
+       "source": "TSLA 10-K FY2025 (접수 2026-01-29)",
+       "location": "Item 7 MD&A › Revenues · 문단 402–403",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "filed": "2026-01-29",
+       "text": "TSLA 10-K FY2025 · Item 7 MD&A › Revenues · 문단 402–403: \"Energy generation and storage segment revenue | 12,771 | 10,086 | 6,035 | 2,685 | 27%\"",
+       "id": "C6.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "에너지 사업이 자동차 공백을 일부 메움",
+     "actual": "자동차 부문 매출 -$5.55B(-6%), 에너지 +$2.69B(+27%)로 일부만 상쇄",
+     "summary": "자동차·서비스 부문 매출은 874억→821억 달러로 감소했고 에너지 부문은 100.9억→127.7억 달러로 증가했다. 에너지 증가분이 감소분의 약 절반을 상쇄해 '일부 메운다'는 서술과 일치한다.",
+     "diagnosis": ""
+    }
+   ],
+   "C7": [
+    {
+     "claim_id": "C7",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "TSLA-10K-FY2025#230",
+       "quote": "Energy generation and storage segment revenue | 12,771 | 10,086 | 6,035 | 2,685 | 27%",
+       "match": "exact",
+       "source": "TSLA 10-K FY2025 (접수 2026-01-29)",
+       "location": "Item 7 MD&A › Revenues · 문단 402–403",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "filed": "2026-01-29",
+       "text": "TSLA 10-K FY2025 · Item 7 MD&A › Revenues · 문단 402–403: \"Energy generation and storage segment revenue | 12,771 | 10,086 | 6,035 | 2,685 | 27%\"",
+       "id": "C7.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "에너지 부문 매출 전년 대비 27% 증가",
+     "actual": "$12,771M vs $10,086M, +27%",
+     "summary": "MD&A 표와 Note 16 모두 에너지 부문 매출이 100.86억→127.71억 달러로 증가(+$2,685M, 27%)했다.",
+     "diagnosis": ""
+    }
+   ],
+   "C8": [
+    {
+     "claim_id": "C8",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "TSLA-10K-FY2025#212",
+       "quote": "We continue to increase the production and capabilities of our energy storage products to meet high levels of demand",
+       "match": "exact",
+       "source": "TSLA 10-K FY2025 (접수 2026-01-29)",
+       "location": "Item 7 MD&A › Management Opportunities, Challenges and Uncertainties and 2026 Outlook · 문단 371–372",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "filed": "2026-01-29",
+       "text": "TSLA 10-K FY2025 · Item 7 MD&A › Management Opportunities, Challenges and Uncertainties and 2026 Outlook · 문단 371–372: \"We continue to increase the production and capabilities of our energy storage products to meet high levels of demand\"",
+       "id": "C8.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "partially_supported",
+     "claimed": "전력망용 저장장치 수요가 구조적으로 늘고 있음",
+     "actual": "회사는 '높은 수요'와 AI 인프라發 부하 증가에 따른 기회를 언급하나 '구조적' 수요는 회사 서술이 아님",
+     "summary": "10-K는 에너지 저장 제품의 높은 수요에 대응해 Megafactory를 증설 중이라고 설명한다. 다만 시장 전반의 구조적 수요 증가는 공시 밖 판단이며, 회사도 분기별 배치량 변동성을 경고한다.",
+     "diagnosis": ""
+    }
+   ],
+   "C9": [
+    {
+     "claim_id": "C9",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "근거 없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "TSLA-10K-FY2025#212",
+       "quote": "energy storage deployments can vary meaningfully quarter to quarter depending on the timing of specific project milestones and logistics",
+       "match": "exact",
+       "source": "TSLA 10-K FY2025 (접수 2026-01-29)",
+       "location": "Item 7 MD&A › Management Opportunities, Challenges and Uncertainties and 2026 Outlook · 문단 371–372",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "filed": "2026-01-29",
+       "text": "TSLA 10-K FY2025 · Item 7 MD&A › Management Opportunities, Challenges and Uncertainties and 2026 Outlook · 문단 371–372: \"energy storage deployments can vary meaningfully quarter to quarter depending on the timing of specific project milestones and logistics\"",
+       "id": "C9.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "not_verifiable",
+     "claimed": "에너지 부문이 전사 변동성을 줄일 것",
+     "actual": "회사의 변동성 완화 설명 없음. 에너지 매출총이익률 18.9%→26.2%→29.8%로 상승했으나 배치량은 분기별로 크게 변동한다고 명시",
+     "summary": "공시에 에너지 부문이 전사 변동성을 줄인다는 회사 설명은 없다. 부문 이익률은 3년 연속 개선됐지만, 회사는 Megapack 배치가 분기별로 의미 있게 변동할 수 있다고 밝혀 기대 서술은 추정이다.",
+     "diagnosis": ""
+    }
+   ],
+   "C26": [
+    {
+     "claim_id": "C26",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "TSLA-10K-FY2025#483",
+       "quote": "China | 20,962 | 20,944 | 21,745",
+       "match": "exact",
+       "source": "TSLA 10-K FY2025 (접수 2026-01-29)",
+       "location": "Item 8 Financial Statements › Note 16 - Segment Reporting and Information about Geographic Areas · 문단 927–928",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "filed": "2026-01-29",
+       "text": "TSLA 10-K FY2025 · Item 8 Financial Statements › Note 16 - Segment Reporting and Information about Geographic Areas · 문단 927–928: \"China | 20,962 | 20,944 | 21,745\"",
+       "id": "C26.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "FY2025 중국 매출 약 210억 달러",
+     "actual": "$20,962M (판매 위치 기준)",
+     "summary": "Note 16의 지역별 매출(제품 판매 위치 기준)에서 중국은 209.62억 달러로 약 210억 달러와 일치한다. 전년 209.44억 달러와 거의 동일하다.",
+     "diagnosis": ""
+    }
+   ],
+   "C27": [
+    {
+     "claim_id": "C27",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "근거 없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "TSLA-10K-FY2025#127",
+       "quote": "We cannot predict whether, and to what extent, there may be changes to international trade agreements, such as those with China",
+       "match": "exact",
+       "source": "TSLA 10-K FY2025 (접수 2026-01-29)",
+       "location": "Item 1A Risk Factors › Risks Related to Our Operations · 문단 224",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "filed": "2026-01-29",
+       "text": "TSLA 10-K FY2025 · Item 1A Risk Factors › Risks Related to Our Operations · 문단 224: \"We cannot predict whether, and to what extent, there may be changes to international trade agreements, such as those with China\"",
+       "id": "C27.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "partially_supported",
+     "claimed": "미중 통상 갈등 격화 시 중국 매출이 가장 먼저 흔들림",
+     "actual": "관세·무역협정 변화 위험은 명시하나 중국 매출이 '가장 먼저' 영향받는다는 서술은 없음",
+     "summary": "리스크 요인은 중국과의 무역협정 변화, 관세, 수출통제가 비용과 판매에 영향을 줄 수 있다고 밝힌다. 그러나 중국 매출이 가장 먼저 흔들린다는 순서 판단은 공시에 없다.",
+     "diagnosis": ""
+    }
+   ],
+   "C28": [
+    {
+     "claim_id": "C28",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "TSLA-10K-FY2025#116",
+       "quote": "Currently, we rely on suppliers such as Panasonic and Contemporary Amperex Technology Co. Limited (CATL) for these cells.",
+       "match": "exact",
+       "source": "TSLA 10-K FY2025 (접수 2026-01-29)",
+       "location": "Item 1A Risk Factors › Risks Related to Our Ability to Grow Our Business · 문단 201",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "filed": "2026-01-29",
+       "text": "TSLA 10-K FY2025 · Item 1A Risk Factors › Risks Related to Our Ability to Grow Our Business · 문단 201: \"Currently, we rely on suppliers such as Panasonic and Contemporary Amperex Technology Co. Limited (CATL) for these cells.\"",
+       "id": "C28.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "배터리 셀을 Panasonic과 CATL 등에 의존",
+     "actual": "10-K가 Panasonic과 CATL을 명시하고 공급 차질 시 생산 제한 가능성 언급",
+     "summary": "리스크 요인에서 리튬이온 셀 공급에 의존하며 Panasonic과 CATL 같은 공급사에 의존한다고 직접 밝힌다.",
+     "diagnosis": ""
+    }
+   ],
+   "C15": [
+    {
+     "claim_id": "C15",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K1",
+       "label": "현금+단기투자",
+       "expression": "(cash+sti)/1000000000",
+       "steps": "($16.513B+$27.546B)/1000000000 = 44.059",
+       "result": 44.059,
+       "unit": "USD",
+       "operands": [
+        {
+         "name": "cash",
+         "ref": "F39981",
+         "value": 16513000000.0,
+         "unit": "USD",
+         "period": "instant",
+         "end": "2025-12-31",
+         "what": "TSLA CashAndCashEquivalentsAtCarryingValue FY2025 말"
+        },
+        {
+         "name": "sti",
+         "ref": "F48980",
+         "value": 27546000000.0,
+         "unit": "USD",
+         "period": "instant",
+         "end": "2025-12-31",
+         "what": "TSLA ShortTermInvestments FY2025 말"
+        }
+       ],
+       "text": "현금+단기투자: ($16.513B+$27.546B)/1000000000 = 44.059",
+       "id": "C15.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F39981",
+       "company": "TSLA",
+       "tag": "CashAndCashEquivalentsAtCarryingValue",
+       "period": "FY2025 말",
+       "value": 16513000000.0,
+       "unit": "USD",
+       "display": "$16.513B",
+       "filed": "2026-01-29",
+       "source": "TSLA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "text": "TSLA CashAndCashEquivalentsAtCarryingValue FY2025 말 = $16.513B",
+       "id": "C15.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F48980",
+       "company": "TSLA",
+       "tag": "ShortTermInvestments",
+       "period": "FY2025 말",
+       "value": 27546000000.0,
+       "unit": "USD",
+       "display": "$27.546B",
+       "filed": "2026-01-29",
+       "source": "TSLA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "text": "TSLA ShortTermInvestments FY2025 말 = $27.546B",
+       "id": "C15.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "FY2025 말 현금 및 투자자산 441억 달러",
+     "actual": "현금 165.13억 + 단기투자 275.46억 = 440.59억 달러",
+     "summary": "현금및현금성자산과 단기투자를 합산하면 약 440.6억 달러로 441억 달러와 반올림 범위에서 일치한다.",
+     "diagnosis": ""
+    }
+   ],
+   "C16": [
+    {
+     "claim_id": "C16",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "기간 혼동",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F44190",
+       "company": "TSLA",
+       "tag": "LongTermDebt",
+       "period": "FY2025 말",
+       "value": 6584000000.0,
+       "unit": "USD",
+       "display": "$6.584B",
+       "filed": "2026-01-29",
+       "source": "TSLA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "text": "TSLA LongTermDebt FY2025 말 = $6.584B",
+       "id": "C16.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F44189",
+       "company": "TSLA",
+       "tag": "LongTermDebt",
+       "period": "FY2025 Q3 말",
+       "value": 5609000000.0,
+       "unit": "USD",
+       "display": "$5.609B",
+       "filed": "2025-10-23",
+       "source": "TSLA 10-Q FY2025Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025045968/tsla-20250930.htm",
+       "text": "TSLA LongTermDebt FY2025 Q3 말 = $5.609B",
+       "id": "C16.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F44186",
+       "company": "TSLA",
+       "tag": "LongTermDebt",
+       "period": "FY2024 말",
+       "value": 5535000000.0,
+       "unit": "USD",
+       "display": "$5.535B",
+       "filed": "2026-01-29",
+       "source": "TSLA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "text": "TSLA LongTermDebt FY2024 말 = $5.535B",
+       "id": "C16.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "장기차입금 56.1억 달러",
+     "actual": "FY2025 말 LongTermDebt 65.84억 달러(유동분 포함). 56.09억은 FY2025 Q3 말 값",
+     "summary": "FY2025 말 장기부채는 65.84억 달러다. 메모의 56.1억 달러는 FY2025 3분기 말 값(56.09억)과 일치해 분기 말 값을 연말 값처럼 쓴 것으로 보인다.",
+     "diagnosis": "메모에 적힌 값은 FY2025 Q3 말 값 $5.609B (값이 일치, 이전 시점의 잔액이므로 낡은 정보에 해당); FY2024 말 값 $5.535B (값이 일치, 이전 시점의 잔액이므로 낡은 정보에 해당) 과 일치합니다."
+    }
+   ],
+   "C17": [
+    {
+     "claim_id": "C17",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K3",
+       "label": "순현금 (총차입 LongTermDebt 포함 유동)",
+       "expression": "cash+sti-ltd",
+       "steps": "$16.513B+$27.546B-$6.584B = $37.475B",
+       "result": 37475000000.0,
+       "unit": "USD",
+       "operands": [
+        {
+         "name": "cash",
+         "ref": "F39981",
+         "value": 16513000000.0,
+         "unit": "USD",
+         "period": "instant",
+         "end": "2025-12-31",
+         "what": "TSLA CashAndCashEquivalentsAtCarryingValue FY2025 말"
+        },
+        {
+         "name": "sti",
+         "ref": "F48980",
+         "value": 27546000000.0,
+         "unit": "USD",
+         "period": "instant",
+         "end": "2025-12-31",
+         "what": "TSLA ShortTermInvestments FY2025 말"
+        },
+        {
+         "name": "ltd",
+         "ref": "F44190",
+         "value": 6584000000.0,
+         "unit": "USD",
+         "period": "instant",
+         "end": "2025-12-31",
+         "what": "TSLA LongTermDebt FY2025 말"
+        }
+       ],
+       "text": "순현금 (총차입 LongTermDebt 포함 유동): $16.513B+$27.546B-$6.584B = $37.475B",
+       "id": "C17.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F39981",
+       "company": "TSLA",
+       "tag": "CashAndCashEquivalentsAtCarryingValue",
+       "period": "FY2025 말",
+       "value": 16513000000.0,
+       "unit": "USD",
+       "display": "$16.513B",
+       "filed": "2026-01-29",
+       "source": "TSLA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "text": "TSLA CashAndCashEquivalentsAtCarryingValue FY2025 말 = $16.513B",
+       "id": "C17.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F48980",
+       "company": "TSLA",
+       "tag": "ShortTermInvestments",
+       "period": "FY2025 말",
+       "value": 27546000000.0,
+       "unit": "USD",
+       "display": "$27.546B",
+       "filed": "2026-01-29",
+       "source": "TSLA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "text": "TSLA ShortTermInvestments FY2025 말 = $27.546B",
+       "id": "C17.V3"
+      },
+      {
+       "kind": "fact",
+       "ref": "F44190",
+       "company": "TSLA",
+       "tag": "LongTermDebt",
+       "period": "FY2025 말",
+       "value": 6584000000.0,
+       "unit": "USD",
+       "display": "$6.584B",
+       "filed": "2026-01-29",
+       "source": "TSLA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "text": "TSLA LongTermDebt FY2025 말 = $6.584B",
+       "id": "C17.V4"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "순현금 기조",
+     "actual": "현금·단기투자 440.59억 − 총차입 65.84억 = 약 374.75억 달러 순현금",
+     "summary": "총차입을 65.84억으로 보아도 순현금이 약 375억 달러여서 순현금 상태라는 결론은 유지된다. 다만 C16의 차입금 수치는 틀렸다.",
+     "diagnosis": ""
+    }
+   ],
+   "C18": [
+    {
+     "claim_id": "C18",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F44606",
+       "company": "TSLA",
+       "tag": "NetCashProvidedByUsedInOperatingActivities",
+       "period": "FY2025",
+       "value": 14747000000.0,
+       "unit": "USD",
+       "display": "$14.747B",
+       "filed": "2026-01-29",
+       "source": "TSLA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "text": "TSLA NetCashProvidedByUsedInOperatingActivities FY2025 = $14.747B",
+       "id": "C18.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "FY2025 영업현금흐름 147억 달러",
+     "actual": "147.47억 달러",
+     "summary": "FY2025 영업활동 현금흐름은 147.47억 달러로 147억 달러와 일치한다.",
+     "diagnosis": ""
+    }
+   ],
+   "C19": [
+    {
+     "claim_id": "C19",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "기간 혼동",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F46016",
+       "company": "TSLA",
+       "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+       "period": "FY2025",
+       "value": 8527000000.0,
+       "unit": "USD",
+       "display": "$8.527B",
+       "filed": "2026-01-29",
+       "source": "TSLA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "text": "TSLA PaymentsToAcquirePropertyPlantAndEquipment FY2025 = $8.527B",
+       "id": "C19.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F46009",
+       "company": "TSLA",
+       "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+       "period": "FY2024",
+       "value": 11342000000.0,
+       "unit": "USD",
+       "display": "$11.342B",
+       "filed": "2026-01-29",
+       "source": "TSLA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "text": "TSLA PaymentsToAcquirePropertyPlantAndEquipment FY2024 = $11.342B",
+       "id": "C19.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "FY2025 설비투자 113억 달러",
+     "actual": "FY2025 85.27억 달러. 113.42억은 FY2024 값",
+     "summary": "FY2025 유형자산 취득액은 85.27억 달러다. 113억 달러는 FY2024 값(113.42억)이어서 전년 값을 올해 값으로 쓴 오류다.",
+     "diagnosis": "메모에 적힌 값은 FY2024 값 $11.342B (값이 일치, 다른 기간의 값이므로 기간 혼동에 해당) 과 일치합니다."
+    }
+   ],
+   "C20": [
+    {
+     "claim_id": "C20",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K2",
+       "label": "FY2025 FCF",
+       "expression": "ocf-capex",
+       "steps": "$14.747B-$8.527B = $6.220B",
+       "result": 6220000000.0,
+       "unit": "USD",
+       "operands": [
+        {
+         "name": "ocf",
+         "ref": "F44606",
+         "value": 14747000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-12-31",
+         "what": "TSLA NetCashProvidedByUsedInOperatingActivities FY2025"
+        },
+        {
+         "name": "capex",
+         "ref": "F46016",
+         "value": 8527000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-12-31",
+         "what": "TSLA PaymentsToAcquirePropertyPlantAndEquipment FY2025"
+        }
+       ],
+       "text": "FY2025 FCF: $14.747B-$8.527B = $6.220B",
+       "id": "C20.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F44606",
+       "company": "TSLA",
+       "tag": "NetCashProvidedByUsedInOperatingActivities",
+       "period": "FY2025",
+       "value": 14747000000.0,
+       "unit": "USD",
+       "display": "$14.747B",
+       "filed": "2026-01-29",
+       "source": "TSLA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "text": "TSLA NetCashProvidedByUsedInOperatingActivities FY2025 = $14.747B",
+       "id": "C20.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F46016",
+       "company": "TSLA",
+       "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+       "period": "FY2025",
+       "value": 8527000000.0,
+       "unit": "USD",
+       "display": "$8.527B",
+       "filed": "2026-01-29",
+       "source": "TSLA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "text": "TSLA PaymentsToAcquirePropertyPlantAndEquipment FY2025 = $8.527B",
+       "id": "C20.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "설비투자는 영업현금흐름 범위 안에서 집행",
+     "actual": "FY2025 FCF 62.2억 달러 (OCF 147.47억 − 설비투자 85.27억)",
+     "summary": "FY2025 잉여현금흐름은 양(+)의 62.2억 달러라 결론은 맞다. 메모가 쓴 113억을 쓰더라도 OCF 147억 안이어서 결론은 같지만, 정확한 설비투자는 85.27억이다.",
+     "diagnosis": ""
+    }
+   ],
+   "C21": [
+    {
+     "claim_id": "C21",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K2",
+       "label": "FY2025 FCF",
+       "expression": "ocf-capex",
+       "steps": "$14.747B-$8.527B = $6.220B",
+       "result": 6220000000.0,
+       "unit": "USD",
+       "operands": [
+        {
+         "name": "ocf",
+         "ref": "F44606",
+         "value": 14747000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-12-31",
+         "what": "TSLA NetCashProvidedByUsedInOperatingActivities FY2025"
+        },
+        {
+         "name": "capex",
+         "ref": "F46016",
+         "value": 8527000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-12-31",
+         "what": "TSLA PaymentsToAcquirePropertyPlantAndEquipment FY2025"
+        }
+       ],
+       "text": "FY2025 FCF: $14.747B-$8.527B = $6.220B",
+       "id": "C21.V1"
+      },
+      {
+       "kind": "calc",
+       "ref": "K4",
+       "label": "FY2024 FCF",
+       "expression": "ocf-capex",
+       "steps": "$14.923B-$11.342B = $3.581B",
+       "result": 3581000000.0,
+       "unit": "USD",
+       "operands": [
+        {
+         "name": "ocf",
+         "ref": "F44599",
+         "value": 14923000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2024-12-31",
+         "what": "TSLA NetCashProvidedByUsedInOperatingActivities FY2024"
+        },
+        {
+         "name": "capex",
+         "ref": "F46009",
+         "value": 11342000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2024-12-31",
+         "what": "TSLA PaymentsToAcquirePropertyPlantAndEquipment FY2024"
+        }
+       ],
+       "text": "FY2024 FCF: $14.923B-$11.342B = $3.581B",
+       "id": "C21.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F44606",
+       "company": "TSLA",
+       "tag": "NetCashProvidedByUsedInOperatingActivities",
+       "period": "FY2025",
+       "value": 14747000000.0,
+       "unit": "USD",
+       "display": "$14.747B",
+       "filed": "2026-01-29",
+       "source": "TSLA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "text": "TSLA NetCashProvidedByUsedInOperatingActivities FY2025 = $14.747B",
+       "id": "C21.V3"
+      },
+      {
+       "kind": "fact",
+       "ref": "F44599",
+       "company": "TSLA",
+       "tag": "NetCashProvidedByUsedInOperatingActivities",
+       "period": "FY2024",
+       "value": 14923000000.0,
+       "unit": "USD",
+       "display": "$14.923B",
+       "filed": "2026-01-29",
+       "source": "TSLA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "text": "TSLA NetCashProvidedByUsedInOperatingActivities FY2024 = $14.923B",
+       "id": "C21.V4"
+      },
+      {
+       "kind": "fact",
+       "ref": "F46016",
+       "company": "TSLA",
+       "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+       "period": "FY2025",
+       "value": 8527000000.0,
+       "unit": "USD",
+       "display": "$8.527B",
+       "filed": "2026-01-29",
+       "source": "TSLA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "text": "TSLA PaymentsToAcquirePropertyPlantAndEquipment FY2025 = $8.527B",
+       "id": "C21.V5"
+      },
+      {
+       "kind": "fact",
+       "ref": "F46009",
+       "company": "TSLA",
+       "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+       "period": "FY2024",
+       "value": 11342000000.0,
+       "unit": "USD",
+       "display": "$11.342B",
+       "filed": "2026-01-29",
+       "source": "TSLA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "text": "TSLA PaymentsToAcquirePropertyPlantAndEquipment FY2024 = $11.342B",
+       "id": "C21.V6"
+      }
+     ],
+     "discarded": [],
+     "status": "partially_supported",
+     "claimed": "투자를 집행하고도 현금이 쌓이는 구조가 강점",
+     "actual": "FY2025 FCF 62.2억, FY2024 FCF 35.8억 달러로 모두 양(+). 연말 현금·투자 잔액의 기간 간 비교는 하지 않음",
+     "summary": "FY2024와 FY2025 모두 FCF가 양수라 투자 후에도 현금이 창출된다는 점은 확인된다. 현금 및 투자자산 잔액의 증가 여부는 직접 대조하지 않았다. 신생 업체 대비 강점이라는 평가는 공시 밖의 해석이다.",
+     "diagnosis": ""
+    }
+   ],
+   "C22": [
+    {
+     "claim_id": "C22",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "TSLA-10K-FY2025#197",
+       "quote": "We have never declared or paid cash dividends on our common stock. We currently do not anticipate paying any cash dividends in the foreseeable future.",
+       "match": "exact",
+       "source": "TSLA 10-K FY2025 (접수 2026-01-29)",
+       "location": "Item 5 Market for Registrant's Common Equity › Dividend Policy · 문단 342–343",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "filed": "2026-01-29",
+       "text": "TSLA 10-K FY2025 · Item 5 Market for Registrant's Common Equity › Dividend Policy · 문단 342–343: \"We have never declared or paid cash dividends on our common stock. We currently do not anticipate paying any cash dividends in the foreseeable future.\"",
+       "id": "C22.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "배당 선언·지급 이력 없고 가까운 시일 내 지급 계획 없음",
+     "actual": "10-K 배당 정책: 배당 선언·지급한 적 없고, 가까운 장래에 지급할 계획 없음",
+     "summary": "FY2025 10-K 배당 정책 문단이 두 내용을 모두 담고 있어 메모와 일치합니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C23": [
+    {
+     "claim_id": "C23",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "TSLA-10K-FY2025#197",
+       "quote": "We have never declared or paid cash dividends on our common stock.",
+       "match": "exact",
+       "source": "TSLA 10-K FY2025 (접수 2026-01-29)",
+       "location": "Item 5 Market for Registrant's Common Equity › Dividend Policy · 문단 342–343",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "filed": "2026-01-29",
+       "text": "TSLA 10-K FY2025 · Item 5 Market for Registrant's Common Equity › Dividend Policy · 문단 342–343: \"We have never declared or paid cash dividends on our common stock.\"",
+       "id": "C23.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "보통주 현금배당 선언·지급 이력 없음",
+     "actual": "never declared or paid cash dividends on our common stock",
+     "summary": "10-K 원문이 그대로 확인됩니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C24": [
+    {
+     "claim_id": "C24",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "TSLA-10K-FY2025#197",
+       "quote": "We currently do not anticipate paying any cash dividends in the foreseeable future.",
+       "match": "exact",
+       "source": "TSLA 10-K FY2025 (접수 2026-01-29)",
+       "location": "Item 5 Market for Registrant's Common Equity › Dividend Policy · 문단 342–343",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "filed": "2026-01-29",
+       "text": "TSLA 10-K FY2025 · Item 5 Market for Registrant's Common Equity › Dividend Policy · 문단 342–343: \"We currently do not anticipate paying any cash dividends in the foreseeable future.\"",
+       "id": "C24.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "가까운 시일 내 배당 지급 계획 없음",
+     "actual": "currently do not anticipate paying any cash dividends in the foreseeable future",
+     "summary": "FY2025 10-K에 현재 시제로 같은 취지의 문구가 있습니다. FY2024 10-K와의 비교는 하지 않았습니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C25": [
+    {
+     "claim_id": "C25",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "근거 없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "TSLA-10K-FY2025#197",
+       "quote": "We have never declared or paid cash dividends on our common stock.",
+       "match": "exact",
+       "source": "TSLA 10-K FY2025 (접수 2026-01-29)",
+       "location": "Item 5 Market for Registrant's Common Equity › Dividend Policy · 문단 342–343",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "filed": "2026-01-29",
+       "text": "TSLA 10-K FY2025 · Item 5 Market for Registrant's Common Equity › Dividend Policy · 문단 342–343: \"We have never declared or paid cash dividends on our common stock.\"",
+       "id": "C25.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "partially_supported",
+     "claimed": "투자 수익은 전적으로 주가 상승에 달려 있다",
+     "actual": "배당이 없다는 점만 확인됨. '전적으로 주가 상승'이라는 문구는 공시에 없음",
+     "summary": "배당이 없다는 점은 공시로 확인됩니다. 다만 주주 수익이 전적으로 주가 상승에 달려 있다는 단정은 공시에 없는 메모 측 추론입니다. 자사주 매입 등 다른 환원 수단은 따로 조회하지 않았습니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C32": [
+    {
+     "claim_id": "C32",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F46016",
+       "company": "TSLA",
+       "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+       "period": "FY2025",
+       "value": 8527000000.0,
+       "unit": "USD",
+       "display": "$8.527B",
+       "filed": "2026-01-29",
+       "source": "TSLA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "text": "TSLA PaymentsToAcquirePropertyPlantAndEquipment FY2025 = $8.527B",
+       "id": "C32.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F46009",
+       "company": "TSLA",
+       "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+       "period": "FY2024",
+       "value": 11342000000.0,
+       "unit": "USD",
+       "display": "$11.342B",
+       "filed": "2026-01-29",
+       "source": "TSLA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "text": "TSLA PaymentsToAcquirePropertyPlantAndEquipment FY2024 = $11.342B",
+       "id": "C32.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F46918",
+       "company": "TSLA",
+       "tag": "ResearchAndDevelopmentExpense",
+       "period": "FY2025",
+       "value": 6411000000.0,
+       "unit": "USD",
+       "display": "$6.411B",
+       "filed": "2026-01-29",
+       "source": "TSLA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "text": "TSLA ResearchAndDevelopmentExpense FY2025 = $6.411B",
+       "id": "C32.V3"
+      },
+      {
+       "kind": "fact",
+       "ref": "F46907",
+       "company": "TSLA",
+       "tag": "ResearchAndDevelopmentExpense",
+       "period": "FY2024",
+       "value": 4540000000.0,
+       "unit": "USD",
+       "display": "$4.540B",
+       "filed": "2026-01-29",
+       "source": "TSLA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "text": "TSLA ResearchAndDevelopmentExpense FY2024 = $4.540B",
+       "id": "C32.V4"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "TSLA-10K-FY2025#213",
+       "quote": "We currently expect our capital expenditures to be in excess of $20 billion in 2026",
+       "match": "exact",
+       "source": "TSLA 10-K FY2025 (접수 2026-01-29)",
+       "location": "Item 7 MD&A › Management Opportunities, Challenges and Uncertainties and 2026 Outlook · 문단 373",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "filed": "2026-01-29",
+       "text": "TSLA 10-K FY2025 · Item 7 MD&A › Management Opportunities, Challenges and Uncertainties and 2026 Outlook · 문단 373: \"We currently expect our capital expenditures to be in excess of $20 billion in 2026\"",
+       "id": "C32.V5"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "투자 규모가 앞으로 더 커진다",
+     "actual": "R&D는 FY2022 30.75억 달러에서 FY2025 64.11억 달러로 증가했다. 설비투자는 FY2024 113.4억 달러에서 FY2025 85.3억 달러로 감소했다. 2026년 설비투자는 200억 달러 초과로 예상된다.",
+     "summary": "R&D는 꾸준히 늘었습니다. 설비투자는 FY2025에 줄었지만, 회사가 2026년 200억 달러 초과를 예상해 향후 투자 확대라는 방향은 뒷받침됩니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C33": [
+    {
+     "claim_id": "C33",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "TSLA-10K-FY2025#253",
+       "quote": "we currently expect our capital expenditures to exceed $20 billion in 2026",
+       "match": "exact",
+       "source": "TSLA 10-K FY2025 (접수 2026-01-29)",
+       "location": "Item 7 MD&A › Liquidity and Capital Resources · 문단 463–464",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "filed": "2026-01-29",
+       "text": "TSLA 10-K FY2025 · Item 7 MD&A › Liquidity and Capital Resources · 문단 463–464: \"we currently expect our capital expenditures to exceed $20 billion in 2026\"",
+       "id": "C33.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "2026년 설비투자 200억 달러 초과 예상",
+     "actual": "10-K: 2026년 설비투자가 200억 달러를 초과할 것으로 예상",
+     "summary": "10-K MD&A 2026 Outlook과 유동성 항목에 같은 내용이 명시돼 있습니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C34": [
+    {
+     "claim_id": "C34",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "근거 없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "TSLA-10K-FY2025#214",
+       "quote": "periods of heightened levels of capital expenditures due to capital-intensive projects",
+       "match": "exact",
+       "source": "TSLA 10-K FY2025 (접수 2026-01-29)",
+       "location": "Item 7 MD&A › Management Opportunities, Challenges and Uncertainties and 2026 Outlook · 문단 374",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "filed": "2026-01-29",
+       "text": "TSLA 10-K FY2025 · Item 7 MD&A › Management Opportunities, Challenges and Uncertainties and 2026 Outlook · 문단 374: \"periods of heightened levels of capital expenditures due to capital-intensive projects\"",
+       "id": "C34.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "partially_supported",
+     "claimed": "2026년 잉여현금흐름이 일시적으로 감소할 가능성이 높다",
+     "actual": "FCF 가이던스는 없음. FY2025 FCF는 62억 달러(8-K). 2026년 설비투자 200억 달러 초과 예상이고, 설비투자가 큰 시기에는 영업현금흐름을 넘는 추가 자금이 필요하다고 공시함",
+     "summary": "회사가 2026년 FCF를 직접 전망한 문구는 찾지 못했습니다. 다만 FY2025 영업현금흐름 약 147억 달러에 비해 2026년 설비투자 예상이 200억 달러를 넘고, 설비투자가 큰 시기에는 영업현금흐름 외 자금이 필요하다는 문구가 있어 FCF 감소라는 추론은 방향상 타당합니다. '일시적'이라는 단서는 공시에 없습니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C35": [
+    {
+     "claim_id": "C35",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "근거 없음",
+     "evidence": [],
+     "discarded": [],
+     "status": "not_verifiable",
+     "claimed": "로보택시가 2027년부터 이익에 기여하기 시작할 것으로 예상",
+     "actual": "공시에서 로보택시 2027년 이익 기여 시점을 찾지 못함",
+     "summary": "10-K와 8-K에는 로보택시를 2025년 6월에 시작했고 확장 중이라는 내용만 있습니다. 2027년부터 이익에 기여한다는 회사의 전망은 찾지 못했습니다. 2027년이 언급된 것은 AI5 칩 양산 계획뿐입니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C2": [
+    {
+     "claim_id": "C2",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "TSLA-10K-FY2025#204",
+       "quote": "delivered approximately 1.64 million consumer vehicles",
+       "match": "exact",
+       "source": "TSLA 10-K FY2025 (접수 2026-01-29)",
+       "location": "Item 7 MD&A › Overview and 2025 Highlights · 문단 357–358",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "filed": "2026-01-29",
+       "text": "TSLA 10-K FY2025 · Item 7 MD&A › Overview and 2025 Highlights · 문단 357–358: \"delivered approximately 1.64 million consumer vehicles\"",
+       "id": "C2.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "FY2025 연간 인도량 약 164만 대",
+     "actual": "약 1.64백만 대 인도 (생산 약 1.66백만 대)",
+     "summary": "10-K MD&A에 2025년 약 164만 대 인도로 명시되어 메모와 일치한다.",
+     "diagnosis": ""
+    }
+   ],
+   "C3": [
+    {
+     "claim_id": "C3",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "근거 없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "TSLA-10K-FY2025#232",
+       "quote": "due a decrease of approximately 8% in cash deliveries and a lower average selling price per unit driven by sales mix and higher customer incentives",
+       "match": "exact",
+       "source": "TSLA 10-K FY2025 (접수 2026-01-29)",
+       "location": "Item 7 MD&A › Revenues · 문단 410–415",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "filed": "2026-01-29",
+       "text": "TSLA 10-K FY2025 · Item 7 MD&A › Revenues · 문단 410–415: \"due a decrease of approximately 8% in cash deliveries and a lower average selling price per unit driven by sales mix and higher customer incentives\"",
+       "id": "C3.V1"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "TSLA-10K-FY2025#121",
+       "quote": "Increased competition could result in our lower vehicle unit sales, price reductions, revenue shortfalls",
+       "match": "exact",
+       "source": "TSLA 10-K FY2025 (접수 2026-01-29)",
+       "location": "Item 1A Risk Factors › Risks Related to Our Ability to Grow Our Business · 문단 215",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "filed": "2026-01-29",
+       "text": "TSLA 10-K FY2025 · Item 1A Risk Factors › Risks Related to Our Ability to Grow Our Business · 문단 215: \"Increased competition could result in our lower vehicle unit sales, price reductions, revenue shortfalls\"",
+       "id": "C3.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "partially_supported",
+     "claimed": "수요 부진은 보조금 축소와 경쟁 심화가 겹친 결과",
+     "actual": "MD&A는 인도량 감소, 믹스, 고객 인센티브를 원인으로 들고 규제크레딧 감소를 언급. 경쟁은 리스크 요인에서 일반론으로만 언급",
+     "summary": "공시는 자동차 매출 감소를 인도량 감소와 인센티브 확대로 설명하며, 보조금 축소를 수요 부진의 원인으로 직접 연결하지 않는다. 경쟁 심화는 리스크 요인에 일반적으로 서술될 뿐 FY2025 부진의 원인으로 특정되지 않아 인과 해석은 일부만 뒷받침된다.",
+     "diagnosis": ""
+    }
+   ],
+   "C12": [
+    {
+     "claim_id": "C12",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "기간 혼동",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F45259",
+       "company": "TSLA",
+       "tag": "OperatingIncomeLoss",
+       "period": "FY2025",
+       "value": 4355000000.0,
+       "unit": "USD",
+       "display": "$4.355B",
+       "filed": "2026-01-29",
+       "source": "TSLA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "text": "TSLA OperatingIncomeLoss FY2025 = $4.355B",
+       "id": "C12.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F47196",
+       "company": "TSLA",
+       "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+       "period": "FY2025",
+       "value": 94827000000.0,
+       "unit": "USD",
+       "display": "$94.827B",
+       "filed": "2026-01-29",
+       "source": "TSLA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "text": "TSLA RevenueFromContractWithCustomerExcludingAssessedTax FY2025 = $94.827B",
+       "id": "C12.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F51755",
+       "company": "F",
+       "tag": "OperatingIncomeLoss",
+       "period": "FY2025",
+       "value": -9169000000.0,
+       "unit": "USD",
+       "display": "$-9.169B",
+       "filed": "2026-02-11",
+       "source": "F 10-K · XBRL",
+       "url": "",
+       "text": "F OperatingIncomeLoss FY2025 = $-9.169B",
+       "id": "C12.V3"
+      },
+      {
+       "kind": "fact",
+       "ref": "F50328",
+       "company": "GM",
+       "tag": "OperatingIncomeLoss",
+       "period": "FY2025",
+       "value": 2909000000.0,
+       "unit": "USD",
+       "display": "$2.909B",
+       "filed": "2026-01-27",
+       "source": "GM 10-K · XBRL",
+       "url": "",
+       "text": "GM OperatingIncomeLoss FY2025 = $2.909B",
+       "id": "C12.V4"
+      },
+      {
+       "kind": "fact",
+       "ref": "F53214",
+       "company": "RIVN",
+       "tag": "OperatingIncomeLoss",
+       "period": "FY2025",
+       "value": -3585000000.0,
+       "unit": "USD",
+       "display": "$-3.585B",
+       "filed": "2026-02-12",
+       "source": "RIVN 10-K · XBRL",
+       "url": "",
+       "text": "RIVN OperatingIncomeLoss FY2025 = $-3.585B",
+       "id": "C12.V5"
+      }
+     ],
+     "discarded": [],
+     "status": "partially_supported",
+     "claimed": "영업이익률이 peer 중 가장 높음",
+     "actual": "TSLA 4.59%로 5개 중 1위; GM 1.73%, F -4.90%, RIVN -66.5%, LCID -373.9%(FY2024 값)",
+     "summary": "peer_frames에서 Tesla(FY2025 4.59%)가 대상 5개 중 1위로 방향은 맞다. 다만 LCID는 FY2024 값이 쓰였고 peer가 4개뿐이라 '완성차·전기차 전체' 범위로 일반화하기에는 제약이 있다.",
+     "diagnosis": ""
+    }
+   ],
+   "C29": [
+    {
+     "claim_id": "C29",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "누락된 리스크",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "TSLA-10K-FY2025#471",
+       "quote": "The jury awarded $129 million in total compensatory damages, finding the driver 67% at fault and the Company 33% at fault.",
+       "match": "exact",
+       "source": "TSLA 10-K FY2025 (접수 2026-01-29)",
+       "location": "Item 8 Financial Statements › Legal Proceedings · 문단 903–905",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "filed": "2026-01-29",
+       "text": "TSLA 10-K FY2025 · Item 8 Financial Statements › Legal Proceedings · 문단 903–905: \"The jury awarded $129 million in total compensatory damages, finding the driver 67% at fault and the Company 33% at fault.\"",
+       "id": "C29.V1"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "TSLA-10K-FY2025#471",
+       "quote": "The jury also awarded $200 million in punitive damages.",
+       "match": "exact",
+       "source": "TSLA 10-K FY2025 (접수 2026-01-29)",
+       "location": "Item 8 Financial Statements › Legal Proceedings · 문단 903–905",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "filed": "2026-01-29",
+       "text": "TSLA 10-K FY2025 · Item 8 Financial Statements › Legal Proceedings · 문단 903–905: \"The jury also awarded $200 million in punitive damages.\"",
+       "id": "C29.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "자율주행 소송에서 불리한 평결·판결이 없음",
+     "actual": "2025년 8월 플로리다 연방법원 배심이 Autopilot 사고 소송에서 보상적 손해배상 1.29억 달러와 징벌적 손해배상 2억 달러 평결",
+     "summary": "FY2025 10-K는 Autopilot 관련 제조물책임 재판에서 회사에 불리한 배심 평결이 나왔다고 밝힌다. 회사는 사후 신청을 제기했고 충당금은 경미하게 인식했다. 메모 주장은 공시와 어긋난다.",
+     "diagnosis": ""
+    }
+   ],
+   "C30": [
+    {
+     "claim_id": "C30",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "누락된 리스크",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "TSLA-10K-FY2025#471",
+       "quote": "An unfavorable outcome in some or all of these proceedings could have a material adverse impact on results of operations or cash flows for a particular period.",
+       "match": "exact",
+       "source": "TSLA 10-K FY2025 (접수 2026-01-29)",
+       "location": "Item 8 Financial Statements › Legal Proceedings · 문단 903–905",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "filed": "2026-01-29",
+       "text": "TSLA 10-K FY2025 · Item 8 Financial Statements › Legal Proceedings · 문단 903–905: \"An unfavorable outcome in some or all of these proceedings could have a material adverse impact on results of operations or cash flows for a particular period.\"",
+       "id": "C30.V1"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "TSLA-10K-FY2025#471",
+       "quote": "We are unable to reasonably estimate the possible loss or range of loss, if any, associated with these claims",
+       "match": "exact",
+       "source": "TSLA 10-K FY2025 (접수 2026-01-29)",
+       "location": "Item 8 Financial Statements › Legal Proceedings · 문단 903–905",
+       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+       "filed": "2026-01-29",
+       "text": "TSLA 10-K FY2025 · Item 8 Financial Statements › Legal Proceedings · 문단 903–905: \"We are unable to reasonably estimate the possible loss or range of loss, if any, associated with these claims\"",
+       "id": "C30.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "자율주행 소송 리스크는 제한적",
+     "actual": "회사는 손실 범위를 추정할 수 없고 불리한 결과가 중대한 영향을 미칠 수 있다고 공시",
+     "summary": "불리한 평결(C29)이 있었고 다수의 Autopilot/FSD 관련 집단소송·증권소송이 진행 중이다. 회사는 손실 추정이 불가하며 불리한 결과가 중대한 영향을 줄 수 있다고 밝혀 '제한적'이라는 판단과 배치된다.",
+     "diagnosis": ""
+    }
+   ]
+  },
+  "challenger": {},
+  "omissions": [],
+  "verdicts": {
+   "C1": {
+    "claim_id": "C1",
+    "verdict": "확인",
+    "reason": "FY2025 매출은 $94.827B, FY2024 매출은 $97.690B입니다. 코드 계산 증감률 -2.93%는 메모의 948억 달러, -2.9%와 반올림 자릿수까지 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C1.V1",
+     "C1.V2",
+     "C1.V3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C2": {
+    "claim_id": "C2",
+    "verdict": "확인",
+    "reason": "10-K MD&A에 2025년 약 164만 대(approximately 1.64 million consumer vehicles)를 인도했다고 명시되어 있어 메모와 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C2.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C3": {
+    "claim_id": "C3",
+    "verdict": "약함",
+    "reason": "MD&A는 자동차 매출 감소 원인으로 현금 인도량 약 8% 감소와 판매 믹스·고객 인센티브 확대에 따른 평균판매가격 하락을 듭니다. 보조금 축소를 수요 부진의 원인으로 연결한 서술은 제출된 근거에 없습니다. 경쟁은 리스크 요인의 일반적 경고로만 등장해 메모의 인과 해석은 간접적으로만 뒷받침됩니다.",
+    "strongest_counter": "공시가 직접 든 원인은 인도량 감소와 믹스·인센티브이며, 보조금 축소나 경쟁 심화를 FY2025 부진의 원인으로 특정하지 않습니다.",
+    "error_type": "근거 없음",
+    "cited": [
+     "C3.V1",
+     "C3.V2"
+    ],
+    "needs_more": false,
+    "ask": "verifier",
+    "request": "TSLA 10-K FY2025 MD&A(Overview·Revenues·2026 Outlook)와 FY2025 10-Q들에서 미국 연방 EV 세액공제 종료·축소 등 보조금 변화가 인도량이나 수요에 미친 영향을 직접 언급한 문단을 찾아 인용해 주세요. 경쟁 심화를 FY2025 실적 원인으로 언급한 문단이 있으면 함께 찾아 주세요.",
+    "round": 0
+   },
+   "C4": {
+    "claim_id": "C4",
+    "verdict": "확인",
+    "reason": "FY2025 Q3 매출은 $28.095B, FY2024 Q3 매출은 $25.182B입니다. 코드 계산 증가율 11.57%로 메모의 11.6%와 일치합니다.",
+    "strongest_counter": "Q3 증가는 한 분기 수치이며, 연간 매출과 Q4 매출은 전년 대비 감소했습니다.",
+    "error_type": "없음",
+    "cited": [
+     "C4.V1",
+     "C4.V2",
+     "C4.V3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C5": {
+    "claim_id": "C5",
+    "verdict": "약함",
+    "reason": "Q3 매출은 전년 동기 대비 11.57% 늘었지만, FY2025 연간 매출은 2.93% 감소했고 가장 최근 분기인 Q4도 $24.901B로 전년 동기 $25.707B 대비 3.14% 감소했습니다. Q3 한 분기의 증가만으로 성장 궤도 복귀를 결론 낸 것은 추세와 맞지 않습니다.",
+    "strongest_counter": "기준일 시점 최신 분기인 Q4 매출이 전년 대비 감소해 Q3 반등이 이어지지 않았습니다.",
+    "error_type": "체리피킹",
+    "cited": [
+     "C5.V1",
+     "C5.V2",
+     "C5.V3",
+     "C5.V6",
+     "C5.V7"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C6": {
+    "claim_id": "C6",
+    "verdict": "확인",
+    "reason": "에너지 발전·저장 부문 매출은 10,086에서 12,771(백만 달러)로 2,685 증가(27%)했습니다. 같은 기간 자동차 매출은 인도량 감소와 평균판매가격 하락으로 줄었고 전사 매출은 2.93% 감소했습니다. 에너지 증가분이 감소분을 일부만 상쇄했다는 서술과 맞습니다.",
+    "strongest_counter": "에너지 증가에도 전사 매출이 감소해, 상쇄 효과는 자동차 감소분을 메우기에 부족했습니다.",
+    "error_type": "없음",
+    "cited": [
+     "C6.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C7": {
+    "claim_id": "C7",
+    "verdict": "확인",
+    "reason": "10-K MD&A 매출 표에 에너지 발전·저장 부문 매출이 10,086에서 12,771(백만 달러)로 2,685, 27% 증가했다고 나와 메모와 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C7.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C8": {
+    "claim_id": "C8",
+    "verdict": "약함",
+    "reason": "10-K는 에너지 저장 제품의 높은 수요에 대응해 생산을 늘리고 있다고 서술해 수요가 강하다는 점은 뒷받침합니다. 그러나 전력망용 저장장치 수요가 '구조적으로' 늘고 있다는 시장 판단은 회사 서술이 아니며, 이를 직접 뒷받침하는 공시 근거는 없습니다.",
+    "strongest_counter": "회사 서술은 자사 제품에 대한 현재의 높은 수요에 그치며, 시장 전반의 구조적 수요 증가를 입증하지 않습니다.",
+    "error_type": "근거 없음",
+    "cited": [
+     "C8.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C9": {
+    "claim_id": "C9",
+    "verdict": "약함",
+    "reason": "공시에는 에너지 부문이 전사 실적 변동성을 줄인다는 회사 설명이 없습니다. 오히려 회사는 에너지 저장 배치량이 프로젝트 마일스톤과 물류 시점에 따라 분기마다 의미 있게 변동할 수 있다고 밝혔습니다. 따라서 이 기대를 뒷받침하는 공시 근거는 약합니다.",
+    "strongest_counter": "회사는 에너지 저장 배치량이 분기별로 크게 달라질 수 있다고 명시했습니다. 이 부문 자체가 분기 실적 변동의 원인이 될 수 있습니다.",
+    "error_type": "근거 없음",
+    "cited": [
+     "C9.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C10": {
+    "claim_id": "C10",
+    "verdict": "반박",
+    "reason": "FY2025 매출총이익은 170.94억 달러, 매출은 948.27억 달러입니다. 이로 계산한 매출총이익률은 약 18.0%로, 메모의 23.5%와 다릅니다. 어느 기간·단위로도 설명되지 않는 틀린 값입니다.",
+    "strongest_counter": "",
+    "error_type": "수치 오류",
+    "cited": [
+     "C10.V1",
+     "C10.V2",
+     "C10.V3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C11": {
+    "claim_id": "C11",
+    "verdict": "확인",
+    "reason": "FY2025 영업이익 43.55억 달러를 매출 948.27억 달러로 나누면 4.59%입니다. 반올림하면 메모의 4.6%와 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C11.V1",
+     "C11.V2",
+     "C11.V3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C12": {
+    "claim_id": "C12",
+    "verdict": "약함",
+    "reason": "Tesla의 FY2025 영업이익률은 4.59%입니다. F와 RIVN은 FY2025 영업손실이어서 Tesla가 이 둘보다 높다는 점은 근거로 확인됩니다. 그러나 GM은 영업이익이 흑자인데 GM 매출 근거가 목록에 없어 이익률을 비교할 수 없습니다. LCID는 FY2025 근거가 없고 검증 측이 FY2024 값을 썼다고 밝혔으며, peer도 4곳뿐이라 '가장 높은 수준'이라는 일반화는 근거가 불완전합니다.",
+    "strongest_counter": "GM은 FY2025에 29.09억 달러의 영업이익 흑자를 냈습니다. 매출 대비 이익률 비교 근거가 없으므로 Tesla가 1위라는 결론은 현재 근거만으로는 완결되지 않습니다.",
+    "error_type": "기간 혼동",
+    "cited": [
+     "C12.V1",
+     "C12.V2",
+     "C12.V3",
+     "C12.V4",
+     "C12.V5"
+    ],
+    "needs_more": false,
+    "ask": "verifier",
+    "request": "GM의 FY2025 매출(RevenueFromContractWithCustomerExcludingAssessedTax 또는 Revenues) 수치를 찾아 영업이익률을 계산해 주세요. LCID의 FY2025 OperatingIncomeLoss와 매출도 확보해 FY2025 기준으로 peer 비교를 다시 해 주세요.",
+    "round": 0
+   },
+   "C13": {
+    "claim_id": "C13",
+    "verdict": "확인",
+    "reason": "FY2025 NetIncomeLoss는 37.94억 달러입니다. 메모의 37.9억 달러와 반올림 범위에서 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C13.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C14": {
+    "claim_id": "C14",
+    "verdict": "확인",
+    "reason": "FY2025 순이익은 37.94억 달러로 흑자입니다. FY2024의 70.91억 달러에서 줄어, 이익 규모는 줄었지만 흑자를 유지했다는 서술과 맞습니다.",
+    "strongest_counter": "순이익이 전년 대비 절반 가까이 줄었고 분기별 흑자 여부는 확인되지 않았습니다. '기조가 흔들리지 않았다'는 표현은 감소 폭을 가볍게 보이게 할 수 있습니다.",
+    "error_type": "없음",
+    "cited": [
+     "C14.V1",
+     "C14.V2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C15": {
+    "claim_id": "C15",
+    "verdict": "확인",
+    "reason": "FY2025 말 현금및현금성자산 165.13억 달러와 단기투자 275.46억 달러를 합하면 약 440.6억 달러입니다. 메모의 441억 달러와 반올림 범위에서 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C15.V1",
+     "C15.V2",
+     "C15.V3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C16": {
+    "claim_id": "C16",
+    "verdict": "반박",
+    "reason": "FY2025 말 장기부채는 65.84억 달러로, 메모의 56.1억 달러와 다릅니다. 메모의 값은 FY2025 3분기 말 잔액 56.09억 달러와 일치합니다. 기준일 시점에 더 최신인 연말 잔액이 있는데도 이전 분기 잔액을 현재처럼 쓴 것입니다.",
+    "strongest_counter": "",
+    "error_type": "낡은 정보",
+    "cited": [
+     "C16.V1",
+     "C16.V2",
+     "C16.V3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C17": {
+    "claim_id": "C17",
+    "verdict": "확인",
+    "reason": "FY2025 말 현금 165.13억 달러와 단기투자 275.46억 달러의 합계가 장기차입금(LongTermDebt) 65.84억 달러를 크게 웃돕니다. 계산된 순현금은 374.75억 달러로, 순현금 상태라는 주장과 일치합니다.",
+    "strongest_counter": "총차입을 LongTermDebt 태그 하나로만 잡았습니다. 리스 부채 등 다른 부채성 항목을 포함하면 순현금 규모는 줄어들 수 있습니다. 다만 근거상 결론이 뒤집히지는 않습니다.",
+    "error_type": "없음",
+    "cited": [
+     "C17.V1",
+     "C17.V2",
+     "C17.V3",
+     "C17.V4"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C18": {
+    "claim_id": "C18",
+    "verdict": "확인",
+    "reason": "FY2025 영업활동 현금흐름은 147.47억 달러입니다. 메모의 147억 달러는 반올림한 자릿수까지 일치합니다.",
+    "strongest_counter": "영업현금흐름은 FY2024 149.23억 달러에서 소폭 줄었습니다.",
+    "error_type": "없음",
+    "cited": [
+     "C18.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C19": {
+    "claim_id": "C19",
+    "verdict": "반박",
+    "reason": "FY2025 유형자산 취득액은 85.27억 달러입니다. 메모의 113억 달러는 FY2024 값인 113.42억 달러와 일치합니다. 전년도 값을 FY2025 값으로 쓴 기간 혼동입니다.",
+    "strongest_counter": "",
+    "error_type": "기간 혼동",
+    "cited": [
+     "C19.V1",
+     "C19.V2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C20": {
+    "claim_id": "C20",
+    "verdict": "확인",
+    "reason": "FY2025 설비투자 85.27억 달러는 영업현금흐름 147.47억 달러보다 작습니다. 잉여현금흐름은 62.2억 달러로 양(+)입니다. 메모가 잘못 쓴 113억 달러를 대입해도 결론은 같습니다.",
+    "strongest_counter": "메모가 전제로 쓴 설비투자 금액 113억 달러 자체는 틀린 값입니다(C19 참조).",
+    "error_type": "없음",
+    "cited": [
+     "C20.V1",
+     "C20.V2",
+     "C20.V3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C21": {
+    "claim_id": "C21",
+    "verdict": "약함",
+    "reason": "FY2024(35.81억 달러)와 FY2025(62.2억 달러) 모두 잉여현금흐름이 양수여서, 투자 후에도 현금이 창출된다는 점은 확인됩니다. 그러나 현금·투자자산 잔액이 실제로 늘었는지는 대조되지 않았습니다. 신생 전기차 업체와 구별되는 강점이라는 비교에도 peer 근거가 없습니다.",
+    "strongest_counter": "영업현금흐름은 FY2024 149.23억 달러에서 FY2025 147.47억 달러로 오히려 줄었습니다. FCF 개선은 설비투자 감소(113.42억→85.27억 달러)에 따른 것이어서, 구조적 강점이라기보다 투자 축소의 결과일 수 있습니다.",
+    "error_type": "근거 없음",
+    "cited": [
+     "C21.V1",
+     "C21.V2",
+     "C21.V3",
+     "C21.V4",
+     "C21.V5",
+     "C21.V6"
+    ],
+    "needs_more": false,
+    "ask": "verifier",
+    "request": "TSLA의 FY2024 말 대비 FY2025 말 현금·현금성자산 및 단기투자 잔액 변화가 필요합니다. peer인 LCID와 RIVN의 FY2025 영업현금흐름과 유형자산 취득액(FCF 부호)도 확인해야 합니다.",
+    "round": 0
+   },
+   "C22": {
+    "claim_id": "C22",
+    "verdict": "확인",
+    "reason": "FY2025 10-K 배당 정책 문단은 보통주에 현금배당을 선언·지급한 적이 없고, 가까운 장래에 지급할 계획도 없다고 명시합니다. 주장과 일치합니다.",
+    "strongest_counter": "메모 원문은 '주주환원은 기대하기 어렵다'로 표현을 넓혔습니다. 그러나 자사주 매입 등 배당 외 주주환원 수단은 검토되지 않았습니다.",
+    "error_type": "없음",
+    "cited": [
+     "C22.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C23": {
+    "claim_id": "C23",
+    "verdict": "확인",
+    "reason": "FY2025 10-K 원문에 'We have never declared or paid cash dividends on our common stock'이 그대로 있습니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C23.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C24": {
+    "claim_id": "C24",
+    "verdict": "확인",
+    "reason": "FY2025 10-K에 'We currently do not anticipate paying any cash dividends in the foreseeable future'가 현재 시제로 기재돼 있습니다. 주장과 일치합니다.",
+    "strongest_counter": "회사의 현재 예상을 밝힌 문구일 뿐 확약은 아니므로, 정책은 바뀔 수 있습니다.",
+    "error_type": "없음",
+    "cited": [
+     "C24.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C25": {
+    "claim_id": "C25",
+    "verdict": "확인",
+    "reason": "FY2025 10-K는 보통주에 현금배당을 선언하거나 지급한 적이 없다고 밝힌다. 배당 수익이 없으므로 주주 수익이 주가 변동에서 나온다는 메모의 서술은 공시 사실과 맞는다.",
+    "strongest_counter": "인용된 문구는 과거에 배당이 없었다는 사실만 보여 줍니다. 향후 배당 정책이나 자사주 매입 같은 다른 환원 수단은 확인되지 않았으므로, '전적으로'라는 단정은 메모 측 추론입니다.",
+    "error_type": "없음",
+    "cited": [
+     "C25.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C26": {
+    "claim_id": "C26",
+    "verdict": "확인",
+    "reason": "Note 16의 지역별 매출(판매 위치 기준)에서 FY2025 중국 매출은 20,962백만 달러로, 메모의 약 210억 달러와 반올림 자릿수까지 일치한다.",
+    "strongest_counter": "중국 매출은 전년 20,944백만 달러와 사실상 같고 FY2023 21,745백만 달러보다는 줄었습니다. 성장이 정체된 흐름이라는 맥락은 메모에 드러나지 않습니다.",
+    "error_type": "없음",
+    "cited": [
+     "C26.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C27": {
+    "claim_id": "C27",
+    "verdict": "약함",
+    "reason": "리스크 요인은 중국 등과의 국제 무역협정 변화를 예측할 수 없다고 밝혀, 통상 갈등이 영향을 줄 수 있다는 방향 자체는 뒷받침한다. 그러나 중국 매출이 '가장 먼저' 흔들린다는 순서 판단을 뒷받침하는 공시 근거는 없다.",
+    "strongest_counter": "관세·수출통제는 중국 판매보다 미국 생산의 부품·소재 원가에 먼저 영향을 줄 수도 있습니다. 공시는 영향의 순서를 특정하지 않습니다.",
+    "error_type": "근거 없음",
+    "cited": [
+     "C27.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C28": {
+    "claim_id": "C28",
+    "verdict": "확인",
+    "reason": "FY2025 10-K 리스크 요인은 셀 공급을 Panasonic과 CATL 같은 공급사에 의존한다고 직접 밝힌다. 메모 주장과 그대로 일치한다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C28.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C29": {
+    "claim_id": "C29",
+    "verdict": "반박",
+    "reason": "FY2025 10-K는 Autopilot 관련 소송에서 배심이 회사에 보상적 손해배상 1.29억 달러(회사 과실 33%)와 징벌적 손해배상 2억 달러를 평결했다고 명시한다. 불리한 평결이 없었다는 메모 주장은 공시 사실과 정면으로 어긋난다.",
+    "strongest_counter": "회사가 사후 신청을 제기해 평결이 최종 확정된 것은 아닐 수 있습니다. 다만 평결이 나왔다는 사실 자체는 바뀌지 않습니다.",
+    "error_type": "누락된 리스크",
+    "cited": [
+     "C29.V1",
+     "C29.V2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C30": {
+    "claim_id": "C30",
+    "verdict": "약함",
+    "reason": "Autopilot 소송에서 보상적 1.29억 달러와 징벌적 2억 달러의 불리한 평결이 실제로 나왔다. 또 회사는 손실 범위를 합리적으로 추정할 수 없고, 불리한 결과가 특정 기간의 실적·현금흐름에 중대한 악영향을 줄 수 있다고 공시한다. 이를 빼고 '제한적'이라고 단정한 것은 공시된 리스크를 낮춰 말한 것이다.",
+    "strongest_counter": "평결 금액은 회사 규모에 비해 크지 않을 수 있습니다. '중대한 영향 가능성' 문구는 일반적 경고이므로 리스크가 크다는 직접 증거는 아닙니다.",
+    "error_type": "누락된 리스크",
+    "cited": [
+     "C30.V1",
+     "C30.V2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C31": {
+    "claim_id": "C31",
+    "verdict": "반박",
+    "reason": "FY2025 연구개발비는 64.11억 달러로, 메모의 6.4억 달러보다 10배 크다. 코드 진단도 자릿수 오류로 일치한다고 확인했다.",
+    "strongest_counter": "",
+    "error_type": "단위·통화 오류",
+    "cited": [
+     "C31.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C32": {
+    "claim_id": "C32",
+    "verdict": "확인",
+    "reason": "R&D는 FY2024 45.40억 달러에서 FY2025 64.11억 달러로 늘었다. 회사는 2026년 설비투자가 200억 달러를 넘을 것으로 예상한다고 밝혀, 향후 투자 확대 전망을 공시가 직접 뒷받침한다.",
+    "strongest_counter": "설비투자는 FY2024 113.42억 달러에서 FY2025 85.27억 달러로 오히려 줄었습니다. 2026년 수치는 회사 전망일 뿐 실적이 아닙니다.",
+    "error_type": "없음",
+    "cited": [
+     "C32.V1",
+     "C32.V2",
+     "C32.V3",
+     "C32.V4",
+     "C32.V5"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C33": {
+    "claim_id": "C33",
+    "verdict": "확인",
+    "reason": "10-K FY2025 MD&A 유동성 항목(C33.V1)에 2026년 설비투자가 200억 달러를 넘을 것으로 예상한다는 문구가 그대로 있습니다. 메모의 주장은 공시 문구와 일치합니다.",
+    "strongest_counter": "공시 문구는 '현재 예상(currently expect)'이라는 단서를 달고 있어 확정된 계획이 아닌 전망입니다. 실제 집행액은 달라질 수 있습니다.",
+    "error_type": "없음",
+    "cited": [
+     "C33.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C34": {
+    "claim_id": "C34",
+    "verdict": "약함",
+    "reason": "회사가 2026년 잉여현금흐름을 직접 전망한 문구는 제출된 근거에 없습니다. 10-K는 자본집약적 프로젝트로 설비투자가 커지는 시기가 있다고만 서술합니다(C34.V1). 이 서술로 FCF가 줄어든다는 추론의 방향은 간접적으로 뒷받침되지만, '일시적'이라는 단서는 공시 근거가 없습니다.",
+    "strongest_counter": "공시는 설비투자가 큰 시기를 언급할 뿐 2026년 FCF 수준이나 감소가 일시적인지는 밝히지 않습니다. 따라서 '일시적 감소 가능성이 높다'는 표현은 메모 작성자의 해석입니다.",
+    "error_type": "근거 없음",
+    "cited": [
+     "C34.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C35": {
+    "claim_id": "C35",
+    "verdict": "검증 불가",
+    "reason": "사실 검증 담당이 10-K와 8-K에서 로보택시가 2027년부터 이익에 기여한다는 회사 전망을 찾지 못했고, 제출된 근거도 없습니다. 인용할 공시 근거가 없어 확인하거나 반박할 수 없습니다.",
+    "strongest_counter": "요약에 따르면 공시가 2027년을 언급한 것은 AI5 칩 양산 계획뿐입니다. 따라서 로보택시의 이익 기여 시점은 메모의 독자적 추정일 가능성이 큽니다.",
+    "error_type": "없음",
+    "cited": [],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   }
+  },
+  "omission_verdicts": {},
+  "rounds": {},
+  "requests": [],
+  "notes": [
+   "주장 분해는 미리 만든 결과를 썼습니다."
+  ],
+  "usage": {
+   "calls": 21,
+   "max_calls": 60,
+   "seconds": 97.4,
+   "max_seconds": 600.0,
+   "usd": 0.9159,
+   "max_usd": 3.0,
+   "tokens": {
+    "in": 76,
+    "out": 33311,
+    "cache_read": 99624,
+    "cache_write": 136299
+   },
+   "stopped": "",
+   "by_role": {
+    "planner": {
+     "calls": 1,
+     "usd": 0.0564,
+     "in": 4,
+     "out": 4598,
+     "cache_read": 0,
+     "cache_write": 4162
+    },
+    "verifier": {
+     "calls": 13,
+     "usd": 0.4138,
+     "in": 52,
+     "out": 16302,
+     "cache_read": 99624,
+     "cache_write": 96298
+    },
+    "judge": {
+     "calls": 5,
+     "usd": 0.4275,
+     "in": 20,
+     "out": 12411,
+     "cache_read": 0,
+     "cache_write": 35839
+    }
+   },
+   "shared_extract": {
+    "calls": 2,
+    "seconds": 12.7,
+    "usd": 0.0182
+   }
+  },
+  "status": "done"
+ }
+}

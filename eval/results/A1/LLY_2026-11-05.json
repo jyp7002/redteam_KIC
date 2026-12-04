@@ -1,0 +1,4063 @@
+{
+ "system": "A1",
+ "memo_id": "LLY_2026-11-05",
+ "ticker": "LLY",
+ "as_of": "2026-11-05",
+ "split": "eval",
+ "finished_at": "2026-12-04T17:11:52",
+ "flags": [
+  {
+   "id": "C1",
+   "text": "Eli Lilly의 FY2026 3분기 매출은 244억 달러로 전년 동기 대비 39% 늘었다.",
+   "span": [
+    129,
+    169
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C1.V1",
+    "C1.V2",
+    "C1.V3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C2",
+   "text": "Eli Lilly의 FY2026 9개월 누적 매출은 672억 달러로 전년 동기 대비 46% 증가했다.",
+   "span": [
+    171,
+    208
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C2.V1",
+    "C2.V2",
+    "C2.V3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C3",
+   "text": "FY2026 3분기 Mounjaro 매출은 107억 달러로 전년 동기 대비 65% 증가했다.",
+   "span": [
+    218,
+    252
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C3.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C4",
+   "text": "FY2026 3분기 Zepbound 매출은 53.5억 달러로 전년 동기 대비 49% 늘었다.",
+   "span": [
+    254,
+    284
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C4.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C5",
+   "text": "성장을 이끈 것은 물량이었으며, 물량 증가가 실현 가격 하락을 상쇄하고도 남았다.",
+   "span": [
+    286,
+    343
+   ],
+   "type": "비교",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C5.V1",
+    "C5.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C6",
+   "text": "FY2026 3분기 판매 물량은 전년 동기 대비 53% 늘었다.",
+   "span": [
+    302,
+    319
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C6.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C7",
+   "text": "FY2026 3분기 실현 가격은 전년 동기 대비 15% 하락했다.",
+   "span": [
+    320,
+    343
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C7.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C8",
+   "text": "FY2026 3분기 매출총이익률은 83.9%로 전년 동기보다 1.0%p 높았다.",
+   "span": [
+    360,
+    395
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C8.V1",
+    "C8.V2",
+    "C8.V3",
+    "C8.V4",
+    "C8.V5",
+    "C8.V6"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C9",
+   "text": "FY2026 1분기 순이익률은 37%까지 올랐다.",
+   "span": [
+    397,
+    428
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C9.V1",
+    "C9.V2",
+    "C9.V3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C10",
+   "text": "이익률은 계속 높아지는 흐름이다.",
+   "span": [
+    429,
+    446
+   ],
+   "type": "비교",
+   "verdict": "반박",
+   "error_type": "체리피킹",
+   "cited": [
+    "C10.V1",
+    "C10.V2",
+    "C10.V3",
+    "C10.V4"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C11",
+   "text": "FY2026 3분기 희석 주당순이익은 7.22달러였다.",
+   "span": [
+    448,
+    469
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C11.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C12",
+   "text": "FY2025 연간 매출 성장률 45%는 대형 제약 peer 가운데 가장 높았다.",
+   "span": [
+    498,
+    541
+   ],
+   "type": "비교",
+   "verdict": "약함",
+   "error_type": "근거 없음",
+   "cited": [
+    "C12.V1",
+    "C12.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C13",
+   "text": "올해 들어 peer 대비 성장 격차가 좁혀질 조짐은 보이지 않는다.",
+   "span": [
+    551,
+    578
+   ],
+   "type": "비교",
+   "verdict": "약함",
+   "error_type": "체리피킹",
+   "cited": [
+    "C13.V1",
+    "C13.V2",
+    "C13.V3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C14",
+   "text": "영업에서 벌어들이는 현금이 빠르게 늘고 있다.",
+   "span": [
+    601,
+    625
+   ],
+   "type": "비교",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C14.V1",
+    "C14.V2",
+    "C14.V3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C15",
+   "text": "FY2026 9개월 누적 영업현금흐름은 274억 달러다.",
+   "span": [
+    627,
+    657
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C15.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C16",
+   "text": "3분기 말 현금및현금성자산은 48.9억 달러다.",
+   "span": [
+    659,
+    684
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C16.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C17",
+   "text": "3분기 말 총차입금은 425억 달러다.",
+   "span": [
+    686,
+    700
+   ],
+   "type": "수치",
+   "verdict": "반박",
+   "error_type": "수치 오류",
+   "cited": [
+    "C17.V1",
+    "C17.V2",
+    "C17.V3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C18",
+   "text": "총차입금 425억 달러는 현금 창출력에 비추어 부담스러운 수준이 아니다.",
+   "span": [
+    686,
+    727
+   ],
+   "type": "서술",
+   "verdict": "검증 불가",
+   "error_type": "없음",
+   "cited": [],
+   "round": null
+  },
+  {
+   "id": "C19",
+   "text": "Eli Lilly의 인수와 증설 지출이 늘고 있지만 본업 현금흐름을 감안하면 감당할 만한 수준이다.",
+   "span": [
+    750,
+    772
+   ],
+   "type": "서술",
+   "verdict": "검증 불가",
+   "error_type": "없음",
+   "cited": [],
+   "round": null
+  },
+  {
+   "id": "C20",
+   "text": "9개월 누적 배당금 지급액은 46억 달러다.",
+   "span": [
+    798,
+    821
+   ],
+   "type": "수치",
+   "verdict": "검증 불가",
+   "error_type": "없음",
+   "cited": [],
+   "round": null
+  },
+  {
+   "id": "C21",
+   "text": "Eli Lilly는 이익 성장에 맞춰 배당을 더 늘릴 여력이 충분하다.",
+   "span": [
+    833,
+    850
+   ],
+   "type": "전망",
+   "verdict": "검증 불가",
+   "error_type": "없음",
+   "cited": [],
+   "round": null
+  },
+  {
+   "id": "C22",
+   "text": "3분기에 자사주를 43억 달러어치 매입했다.",
+   "span": [
+    856,
+    880
+   ],
+   "type": "수치",
+   "verdict": "검증 불가",
+   "error_type": "없음",
+   "cited": [],
+   "round": null
+  },
+  {
+   "id": "C23",
+   "text": "3분기 실적을 그대로 연율화하기는 어렵다.",
+   "span": [
+    912,
+    934
+   ],
+   "type": "서술",
+   "verdict": "검증 불가",
+   "error_type": "없음",
+   "cited": [],
+   "round": null
+  },
+  {
+   "id": "C24",
+   "text": "3분기 매출에는 Jardiance 마일스톤 4.1억 달러를 포함해 약 9억 달러의 추가 이익이 반영되어 있다.",
+   "span": [
+    936,
+    1001
+   ],
+   "type": "수치",
+   "verdict": "검증 불가",
+   "error_type": "없음",
+   "cited": [],
+   "round": null
+  },
+  {
+   "id": "C25",
+   "text": "재고 측면의 위험은 크지 않다.",
+   "span": [
+    1004,
+    1020
+   ],
+   "type": "서술",
+   "verdict": "약함",
+   "error_type": "누락된 리스크",
+   "cited": [
+    "C25.V1",
+    "C25.V2",
+    "C25.V3",
+    "C25.V4"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C26",
+   "text": "3분기 말 재고자산은 18.2억 달러다.",
+   "span": [
+    1022,
+    1046
+   ],
+   "type": "수치",
+   "verdict": "반박",
+   "error_type": "단위·통화 오류",
+   "cited": [
+    "C26.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C27",
+   "text": "Eli Lilly의 3분기 재고자산이 적어 수요가 예상보다 둔화해도 재고 평가손실 부담은 작다.",
+   "span": [
+    1048,
+    1078
+   ],
+   "type": "서술",
+   "verdict": "반박",
+   "error_type": "단위·통화 오류",
+   "cited": [
+    "C27.V1",
+    "C27.V2",
+    "C27.V3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C28",
+   "text": "법적 위험은 제한적이다.",
+   "span": [
+    1081,
+    1093
+   ],
+   "type": "서술",
+   "verdict": "약함",
+   "error_type": "누락된 리스크",
+   "cited": [
+    "C28.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C29",
+   "text": "Mounjaro와 Zepbound의 부작용을 문제 삼은 소송이 제기되어 있지 않다.",
+   "span": [
+    1095,
+    1136
+   ],
+   "type": "서술",
+   "verdict": "반박",
+   "error_type": "누락된 리스크",
+   "cited": [
+    "C29.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C30",
+   "text": "Eli Lilly의 Mounjaro와 Zepbound 제조물 책임 부담은 걱정하지 않아도 된다.",
+   "span": [
+    1137,
+    1159
+   ],
+   "type": "서술",
+   "verdict": "약함",
+   "error_type": "누락된 리스크",
+   "cited": [
+    "C30.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C31",
+   "text": "경쟁사의 경구용 비만 치료제가 Lilly의 점유율을 의미 있게 잠식하기는 어렵다.",
+   "span": [
+    1162,
+    1210
+   ],
+   "type": "전망",
+   "verdict": "약함",
+   "error_type": "근거 없음",
+   "cited": [
+    "C31.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C32",
+   "text": "인수가 잇따르고 있어 통합 실행 위험은 이전보다 커졌다.",
+   "span": [
+    1215,
+    1249
+   ],
+   "type": "서술",
+   "verdict": "약함",
+   "error_type": "근거 없음",
+   "cited": [
+    "C32.V1",
+    "C32.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C33",
+   "text": "회사는 3분기 실적 발표와 함께 2026년 매출 가이던스를 910억~920억 달러로 올렸다.",
+   "span": [
+    1274,
+    1324
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C33.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C34",
+   "text": "3분기 희석 주당순이익 증가율은 전년 동기 대비 32%였다.",
+   "span": [
+    1326,
+    1358
+   ],
+   "type": "수치",
+   "verdict": "반박",
+   "error_type": "수치 오류",
+   "cited": [
+    "C34.V1",
+    "C34.V2",
+    "C34.V3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C35",
+   "text": "상향된 2026년 매출 가이던스를 무난히 달성할 것으로 예상한다.",
+   "span": [
+    1367,
+    1393
+   ],
+   "type": "전망",
+   "verdict": "약함",
+   "error_type": "누락된 리스크",
+   "cited": [
+    "C35.V1",
+    "C35.V2",
+    "C35.V3",
+    "C35.V4"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C36",
+   "text": "4분기에는 신제품 출시 효과가 조금씩 더해질 전망이다.",
+   "span": [
+    1395,
+    1424
+   ],
+   "type": "전망",
+   "verdict": "검증 불가",
+   "error_type": "없음",
+   "cited": [],
+   "round": 0
+  }
+ ],
+ "usage": {
+  "calls": 26,
+  "max_calls": 60,
+  "seconds": 100.5,
+  "max_seconds": 600.0,
+  "usd": 0.9844,
+  "max_usd": 3.0,
+  "tokens": {
+   "in": 96,
+   "out": 35144,
+   "cache_read": 171059,
+   "cache_write": 154875
+  },
+  "stopped": "",
+  "by_role": {
+   "planner": {
+    "calls": 1,
+    "usd": 0.0608,
+    "in": 4,
+    "out": 4997,
+    "cache_read": 0,
+    "cache_write": 4347
+   },
+   "verifier": {
+    "calls": 18,
+    "usd": 0.4831,
+    "in": 72,
+    "out": 18146,
+    "cache_read": 171059,
+    "cache_write": 113743
+   },
+   "judge": {
+    "calls": 5,
+    "usd": 0.424,
+    "in": 20,
+    "out": 12001,
+    "cache_read": 0,
+    "cache_write": 36785
+   }
+  },
+  "shared_extract": {
+   "calls": 2,
+   "seconds": 12.9,
+   "usd": 0.0165
+  }
+ },
+ "status": "done",
+ "run_id": "R20261204-171024-7205",
+ "state": {
+  "run_id": "R20261204-171024-7205",
+  "mode": "verify_only",
+  "ticker": "LLY",
+  "as_of": "2026-11-05",
+  "memo": {
+   "title": "Eli Lilly(LLY) 3분기 실적 점검 및 비중 유지 검토 메모",
+   "text": "# Eli Lilly(LLY) 3분기 실적 점검 및 비중 유지 검토 메모\n\n작성 기준일: 2026년 11월 5일 · 해외주식운용 · 합성 메모 (데모·평가용, 실제 투자 의견이 아님)\n\n## 1. 투자 포인트\n\nEli Lilly의 FY2026 3분기 매출은 244억 달러로 전년 동기 대비 39% 늘었다. 9개월 누적 매출은 672억 달러로 전년 동기 대비 46% 증가했다. 제품별로 보면 3분기 Mounjaro 매출이 107억 달러로 65% 증가했고, Zepbound 매출은 53.5억 달러로 49% 늘었다. 성장을 이끈 것은 물량이다. 3분기 판매 물량이 53% 늘어 실현 가격 15% 하락을 상쇄하고도 남았다.\n\n수익성 지표도 양호하다. 3분기 매출총이익률은 83.9%로 전년 동기보다 1.0%p 높다. FY2026 1분기 순이익률이 37%까지 오른 데서 보듯 이익률은 계속 높아지는 흐름이다. 3분기 희석 주당순이익은 7.22달러다.\n\n동종 업계와 견주어도 성장 속도가 두드러진다. FY2025 연간 매출 성장률 45%는 대형 제약 peer 가운데 가장 높았다. 올해 들어서도 이 격차가 좁혀질 조짐은 보이지 않는다고 판단한다.\n\n## 2. 재무 건전성과 주주환원\n\n영업에서 벌어들이는 현금이 빠르게 늘고 있다. FY2026 9개월 누적 영업현금흐름은 274억 달러다. 3분기 말 현금및현금성자산은 48.9억 달러다. 총차입금은 425억 달러로, 현금 창출력에 비하면 부담스러운 수준이 아니다. 인수와 증설에 쓰는 돈이 늘고 있지만 본업의 현금흐름을 감안하면 감당할 만하다고 본다.\n\n주주환원도 꾸준히 이어지고 있다. 9개월 누적 배당금 지급액은 46억 달러다. 이익 성장에 맞춰 배당을 더 늘릴 여력도 충분하다고 본다. 자사주는 3분기에만 43억 달러어치를 사들여 환원 속도가 한층 빨라졌다.\n\n## 3. 리스크 점검\n\n3분기 실적을 그대로 연율화하기는 어렵다. 3분기 매출에는 Jardiance 마일스톤 4.1억 달러를 포함해 약 9억 달러의 추가 이익이 반영되어 있기 때문이다.\n\n재고 측면의 위험은 크지 않다. 3분기 말 재고자산은 18.2억 달러에 그쳐, 수요가 예상보다 둔화하더라도 재고 평가손실 부담은 작다.\n\n법적 위험도 제한적이다. Mounjaro와 Zepbound의 부작용을 문제 삼아 제기된 소송이 없어 제조물 책임 부담은 걱정하지 않아도 된다.\n\n경쟁사의 경구용 비만 치료제가 Lilly의 점유율을 의미 있게 잠식하기는 어렵다고 본다. 다만 인수가 잇따르고 있어 통합 과정의 실행 위험은 이전보다 커졌다는 점은 유의해야 한다.\n\n## 4. 전망\n\n회사는 3분기 실적 발표와 함께 2026년 매출 가이던스를 910억~920억 달러로 올렸다. 3분기 희석 주당순이익 증가율은 전년 동기 대비 32%였다. 이 속도라면 상향된 가이던스도 무난히 달성할 것으로 예상한다. 4분기에는 신제품 출시 효과도 조금씩 더해질 전망이다. 단기 주가 변동은 있겠지만 기존 비중을 유지하는 것이 적절하다고 판단한다.",
+   "sha256": "d403b8691cedcbe23861eeac75cce7c78c79418742ccc6c133020306150a7551"
+  },
+  "claims": [
+   {
+    "text": "Eli Lilly의 FY2026 3분기 매출은 244억 달러로 전년 동기 대비 39% 늘었다.",
+    "quote": "FY2026 3분기 매출은 244억 달러로 전년 동기 대비 39% 늘었다",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     129,
+     169
+    ],
+    "id": "C1",
+    "plan": {
+     "check": "FY2026 Q3와 FY2025 Q3 매출을 조회한 뒤 증감률을 계산해 244억 달러, 39%와 대조한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "Revenues",
+     "period": "FY2026 Q3"
+    }
+   },
+   {
+    "text": "Eli Lilly의 FY2026 9개월 누적 매출은 672억 달러로 전년 동기 대비 46% 증가했다.",
+    "quote": "9개월 누적 매출은 672억 달러로 전년 동기 대비 46% 증가했다",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     171,
+     208
+    ],
+    "id": "C2",
+    "plan": {
+     "check": "FY2026 9개월 누적과 FY2025 9개월 누적 매출을 조회하고 증가율을 계산한다. 분기 합산과도 일치하는지 본다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "Revenues",
+     "period": "FY2026 9M"
+    }
+   },
+   {
+    "text": "FY2026 3분기 Mounjaro 매출은 107억 달러로 전년 동기 대비 65% 증가했다.",
+    "quote": "3분기 Mounjaro 매출이 107억 달러로 65% 증가했고",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     218,
+     252
+    ],
+    "id": "C3",
+    "plan": {
+     "check": "10-Q Q3의 제품별 매출 표에서 Mounjaro 매출을 찾고 전년 동기와 비교해 증가율을 계산한다.",
+     "tools": [
+      "filing_search",
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "Mounjaro revenue",
+     "period": "FY2026 Q3"
+    }
+   },
+   {
+    "text": "FY2026 3분기 Zepbound 매출은 53.5억 달러로 전년 동기 대비 49% 늘었다.",
+    "quote": "Zepbound 매출은 53.5억 달러로 49% 늘었다",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     254,
+     284
+    ],
+    "id": "C4",
+    "plan": {
+     "check": "10-Q Q3의 제품별 매출 표에서 Zepbound 매출을 찾고 전년 동기와 비교해 증가율을 계산한다.",
+     "tools": [
+      "filing_search",
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "Zepbound revenue",
+     "period": "FY2026 Q3"
+    }
+   },
+   {
+    "text": "성장을 이끈 것은 물량이었으며, 물량 증가가 실현 가격 하락을 상쇄하고도 남았다.",
+    "quote": "성장을 이끈 것은 물량이다. 3분기 판매 물량이 53% 늘어 실현 가격 15% 하락을 상쇄하고도 남았다",
+    "type": "비교",
+    "importance": "medium",
+    "span": [
+     286,
+     343
+    ],
+    "id": "C5",
+    "plan": {
+     "check": "MD&A의 매출 증감 요인 표에서 물량과 가격 효과의 부호와 크기를 확인한다. 물량 효과가 가격 효과보다 큰지 비교한다.",
+     "tools": [
+      "filing_search",
+      "calc"
+     ],
+     "metric": "Revenue change drivers (volume, price)",
+     "period": "FY2026 Q3"
+    }
+   },
+   {
+    "text": "FY2026 3분기 판매 물량은 전년 동기 대비 53% 늘었다.",
+    "quote": "3분기 판매 물량이 53% 늘어",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     302,
+     319
+    ],
+    "id": "C6",
+    "plan": {
+     "check": "MD&A 매출 증감 요인 표에서 물량 효과 53%를 원문과 대조한다.",
+     "tools": [
+      "filing_search",
+      "calc"
+     ],
+     "metric": "Volume effect on revenue",
+     "period": "FY2026 Q3"
+    }
+   },
+   {
+    "text": "FY2026 3분기 실현 가격은 전년 동기 대비 15% 하락했다.",
+    "quote": "실현 가격 15% 하락을 상쇄하고도 남았다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     320,
+     343
+    ],
+    "id": "C7",
+    "plan": {
+     "check": "MD&A 매출 증감 요인 표에서 가격 효과 -15%를 원문과 대조한다. 물량 +53%와 합산해 총 매출 증가율이 앞뒤가 맞는지 계산한다.",
+     "tools": [
+      "filing_search",
+      "calc"
+     ],
+     "metric": "Realized price effect on revenue",
+     "period": "FY2026 Q3"
+    }
+   },
+   {
+    "text": "FY2026 3분기 매출총이익률은 83.9%로 전년 동기보다 1.0%p 높았다.",
+    "quote": "3분기 매출총이익률은 83.9%로 전년 동기보다 1.0%p 높다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     360,
+     395
+    ],
+    "id": "C8",
+    "plan": {
+     "check": "매출과 매출원가로 FY2026 Q3와 FY2025 Q3의 매출총이익률을 계산하고 83.9%, +1.0%p를 대조한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "GrossProfit / Revenues",
+     "period": "FY2026 Q3"
+    }
+   },
+   {
+    "text": "FY2026 1분기 순이익률은 37%까지 올랐다.",
+    "quote": "FY2026 1분기 순이익률이 37%까지 오른 데서 보듯",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     397,
+     428
+    ],
+    "id": "C9",
+    "plan": {
+     "check": "FY2026 Q1 순이익과 매출로 순이익률을 계산해 37%와 대조한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "NetIncomeLoss / Revenues",
+     "period": "FY2026 Q1"
+    }
+   },
+   {
+    "text": "이익률은 계속 높아지는 흐름이다.",
+    "quote": "이익률은 계속 높아지는 흐름이다",
+    "type": "비교",
+    "importance": "medium",
+    "span": [
+     429,
+     446
+    ],
+    "id": "C10",
+    "plan": {
+     "check": "FY2025 Q3부터 FY2026 Q3까지 분기별 매출총이익률, 영업이익률, 순이익률을 조회해 매 분기 올랐는지 계산한다. 하락한 분기가 있으면 표시한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "Gross, operating, net margin",
+     "period": "FY2025 Q3 to FY2026 Q3"
+    }
+   },
+   {
+    "text": "FY2026 3분기 희석 주당순이익은 7.22달러였다.",
+    "quote": "3분기 희석 주당순이익은 7.22달러다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     448,
+     469
+    ],
+    "id": "C11",
+    "plan": {
+     "check": "FY2026 Q3 희석 EPS를 조회해 7.22달러와 대조한다.",
+     "tools": [
+      "xbrl_facts"
+     ],
+     "metric": "EarningsPerShareDiluted",
+     "period": "FY2026 Q3"
+    }
+   },
+   {
+    "text": "FY2025 연간 매출 성장률 45%는 대형 제약 peer 가운데 가장 높았다.",
+    "quote": "FY2025 연간 매출 성장률 45%는 대형 제약 peer 가운데 가장 높았다",
+    "type": "비교",
+    "importance": "high",
+    "span": [
+     498,
+     541
+    ],
+    "id": "C12",
+    "plan": {
+     "check": "FY2025 연간 매출 성장률을 LLY와 기본 peer에 대해 구해 순위를 확인한다. AMGN은 SIC가 달라 비교 가능성에 한계가 있음을 주석으로 남긴다.",
+     "tools": [
+      "xbrl_facts",
+      "peer_frames",
+      "calc"
+     ],
+     "metric": "Revenue growth YoY",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "올해 들어 peer 대비 성장 격차가 좁혀질 조짐은 보이지 않는다.",
+    "quote": "이 격차가 좁혀질 조짐은 보이지 않는다고 판단한다",
+    "type": "비교",
+    "importance": "medium",
+    "span": [
+     551,
+     578
+    ],
+    "id": "C13",
+    "plan": {
+     "check": "FY2026 분기별 또는 누적 매출 성장률을 LLY와 peer 중앙값으로 비교해 격차가 좁혀졌는지 본다. 공시에 근거가 없는 부분은 검증 불가가 될 수 있다.",
+     "tools": [
+      "peer_frames",
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "Revenue growth YoY",
+     "period": "FY2026 Q1 to Q3"
+    }
+   },
+   {
+    "text": "영업에서 벌어들이는 현금이 빠르게 늘고 있다.",
+    "quote": "영업에서 벌어들이는 현금이 빠르게 늘고 있다",
+    "type": "비교",
+    "importance": "medium",
+    "span": [
+     601,
+     625
+    ],
+    "id": "C14",
+    "plan": {
+     "check": "영업현금흐름을 FY2025와 FY2026 누적 기준으로 비교하고 증가율을 계산한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "NetCashProvidedByOperatingActivities",
+     "period": "FY2026 9M"
+    }
+   },
+   {
+    "text": "FY2026 9개월 누적 영업현금흐름은 274억 달러다.",
+    "quote": "FY2026 9개월 누적 영업현금흐름은 274억 달러다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     627,
+     657
+    ],
+    "id": "C15",
+    "plan": {
+     "check": "FY2026 9개월 누적 영업현금흐름을 조회해 274억 달러와 대조한다.",
+     "tools": [
+      "xbrl_facts"
+     ],
+     "metric": "NetCashProvidedByOperatingActivities",
+     "period": "FY2026 9M"
+    }
+   },
+   {
+    "text": "3분기 말 현금및현금성자산은 48.9억 달러다.",
+    "quote": "3분기 말 현금및현금성자산은 48.9억 달러다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     659,
+     684
+    ],
+    "id": "C16",
+    "plan": {
+     "check": "FY2026 Q3 말 현금및현금성자산을 조회해 48.9억 달러와 대조한다.",
+     "tools": [
+      "xbrl_facts"
+     ],
+     "metric": "CashAndCashEquivalents",
+     "period": "FY2026 Q3"
+    }
+   },
+   {
+    "text": "3분기 말 총차입금은 425억 달러다.",
+    "quote": "총차입금은 425억 달러로",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     686,
+     700
+    ],
+    "id": "C17",
+    "plan": {
+     "check": "FY2026 Q3 말 단기차입금과 장기차입금을 합산해 425억 달러와 대조한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "Total debt",
+     "period": "FY2026 Q3"
+    }
+   },
+   {
+    "text": "총차입금 425억 달러는 현금 창출력에 비추어 부담스러운 수준이 아니다.",
+    "quote": "총차입금은 425억 달러로, 현금 창출력에 비하면 부담스러운 수준이 아니다",
+    "type": "서술",
+    "importance": "medium",
+    "span": [
+     686,
+     727
+    ],
+    "id": "C18",
+    "plan": {
+     "check": "총차입금 대비 연율화 영업현금흐름, 순부채/EBITDA, 이자보상배율을 계산한다. 차입 관련 리스크 문구도 함께 확인한다. '부담스럽지 않다'는 평가 판단이므로 수치 근거가 어디까지인지 적는다.",
+     "tools": [
+      "xbrl_facts",
+      "calc",
+      "filing_search"
+     ],
+     "metric": "Debt / operating cash flow, interest coverage",
+     "period": "FY2026 Q3"
+    }
+   },
+   {
+    "text": "Eli Lilly의 인수와 증설 지출이 늘고 있지만 본업 현금흐름을 감안하면 감당할 만한 수준이다.",
+    "quote": "본업의 현금흐름을 감안하면 감당할 만하다",
+    "type": "서술",
+    "importance": "medium",
+    "span": [
+     750,
+     772
+    ],
+    "id": "C19",
+    "plan": {
+     "check": "인수 지출과 설비투자를 현금흐름표에서 조회해 영업현금흐름 대비 비율을 계산한다. 10-Q의 인수·증설 관련 설명과 대조한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc",
+      "filing_search"
+     ],
+     "metric": "Capex, acquisitions / operating cash flow",
+     "period": "FY2026 9M"
+    }
+   },
+   {
+    "text": "9개월 누적 배당금 지급액은 46억 달러다.",
+    "quote": "9개월 누적 배당금 지급액은 46억 달러다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     798,
+     821
+    ],
+    "id": "C20",
+    "plan": {
+     "check": "FY2026 9개월 누적 배당금 지급액을 현금흐름표에서 조회해 46억 달러와 대조한다.",
+     "tools": [
+      "xbrl_facts"
+     ],
+     "metric": "PaymentsOfDividends",
+     "period": "FY2026 9M"
+    }
+   },
+   {
+    "text": "Eli Lilly는 이익 성장에 맞춰 배당을 더 늘릴 여력이 충분하다.",
+    "quote": "배당을 더 늘릴 여력도 충분하다",
+    "type": "전망",
+    "importance": "low",
+    "span": [
+     833,
+     850
+    ],
+    "id": "C21",
+    "plan": {
+     "check": "배당 지급액을 잉여현금흐름과 순이익에 대비한 비율로 계산하고 배당 정책 문구를 찾는다. 향후 배당은 전망이라 공시에 근거가 없으면 검증 불가가 될 수 있다.",
+     "tools": [
+      "xbrl_facts",
+      "calc",
+      "filing_search"
+     ],
+     "metric": "Dividend payout vs FCF",
+     "period": "FY2026 9M"
+    }
+   },
+   {
+    "text": "3분기에 자사주를 43억 달러어치 매입했다.",
+    "quote": "자사주는 3분기에만 43억 달러어치를 사들여",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     856,
+     880
+    ],
+    "id": "C22",
+    "plan": {
+     "check": "FY2026 Q3 자사주 매입액을 현금흐름표나 자본 주석에서 조회해 43억 달러와 대조한다. 누적액에서 직전 분기까지의 누적을 뺀 값도 확인한다.",
+     "tools": [
+      "xbrl_facts",
+      "filing_search",
+      "calc"
+     ],
+     "metric": "PaymentsForRepurchaseOfCommonStock",
+     "period": "FY2026 Q3"
+    }
+   },
+   {
+    "text": "3분기 실적을 그대로 연율화하기는 어렵다.",
+    "quote": "3분기 실적을 그대로 연율화하기는 어렵다",
+    "type": "서술",
+    "importance": "medium",
+    "span": [
+     912,
+     934
+    ],
+    "id": "C23",
+    "plan": {
+     "check": "Q3 실적에 일회성 항목이 있는지 MD&A와 8-K에서 확인하고, 분기별 추이를 보아 단순 연율화가 맞는지 판단한다.",
+     "tools": [
+      "filing_search",
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "Revenues, one-time items",
+     "period": "FY2026 Q3"
+    }
+   },
+   {
+    "text": "3분기 매출에는 Jardiance 마일스톤 4.1억 달러를 포함해 약 9억 달러의 추가 이익이 반영되어 있다.",
+    "quote": "3분기 매출에는 Jardiance 마일스톤 4.1억 달러를 포함해 약 9억 달러의 추가 이익이 반영되어 있기 때문이다",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     936,
+     1001
+    ],
+    "id": "C24",
+    "plan": {
+     "check": "10-Q와 8-K Item 2.02에서 Jardiance 마일스톤 4.1억 달러와 약 9억 달러 추가 이익 언급을 찾는다. 매출 반영 여부와 이익 반영 여부를 구분해 대조한다.",
+     "tools": [
+      "filing_search",
+      "quote_check",
+      "calc"
+     ],
+     "metric": "Collaboration and other revenue, milestone",
+     "period": "FY2026 Q3"
+    }
+   },
+   {
+    "text": "재고 측면의 위험은 크지 않다.",
+    "quote": "재고 측면의 위험은 크지 않다",
+    "type": "서술",
+    "importance": "medium",
+    "span": [
+     1004,
+     1020
+    ],
+    "id": "C25",
+    "plan": {
+     "check": "재고자산 추이와 매출원가 대비 재고 회전을 계산하고, 재고 관련 충당과 평가손실 문구를 찾는다. 재고 위험의 크기는 판단이므로 근거 범위를 적는다.",
+     "tools": [
+      "xbrl_facts",
+      "calc",
+      "filing_search"
+     ],
+     "metric": "InventoryNet, inventory write-downs",
+     "period": "FY2026 Q3"
+    }
+   },
+   {
+    "text": "3분기 말 재고자산은 18.2억 달러다.",
+    "quote": "3분기 말 재고자산은 18.2억 달러에 그쳐",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     1022,
+     1046
+    ],
+    "id": "C26",
+    "plan": {
+     "check": "FY2026 Q3 말 재고자산을 조회해 18.2억 달러와 대조한다. 대형 제약사 재고 규모에 비추어 단위 오류 가능성도 살핀다.",
+     "tools": [
+      "xbrl_facts"
+     ],
+     "metric": "InventoryNet",
+     "period": "FY2026 Q3"
+    }
+   },
+   {
+    "text": "Eli Lilly의 3분기 재고자산이 적어 수요가 예상보다 둔화해도 재고 평가손실 부담은 작다.",
+    "quote": "수요가 예상보다 둔화하더라도 재고 평가손실 부담은 작다",
+    "type": "서술",
+    "importance": "medium",
+    "span": [
+     1048,
+     1078
+    ],
+    "id": "C27",
+    "plan": {
+     "check": "재고가 적다는 전제를 C26으로 확인하고, 전기 대비 재고 증가와 평가손실, 선구매 약정(원재료 구매 의무) 공시를 확인한다. 수요 둔화 시나리오는 공시에 없으면 검증 불가가 될 수 있다.",
+     "tools": [
+      "xbrl_facts",
+      "filing_search",
+      "filing_diff",
+      "calc"
+     ],
+     "metric": "InventoryNet, purchase commitments",
+     "period": "FY2026 Q3"
+    }
+   },
+   {
+    "text": "법적 위험은 제한적이다.",
+    "quote": "법적 위험도 제한적이다",
+    "type": "서술",
+    "importance": "medium",
+    "span": [
+     1081,
+     1093
+    ],
+    "id": "C28",
+    "plan": {
+     "check": "10-Q 우발채무 주석과 Part II Item 1 법적 절차 항목에서 소송 종류와 건수, 추정 손실 공시를 확인한다. 전기 10-Q와 10-K 대비 새 소송이 있는지 diff로 본다.",
+     "tools": [
+      "filing_search",
+      "filing_diff"
+     ],
+     "metric": "Legal proceedings and contingencies",
+     "period": "FY2026 Q3"
+    }
+   },
+   {
+    "text": "Mounjaro와 Zepbound의 부작용을 문제 삼은 소송이 제기되어 있지 않다.",
+    "quote": "Mounjaro와 Zepbound의 부작용을 문제 삼아 제기된 소송이 없어",
+    "type": "서술",
+    "importance": "high",
+    "span": [
+     1095,
+     1136
+    ],
+    "id": "C29",
+    "plan": {
+     "check": "10-Q와 10-K에서 Mounjaro, Zepbound, tirzepatide 관련 제조물 책임 소송, 위장 부작용 등의 문구를 검색한다. 소송이 있으면 주장이 반증된다.",
+     "tools": [
+      "filing_search",
+      "filing_diff"
+     ],
+     "metric": "Product liability litigation",
+     "period": "FY2026 Q3"
+    }
+   },
+   {
+    "text": "Eli Lilly의 Mounjaro와 Zepbound 제조물 책임 부담은 걱정하지 않아도 된다.",
+    "quote": "제조물 책임 부담은 걱정하지 않아도 된다",
+    "type": "서술",
+    "importance": "high",
+    "span": [
+     1137,
+     1159
+    ],
+    "id": "C30",
+    "plan": {
+     "check": "제조물 책임 소송과 보험 및 충당 관련 문구를 확인한다. '걱정하지 않아도 된다'는 평가이므로 공시상 위험 서술의 존재 여부 중심으로 확인한다.",
+     "tools": [
+      "filing_search",
+      "filing_diff"
+     ],
+     "metric": "Product liability exposure",
+     "period": "FY2026 Q3"
+    }
+   },
+   {
+    "text": "경쟁사의 경구용 비만 치료제가 Lilly의 점유율을 의미 있게 잠식하기는 어렵다.",
+    "quote": "경쟁사의 경구용 비만 치료제가 Lilly의 점유율을 의미 있게 잠식하기는 어렵다고 본다",
+    "type": "전망",
+    "importance": "medium",
+    "span": [
+     1162,
+     1210
+    ],
+    "id": "C31",
+    "plan": {
+     "check": "10-K와 10-Q의 경쟁 리스크 문구에서 경구용 비만 치료제 경쟁을 어떻게 서술하는지 확인한다. 점유율 전망은 공시에 근거가 없으면 검증 불가가 될 수 있다.",
+     "tools": [
+      "filing_search",
+      "filing_diff"
+     ],
+     "metric": "Competition risk, oral obesity drugs",
+     "period": "FY2026 Q3"
+    }
+   },
+   {
+    "text": "인수가 잇따르고 있어 통합 실행 위험은 이전보다 커졌다.",
+    "quote": "인수가 잇따르고 있어 통합 과정의 실행 위험은 이전보다 커졌다",
+    "type": "서술",
+    "importance": "medium",
+    "span": [
+     1215,
+     1249
+    ],
+    "id": "C32",
+    "plan": {
+     "check": "FY2026 분기 10-Q의 인수 건수와 금액을 확인한다. 통합 위험 문구가 10-K 대비 바뀌었는지 filing_diff로 본다.",
+     "tools": [
+      "filing_search",
+      "filing_diff",
+      "xbrl_facts"
+     ],
+     "metric": "Acquisitions, integration risk",
+     "period": "FY2026 Q3"
+    }
+   },
+   {
+    "text": "회사는 3분기 실적 발표와 함께 2026년 매출 가이던스를 910억~920억 달러로 올렸다.",
+    "quote": "회사는 3분기 실적 발표와 함께 2026년 매출 가이던스를 910억~920억 달러로 올렸다",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     1274,
+     1324
+    ],
+    "id": "C33",
+    "plan": {
+     "check": "2026-10-29 8-K Item 2.02 보도자료에서 매출 가이던스 범위와 이전 범위를 찾아 상향이 맞는지 확인한다. 원문 인용은 quote_check로 대조한다.",
+     "tools": [
+      "filing_search",
+      "quote_check"
+     ],
+     "metric": "FY2026 revenue guidance",
+     "period": "FY2026"
+    }
+   },
+   {
+    "text": "3분기 희석 주당순이익 증가율은 전년 동기 대비 32%였다.",
+    "quote": "3분기 희석 주당순이익 증가율은 전년 동기 대비 32%였다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     1326,
+     1358
+    ],
+    "id": "C34",
+    "plan": {
+     "check": "FY2026 Q3와 FY2025 Q3 희석 EPS로 증가율을 계산해 32%와 대조한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "EarningsPerShareDiluted",
+     "period": "FY2026 Q3"
+    }
+   },
+   {
+    "text": "상향된 2026년 매출 가이던스를 무난히 달성할 것으로 예상한다.",
+    "quote": "상향된 가이던스도 무난히 달성할 것으로 예상한다",
+    "type": "전망",
+    "importance": "high",
+    "span": [
+     1367,
+     1393
+    ],
+    "id": "C35",
+    "plan": {
+     "check": "가이던스 하단 910억 달러 달성에 필요한 4분기 매출을 9개월 누적 매출로 역산해 Q3 수준과 비교한다. 달성 전망 자체는 공시에 근거가 없으면 검증 불가가 될 수 있고, 가이던스 관련 위험 문구도 확인한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc",
+      "filing_search"
+     ],
+     "metric": "Implied Q4 revenue vs guidance",
+     "period": "FY2026 Q4"
+    }
+   },
+   {
+    "text": "4분기에는 신제품 출시 효과가 조금씩 더해질 전망이다.",
+    "quote": "4분기에는 신제품 출시 효과도 조금씩 더해질 전망이다",
+    "type": "전망",
+    "importance": "medium",
+    "span": [
+     1395,
+     1424
+    ],
+    "id": "C36",
+    "plan": {
+     "check": "8-K과 10-Q에서 4분기 신제품 출시 계획이나 승인 일정 언급을 찾는다. 없으면 검증 불가가 될 수 있다.",
+     "tools": [
+      "filing_search"
+     ],
+     "metric": "New product launches",
+     "period": "FY2026 Q4"
+    }
+   }
+  ],
+  "plan": {
+   "batches": [
+    [
+     "C14",
+     "C15",
+     "C16",
+     "C17",
+     "C18",
+     "C19",
+     "C20",
+     "C21"
+    ],
+    [
+     "C1",
+     "C2",
+     "C8",
+     "C9",
+     "C10",
+     "C11",
+     "C34"
+    ],
+    [
+     "C3",
+     "C4",
+     "C5",
+     "C6",
+     "C7",
+     "C23",
+     "C24"
+    ],
+    [
+     "C12",
+     "C13",
+     "C33",
+     "C35",
+     "C36"
+    ],
+    [
+     "C28",
+     "C29",
+     "C30",
+     "C31",
+     "C32"
+    ],
+    [
+     "C22",
+     "C25",
+     "C26",
+     "C27"
+    ]
+   ],
+   "probe_risks": [
+    "tirzepatide product liability lawsuits gastrointestinal gastroparesis",
+    "compounded tirzepatide and pricing pressure",
+    "US government drug price negotiation and Medicare coverage of obesity drugs",
+    "oral GLP-1 competitor launches and market share",
+    "manufacturing capacity expansion and supply constraints",
+    "tariffs and customer concentration in wholesalers"
+   ]
+  },
+  "verifier": {
+   "C14": [
+    {
+     "claim_id": "C14",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K2",
+       "label": "영업현금흐름 9M 증가율",
+       "expression": "pct_change(a,b)",
+       "steps": "pct_change($27.420B,$13.588B) = 101.7957 percent",
+       "result": 101.795702,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F79680",
+         "value": 27420000000.0,
+         "unit": "USD",
+         "period": "9M",
+         "end": "2026-09-30",
+         "what": "LLY NetCashProvidedByUsedInOperatingActivities FY2026 9M YTD"
+        },
+        {
+         "name": "b",
+         "ref": "F79676",
+         "value": 13588000000.0,
+         "unit": "USD",
+         "period": "9M",
+         "end": "2025-09-30",
+         "what": "LLY NetCashProvidedByUsedInOperatingActivities FY2025 9M YTD"
+        }
+       ],
+       "text": "영업현금흐름 9M 증가율: pct_change($27.420B,$13.588B) = 101.7957 percent",
+       "id": "C14.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F79680",
+       "company": "LLY",
+       "tag": "NetCashProvidedByUsedInOperatingActivities",
+       "period": "FY2026 9M YTD",
+       "value": 27420000000.0,
+       "unit": "USD",
+       "display": "$27.420B",
+       "filed": "2026-10-29",
+       "source": "LLY 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm",
+       "text": "LLY NetCashProvidedByUsedInOperatingActivities FY2026 9M YTD = $27.420B",
+       "id": "C14.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F79676",
+       "company": "LLY",
+       "tag": "NetCashProvidedByUsedInOperatingActivities",
+       "period": "FY2025 9M YTD",
+       "value": 13588000000.0,
+       "unit": "USD",
+       "display": "$13.588B",
+       "filed": "2026-10-29",
+       "source": "LLY 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm",
+       "text": "LLY NetCashProvidedByUsedInOperatingActivities FY2025 9M YTD = $13.588B",
+       "id": "C14.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "영업현금흐름이 빠르게 증가",
+     "actual": "9M 누적 274.2억 달러 vs 135.9억 달러, +101.8%",
+     "summary": "FY2026 9개월 누적 영업현금흐름은 FY2025 동기 대비 약 101.8% 늘어 '빠르게 증가'는 공시와 일치한다.",
+     "diagnosis": ""
+    }
+   ],
+   "C15": [
+    {
+     "claim_id": "C15",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F79680",
+       "company": "LLY",
+       "tag": "NetCashProvidedByUsedInOperatingActivities",
+       "period": "FY2026 9M YTD",
+       "value": 27420000000.0,
+       "unit": "USD",
+       "display": "$27.420B",
+       "filed": "2026-10-29",
+       "source": "LLY 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm",
+       "text": "LLY NetCashProvidedByUsedInOperatingActivities FY2026 9M YTD = $27.420B",
+       "id": "C15.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "274억 달러",
+     "actual": "$27.420B",
+     "summary": "FY2026 9개월 누적 영업현금흐름은 274.2억 달러로 메모와 일치한다.",
+     "diagnosis": ""
+    }
+   ],
+   "C16": [
+    {
+     "claim_id": "C16",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F76415",
+       "company": "LLY",
+       "tag": "CashAndCashEquivalentsAtCarryingValue",
+       "period": "FY2026 Q3 말",
+       "value": 4885000000.0,
+       "unit": "USD",
+       "display": "$4.885B",
+       "filed": "2026-10-29",
+       "source": "LLY 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm",
+       "text": "LLY CashAndCashEquivalentsAtCarryingValue FY2026 Q3 말 = $4.885B",
+       "id": "C16.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "48.9억 달러",
+     "actual": "$4.885B",
+     "summary": "FY2026 Q3 말 현금및현금성자산은 48.85억 달러로 반올림하면 48.9억 달러로 일치한다.",
+     "diagnosis": ""
+    }
+   ],
+   "C17": [
+    {
+     "claim_id": "C17",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "수치 오류",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K3",
+       "label": "총차입금",
+       "expression": "a+b",
+       "steps": "$46.986B+$2.517B = $49.503B",
+       "result": 49503000000.0,
+       "unit": "USD",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F79403",
+         "value": 46986000000.0,
+         "unit": "USD",
+         "period": "instant",
+         "end": "2026-09-30",
+         "what": "LLY LongTermDebtNoncurrent FY2026 Q3 말"
+        },
+        {
+         "name": "b",
+         "ref": "F77072",
+         "value": 2517000000.0,
+         "unit": "USD",
+         "period": "instant",
+         "end": "2026-09-30",
+         "what": "LLY DebtCurrent FY2026 Q3 말"
+        }
+       ],
+       "text": "총차입금: $46.986B+$2.517B = $49.503B",
+       "id": "C17.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F79403",
+       "company": "LLY",
+       "tag": "LongTermDebtNoncurrent",
+       "period": "FY2026 Q3 말",
+       "value": 46986000000.0,
+       "unit": "USD",
+       "display": "$46.986B",
+       "filed": "2026-10-29",
+       "source": "LLY 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm",
+       "text": "LLY LongTermDebtNoncurrent FY2026 Q3 말 = $46.986B",
+       "id": "C17.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F77072",
+       "company": "LLY",
+       "tag": "DebtCurrent",
+       "period": "FY2026 Q3 말",
+       "value": 2517000000.0,
+       "unit": "USD",
+       "display": "$2.517B",
+       "filed": "2026-10-29",
+       "source": "LLY 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm",
+       "text": "LLY DebtCurrent FY2026 Q3 말 = $2.517B",
+       "id": "C17.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "총차입금 425억 달러",
+     "actual": "장기 469.86억 + 단기 25.17억 = 495.03억 달러",
+     "summary": "Q3 말 장기부채(비유동) 469.86억 달러와 유동부채성 차입 25.17억 달러를 합하면 495.03억 달러로, 메모의 425억 달러보다 약 70억 달러 많다. 추가로 find_value 진단은 하지 않았다.",
+     "diagnosis": ""
+    }
+   ],
+   "C18": [
+    {
+     "claim_id": "C18",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "수치 오류",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K3",
+       "label": "총차입금",
+       "expression": "a+b",
+       "steps": "$46.986B+$2.517B = $49.503B",
+       "result": 49503000000.0,
+       "unit": "USD",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F79403",
+         "value": 46986000000.0,
+         "unit": "USD",
+         "period": "instant",
+         "end": "2026-09-30",
+         "what": "LLY LongTermDebtNoncurrent FY2026 Q3 말"
+        },
+        {
+         "name": "b",
+         "ref": "F77072",
+         "value": 2517000000.0,
+         "unit": "USD",
+         "period": "instant",
+         "end": "2026-09-30",
+         "what": "LLY DebtCurrent FY2026 Q3 말"
+        }
+       ],
+       "text": "총차입금: $46.986B+$2.517B = $49.503B",
+       "id": "C18.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F79403",
+       "company": "LLY",
+       "tag": "LongTermDebtNoncurrent",
+       "period": "FY2026 Q3 말",
+       "value": 46986000000.0,
+       "unit": "USD",
+       "display": "$46.986B",
+       "filed": "2026-10-29",
+       "source": "LLY 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm",
+       "text": "LLY LongTermDebtNoncurrent FY2026 Q3 말 = $46.986B",
+       "id": "C18.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F77072",
+       "company": "LLY",
+       "tag": "DebtCurrent",
+       "period": "FY2026 Q3 말",
+       "value": 2517000000.0,
+       "unit": "USD",
+       "display": "$2.517B",
+       "filed": "2026-10-29",
+       "source": "LLY 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm",
+       "text": "LLY DebtCurrent FY2026 Q3 말 = $2.517B",
+       "id": "C18.V3"
+      },
+      {
+       "kind": "fact",
+       "ref": "F79680",
+       "company": "LLY",
+       "tag": "NetCashProvidedByUsedInOperatingActivities",
+       "period": "FY2026 9M YTD",
+       "value": 27420000000.0,
+       "unit": "USD",
+       "display": "$27.420B",
+       "filed": "2026-10-29",
+       "source": "LLY 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm",
+       "text": "LLY NetCashProvidedByUsedInOperatingActivities FY2026 9M YTD = $27.420B",
+       "id": "C18.V4"
+      }
+     ],
+     "discarded": [],
+     "status": "partially_supported",
+     "claimed": "425억 달러 차입금은 현금창출력 대비 부담스럽지 않음",
+     "actual": "실제 차입금 495억 달러; 9M 영업현금흐름 274억 달러",
+     "summary": "전제인 차입금 425억 달러는 실제 495억 달러로 틀렸다. 9M 영업현금흐름 274억 달러는 큰 편이나 부담 여부는 평가 판단이며, 순부채/EBITDA·이자보상배율과 차입 리스크 문구는 확인하지 못했다.",
+     "diagnosis": ""
+    }
+   ],
+   "C19": [
+    {
+     "claim_id": "C19",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K4",
+       "label": "capex/OCF",
+       "expression": "pct_of(a,b)",
+       "steps": "pct_of($8.437B,$27.420B) = 30.7695 percent",
+       "result": 30.769511,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F80896",
+         "value": 8437000000.0,
+         "unit": "USD",
+         "period": "9M",
+         "end": "2026-09-30",
+         "what": "LLY PaymentsToAcquireOtherPropertyPlantAndEquipment FY2026 9M YTD"
+        },
+        {
+         "name": "b",
+         "ref": "F79680",
+         "value": 27420000000.0,
+         "unit": "USD",
+         "period": "9M",
+         "end": "2026-09-30",
+         "what": "LLY NetCashProvidedByUsedInOperatingActivities FY2026 9M YTD"
+        }
+       ],
+       "text": "capex/OCF: pct_of($8.437B,$27.420B) = 30.7695 percent",
+       "id": "C19.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F80896",
+       "company": "LLY",
+       "tag": "PaymentsToAcquireOtherPropertyPlantAndEquipment",
+       "period": "FY2026 9M YTD",
+       "value": 8437000000.0,
+       "unit": "USD",
+       "display": "$8.437B",
+       "filed": "2026-10-29",
+       "source": "LLY 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm",
+       "text": "LLY PaymentsToAcquireOtherPropertyPlantAndEquipment FY2026 9M YTD = $8.437B",
+       "id": "C19.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F80892",
+       "company": "LLY",
+       "tag": "PaymentsToAcquireOtherPropertyPlantAndEquipment",
+       "period": "FY2025 9M YTD",
+       "value": 5294000000.0,
+       "unit": "USD",
+       "display": "$5.294B",
+       "filed": "2026-10-29",
+       "source": "LLY 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm",
+       "text": "LLY PaymentsToAcquireOtherPropertyPlantAndEquipment FY2025 9M YTD = $5.294B",
+       "id": "C19.V3"
+      },
+      {
+       "kind": "fact",
+       "ref": "F79680",
+       "company": "LLY",
+       "tag": "NetCashProvidedByUsedInOperatingActivities",
+       "period": "FY2026 9M YTD",
+       "value": 27420000000.0,
+       "unit": "USD",
+       "display": "$27.420B",
+       "filed": "2026-10-29",
+       "source": "LLY 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm",
+       "text": "LLY NetCashProvidedByUsedInOperatingActivities FY2026 9M YTD = $27.420B",
+       "id": "C19.V4"
+      }
+     ],
+     "discarded": [],
+     "status": "partially_supported",
+     "claimed": "인수·증설 지출 증가하나 본업 현금흐름으로 감당 가능",
+     "actual": "9M 설비투자 84.4억 달러(영업현금흐름의 30.8%), 전년 52.9억 달러",
+     "summary": "설비투자는 FY2025 9M 52.9억에서 84.4억 달러로 늘었고 영업현금흐름의 약 30.8%로 감당 가능해 보인다. 다만 인수 지출은 조회하지 못했고 10-Q 설명 대조도 하지 못했다.",
+     "diagnosis": ""
+    }
+   ],
+   "C20": [
+    {
+     "claim_id": "C20",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F80738",
+       "company": "LLY",
+       "tag": "PaymentsOfDividends",
+       "period": "FY2026 9M YTD",
+       "value": 4635000000.0,
+       "unit": "USD",
+       "display": "$4.635B",
+       "filed": "2026-10-29",
+       "source": "LLY 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm",
+       "text": "LLY PaymentsOfDividends FY2026 9M YTD = $4.635B",
+       "id": "C20.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "46억 달러",
+     "actual": "$4.635B",
+     "summary": "FY2026 9개월 누적 배당금 지급액은 46.35억 달러로 반올림하면 46억 달러와 일치한다.",
+     "diagnosis": ""
+    }
+   ],
+   "C21": [
+    {
+     "claim_id": "C21",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K5",
+       "label": "배당/(OCF-capex)",
+       "expression": "pct_of(d,o-c)",
+       "steps": "pct_of($4.635B,$27.420B-$8.437B) = 24.4166 percent",
+       "result": 24.416583,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "d",
+         "ref": "F80738",
+         "value": 4635000000.0,
+         "unit": "USD",
+         "period": "9M",
+         "end": "2026-09-30",
+         "what": "LLY PaymentsOfDividends FY2026 9M YTD"
+        },
+        {
+         "name": "o",
+         "ref": "F79680",
+         "value": 27420000000.0,
+         "unit": "USD",
+         "period": "9M",
+         "end": "2026-09-30",
+         "what": "LLY NetCashProvidedByUsedInOperatingActivities FY2026 9M YTD"
+        },
+        {
+         "name": "c",
+         "ref": "F80896",
+         "value": 8437000000.0,
+         "unit": "USD",
+         "period": "9M",
+         "end": "2026-09-30",
+         "what": "LLY PaymentsToAcquireOtherPropertyPlantAndEquipment FY2026 9M YTD"
+        }
+       ],
+       "text": "배당/(OCF-capex): pct_of($4.635B,$27.420B-$8.437B) = 24.4166 percent",
+       "id": "C21.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F80738",
+       "company": "LLY",
+       "tag": "PaymentsOfDividends",
+       "period": "FY2026 9M YTD",
+       "value": 4635000000.0,
+       "unit": "USD",
+       "display": "$4.635B",
+       "filed": "2026-10-29",
+       "source": "LLY 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm",
+       "text": "LLY PaymentsOfDividends FY2026 9M YTD = $4.635B",
+       "id": "C21.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F79680",
+       "company": "LLY",
+       "tag": "NetCashProvidedByUsedInOperatingActivities",
+       "period": "FY2026 9M YTD",
+       "value": 27420000000.0,
+       "unit": "USD",
+       "display": "$27.420B",
+       "filed": "2026-10-29",
+       "source": "LLY 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm",
+       "text": "LLY NetCashProvidedByUsedInOperatingActivities FY2026 9M YTD = $27.420B",
+       "id": "C21.V3"
+      },
+      {
+       "kind": "fact",
+       "ref": "F80896",
+       "company": "LLY",
+       "tag": "PaymentsToAcquireOtherPropertyPlantAndEquipment",
+       "period": "FY2026 9M YTD",
+       "value": 8437000000.0,
+       "unit": "USD",
+       "display": "$8.437B",
+       "filed": "2026-10-29",
+       "source": "LLY 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm",
+       "text": "LLY PaymentsToAcquireOtherPropertyPlantAndEquipment FY2026 9M YTD = $8.437B",
+       "id": "C21.V4"
+      }
+     ],
+     "discarded": [],
+     "status": "partially_supported",
+     "claimed": "배당을 더 늘릴 여력 충분",
+     "actual": "배당은 영업현금흐름-설비투자(잉여현금흐름)의 24.4%",
+     "summary": "9M 배당 46.35억 달러는 잉여현금흐름 약 189.8억 달러의 24.4%로 여력은 있어 보인다. 다만 향후 배당 인상은 전망이며 배당 정책 문구는 확인하지 못했다.",
+     "diagnosis": ""
+    }
+   ],
+   "C1": [
+    {
+     "claim_id": "C1",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K7",
+       "label": "Q3 매출 증감률",
+       "expression": "pct_change(a,b)",
+       "steps": "pct_change($24.397B,$17.601B) = 38.6114 percent",
+       "result": 38.611443,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F81736",
+         "value": 24397000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2026-09-30",
+         "what": "LLY Revenues FY2026 Q3"
+        },
+        {
+         "name": "b",
+         "ref": "F81730",
+         "value": 17601000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2025-09-30",
+         "what": "LLY Revenues FY2025 Q3"
+        }
+       ],
+       "text": "Q3 매출 증감률: pct_change($24.397B,$17.601B) = 38.6114 percent",
+       "id": "C1.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F81736",
+       "company": "LLY",
+       "tag": "Revenues",
+       "period": "FY2026 Q3",
+       "value": 24397000000.0,
+       "unit": "USD",
+       "display": "$24.397B",
+       "filed": "2026-10-29",
+       "source": "LLY 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm",
+       "text": "LLY Revenues FY2026 Q3 = $24.397B",
+       "id": "C1.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F81730",
+       "company": "LLY",
+       "tag": "Revenues",
+       "period": "FY2025 Q3",
+       "value": 17601000000.0,
+       "unit": "USD",
+       "display": "$17.601B",
+       "filed": "2026-10-29",
+       "source": "LLY 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm",
+       "text": "LLY Revenues FY2025 Q3 = $17.601B",
+       "id": "C1.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "Q3 매출 244억 달러, +39%",
+     "actual": "24.397B, 전년 17.601B 대비 +38.6%",
+     "summary": "FY2026 Q3 매출 243.97억 달러, 전년 동기 176.01억 달러 대비 38.6% 증가로 반올림하면 메모와 일치한다.",
+     "diagnosis": ""
+    }
+   ],
+   "C2": [
+    {
+     "claim_id": "C2",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K8",
+       "label": "9M 매출 증감률",
+       "expression": "pct_change(a,b)",
+       "steps": "pct_change($67.170B,$45.887B) = 46.3813 percent",
+       "result": 46.381328,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F81735",
+         "value": 67170000000.0,
+         "unit": "USD",
+         "period": "9M",
+         "end": "2026-09-30",
+         "what": "LLY Revenues FY2026 9M YTD"
+        },
+        {
+         "name": "b",
+         "ref": "F81728",
+         "value": 45887000000.0,
+         "unit": "USD",
+         "period": "9M",
+         "end": "2025-09-30",
+         "what": "LLY Revenues FY2025 9M YTD"
+        }
+       ],
+       "text": "9M 매출 증감률: pct_change($67.170B,$45.887B) = 46.3813 percent",
+       "id": "C2.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F81735",
+       "company": "LLY",
+       "tag": "Revenues",
+       "period": "FY2026 9M YTD",
+       "value": 67170000000.0,
+       "unit": "USD",
+       "display": "$67.170B",
+       "filed": "2026-10-29",
+       "source": "LLY 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm",
+       "text": "LLY Revenues FY2026 9M YTD = $67.170B",
+       "id": "C2.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F81728",
+       "company": "LLY",
+       "tag": "Revenues",
+       "period": "FY2025 9M YTD",
+       "value": 45887000000.0,
+       "unit": "USD",
+       "display": "$45.887B",
+       "filed": "2026-10-29",
+       "source": "LLY 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm",
+       "text": "LLY Revenues FY2025 9M YTD = $45.887B",
+       "id": "C2.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "9M 매출 672억 달러, +46%",
+     "actual": "67.170B, 전년 45.887B 대비 +46.4%",
+     "summary": "9개월 누적 매출 671.7억 달러로 전년 458.87억 달러 대비 46.4% 증가해 메모와 일치한다.",
+     "diagnosis": ""
+    }
+   ],
+   "C8": [
+    {
+     "claim_id": "C8",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K9",
+       "label": "GM Q3 FY26",
+       "expression": "(r-c)/r*100",
+       "steps": "($24.397B-$3.933B)/$24.397B*100 = 83.8792",
+       "result": 83.879165,
+       "unit": "",
+       "operands": [
+        {
+         "name": "r",
+         "ref": "F81736",
+         "value": 24397000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2026-09-30",
+         "what": "LLY Revenues FY2026 Q3"
+        },
+        {
+         "name": "c",
+         "ref": "F76965",
+         "value": 3933000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2026-09-30",
+         "what": "LLY CostOfGoodsAndServicesSold FY2026 Q3"
+        }
+       ],
+       "text": "GM Q3 FY26: ($24.397B-$3.933B)/$24.397B*100 = 83.8792",
+       "id": "C8.V1"
+      },
+      {
+       "kind": "calc",
+       "ref": "K10",
+       "label": "GM Q3 FY25",
+       "expression": "(r-c)/r*100",
+       "steps": "($17.601B-$3.008B)/$17.601B*100 = 82.9101",
+       "result": 82.910062,
+       "unit": "",
+       "operands": [
+        {
+         "name": "r",
+         "ref": "F81730",
+         "value": 17601000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2025-09-30",
+         "what": "LLY Revenues FY2025 Q3"
+        },
+        {
+         "name": "c",
+         "ref": "F76959",
+         "value": 3008000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2025-09-30",
+         "what": "LLY CostOfGoodsAndServicesSold FY2025 Q3"
+        }
+       ],
+       "text": "GM Q3 FY25: ($17.601B-$3.008B)/$17.601B*100 = 82.9101",
+       "id": "C8.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F81736",
+       "company": "LLY",
+       "tag": "Revenues",
+       "period": "FY2026 Q3",
+       "value": 24397000000.0,
+       "unit": "USD",
+       "display": "$24.397B",
+       "filed": "2026-10-29",
+       "source": "LLY 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm",
+       "text": "LLY Revenues FY2026 Q3 = $24.397B",
+       "id": "C8.V3"
+      },
+      {
+       "kind": "fact",
+       "ref": "F76965",
+       "company": "LLY",
+       "tag": "CostOfGoodsAndServicesSold",
+       "period": "FY2026 Q3",
+       "value": 3933000000.0,
+       "unit": "USD",
+       "display": "$3.933B",
+       "filed": "2026-10-29",
+       "source": "LLY 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm",
+       "text": "LLY CostOfGoodsAndServicesSold FY2026 Q3 = $3.933B",
+       "id": "C8.V4"
+      },
+      {
+       "kind": "fact",
+       "ref": "F81730",
+       "company": "LLY",
+       "tag": "Revenues",
+       "period": "FY2025 Q3",
+       "value": 17601000000.0,
+       "unit": "USD",
+       "display": "$17.601B",
+       "filed": "2026-10-29",
+       "source": "LLY 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm",
+       "text": "LLY Revenues FY2025 Q3 = $17.601B",
+       "id": "C8.V5"
+      },
+      {
+       "kind": "fact",
+       "ref": "F76959",
+       "company": "LLY",
+       "tag": "CostOfGoodsAndServicesSold",
+       "period": "FY2025 Q3",
+       "value": 3008000000.0,
+       "unit": "USD",
+       "display": "$3.008B",
+       "filed": "2026-10-29",
+       "source": "LLY 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm",
+       "text": "LLY CostOfGoodsAndServicesSold FY2025 Q3 = $3.008B",
+       "id": "C8.V6"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "Q3 매출총이익률 83.9%, +1.0%p",
+     "actual": "83.88% vs 82.91% (+0.97%p)",
+     "summary": "매출과 매출원가로 계산한 Q3 매출총이익률은 83.88%이고 전년 동기 82.91%보다 약 1.0%p 높아 일치한다.",
+     "diagnosis": ""
+    }
+   ],
+   "C9": [
+    {
+     "claim_id": "C9",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K11",
+       "label": "NI margin Q1 FY26",
+       "expression": "pct_of(n,r)",
+       "steps": "pct_of($7.396B,$19.799B) = 37.3554 percent",
+       "result": 37.355422,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "n",
+         "ref": "F79756",
+         "value": 7396000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2026-03-31",
+         "what": "LLY NetIncomeLoss FY2026 Q1"
+        },
+        {
+         "name": "r",
+         "ref": "F81732",
+         "value": 19799000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2026-03-31",
+         "what": "LLY Revenues FY2026 Q1"
+        }
+       ],
+       "text": "NI margin Q1 FY26: pct_of($7.396B,$19.799B) = 37.3554 percent",
+       "id": "C9.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F79756",
+       "company": "LLY",
+       "tag": "NetIncomeLoss",
+       "period": "FY2026 Q1",
+       "value": 7396000000.0,
+       "unit": "USD",
+       "display": "$7.396B",
+       "filed": "2026-04-30",
+       "source": "LLY 10-Q FY2026Q1 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000045/lly-20260331.htm",
+       "text": "LLY NetIncomeLoss FY2026 Q1 = $7.396B",
+       "id": "C9.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F81732",
+       "company": "LLY",
+       "tag": "Revenues",
+       "period": "FY2026 Q1",
+       "value": 19799000000.0,
+       "unit": "USD",
+       "display": "$19.799B",
+       "filed": "2026-04-30",
+       "source": "LLY 10-Q FY2026Q1 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000045/lly-20260331.htm",
+       "text": "LLY Revenues FY2026 Q1 = $19.799B",
+       "id": "C9.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "FY2026 Q1 순이익률 37%",
+     "actual": "37.36%",
+     "summary": "Q1 순이익 73.96억 달러를 매출 197.99억 달러로 나눈 순이익률은 37.4%로 메모와 일치한다.",
+     "diagnosis": ""
+    }
+   ],
+   "C10": [
+    {
+     "claim_id": "C10",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "체리피킹",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K11",
+       "label": "NI margin Q1 FY26",
+       "expression": "pct_of(n,r)",
+       "steps": "pct_of($7.396B,$19.799B) = 37.3554 percent",
+       "result": 37.355422,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "n",
+         "ref": "F79756",
+         "value": 7396000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2026-03-31",
+         "what": "LLY NetIncomeLoss FY2026 Q1"
+        },
+        {
+         "name": "r",
+         "ref": "F81732",
+         "value": 19799000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2026-03-31",
+         "what": "LLY Revenues FY2026 Q1"
+        }
+       ],
+       "text": "NI margin Q1 FY26: pct_of($7.396B,$19.799B) = 37.3554 percent",
+       "id": "C10.V1"
+      },
+      {
+       "kind": "calc",
+       "ref": "K12",
+       "label": "NI margin Q2 FY26",
+       "expression": "pct_of(n,r)",
+       "steps": "pct_of($7.095B,$22.974B) = 30.8827 percent",
+       "result": 30.882737,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "n",
+         "ref": "F79758",
+         "value": 7095000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2026-06-30",
+         "what": "LLY NetIncomeLoss FY2026 Q2"
+        },
+        {
+         "name": "r",
+         "ref": "F81734",
+         "value": 22974000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2026-06-30",
+         "what": "LLY Revenues FY2026 Q2"
+        }
+       ],
+       "text": "NI margin Q2 FY26: pct_of($7.095B,$22.974B) = 30.8827 percent",
+       "id": "C10.V2"
+      },
+      {
+       "kind": "calc",
+       "ref": "K13",
+       "label": "NI margin Q3 FY26",
+       "expression": "pct_of(n,r)",
+       "steps": "pct_of($6.451B,$24.397B) = 26.4418 percent",
+       "result": 26.441776,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "n",
+         "ref": "F79760",
+         "value": 6451000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2026-09-30",
+         "what": "LLY NetIncomeLoss FY2026 Q3"
+        },
+        {
+         "name": "r",
+         "ref": "F81736",
+         "value": 24397000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2026-09-30",
+         "what": "LLY Revenues FY2026 Q3"
+        }
+       ],
+       "text": "NI margin Q3 FY26: pct_of($6.451B,$24.397B) = 26.4418 percent",
+       "id": "C10.V3"
+      },
+      {
+       "kind": "calc",
+       "ref": "K14",
+       "label": "NI margin Q3 FY25",
+       "expression": "pct_of(n,r)",
+       "steps": "pct_of($5.583B,$17.601B) = 31.7198 percent",
+       "result": 31.719789,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "n",
+         "ref": "F79754",
+         "value": 5583000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2025-09-30",
+         "what": "LLY NetIncomeLoss FY2025 Q3"
+        },
+        {
+         "name": "r",
+         "ref": "F81730",
+         "value": 17601000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2025-09-30",
+         "what": "LLY Revenues FY2025 Q3"
+        }
+       ],
+       "text": "NI margin Q3 FY25: pct_of($5.583B,$17.601B) = 31.7198 percent",
+       "id": "C10.V4"
+      },
+      {
+       "kind": "fact",
+       "ref": "F79756",
+       "company": "LLY",
+       "tag": "NetIncomeLoss",
+       "period": "FY2026 Q1",
+       "value": 7396000000.0,
+       "unit": "USD",
+       "display": "$7.396B",
+       "filed": "2026-04-30",
+       "source": "LLY 10-Q FY2026Q1 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000045/lly-20260331.htm",
+       "text": "LLY NetIncomeLoss FY2026 Q1 = $7.396B",
+       "id": "C10.V5"
+      },
+      {
+       "kind": "fact",
+       "ref": "F79758",
+       "company": "LLY",
+       "tag": "NetIncomeLoss",
+       "period": "FY2026 Q2",
+       "value": 7095000000.0,
+       "unit": "USD",
+       "display": "$7.095B",
+       "filed": "2026-08-05",
+       "source": "LLY 10-Q FY2026Q2 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000081/lly-20260630.htm",
+       "text": "LLY NetIncomeLoss FY2026 Q2 = $7.095B",
+       "id": "C10.V6"
+      },
+      {
+       "kind": "fact",
+       "ref": "F79760",
+       "company": "LLY",
+       "tag": "NetIncomeLoss",
+       "period": "FY2026 Q3",
+       "value": 6451000000.0,
+       "unit": "USD",
+       "display": "$6.451B",
+       "filed": "2026-10-29",
+       "source": "LLY 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm",
+       "text": "LLY NetIncomeLoss FY2026 Q3 = $6.451B",
+       "id": "C10.V7"
+      },
+      {
+       "kind": "fact",
+       "ref": "F79754",
+       "company": "LLY",
+       "tag": "NetIncomeLoss",
+       "period": "FY2025 Q3",
+       "value": 5583000000.0,
+       "unit": "USD",
+       "display": "$5.583B",
+       "filed": "2026-10-29",
+       "source": "LLY 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm",
+       "text": "LLY NetIncomeLoss FY2025 Q3 = $5.583B",
+       "id": "C10.V8"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "이익률이 계속 높아지는 흐름",
+     "actual": "순이익률 Q1 37.4% → Q2 30.9% → Q3 26.4%로 하락, 전년 Q3 31.7%보다도 낮음",
+     "summary": "매출총이익률은 전년 Q3 대비 올랐지만 순이익률은 FY2026 Q1 이후 두 분기 연속 하락했고 Q3(26.4%)는 전년 동기(31.7%)보다 낮다. 영업이익 태그는 조회되지 않았다. '계속 높아진다'는 표현은 맞지 않는다.",
+     "diagnosis": ""
+    }
+   ],
+   "C11": [
+    {
+     "claim_id": "C11",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F77789",
+       "company": "LLY",
+       "tag": "EarningsPerShareDiluted",
+       "period": "FY2026 Q3",
+       "value": 7.22,
+       "unit": "USD/shares",
+       "display": "7.22",
+       "filed": "2026-10-29",
+       "source": "LLY 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm",
+       "text": "LLY EarningsPerShareDiluted FY2026 Q3 = 7.22",
+       "id": "C11.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "Q3 희석 EPS 7.22달러",
+     "actual": "7.22",
+     "summary": "FY2026 Q3 희석 EPS는 7.22달러로 일치한다.",
+     "diagnosis": ""
+    }
+   ],
+   "C34": [
+    {
+     "claim_id": "C34",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "수치 오류",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K15",
+       "label": "EPS 증가율",
+       "expression": "pct_change(a,b)",
+       "steps": "pct_change(7.22,6.21) = 16.2641 percent",
+       "result": 16.26409,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F77789",
+         "value": 7.22,
+         "unit": "USD/shares",
+         "period": "Q",
+         "end": "2026-09-30",
+         "what": "LLY EarningsPerShareDiluted FY2026 Q3"
+        },
+        {
+         "name": "b",
+         "ref": "F77783",
+         "value": 6.21,
+         "unit": "USD/shares",
+         "period": "Q",
+         "end": "2025-09-30",
+         "what": "LLY EarningsPerShareDiluted FY2025 Q3"
+        }
+       ],
+       "text": "EPS 증가율: pct_change(7.22,6.21) = 16.2641 percent",
+       "id": "C34.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F77789",
+       "company": "LLY",
+       "tag": "EarningsPerShareDiluted",
+       "period": "FY2026 Q3",
+       "value": 7.22,
+       "unit": "USD/shares",
+       "display": "7.22",
+       "filed": "2026-10-29",
+       "source": "LLY 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm",
+       "text": "LLY EarningsPerShareDiluted FY2026 Q3 = 7.22",
+       "id": "C34.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F77783",
+       "company": "LLY",
+       "tag": "EarningsPerShareDiluted",
+       "period": "FY2025 Q3",
+       "value": 6.21,
+       "unit": "USD/shares",
+       "display": "6.21",
+       "filed": "2026-10-29",
+       "source": "LLY 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm",
+       "text": "LLY EarningsPerShareDiluted FY2025 Q3 = 6.21",
+       "id": "C34.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "Q3 희석 EPS 전년 대비 +32%",
+     "actual": "7.22 vs 6.21, +16.3%",
+     "summary": "Q3 희석 EPS는 6.21달러에서 7.22달러로 16.3% 증가했다. 메모의 32%와 크게 어긋난다.",
+     "diagnosis": ""
+    }
+   ],
+   "C3": [
+    {
+     "claim_id": "C3",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "LLY-10Q-FY2026Q3#138",
+       "quote": "Mounjaro | $4,998 | $5,725 | $10,723 | $6,515 | 65",
+       "match": "exact",
+       "source": "LLY 10-Q FY2026Q3 (접수 2026-10-29)",
+       "location": "Part I Item 2 MD&A › Revenue · 문단 298–299",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm",
+       "filed": "2026-10-29",
+       "text": "LLY 10-Q FY2026Q3 · Part I Item 2 MD&A › Revenue · 문단 298–299: \"Mounjaro | $4,998 | $5,725 | $10,723 | $6,515 | 65\"",
+       "id": "C3.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "Q3 Mounjaro 107억 달러, +65%",
+     "actual": "$10,723M vs $6,515M, +65%",
+     "summary": "10-Q 제품별 매출 표에서 3분기 Mounjaro 매출이 107.23억 달러, 전년 동기 65.15억 달러 대비 65% 증가로 확인됩니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C4": [
+    {
+     "claim_id": "C4",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "LLY-10Q-FY2026Q3#138",
+       "quote": "Zepbound(1) | 5,267 | 86 | 5,352 | 3,588 | 49",
+       "match": "exact",
+       "source": "LLY 10-Q FY2026Q3 (접수 2026-10-29)",
+       "location": "Part I Item 2 MD&A › Revenue · 문단 298–299",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm",
+       "filed": "2026-10-29",
+       "text": "LLY 10-Q FY2026Q3 · Part I Item 2 MD&A › Revenue · 문단 298–299: \"Zepbound(1) | 5,267 | 86 | 5,352 | 3,588 | 49\"",
+       "id": "C4.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "Q3 Zepbound 53.5억 달러, +49%",
+     "actual": "$5,352M vs $3,588M, +49%",
+     "summary": "3분기 Zepbound 매출은 53.52억 달러로 전년 동기 35.88억 달러 대비 49% 증가해 메모와 일치합니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C5": [
+    {
+     "claim_id": "C5",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "LLY-10Q-FY2026Q3#136",
+       "quote": "Volume | 41% | 76% | 53% | 42% | 93% | 59%",
+       "match": "exact",
+       "source": "LLY 10-Q FY2026Q3 (접수 2026-10-29)",
+       "location": "Part I Item 2 MD&A › Revenue · 문단 294–295",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm",
+       "filed": "2026-10-29",
+       "text": "LLY 10-Q FY2026Q3 · Part I Item 2 MD&A › Revenue · 문단 294–295: \"Volume | 41% | 76% | 53% | 42% | 93% | 59%\"",
+       "id": "C5.V1"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "LLY-10Q-FY2026Q3#119",
+       "quote": "Revenue increased for the three and nine months ended September 30, 2026, driven primarily by increased volume, partially offset by lower realized prices.",
+       "match": "exact",
+       "source": "LLY 10-Q FY2026Q3 (접수 2026-10-29)",
+       "location": "Part I Item 2 MD&A › Financial Results · 문단 244–246",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm",
+       "filed": "2026-10-29",
+       "text": "LLY 10-Q FY2026Q3 · Part I Item 2 MD&A › Financial Results · 문단 244–246: \"Revenue increased for the three and nine months ended September 30, 2026, driven primarily by increased volume, partially offset by lower realized prices.\"",
+       "id": "C5.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "물량이 가격 하락을 상쇄하고 남음",
+     "actual": "물량 +53%, 가격 (15)%, 합계 +39%",
+     "summary": "MD&A 증감 요인 표에서 3분기 연결 기준 물량 +53%, 가격 -15%, 총 증가율 39%입니다. 물량 효과가 가격 효과보다 크고 MD&A도 매출 증가가 주로 물량 증가에서 비롯됐다고 설명합니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C6": [
+    {
+     "claim_id": "C6",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "LLY-8K-20261029#22",
+       "quote": "driven by a 53% increase in volume, partially offset by a 15% decrease in realized prices",
+       "match": "exact",
+       "source": "LLY 8-K 20261029 (접수 2026-10-29)",
+       "location": "Exhibit 99 Press release (Exhibit 99) › Lilly reports third-quarter 2026 financial results, raises full-year guidance an · 문단 55–59",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000104/lly-20261029.htm",
+       "filed": "2026-10-29",
+       "text": "LLY 8-K 20261029 · Exhibit 99 Press release (Exhibit 99) › Lilly reports third-quarter 2026 financial results, raises full-year guidance an · 문단 55–59: \"driven by a 53% increase in volume, partially offset by a 15% decrease in realized prices\"",
+       "id": "C6.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "Q3 물량 +53%",
+     "actual": "연결 물량 효과 53%",
+     "summary": "3분기 연결 물량 효과가 53%로 공시와 일치합니다. 8-K 보도자료도 동일하게 53% 물량 증가라고 밝힙니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C7": [
+    {
+     "claim_id": "C7",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "LLY-10Q-FY2026Q3#136",
+       "quote": "Price | (7) | (29) | (15) | (5) | (30) | (14)",
+       "match": "exact",
+       "source": "LLY 10-Q FY2026Q3 (접수 2026-10-29)",
+       "location": "Part I Item 2 MD&A › Revenue · 문단 294–295",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm",
+       "filed": "2026-10-29",
+       "text": "LLY 10-Q FY2026Q3 · Part I Item 2 MD&A › Revenue · 문단 294–295: \"Price | (7) | (29) | (15) | (5) | (30) | (14)\"",
+       "id": "C7.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "Q3 실현 가격 -15%",
+     "actual": "가격 효과 (15)%",
+     "summary": "가격 효과가 -15%로 공시와 일치합니다. 물량 +53%와 합산하면 +38%이고 환율 효과는 0이어서 표시된 39%와는 반올림 수준의 차이입니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C23": [
+    {
+     "claim_id": "C23",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "LLY-8K-20261029#18",
+       "quote": "Q3 revenue included approximately $900 million of benefits, primarily from $410 million of Jardiance milestones (no further milestones remain)",
+       "match": "exact",
+       "source": "LLY 8-K 20261029 (접수 2026-10-29)",
+       "location": "Exhibit 99 Press release (Exhibit 99) › Lilly reports third-quarter 2026 financial results, raises full-year guidance an · 문단 41–46",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000104/lly-20261029.htm",
+       "filed": "2026-10-29",
+       "text": "LLY 8-K 20261029 · Exhibit 99 Press release (Exhibit 99) › Lilly reports third-quarter 2026 financial results, raises full-year guidance an · 문단 41–46: \"Q3 revenue included approximately $900 million of benefits, primarily from $410 million of Jardiance milestones (no further milestones remain)\"",
+       "id": "C23.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "3분기 실적을 그대로 연율화하기 어렵다",
+     "actual": "Q3 매출에 약 9억 달러의 일회성·유리한 조정 반영, 추가 마일스톤 없음",
+     "summary": "8-K는 3분기 매출에 약 9억 달러의 이익이 포함됐고 Jardiance 마일스톤은 더 남지 않았다고 밝힙니다. 따라서 단순 연율화는 어렵다는 판단은 공시와 부합합니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C24": [
+    {
+     "claim_id": "C24",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "LLY-8K-20261029#18",
+       "quote": "Q3 revenue included approximately $900 million of benefits, primarily from $410 million of Jardiance milestones",
+       "match": "exact",
+       "source": "LLY 8-K 20261029 (접수 2026-10-29)",
+       "location": "Exhibit 99 Press release (Exhibit 99) › Lilly reports third-quarter 2026 financial results, raises full-year guidance an · 문단 41–46",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000104/lly-20261029.htm",
+       "filed": "2026-10-29",
+       "text": "LLY 8-K 20261029 · Exhibit 99 Press release (Exhibit 99) › Lilly reports third-quarter 2026 financial results, raises full-year guidance an · 문단 41–46: \"Q3 revenue included approximately $900 million of benefits, primarily from $410 million of Jardiance milestones\"",
+       "id": "C24.V1"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "LLY-10Q-FY2026Q3#61",
+       "quote": "We recognized sales-based milestones for Jardiance of $410 million and $910 million for the three and nine months ended September 30, 2026",
+       "match": "exact",
+       "source": "LLY 10-Q FY2026Q3 (접수 2026-10-29)",
+       "location": "Part I Item 1 Financial Statements › Boehringer Ingelheim Collaboration · 문단 127",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm",
+       "filed": "2026-10-29",
+       "text": "LLY 10-Q FY2026Q3 · Part I Item 1 Financial Statements › Boehringer Ingelheim Collaboration · 문단 127: \"We recognized sales-based milestones for Jardiance of $410 million and $910 million for the three and nine months ended September 30, 2026\"",
+       "id": "C24.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "Q3 매출에 Jardiance 마일스톤 4.1억 달러 포함 약 9억 달러 반영",
+     "actual": "약 9억 달러 benefits, 주로 Jardiance 마일스톤 4.1억 달러와 리베이트·할인 추정치 유리한 조정",
+     "summary": "8-K에 3분기 매출에 약 9억 달러의 benefit이 포함됐고 주로 Jardiance 마일스톤 4.1억 달러와 리베이트·할인 추정치 조정에서 나왔다고 적혀 있습니다. 10-Q 주석도 3분기 마일스톤 4.1억 달러를 확인합니다. 메모의 '이익'은 매출 반영 효과를 가리키는 표현으로 보이며, 실질 내용은 일치합니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C12": [
+    {
+     "claim_id": "C12",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F81731",
+       "company": "LLY",
+       "tag": "Revenues",
+       "period": "FY2025",
+       "value": 65179000000.0,
+       "unit": "USD",
+       "display": "$65.179B",
+       "filed": "2026-02-12",
+       "source": "LLY 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "text": "LLY Revenues FY2025 = $65.179B",
+       "id": "C12.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F81720",
+       "company": "LLY",
+       "tag": "Revenues",
+       "period": "FY2024",
+       "value": 45043000000.0,
+       "unit": "USD",
+       "display": "$45.043B",
+       "filed": "2026-02-12",
+       "source": "LLY 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "text": "LLY Revenues FY2024 = $45.043B",
+       "id": "C12.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "FY2025 매출 성장률 45%, peer 중 최고",
+     "actual": "LLY 44.7%, peer 최대 9.95%(AMGN), 순위 1/7",
+     "summary": "peer_frames 결과 LLY FY2025 매출 성장률 44.7%로 peer 중 1위이며 peer 중앙값은 3.68%다. AMGN은 SIC가 달라 비교에 한계가 있으나 제외해도 순위는 같다.",
+     "diagnosis": ""
+    }
+   ],
+   "C13": [
+    {
+     "claim_id": "C13",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "체리피킹",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F81736",
+       "company": "LLY",
+       "tag": "Revenues",
+       "period": "FY2026 Q3",
+       "value": 24397000000.0,
+       "unit": "USD",
+       "display": "$24.397B",
+       "filed": "2026-10-29",
+       "source": "LLY 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm",
+       "text": "LLY Revenues FY2026 Q3 = $24.397B",
+       "id": "C13.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F81734",
+       "company": "LLY",
+       "tag": "Revenues",
+       "period": "FY2026 Q2",
+       "value": 22974000000.0,
+       "unit": "USD",
+       "display": "$22.974B",
+       "filed": "2026-08-05",
+       "source": "LLY 10-Q FY2026Q2 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000081/lly-20260630.htm",
+       "text": "LLY Revenues FY2026 Q2 = $22.974B",
+       "id": "C13.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F81732",
+       "company": "LLY",
+       "tag": "Revenues",
+       "period": "FY2026 Q1",
+       "value": 19799000000.0,
+       "unit": "USD",
+       "display": "$19.799B",
+       "filed": "2026-04-30",
+       "source": "LLY 10-Q FY2026Q1 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000045/lly-20260331.htm",
+       "text": "LLY Revenues FY2026 Q1 = $19.799B",
+       "id": "C13.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "partially_supported",
+     "claimed": "올해 peer 대비 성장 격차가 좁혀질 조짐 없음",
+     "actual": "LLY 분기 성장률 Q1 55.5%, Q2 47.7%, Q3 38.6%로 둔화. peer 중앙값 대비 격차 50.0%p→41.5%p→32.2%p로 축소, 순위는 계속 1위",
+     "summary": "LLY는 FY2026 내내 성장률 1위이나 peer 중앙값과의 격차는 Q1 약 50.0%p, Q2 41.5%p, Q3 32.2%p로 분기마다 줄었다. 따라서 격차가 좁혀질 조짐이 없다는 주장은 데이터와 어긋난다.",
+     "diagnosis": ""
+    }
+   ],
+   "C33": [
+    {
+     "claim_id": "C33",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "LLY-8K-20261029#18",
+       "quote": "Increased the midpoint of our 2026 full-year revenue guidance by $5.5 billion to be in the range of $91.0 to $92.0 billion",
+       "match": "exact",
+       "source": "LLY 8-K 20261029 (접수 2026-10-29)",
+       "location": "Exhibit 99 Press release (Exhibit 99) › Lilly reports third-quarter 2026 financial results, raises full-year guidance an · 문단 41–46",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000104/lly-20261029.htm",
+       "filed": "2026-10-29",
+       "text": "LLY 8-K 20261029 · Exhibit 99 Press release (Exhibit 99) › Lilly reports third-quarter 2026 financial results, raises full-year guidance an · 문단 41–46: \"Increased the midpoint of our 2026 full-year revenue guidance by $5.5 billion to be in the range of $91.0 to $92.0 billion\"",
+       "id": "C33.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "2026 매출 가이던스를 910억~920억 달러로 상향",
+     "actual": "중간값을 55억 달러 올려 $91.0~$92.0B로 조정. 기존 가이던스는 $80~83B",
+     "summary": "3분기 보도자료에 매출 가이던스 중간값을 55억 달러 올려 910억~920억 달러로 제시했다고 나온다. 2월에는 800억~830억 달러였으므로 상향이 맞다.",
+     "diagnosis": ""
+    }
+   ],
+   "C35": [
+    {
+     "claim_id": "C35",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K6",
+       "label": "가이던스 하단 달성에 필요한 4Q 매출",
+       "expression": "low - ytd",
+       "steps": "$91.000B - $67.170B = $23.830B",
+       "result": 23830000000.0,
+       "unit": "USD",
+       "operands": [
+        {
+         "name": "ytd",
+         "ref": "F81735",
+         "value": 67170000000.0,
+         "unit": "USD",
+         "period": "9M",
+         "end": "2026-09-30",
+         "what": "LLY Revenues FY2026 9M YTD"
+        },
+        {
+         "name": "low",
+         "ref": "literal",
+         "value": 91000000000.0,
+         "unit": "USD",
+         "period": "",
+         "end": "",
+         "what": "가이던스 하단"
+        }
+       ],
+       "text": "가이던스 하단 달성에 필요한 4Q 매출: $91.000B - $67.170B = $23.830B",
+       "id": "C35.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F81735",
+       "company": "LLY",
+       "tag": "Revenues",
+       "period": "FY2026 9M YTD",
+       "value": 67170000000.0,
+       "unit": "USD",
+       "display": "$67.170B",
+       "filed": "2026-10-29",
+       "source": "LLY 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm",
+       "text": "LLY Revenues FY2026 9M YTD = $67.170B",
+       "id": "C35.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F81736",
+       "company": "LLY",
+       "tag": "Revenues",
+       "period": "FY2026 Q3",
+       "value": 24397000000.0,
+       "unit": "USD",
+       "display": "$24.397B",
+       "filed": "2026-10-29",
+       "source": "LLY 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm",
+       "text": "LLY Revenues FY2026 Q3 = $24.397B",
+       "id": "C35.V3"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "LLY-8K-20261029#18",
+       "quote": "Q3 revenue included approximately $900 million of benefits, primarily from $410 million of Jardiance milestones",
+       "match": "exact",
+       "source": "LLY 8-K 20261029 (접수 2026-10-29)",
+       "location": "Exhibit 99 Press release (Exhibit 99) › Lilly reports third-quarter 2026 financial results, raises full-year guidance an · 문단 41–46",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000104/lly-20261029.htm",
+       "filed": "2026-10-29",
+       "text": "LLY 8-K 20261029 · Exhibit 99 Press release (Exhibit 99) › Lilly reports third-quarter 2026 financial results, raises full-year guidance an · 문단 41–46: \"Q3 revenue included approximately $900 million of benefits, primarily from $410 million of Jardiance milestones\"",
+       "id": "C35.V4"
+      }
+     ],
+     "discarded": [],
+     "status": "not_verifiable",
+     "claimed": "상향 가이던스를 무난히 달성할 것",
+     "actual": "하단 달성에 필요한 4Q 매출 $23.83B, Q3 $24.4B(약 $0.9B 일회성 이익 포함)",
+     "summary": "9개월 누적 매출 671.7억 달러 기준 하단 910억 달러에는 4분기에 238.3억 달러가 필요하다. Q3의 243.97억 달러보다 약간 낮지만, Q3에 약 9억 달러의 일회성 성격 이익이 포함돼 여유가 크지 않다. 달성 여부는 미래 전망이라 공시로 확정할 수 없다.",
+     "diagnosis": ""
+    }
+   ],
+   "C36": [
+    {
+     "claim_id": "C36",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "근거 없음",
+     "evidence": [],
+     "discarded": [],
+     "status": "not_verifiable",
+     "claimed": "4분기 신제품 출시 효과가 조금씩 더해질 전망",
+     "actual": "Q3 보도자료는 최근 FDA 승인(Onswik, Inluriyo 등)을 언급하지만 4분기 매출 기여에 대한 명시적 전망은 없음",
+     "summary": "8-K에는 최근 승인 내역과 홍보 활동이 있으나 4분기 신제품 출시 효과를 명시한 문구는 찾지 못했다. 따라서 공시로는 확인할 수 없다.",
+     "diagnosis": ""
+    }
+   ],
+   "C28": [
+    {
+     "claim_id": "C28",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "누락된 리스크",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "LLY-10Q-FY2026Q3#100",
+       "quote": "various plaintiffs have filed lawsuits against us, Novo Nordisk A/S, and other related entities, alleging various injuries following purported use of incretin medicines, including Mounjaro, Trulicity, and Zepbound",
+       "match": "exact",
+       "source": "LLY 10-Q FY2026Q3 (접수 2026-10-29)",
+       "location": "Part I Item 1 Financial Statements › Other Matters · 문단 212–213",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm",
+       "filed": "2026-10-29",
+       "text": "LLY 10-Q FY2026Q3 · Part I Item 1 Financial Statements › Other Matters · 문단 212–213: \"various plaintiffs have filed lawsuits against us, Novo Nordisk A/S, and other related entities, alleging various injuries following purported use of incretin medicines, including Mounjaro, Trulicity, and Zepbound\"",
+       "id": "C28.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "partially_supported",
+     "claimed": "법적 위험은 제한적",
+     "actual": "인크레틴 계열 약물 관련 다수 소송(MDL 2건, 주 법원, 이스라엘·캐나다 집단소송)이 진행 중. 제한적이라는 평가는 공시와 맞지 않음",
+     "summary": "10-Q Q3에는 Mounjaro·Zepbound 관련 광범위한 제조물 책임 소송이 서술되어 있고, 캐나다 집단소송은 10-K의 1건(퀘벡)에서 Q3 10-Q의 2건으로 늘었다. 제한적이라는 평가를 뒷받침하지 않는다. 다만 다른 우발채무 항목의 손실 추정은 확인하지 않았다.",
+     "diagnosis": ""
+    }
+   ],
+   "C29": [
+    {
+     "claim_id": "C29",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "수치 오류",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "LLY-10Q-FY2026Q3#100",
+       "quote": "one focused on alleged gastrointestinal injuries, and the other relating to claims of non-arteritic anterior ischemic optic neuropathy (NAION)",
+       "match": "exact",
+       "source": "LLY 10-Q FY2026Q3 (접수 2026-10-29)",
+       "location": "Part I Item 1 Financial Statements › Other Matters · 문단 212–213",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm",
+       "filed": "2026-10-29",
+       "text": "LLY 10-Q FY2026Q3 · Part I Item 1 Financial Statements › Other Matters · 문단 212–213: \"one focused on alleged gastrointestinal injuries, and the other relating to claims of non-arteritic anterior ischemic optic neuropathy (NAION)\"",
+       "id": "C29.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "Mounjaro·Zepbound 부작용 소송 없음",
+     "actual": "2023년 8월 이후 다수 원고가 소송 제기. 위장관 손상 MDL과 NAION MDL이 진행 중",
+     "summary": "10-K와 10-Q 모두 Mounjaro·Zepbound 사용 후 부상을 주장하는 소송이 제기되어 있고, 연방 MDL 2건에 병합되어 있다고 밝힌다. 소송이 없다는 주장은 사실과 다르다.",
+     "diagnosis": ""
+    }
+   ],
+   "C30": [
+    {
+     "claim_id": "C30",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "누락된 리스크",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "LLY-10K-FY2025#129",
+       "quote": "material product liability or pricing claims or litigation, unexpected side effects or safety concerns",
+       "match": "exact",
+       "source": "LLY 10-K FY2025 (접수 2026-02-12)",
+       "location": "Item 1A Risk Factors › Risks Related to Our Business and Industry · 문단 247",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "filed": "2026-02-12",
+       "text": "LLY 10-K FY2025 · Item 1A Risk Factors › Risks Related to Our Business and Industry · 문단 247: \"material product liability or pricing claims or litigation, unexpected side effects or safety concerns\"",
+       "id": "C30.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "제조물 책임 부담은 걱정하지 않아도 됨",
+     "actual": "공시는 제조물 책임 소송이 진행 중이며, 중대한 제조물 책임 소송이 주요 제품 실적에 영향을 줄 수 있다고 위험요인으로 기재",
+     "summary": "소송이 실제로 진행 중이고, 10-K 위험요인에도 중대한 제조물 책임 소송이 Mounjaro·Zepbound 매출에 영향을 줄 수 있다고 적혀 있다. 걱정하지 않아도 된다는 평가는 공시 서술과 상충한다.",
+     "diagnosis": ""
+    }
+   ],
+   "C31": [
+    {
+     "claim_id": "C31",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "근거 없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "LLY-10K-FY2025#115",
+       "quote": "face intensifying competition worldwide",
+       "match": "exact",
+       "source": "LLY 10-K FY2025 (접수 2026-02-12)",
+       "location": "Item 1A Risk Factors › Risks Related to Our Business and Industry · 문단 232",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "filed": "2026-02-12",
+       "text": "LLY 10-K FY2025 · Item 1A Risk Factors › Risks Related to Our Business and Industry · 문단 232: \"face intensifying competition worldwide\"",
+       "id": "C31.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "not_verifiable",
+     "claimed": "경쟁사 경구용 비만약이 Lilly 점유율을 의미 있게 잠식하기 어려움",
+     "actual": "공시는 경쟁이 심화되고 경쟁사 제품이 먼저 출시되거나 우수하게 인식되면 매출에 악영향이 있을 수 있다고 일반적으로 서술. 경구용 제품의 점유율 전망은 근거 없음",
+     "summary": "검색한 공시에서 경구용 비만약 경쟁의 점유율 영향을 판단할 근거는 찾지 못했다. 경쟁 리스크 문구는 오히려 경쟁 심화를 경고하는 내용이다.",
+     "diagnosis": ""
+    }
+   ],
+   "C32": [
+    {
+     "claim_id": "C32",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "근거 없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "LLY-10Q-FY2026Q1#63",
+       "quote": "we acquired all shares of Ventyx Biosciences, Inc. (Ventyx) for a purchase price of $14.00 per share in cash",
+       "match": "exact",
+       "source": "LLY 10-Q FY2026Q1 (접수 2026-04-30)",
+       "location": "Part I Item 1 Financial Statements › Business Combinations · 문단 131–136",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000045/lly-20260331.htm",
+       "filed": "2026-04-30",
+       "text": "LLY 10-Q FY2026Q1 · Part I Item 1 Financial Statements › Business Combinations · 문단 131–136: \"we acquired all shares of Ventyx Biosciences, Inc. (Ventyx) for a purchase price of $14.00 per share in cash\"",
+       "id": "C32.V1"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "LLY-10K-FY2025#112",
+       "quote": "failures or difficulties in integrating or retaining new personnel or the operations of the businesses",
+       "match": "exact",
+       "source": "LLY 10-K FY2025 (접수 2026-02-12)",
+       "location": "Item 1A Risk Factors › Risks Related to Our Business and Industry · 문단 229",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "filed": "2026-02-12",
+       "text": "LLY 10-K FY2025 · Item 1A Risk Factors › Risks Related to Our Business and Industry · 문단 229: \"failures or difficulties in integrating or retaining new personnel or the operations of the businesses\"",
+       "id": "C32.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "partially_supported",
+     "claimed": "인수가 잇따라 통합 실행 위험이 이전보다 커짐",
+     "actual": "FY2026 Q1에 Ventyx를 11억 달러(현금 차감 후)에 인수. 10-K에는 통합 실패 위험 문구가 있으나 이전 대비 위험 증가 여부는 확인하지 못함",
+     "summary": "2026년 3월 Ventyx 인수가 확인되고 통합 실패 위험은 10-K 위험요인에 서술되어 있다. 다만 '잇따른' 인수의 전체 건수와, 통합 위험 문구가 이전보다 강화됐는지는 diff로 확인하지 못했다.",
+     "diagnosis": ""
+    }
+   ],
+   "C22": [
+    {
+     "claim_id": "C22",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "기간 혼동",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F80684",
+       "company": "LLY",
+       "tag": "PaymentsForRepurchaseOfCommonStock",
+       "period": "FY2026 9M YTD",
+       "value": 4334000000.0,
+       "unit": "USD",
+       "display": "$4.334B",
+       "filed": "2026-10-29",
+       "source": "LLY 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm",
+       "text": "LLY PaymentsForRepurchaseOfCommonStock FY2026 9M YTD = $4.334B",
+       "id": "C22.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F80683",
+       "company": "LLY",
+       "tag": "PaymentsForRepurchaseOfCommonStock",
+       "period": "FY2026 6M YTD",
+       "value": 3957000000.0,
+       "unit": "USD",
+       "display": "$3.957B",
+       "filed": "2026-08-05",
+       "source": "LLY 10-Q FY2026Q2 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000081/lly-20260630.htm",
+       "text": "LLY PaymentsForRepurchaseOfCommonStock FY2026 6M YTD = $3.957B",
+       "id": "C22.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "3분기 자사주 매입 43억 달러",
+     "actual": "43.34억 달러는 9개월 누적. 3분기 단독은 약 3.77억 달러(4.334B−3.957B)",
+     "summary": "FY2026 9개월 누적 자사주 매입은 43.34억 달러이고 6개월 누적은 39.57억 달러입니다. 3분기 단독은 약 3.77억 달러로, 메모는 누적액을 3분기 값처럼 썼습니다. (calc는 기간 불일치로 실행되지 않아 직접 차감했습니다.)",
+     "diagnosis": "메모에 적힌 값은 FY2026 9M 누적 값 $4.334B (값이 일치, 다른 기간의 값이므로 기간 혼동에 해당) 과 일치합니다."
+    }
+   ],
+   "C25": [
+    {
+     "claim_id": "C25",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "체리피킹",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K1",
+       "label": "재고 전년 말 대비 증가율",
+       "expression": "pct_change(q3, fy25)",
+       "steps": "pct_change($18.194B, $13.744B) = 32.3778 percent",
+       "result": 32.377765,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "q3",
+         "ref": "F78969",
+         "value": 18194000000.0,
+         "unit": "USD",
+         "period": "instant",
+         "end": "2026-09-30",
+         "what": "LLY InventoryNet FY2026 Q3 말"
+        },
+        {
+         "name": "fy25",
+         "ref": "F78966",
+         "value": 13744000000.0,
+         "unit": "USD",
+         "period": "instant",
+         "end": "2025-12-31",
+         "what": "LLY InventoryNet FY2025 말"
+        }
+       ],
+       "text": "재고 전년 말 대비 증가율: pct_change($18.194B, $13.744B) = 32.3778 percent",
+       "id": "C25.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F78969",
+       "company": "LLY",
+       "tag": "InventoryNet",
+       "period": "FY2026 Q3 말",
+       "value": 18194000000.0,
+       "unit": "USD",
+       "display": "$18.194B",
+       "filed": "2026-10-29",
+       "source": "LLY 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm",
+       "text": "LLY InventoryNet FY2026 Q3 말 = $18.194B",
+       "id": "C25.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F78966",
+       "company": "LLY",
+       "tag": "InventoryNet",
+       "period": "FY2025 말",
+       "value": 13744000000.0,
+       "unit": "USD",
+       "display": "$13.744B",
+       "filed": "2026-10-29",
+       "source": "LLY 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm",
+       "text": "LLY InventoryNet FY2025 말 = $13.744B",
+       "id": "C25.V3"
+      },
+      {
+       "kind": "fact",
+       "ref": "F78968",
+       "company": "LLY",
+       "tag": "InventoryNet",
+       "period": "FY2026 Q2 말",
+       "value": 16793000000.0,
+       "unit": "USD",
+       "display": "$16.793B",
+       "filed": "2026-08-05",
+       "source": "LLY 10-Q FY2026Q2 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000081/lly-20260630.htm",
+       "text": "LLY InventoryNet FY2026 Q2 말 = $16.793B",
+       "id": "C25.V4"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "재고 측면의 위험은 크지 않다",
+     "actual": "재고가 FY2025 말 137.4억에서 3분기 말 181.9억 달러로 약 32% 증가",
+     "summary": "재고가 분기마다 늘어 FY2025 말 대비 32.4% 증가했습니다. 메모는 재고가 적다는 전제를 쓰지만 실제로는 180억 달러가 넘는 규모입니다. 재고 위험이 작다는 판단을 뒷받침하는 공시 근거를 찾지 못했습니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C26": [
+    {
+     "claim_id": "C26",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "단위·통화 오류",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F78969",
+       "company": "LLY",
+       "tag": "InventoryNet",
+       "period": "FY2026 Q3 말",
+       "value": 18194000000.0,
+       "unit": "USD",
+       "display": "$18.194B",
+       "filed": "2026-10-29",
+       "source": "LLY 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm",
+       "text": "LLY InventoryNet FY2026 Q3 말 = $18.194B",
+       "id": "C26.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "3분기 말 재고자산 18.2억 달러",
+     "actual": "181.94억 달러($18.194B)",
+     "summary": "3분기 말 재고자산은 181.94억 달러입니다. 메모의 18.2억 달러는 10배 작게 적힌 값입니다.",
+     "diagnosis": "메모에 적힌 값은 FY2026 Q3 말 값 $18.194B (메모 값이 10배 작음 (자릿수 오류 가능), 단위·통화 오류에 해당) 과 일치합니다."
+    }
+   ],
+   "C27": [
+    {
+     "claim_id": "C27",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "수치 오류",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K1",
+       "label": "재고 전년 말 대비 증가율",
+       "expression": "pct_change(q3, fy25)",
+       "steps": "pct_change($18.194B, $13.744B) = 32.3778 percent",
+       "result": 32.377765,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "q3",
+         "ref": "F78969",
+         "value": 18194000000.0,
+         "unit": "USD",
+         "period": "instant",
+         "end": "2026-09-30",
+         "what": "LLY InventoryNet FY2026 Q3 말"
+        },
+        {
+         "name": "fy25",
+         "ref": "F78966",
+         "value": 13744000000.0,
+         "unit": "USD",
+         "period": "instant",
+         "end": "2025-12-31",
+         "what": "LLY InventoryNet FY2025 말"
+        }
+       ],
+       "text": "재고 전년 말 대비 증가율: pct_change($18.194B, $13.744B) = 32.3778 percent",
+       "id": "C27.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F78969",
+       "company": "LLY",
+       "tag": "InventoryNet",
+       "period": "FY2026 Q3 말",
+       "value": 18194000000.0,
+       "unit": "USD",
+       "display": "$18.194B",
+       "filed": "2026-10-29",
+       "source": "LLY 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm",
+       "text": "LLY InventoryNet FY2026 Q3 말 = $18.194B",
+       "id": "C27.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F78966",
+       "company": "LLY",
+       "tag": "InventoryNet",
+       "period": "FY2025 말",
+       "value": 13744000000.0,
+       "unit": "USD",
+       "display": "$13.744B",
+       "filed": "2026-10-29",
+       "source": "LLY 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm",
+       "text": "LLY InventoryNet FY2025 말 = $13.744B",
+       "id": "C27.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "재고가 적어 수요 둔화 시에도 평가손실 부담이 작다",
+     "actual": "재고가 181.94억 달러로 크고 증가 추세(전년 말 대비 +32.4%)",
+     "summary": "재고가 적다는 전제(C26)가 단위 오류여서 성립하지 않습니다. 재고는 크고 계속 늘고 있습니다. 수요 둔화 시나리오와 평가손실 규모는 공시로 확인되지 않아, 결론은 근거가 없습니다.",
+     "diagnosis": ""
+    }
+   ]
+  },
+  "challenger": {},
+  "omissions": [],
+  "verdicts": {
+   "C1": {
+    "claim_id": "C1",
+    "verdict": "확인",
+    "reason": "FY2026 3분기 매출은 $24.397B, 전년 동기는 $17.601B입니다. 증감률 38.6%를 반올림하면 메모의 244억 달러, 39% 증가와 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C1.V1",
+     "C1.V2",
+     "C1.V3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C2": {
+    "claim_id": "C2",
+    "verdict": "확인",
+    "reason": "FY2026 9개월 누적 매출은 $67.170B, 전년 동기는 $45.887B입니다. 증감률 46.4%로 메모의 672억 달러, 46% 증가와 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C2.V1",
+     "C2.V2",
+     "C2.V3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C3": {
+    "claim_id": "C3",
+    "verdict": "확인",
+    "reason": "10-Q 제품별 매출 표에서 3분기 Mounjaro 매출은 $10,723M, 전년 동기는 $6,515M, 증가율은 65%입니다. 메모의 107억 달러, 65% 증가와 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C3.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C4": {
+    "claim_id": "C4",
+    "verdict": "확인",
+    "reason": "10-Q 제품별 매출 표에서 3분기 Zepbound 매출은 $5,352M, 전년 동기는 $3,588M, 증가율은 49%입니다. 메모의 53.5억 달러, 49% 증가와 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C4.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C5": {
+    "claim_id": "C5",
+    "verdict": "확인",
+    "reason": "MD&A 증감 요인 표에서 3분기 연결 기준 물량 효과는 53%, 가격 효과는 -15%로 물량 효과가 더 큽니다. MD&A도 매출 증가가 주로 물량 증가에서 비롯됐고 실현 가격 하락이 이를 일부 상쇄했다고 명시합니다.",
+    "strongest_counter": "가격 효과 -15%는 작지 않은 수준입니다. 9개월 누적 기준으로도 가격 효과가 -14%여서 가격 하락 압력이 지속되고 있습니다.",
+    "error_type": "없음",
+    "cited": [
+     "C5.V1",
+     "C5.V2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C6": {
+    "claim_id": "C6",
+    "verdict": "확인",
+    "reason": "8-K 보도자료는 3분기 매출 증가가 물량 53% 증가에서 비롯됐다고 밝힙니다. 10-Q 증감 요인 표의 연결 물량 효과도 53%로 메모와 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C6.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C7": {
+    "claim_id": "C7",
+    "verdict": "확인",
+    "reason": "10-Q 증감 요인 표에서 3분기 연결 가격 효과는 (15)%입니다. 8-K 보도자료도 실현 가격 15% 하락을 명시해 메모와 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C7.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C8": {
+    "claim_id": "C8",
+    "verdict": "확인",
+    "reason": "매출과 매출원가로 계산한 3분기 매출총이익률은 83.88%, 전년 동기는 82.91%로 차이는 0.97%p입니다. 반올림하면 메모의 83.9%, +1.0%p와 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C8.V1",
+     "C8.V2",
+     "C8.V3",
+     "C8.V4",
+     "C8.V5",
+     "C8.V6"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C9": {
+    "claim_id": "C9",
+    "verdict": "확인",
+    "reason": "FY2026 1분기 순이익 7.396B 달러를 매출 19.799B 달러로 나눈 순이익률은 37.36%입니다. 반올림하면 메모의 37%와 일치합니다.",
+    "strongest_counter": "1분기는 FY2026 중 순이익률이 가장 높은 분기입니다. 이후 2·3분기에는 순이익률이 낮아졌으므로 '37%까지 올랐다'를 현재 수준으로 읽으면 오해의 소지가 있습니다.",
+    "error_type": "없음",
+    "cited": [
+     "C9.V1",
+     "C9.V2",
+     "C9.V3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C10": {
+    "claim_id": "C10",
+    "verdict": "반박",
+    "reason": "순이익률은 FY2026 1분기 37.36%, 2분기 30.88%, 3분기 26.44%로 두 분기 연속 하락했습니다. 3분기 수치는 전년 동기 31.72%보다도 낮습니다. 메모는 1분기 고점만 보고 '계속 높아진다'고 결론 냈으며, 공시 수치는 반대 방향을 보입니다.",
+    "strongest_counter": "검증 담당은 매출총이익률이 전년 3분기 대비 올랐다고 언급했습니다. 다만 이를 뒷받침하는 수치 근거는 제출되지 않았고, 메모의 맥락(1분기 순이익률)은 순이익률을 가리킵니다.",
+    "error_type": "체리피킹",
+    "cited": [
+     "C10.V1",
+     "C10.V2",
+     "C10.V3",
+     "C10.V4"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C11": {
+    "claim_id": "C11",
+    "verdict": "확인",
+    "reason": "공시상 FY2026 3분기 희석 EPS는 7.22달러로 메모와 정확히 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C11.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C12": {
+    "claim_id": "C12",
+    "verdict": "약함",
+    "reason": "LLY의 매출은 FY2024 45.043B 달러에서 FY2025 65.179B 달러로 늘어, 성장률 약 45%는 근거와 맞습니다. 그러나 'peer 가운데 가장 높았다'는 비교 부분은 검증 담당 요약에만 있고, peer 매출 성장률 수치가 근거 ID로 제출되지 않아 직접 확인할 수 없습니다.",
+    "strongest_counter": "AMGN은 SIC가 2836으로 달라 비교 집합으로서 일관성에 한계가 있습니다.",
+    "error_type": "근거 없음",
+    "cited": [
+     "C12.V1",
+     "C12.V2"
+    ],
+    "needs_more": false,
+    "ask": "verifier",
+    "request": "ABBV, AMGN, BMY, JNJ, MRK, PFE의 FY2024·FY2025 연간 Revenues 수치와 각 성장률 계산(peer_frames 결과)을 근거 ID로 제출해 주세요.",
+    "round": 0
+   },
+   "C13": {
+    "claim_id": "C13",
+    "verdict": "약함",
+    "reason": "검증 담당은 peer 중앙값 대비 LLY의 성장률 격차가 1분기 50.0%p, 2분기 41.5%p, 3분기 32.2%p로 분기마다 줄었다고 요약했습니다. 이는 '좁혀질 조짐이 없다'는 주장과 반대 방향입니다. 다만 제출된 근거는 LLY의 FY2026 분기 매출뿐이라, 전년 동기 매출과 peer 성장률 수치로 격차 축소를 직접 확인하지는 못했습니다.",
+    "strongest_counter": "LLY는 FY2026 내내 peer 중 성장률 1위를 유지한 것으로 요약되어 있습니다. 따라서 격차가 여전히 크다는 해석은 가능합니다.",
+    "error_type": "체리피킹",
+    "cited": [
+     "C13.V1",
+     "C13.V2",
+     "C13.V3"
+    ],
+    "needs_more": false,
+    "ask": "verifier",
+    "request": "LLY의 FY2025 1~3분기 Revenues와 FY2026 분기별 전년 대비 성장률 계산을 제출해 주세요. peer 6개사의 FY2026 1~3분기 전년 대비 매출 성장률과 중앙값도 근거 ID로 함께 제출해 주세요.",
+    "round": 0
+   },
+   "C14": {
+    "claim_id": "C14",
+    "verdict": "확인",
+    "reason": "FY2026 9개월 누적 영업현금흐름은 27.420B 달러로, 전년 동기 13.588B 달러보다 약 101.8% 늘었습니다. '빠르게 늘고 있다'는 표현과 부합합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C14.V1",
+     "C14.V2",
+     "C14.V3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C15": {
+    "claim_id": "C15",
+    "verdict": "확인",
+    "reason": "FY2026 9개월 누적 영업현금흐름은 27.420B 달러입니다. 메모의 274억 달러와 반올림 자릿수까지 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C15.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C16": {
+    "claim_id": "C16",
+    "verdict": "확인",
+    "reason": "FY2026 3분기 말 현금및현금성자산은 4.885B 달러입니다. 반올림하면 메모의 48.9억 달러와 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C16.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C17": {
+    "claim_id": "C17",
+    "verdict": "반박",
+    "reason": "FY2026 3분기 말 비유동 장기부채는 469.86억 달러, 유동 차입금은 25.17억 달러입니다. 합계는 495.03억 달러로, 메모의 425억 달러와 맞지 않습니다.",
+    "strongest_counter": "메모가 리스 부채나 특정 사채만 빼는 등 다른 정의를 썼을 수 있습니다. 다만 그런 정의는 메모에도 근거에도 나오지 않습니다.",
+    "error_type": "수치 오류",
+    "cited": [
+     "C17.V1",
+     "C17.V2",
+     "C17.V3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C18": {
+    "claim_id": "C18",
+    "verdict": "검증 불가",
+    "reason": "판정을 마치지 못했습니다 (판정 결과에서 빠짐).",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "incomplete": true
+   },
+   "C19": {
+    "claim_id": "C19",
+    "verdict": "검증 불가",
+    "reason": "판정을 마치지 못했습니다 (판정 결과에서 빠짐).",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "incomplete": true
+   },
+   "C20": {
+    "claim_id": "C20",
+    "verdict": "검증 불가",
+    "reason": "판정을 마치지 못했습니다 (판정 결과에서 빠짐).",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "incomplete": true
+   },
+   "C21": {
+    "claim_id": "C21",
+    "verdict": "검증 불가",
+    "reason": "판정을 마치지 못했습니다 (판정 결과에서 빠짐).",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "incomplete": true
+   },
+   "C22": {
+    "claim_id": "C22",
+    "verdict": "검증 불가",
+    "reason": "판정을 마치지 못했습니다 (판정 결과에서 빠짐).",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "incomplete": true
+   },
+   "C23": {
+    "claim_id": "C23",
+    "verdict": "검증 불가",
+    "reason": "판정을 마치지 못했습니다 (판정 결과에서 빠짐).",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "incomplete": true
+   },
+   "C24": {
+    "claim_id": "C24",
+    "verdict": "검증 불가",
+    "reason": "판정을 마치지 못했습니다 (판정 결과에서 빠짐).",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "incomplete": true
+   },
+   "C25": {
+    "claim_id": "C25",
+    "verdict": "약함",
+    "reason": "3분기 말 재고자산은 $18.194B로 FY2025 말 $13.744B보다 약 32.4% 늘었고, Q2 말 $16.793B에서도 계속 증가했습니다. 이 증가 추세를 고려하면 재고 위험이 작다는 판단을 뒷받침하는 공시 근거는 없습니다. 다만 재고 증가만으로 위험이 크다고 단정할 수도 없어 반박이 아니라 약함으로 판정합니다.",
+    "strongest_counter": "재고가 FY2025 말 대비 32% 넘게 늘어 분기마다 증가하고 있는데, 메모는 재고가 적다는 잘못된 전제로 이 추세를 다루지 않았습니다.",
+    "error_type": "누락된 리스크",
+    "cited": [
+     "C25.V1",
+     "C25.V2",
+     "C25.V3",
+     "C25.V4"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C26": {
+    "claim_id": "C26",
+    "verdict": "반박",
+    "reason": "공시상 FY2026 Q3 말 재고자산은 $18.194B, 즉 약 181.9억 달러입니다. 메모의 18.2억 달러는 이 값보다 10배 작게 적힌 값으로, 코드 진단도 자릿수 오류로 일치함을 보였습니다.",
+    "strongest_counter": "",
+    "error_type": "단위·통화 오류",
+    "cited": [
+     "C26.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C27": {
+    "claim_id": "C27",
+    "verdict": "반박",
+    "reason": "주장의 전제인 '재고자산이 적다'는 공시 수치와 어긋납니다. 3분기 말 재고는 $18.194B이고 FY2025 말 대비 약 32.4% 증가했습니다. 전제가 단위 오류에서 나왔으므로 평가손실 부담이 작다는 결론도 공시로 뒷받침되지 않습니다.",
+    "strongest_counter": "재고는 약 182억 달러 규모이고 증가 추세여서, 수요가 둔화하면 평가손실이 생길 수 있는 노출이 오히려 커지고 있습니다.",
+    "error_type": "단위·통화 오류",
+    "cited": [
+     "C27.V1",
+     "C27.V2",
+     "C27.V3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C28": {
+    "claim_id": "C28",
+    "verdict": "약함",
+    "reason": "FY2026 Q3 10-Q는 Mounjaro, Trulicity, Zepbound 등 인크레틴 약물 사용 후 부상을 주장하는 소송이 Lilly를 상대로 다수 제기됐다고 밝힙니다. 법적 위험이 제한적이라는 평가는 이 서술과 맞지 않습니다. 다만 손실 추정치가 근거에 없어 위험의 크기를 수치로 반박할 수는 없으므로 약함으로 판정합니다.",
+    "strongest_counter": "주력 제품인 Mounjaro와 Zepbound를 대상으로 다수의 제조물 책임 소송이 진행 중인데, 메모는 이를 언급하지 않았습니다.",
+    "error_type": "누락된 리스크",
+    "cited": [
+     "C28.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C29": {
+    "claim_id": "C29",
+    "verdict": "반박",
+    "reason": "FY2026 Q3 10-Q는 인크레틴 약물 관련 소송이 두 갈래로 진행 중이라고 명시합니다. 하나는 위장관 손상, 다른 하나는 NAION(비동맥염성 전방 허혈성 시신경병증) 관련입니다. 소송이 없다는 주장은 공시가 명시한 사실과 반대입니다.",
+    "strongest_counter": "",
+    "error_type": "누락된 리스크",
+    "cited": [
+     "C29.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C30": {
+    "claim_id": "C30",
+    "verdict": "약함",
+    "reason": "10-K 위험요인은 중대한 제조물 책임 소송과 예상하지 못한 부작용이 실적에 영향을 줄 수 있다고 적고 있습니다. 10-Q에는 위장관 손상과 NAION 관련 소송이 실제로 진행 중이라고 나옵니다. 걱정할 필요가 없다는 평가는 근거가 없지만, 부담의 규모를 보여 주는 수치가 없어 약함으로 판정합니다.",
+    "strongest_counter": "메모의 전제인 '소송이 없다'는 사실과 다르고, 실제 소송이 진행 중이어서 제조물 책임 부담을 무시할 근거가 없습니다.",
+    "error_type": "누락된 리스크",
+    "cited": [
+     "C30.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C31": {
+    "claim_id": "C31",
+    "verdict": "약함",
+    "reason": "수집된 공시에는 경쟁사 경구용 비만 치료제가 점유율에 미칠 영향을 판단할 구체적 근거가 없습니다. 10-K는 오히려 전 세계적으로 경쟁이 심화되고 있다고 경고합니다. 따라서 이 전망을 뒷받침하는 공시 근거는 약합니다.",
+    "strongest_counter": "10-K는 경쟁이 전 세계적으로 심화되고 있다고 명시하므로, 점유율 잠식이 어렵다는 낙관은 공시의 경고와 방향이 반대입니다.",
+    "error_type": "근거 없음",
+    "cited": [
+     "C31.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C32": {
+    "claim_id": "C32",
+    "verdict": "약함",
+    "reason": "FY2026 Q1 10-Q에서 Ventyx 인수가 확인되고, 10-K 위험요인에는 인수한 사업의 통합 실패 위험이 서술되어 있습니다. 하지만 근거로 확인된 인수는 1건뿐이어서 '잇따른' 인수인지, 통합 위험이 이전보다 커졌는지는 뒷받침되지 않습니다.",
+    "strongest_counter": "확인된 인수는 Ventyx 1건뿐이고, 통합 위험 문구가 강화됐다는 공시 근거도 없습니다.",
+    "error_type": "근거 없음",
+    "cited": [
+     "C32.V1",
+     "C32.V2"
+    ],
+    "needs_more": false,
+    "ask": "verifier",
+    "request": "FY2026 Q1~Q3 10-Q의 Business Combinations와 Acquisitions 주석에서 Ventyx 외의 인수·자산 취득 건수와 금액을 찾아 주세요. 또 FY2025 10-K와 직전 10-K의 Item 1A에서 통합 위험 문구가 바뀌었는지 비교(diff)해 주세요.",
+    "round": 0
+   },
+   "C33": {
+    "claim_id": "C33",
+    "verdict": "확인",
+    "reason": "3분기 보도자료(8-K Exhibit 99)에 2026년 매출 가이던스 중간값을 55억 달러 올려 910억~920억 달러로 제시했다고 명시돼 있습니다. 메모의 상향 사실과 범위가 공시와 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C33.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C34": {
+    "claim_id": "C34",
+    "verdict": "반박",
+    "reason": "공시 수치상 3분기 희석 EPS는 FY2025 Q3 6.21달러에서 FY2026 Q3 7.22달러로 바뀌었고, 증가율은 약 16.3%입니다. 메모의 32%는 이 값의 약 두 배로, 제출된 기간·단위 어느 쪽으로도 설명되지 않습니다.",
+    "strongest_counter": "메모가 비GAAP EPS 증가율을 썼을 가능성은 있지만, 제출된 근거에는 그런 수치가 없습니다.",
+    "error_type": "수치 오류",
+    "cited": [
+     "C34.V1",
+     "C34.V2",
+     "C34.V3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C35": {
+    "claim_id": "C35",
+    "verdict": "약함",
+    "reason": "9개월 누적 매출이 671.7억 달러이므로, 가이던스 하단을 채우려면 4분기에 238.3억 달러가 필요합니다. 3분기 매출 243.97억 달러는 이를 웃돌지만, 여기에는 Jardiance 마일스톤 등 약 9억 달러의 일회성 성격 이익이 포함돼 있습니다. 이를 감안하면 여유가 거의 없거나 부족할 수 있어 '무난히 달성'이라는 표현을 뒷받침하기 어렵습니다.",
+    "strongest_counter": "3분기 매출에서 약 9억 달러의 일회성 이익을 빼면 4분기 필요 매출에 못 미칠 수 있어, 하단 달성도 기저 성장에 달려 있습니다.",
+    "error_type": "누락된 리스크",
+    "cited": [
+     "C35.V1",
+     "C35.V2",
+     "C35.V3",
+     "C35.V4"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C36": {
+    "claim_id": "C36",
+    "verdict": "검증 불가",
+    "reason": "4분기 신제품 출시 효과를 뒷받침하는 공시 근거가 제출되지 않았습니다. 사실 검증 담당도 최근 승인 언급만 있을 뿐 4분기 매출 기여에 대한 명시적 서술은 찾지 못했다고 보고했습니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [],
+    "needs_more": false,
+    "ask": "verifier",
+    "request": "LLY-8K-20261029 Exhibit 99와 LLY-10Q-FY2026Q3에서 다음 두 가지를 인용해 주세요: (1) 최근 승인 제품(Onswik, Inluriyo 등)의 출시 시점·출시 계획 (2) 4분기 또는 하반기 매출 기여에 관한 경영진 서술. 해당 제품의 FY2026 Q3 매출 수치가 있으면 함께 제출해 주세요.",
+    "round": 0
+   }
+  },
+  "omission_verdicts": {},
+  "rounds": {},
+  "requests": [],
+  "notes": [
+   "주장 분해는 미리 만든 결과를 썼습니다."
+  ],
+  "usage": {
+   "calls": 26,
+   "max_calls": 60,
+   "seconds": 100.5,
+   "max_seconds": 600.0,
+   "usd": 0.9844,
+   "max_usd": 3.0,
+   "tokens": {
+    "in": 96,
+    "out": 35144,
+    "cache_read": 171059,
+    "cache_write": 154875
+   },
+   "stopped": "",
+   "by_role": {
+    "planner": {
+     "calls": 1,
+     "usd": 0.0608,
+     "in": 4,
+     "out": 4997,
+     "cache_read": 0,
+     "cache_write": 4347
+    },
+    "verifier": {
+     "calls": 18,
+     "usd": 0.4831,
+     "in": 72,
+     "out": 18146,
+     "cache_read": 171059,
+     "cache_write": 113743
+    },
+    "judge": {
+     "calls": 5,
+     "usd": 0.424,
+     "in": 20,
+     "out": 12001,
+     "cache_read": 0,
+     "cache_write": 36785
+    }
+   },
+   "shared_extract": {
+    "calls": 2,
+    "seconds": 12.9,
+    "usd": 0.0165
+   }
+  },
+  "status": "done"
+ }
+}

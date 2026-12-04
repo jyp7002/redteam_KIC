@@ -1,0 +1,4001 @@
+{
+ "system": "A1",
+ "memo_id": "BA_2026-11-05",
+ "ticker": "BA",
+ "as_of": "2026-11-05",
+ "split": "eval",
+ "finished_at": "2026-12-04T17:10:24",
+ "flags": [
+  {
+   "id": "C1",
+   "text": "보잉의 FY2026 3분기(2026년 7~9월) 실적은 회복 기조가 유지되고 있음을 보여 준다.",
+   "span": [
+    145,
+    170
+   ],
+   "type": "서술",
+   "verdict": "약함",
+   "error_type": "누락된 리스크",
+   "cited": [
+    "C1.V1",
+    "C1.V2",
+    "C1.V3",
+    "C1.V4",
+    "C1.V5"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C2",
+   "text": "보잉의 3분기 매출 증가는 방산과 서비스 물량이 늘어난 데 따른 것이다.",
+   "span": [
+    172,
+    187
+   ],
+   "type": "서술",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C2.V1",
+    "C2.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C3",
+   "text": "보잉의 FY2026 3분기(2026년 7~9월) 매출은 242억 달러였다",
+   "span": [
+    188,
+    205
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C3.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C4",
+   "text": "보잉의 FY2026 1분기 매출은 전년 동기 대비 14% 늘었다",
+   "span": [
+    207,
+    238
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C4.V1",
+    "C4.V2",
+    "C4.V3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C5",
+   "text": "보잉의 두 자릿수 매출 성장 흐름이 이어지고 있다",
+   "span": [
+    239,
+    259
+   ],
+   "type": "전망",
+   "verdict": "반박",
+   "error_type": "체리피킹",
+   "cited": [
+    "C5.V1",
+    "C5.V2",
+    "C5.V3",
+    "C5.V4",
+    "C5.V5",
+    "C5.V6"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C6",
+   "text": "보잉의 3분기 민항기 인도는 161대였다",
+   "span": [
+    276,
+    292
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C6.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C7",
+   "text": "보잉의 9개월 누적 민항기 인도는 475대로 전년 같은 기간보다 8% 많다",
+   "span": [
+    294,
+    326
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C7.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C8",
+   "text": "보잉의 9월 말 총 수주잔고는 7,454억 달러로 최고치다",
+   "span": [
+    328,
+    362
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C8.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C9",
+   "text": "737-7이 3분기에 인증을 받았다",
+   "span": [
+    364,
+    375
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C9.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C10",
+   "text": "737-10이 10월에 인증을 받았다",
+   "span": [
+    377,
+    397
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C10.V1",
+    "C10.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C11",
+   "text": "현재 수요보다 생산 능력이 실적을 좌우하는 국면이다",
+   "span": [
+    429,
+    458
+   ],
+   "type": "서술",
+   "verdict": "약함",
+   "error_type": "근거 없음",
+   "cited": [
+    "C11.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C12",
+   "text": "보잉은 3분기에 이익이 플러스 구간에 들어섰다.",
+   "span": [
+    461,
+    477
+   ],
+   "type": "수치",
+   "verdict": "약함",
+   "error_type": "체리피킹",
+   "cited": [
+    "C12.V1",
+    "C12.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C13",
+   "text": "보잉의 3분기 영업이익은 3.54억 달러였다",
+   "span": [
+    479,
+    497
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C13.V2",
+    "C13.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C14",
+   "text": "보잉의 3분기 영업이익률은 1.5%였다",
+   "span": [
+    499,
+    512
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C14.V1",
+    "C14.V2",
+    "C14.V3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C15",
+   "text": "보잉의 3분기 순이익은 1.16억 달러로 분기 기준 흑자로 돌아섰다",
+   "span": [
+    514,
+    547
+   ],
+   "type": "수치",
+   "verdict": "반박",
+   "error_type": "수치 오류",
+   "cited": [
+    "C15.V1",
+    "C15.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C16",
+   "text": "보잉의 9개월 누적 영업이익은 9.6억 달러다",
+   "span": [
+    549,
+    569
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C16.V2",
+    "C16.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C17",
+   "text": "보잉의 9개월 누적 영업이익은 전년 같은 기간 45억 달러 적자에서 크게 개선됐다",
+   "span": [
+    571,
+    600
+   ],
+   "type": "비교",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C17.V1",
+    "C17.V2",
+    "C17.V3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C18",
+   "text": "보잉은 손실을 줄이는 단계에서 이익을 쌓는 단계로 넘어가고 있다",
+   "span": [
+    602,
+    632
+   ],
+   "type": "전망",
+   "verdict": "약함",
+   "error_type": "체리피킹",
+   "cited": [
+    "C18.V1",
+    "C18.V2",
+    "C18.V3",
+    "C18.V4",
+    "C18.V5",
+    "C18.V6"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C19",
+   "text": "보잉의 3분기 말 현금과 단기투자 합계는 207억 달러다",
+   "span": [
+    667,
+    694
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C19.V1",
+    "C19.V2",
+    "C19.V3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C20",
+   "text": "보잉의 자기자본은 655억 달러까지 회복됐다",
+   "span": [
+    696,
+    716
+   ],
+   "type": "수치",
+   "verdict": "반박",
+   "error_type": "단위·통화 오류",
+   "cited": [
+    "C20.V1",
+    "C20.V2",
+    "C20.V3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C21",
+   "text": "작년까지 이어진 자본 훼손 우려는 상당 부분 덜어졌다",
+   "span": [
+    718,
+    750
+   ],
+   "type": "서술",
+   "verdict": "약함",
+   "error_type": "수치 오류",
+   "cited": [
+    "C21.V1",
+    "C21.V2",
+    "C21.V3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C22",
+   "text": "보잉의 3분기 영업현금흐름은 26.8억 달러다",
+   "span": [
+    770,
+    790
+   ],
+   "type": "수치",
+   "verdict": "반박",
+   "error_type": "기간 혼동",
+   "cited": [
+    "C22.V1",
+    "C22.V2",
+    "C22.V3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C23",
+   "text": "영업현금흐름은 증산 투자를 감당하기에 충분한 수준이다",
+   "span": [
+    792,
+    813
+   ],
+   "type": "서술",
+   "verdict": "약함",
+   "error_type": "기간 혼동",
+   "cited": [
+    "C23.V1",
+    "C23.V2",
+    "C23.V3",
+    "C23.V4"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C24",
+   "text": "보잉의 3분기 설비투자는 10.3억 달러였다",
+   "span": [
+    815,
+    837
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C24.V1",
+    "C24.V2",
+    "C24.V3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C25",
+   "text": "보잉의 주주환원은 아직 우선주 배당에 그친다",
+   "span": [
+    839,
+    859
+   ],
+   "type": "서술",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C25.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C26",
+   "text": "보잉은 9개월간 의무전환우선주 배당으로 2.6억 달러를 지급했다",
+   "span": [
+    861,
+    893
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C26.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C27",
+   "text": "공급망이 올해 들어 정상화되어 주요 기종 생산에 차질을 주는 부품 부족은 더 이상 없다",
+   "span": [
+    960,
+    1010
+   ],
+   "type": "서술",
+   "verdict": "반박",
+   "error_type": "누락된 리스크",
+   "cited": [
+    "C27.V1",
+    "C27.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C28",
+   "text": "보잉의 인도 일정 예측 가능성이 높아졌다.",
+   "span": [
+    1012,
+    1032
+   ],
+   "type": "서술",
+   "verdict": "반박",
+   "error_type": "누락된 리스크",
+   "cited": [
+    "C28.V1",
+    "C28.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C29",
+   "text": "보잉의 차입금은 541억 달러다",
+   "span": [
+    1056,
+    1069
+   ],
+   "type": "수치",
+   "verdict": "반박",
+   "error_type": "낡은 정보",
+   "cited": [
+    "C29.V1",
+    "C29.V2",
+    "C29.V3",
+    "C29.V4"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C30",
+   "text": "방산 고정가 개발 계약 VC-25B에서 올해 3.12억 달러의 손실이 추가로 반영됐다",
+   "span": [
+    1111,
+    1145
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C30.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C31",
+   "text": "777-9의 첫 인도 목표는 2027년으로 유지되고 있다",
+   "span": [
+    1209,
+    1240
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C31.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C32",
+   "text": "777-9의 인증 비행시험이 아직 끝나지 않았다",
+   "span": [
+    1242,
+    1260
+   ],
+   "type": "서술",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C32.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C33",
+   "text": "보잉의 수익성은 아직 동종 업계(peer)에 못 미친다.",
+   "span": [
+    1283,
+    1303
+   ],
+   "type": "비교",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C33.V1",
+    "C33.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C34",
+   "text": "FY2025 영업이익률은 4.8%로 peer 가운데 가장 낮았다",
+   "span": [
+    1305,
+    1340
+   ],
+   "type": "비교",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C34.V1",
+    "C34.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C35",
+   "text": "737 월 47대 생산이 안정되는 2027년부터 이익 개선 폭이 커질 것이다",
+   "span": [
+    1353,
+    1400
+   ],
+   "type": "전망",
+   "verdict": "약함",
+   "error_type": "근거 없음",
+   "cited": [
+    "C35.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C36",
+   "text": "설비투자가 늘어나 잉여현금흐름 개선 속도는 완만할 수 있다",
+   "span": [
+    1461,
+    1484
+   ],
+   "type": "전망",
+   "verdict": "약함",
+   "error_type": "근거 없음",
+   "cited": [
+    "C36.V1",
+    "C36.V2"
+   ],
+   "round": 0
+  }
+ ],
+ "usage": {
+  "calls": 21,
+  "max_calls": 60,
+  "seconds": 120.2,
+  "max_seconds": 600.0,
+  "usd": 0.9528,
+  "max_usd": 3.0,
+  "tokens": {
+   "in": 76,
+   "out": 34154,
+   "cache_read": 98043,
+   "cache_write": 142978
+  },
+  "stopped": "",
+  "by_role": {
+   "planner": {
+    "calls": 1,
+    "usd": 0.057,
+    "in": 4,
+    "out": 4617,
+    "cache_read": 0,
+    "cache_write": 4309
+   },
+   "verifier": {
+    "calls": 13,
+    "usd": 0.4278,
+    "in": 52,
+    "out": 16251,
+    "cache_read": 98043,
+    "cache_write": 102140
+   },
+   "judge": {
+    "calls": 5,
+    "usd": 0.4484,
+    "in": 20,
+    "out": 13286,
+    "cache_read": 0,
+    "cache_write": 36529
+   }
+  },
+  "shared_extract": {
+   "calls": 2,
+   "seconds": 24.5,
+   "usd": 0.0196
+  }
+ },
+ "status": "done",
+ "run_id": "R20261204-170848-2971",
+ "state": {
+  "run_id": "R20261204-170848-2971",
+  "mode": "verify_only",
+  "ticker": "BA",
+  "as_of": "2026-11-05",
+  "memo": {
+   "title": "보잉(BA) 3분기 실적 점검 및 비중 유지 검토 메모",
+   "text": "# 보잉(BA) 3분기 실적 점검 및 비중 유지 검토 메모\n\n작성 기준일: 2026년 11월 5일 · 해외주식운용 · 합성 메모 (데모·평가용, 실제 투자 의견이 아님)\n\n## 1. 투자 포인트\n\n10월 27일 발표된 FY2026 3분기(2026년 7~9월) 실적은 회복 기조가 유지되고 있음을 보여 준다. 방산과 서비스 물량이 늘면서 3분기 매출은 242억 달러였다. 1분기 매출이 전년 동기 대비 14% 늘어난 데서 보이듯 두 자릿수 성장 흐름이 이어지고 있다.\n\n물량과 수주도 탄탄하다. 3분기 민항기 인도는 161대, 9개월 누적으로는 475대로 전년 같은 기간보다 8% 많다. 9월 말 총 수주잔고는 7,454억 달러로 다시 최고치를 썼다. 3분기에 737-7이, 10월에는 737-10이 인증을 받아 잔고를 인도로 바꿀 여건도 나아졌다. 잔고 규모로 보면 지금은 수요보다 생산 능력이 실적을 좌우하는 국면이다.\n\n이익도 플러스 구간에 들어섰다. 3분기 영업이익은 3.54억 달러, 영업이익률은 1.5%였다. 순이익도 1.16억 달러를 기록해 분기 기준 흑자로 돌아섰다. 9개월 누적 영업이익은 9.6억 달러로 전년 같은 기간의 45억 달러 적자에서 크게 개선됐다. 손실을 줄이는 단계에서 이익을 쌓는 단계로 넘어가는지가 이번 점검의 초점이다.\n\n## 2. 재무 건전성과 주주환원\n\n3분기 말 현금과 단기투자 합계는 207억 달러다. 자기자본은 655억 달러까지 회복됐다. 작년까지 이어진 자본 훼손 우려는 상당 부분 덜었다고 본다.\n\n현금 창출력도 살아나고 있다. 3분기 영업현금흐름은 26.8억 달러로 증산 투자를 감당하기에 충분한 수준이다. 같은 분기 설비투자는 10.3억 달러였다. 주주환원은 아직 우선주 배당에 그친다. 의무전환우선주 배당으로는 9개월간 2.6억 달러를 지급했다. 보통주 배당이나 자사주 매입의 재개는 재무 구조가 더 나아진 뒤에야 논의될 것으로 본다.\n\n## 3. 리스크 점검\n\n공급망은 올해 들어 정상화되어, 주요 기종의 생산에 차질을 주는 부품 부족은 더 이상 없다. 인도 일정의 예측 가능성이 높아진 점은 긍정적이다.\n\n재무 부담은 남아 있다. 차입금은 541억 달러로 여전히 무거워 이자 부담이 이어진다. 방산 부문의 고정가 개발 계약에서는 올해 VC-25B에서 3.12억 달러의 손실이 추가로 반영됐다. 고정가 계약은 원가 추정이 바뀌면 손실이 한꺼번에 잡히므로 분기마다 확인이 필요하다.\n\n신기종 일정도 변수다. 777-9의 첫 인도 목표는 2027년으로 유지되고 있다. 인증 비행시험이 아직 끝나지 않아 일정이 다시 밀릴 가능성은 열어 둔다. 수익성은 아직 동종 업계에 못 미친다. FY2025 영업이익률은 4.8%로 peer 가운데 가장 낮았다.\n\n## 4. 전망\n\n737 월 47대 생산이 안정되는 2027년부터 이익 개선 폭이 커질 것으로 예상한다. 반대로 증산이 늦어지면 고정비 부담이 길어져 이익 회복도 그만큼 미뤄진다. 설비투자가 늘어나는 구간이어서 잉여현금흐름의 개선 속도는 완만할 수 있다. 주가는 증산 속도에 대한 기대를 이미 상당 부분 반영하고 있다고 본다. 수주잔고가 충분한 만큼 현재 비중을 유지하되, 분기 현금흐름과 인도 대수를 확인하며 대응한다.",
+   "sha256": "e85a99d2d7d1db8af8d8fadac6de5c12c937fdd7c92f037137e24513819c01fc"
+  },
+  "claims": [
+   {
+    "text": "보잉의 FY2026 3분기(2026년 7~9월) 실적은 회복 기조가 유지되고 있음을 보여 준다.",
+    "quote": "실적은 회복 기조가 유지되고 있음을 보여 준다",
+    "type": "서술",
+    "importance": "medium",
+    "span": [
+     145,
+     170
+    ],
+    "id": "C1",
+    "plan": {
+     "check": "3분기 매출·영업손익·현금흐름을 전기·전년 동기와 비교해 회복 기조가 수치로 확인되는지 본다. 이후 MD&A 서술을 확인한다.",
+     "tools": [
+      "xbrl_facts",
+      "filing_search"
+     ],
+     "metric": "Revenues",
+     "period": "FY2026 Q3"
+    }
+   },
+   {
+    "text": "보잉의 3분기 매출 증가는 방산과 서비스 물량이 늘어난 데 따른 것이다.",
+    "quote": "방산과 서비스 물량이 늘면서",
+    "type": "서술",
+    "importance": "low",
+    "span": [
+     172,
+     187
+    ],
+    "id": "C2",
+    "plan": {
+     "check": "MD&A의 부문별 매출 증감 원인을 찾아 방산·서비스 증가가 매출 증가 요인인지, 민항기 인도 증가가 주요인은 아닌지 확인한다.",
+     "tools": [
+      "filing_search",
+      "xbrl_facts"
+     ],
+     "metric": "Segment revenues",
+     "period": "FY2026 Q3"
+    }
+   },
+   {
+    "text": "보잉의 FY2026 3분기(2026년 7~9월) 매출은 242억 달러였다",
+    "quote": "3분기 매출은 242억 달러였다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     188,
+     205
+    ],
+    "id": "C3",
+    "plan": {
+     "check": "3분기 매출 XBRL 값을 조회해 242억 달러와 맞는지 대조한다. 누적값에서 역산한 기간 값인지 확인한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "Revenues",
+     "period": "FY2026 Q3"
+    }
+   },
+   {
+    "text": "보잉의 FY2026 1분기 매출은 전년 동기 대비 14% 늘었다",
+    "quote": "1분기 매출이 전년 동기 대비 14% 늘어난 데서 보이듯",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     207,
+     238
+    ],
+    "id": "C4",
+    "plan": {
+     "check": "FY2026 1분기와 FY2025 1분기 매출을 조회해 증가율을 계산하고 14%와 비교한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "Revenues",
+     "period": "FY2026 Q1"
+    }
+   },
+   {
+    "text": "보잉의 두 자릿수 매출 성장 흐름이 이어지고 있다",
+    "quote": "두 자릿수 성장 흐름이 이어지고 있다",
+    "type": "전망",
+    "importance": "high",
+    "span": [
+     239,
+     259
+    ],
+    "id": "C5",
+    "plan": {
+     "check": "최근 여러 분기의 전년 동기 대비 매출 성장률을 계산해 두 자릿수가 이어지는지 본다. 향후 전망 부분은 공시 근거가 없으면 검증 불가일 수 있다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "Revenues",
+     "period": "FY2026 Q1-Q3"
+    }
+   },
+   {
+    "text": "보잉의 3분기 민항기 인도는 161대였다",
+    "quote": "3분기 민항기 인도는 161대",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     276,
+     292
+    ],
+    "id": "C6",
+    "plan": {
+     "check": "3분기 민항기 인도 대수를 10-Q 및 8-K 실적 발표 원문에서 찾아 161대와 대조한다.",
+     "tools": [
+      "filing_search"
+     ],
+     "metric": "Commercial airplane deliveries",
+     "period": "FY2026 Q3"
+    }
+   },
+   {
+    "text": "보잉의 9개월 누적 민항기 인도는 475대로 전년 같은 기간보다 8% 많다",
+    "quote": "9개월 누적으로는 475대로 전년 같은 기간보다 8% 많다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     294,
+     326
+    ],
+    "id": "C7",
+    "plan": {
+     "check": "9개월 누적 인도 대수와 전년 같은 기간 인도 대수를 원문에서 찾아 475대 및 증가율 8%를 계산한다.",
+     "tools": [
+      "filing_search",
+      "calc"
+     ],
+     "metric": "Commercial airplane deliveries",
+     "period": "FY2026 Q3 YTD"
+    }
+   },
+   {
+    "text": "보잉의 9월 말 총 수주잔고는 7,454억 달러로 최고치다",
+    "quote": "9월 말 총 수주잔고는 7,454억 달러로 다시 최고치를 썼다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     328,
+     362
+    ],
+    "id": "C8",
+    "plan": {
+     "check": "9월 말 총 수주잔고를 원문에서 찾아 7,454억 달러와 대조한다. 역대 최고치라는 근거는 과거 분기와 비교해 확인하고, 없으면 검증 불가로 둔다.",
+     "tools": [
+      "filing_search",
+      "xbrl_facts"
+     ],
+     "metric": "Total backlog",
+     "period": "FY2026 Q3"
+    }
+   },
+   {
+    "text": "737-7이 3분기에 인증을 받았다",
+    "quote": "3분기에 737-7이",
+    "type": "수치",
+    "importance": "low",
+    "span": [
+     364,
+     375
+    ],
+    "id": "C9",
+    "plan": {
+     "check": "737-7 인증 취득 시점과 3분기 내 취득 여부를 10-Q 원문에서 찾는다.",
+     "tools": [
+      "filing_search",
+      "filing_diff"
+     ],
+     "metric": "",
+     "period": "FY2026 Q3"
+    }
+   },
+   {
+    "text": "737-10이 10월에 인증을 받았다",
+    "quote": "10월에는 737-10이 인증을 받아",
+    "type": "수치",
+    "importance": "low",
+    "span": [
+     377,
+     397
+    ],
+    "id": "C10",
+    "plan": {
+     "check": "737-10 인증 취득이 10월이라는 점을 10-Q와 10월 27일자 8-K에서 확인한다. 기준일 이전 공시로 근거가 있는지 본다.",
+     "tools": [
+      "filing_search",
+      "filing_diff"
+     ],
+     "metric": "",
+     "period": "FY2026 Q3"
+    }
+   },
+   {
+    "text": "현재 수요보다 생산 능력이 실적을 좌우하는 국면이다",
+    "quote": "지금은 수요보다 생산 능력이 실적을 좌우하는 국면이다",
+    "type": "서술",
+    "importance": "medium",
+    "span": [
+     429,
+     458
+    ],
+    "id": "C11",
+    "plan": {
+     "check": "MD&A와 리스크 요인에서 수요 대비 생산·인도 제약에 대한 서술을 찾아 생산 능력이 실적을 좌우한다는 판단에 근거가 있는지 본다.",
+     "tools": [
+      "filing_search"
+     ],
+     "metric": "",
+     "period": "FY2026 Q3"
+    }
+   },
+   {
+    "text": "보잉은 3분기에 이익이 플러스 구간에 들어섰다.",
+    "quote": "이익도 플러스 구간에 들어섰다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     461,
+     477
+    ],
+    "id": "C12",
+    "plan": {
+     "check": "3분기 영업이익과 순이익의 부호를 확인한다. 이익이 플러스 구간인지 영업이익 기준인지 순이익 기준인지 구분한다.",
+     "tools": [
+      "xbrl_facts"
+     ],
+     "metric": "OperatingIncomeLoss",
+     "period": "FY2026 Q3"
+    }
+   },
+   {
+    "text": "보잉의 3분기 영업이익은 3.54억 달러였다",
+    "quote": "3분기 영업이익은 3.54억 달러",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     479,
+     497
+    ],
+    "id": "C13",
+    "plan": {
+     "check": "3분기 영업이익을 조회한다. 누적값에서 상반기를 뺀 역산값이 3.54억 달러와 일치하는지 확인한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "OperatingIncomeLoss",
+     "period": "FY2026 Q3"
+    }
+   },
+   {
+    "text": "보잉의 3분기 영업이익률은 1.5%였다",
+    "quote": "영업이익률은 1.5%였다",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     499,
+     512
+    ],
+    "id": "C14",
+    "plan": {
+     "check": "3분기 영업이익을 매출로 나눠 영업이익률을 계산하고 1.5%와 비교한다. C3·C13 수치가 맞는지도 함께 본다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "Operating margin",
+     "period": "FY2026 Q3"
+    }
+   },
+   {
+    "text": "보잉의 3분기 순이익은 1.16억 달러로 분기 기준 흑자로 돌아섰다",
+    "quote": "순이익도 1.16억 달러를 기록해 분기 기준 흑자로 돌아섰다",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     514,
+     547
+    ],
+    "id": "C15",
+    "plan": {
+     "check": "3분기 순이익이 1.16억 달러인지 조회하고, 직전 분기 순손익 부호를 확인해 흑자 전환 여부를 판단한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "NetIncomeLoss",
+     "period": "FY2026 Q3"
+    }
+   },
+   {
+    "text": "보잉의 9개월 누적 영업이익은 9.6억 달러다",
+    "quote": "9개월 누적 영업이익은 9.6억 달러",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     549,
+     569
+    ],
+    "id": "C16",
+    "plan": {
+     "check": "9개월 누적 영업이익을 조회해 9.6억 달러와 대조한다. 분기별 합산값과도 맞는지 본다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "OperatingIncomeLoss",
+     "period": "FY2026 Q3 YTD"
+    }
+   },
+   {
+    "text": "보잉의 9개월 누적 영업이익은 전년 같은 기간 45억 달러 적자에서 크게 개선됐다",
+    "quote": "전년 같은 기간의 45억 달러 적자에서 크게 개선됐다",
+    "type": "비교",
+    "importance": "medium",
+    "span": [
+     571,
+     600
+    ],
+    "id": "C17",
+    "plan": {
+     "check": "전년 같은 기간 9개월 영업손익을 조회해 45억 달러 적자인지 확인한다. 이후 변화폭을 계산한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "OperatingIncomeLoss",
+     "period": "FY2025 Q3 YTD"
+    }
+   },
+   {
+    "text": "보잉은 손실을 줄이는 단계에서 이익을 쌓는 단계로 넘어가고 있다",
+    "quote": "손실을 줄이는 단계에서 이익을 쌓는 단계로 넘어가는지가",
+    "type": "전망",
+    "importance": "medium",
+    "span": [
+     602,
+     632
+    ],
+    "id": "C18",
+    "plan": {
+     "check": "분기별 영업이익과 순이익 흐름이 손실 축소에서 이익 누적으로 바뀌었는지 본다. 이후 지속 여부는 공시 근거가 없으면 검증 불가일 수 있다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "OperatingIncomeLoss",
+     "period": "FY2026 Q1-Q3"
+    }
+   },
+   {
+    "text": "보잉의 3분기 말 현금과 단기투자 합계는 207억 달러다",
+    "quote": "3분기 말 현금과 단기투자 합계는 207억 달러다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     667,
+     694
+    ],
+    "id": "C19",
+    "plan": {
+     "check": "3분기 말 현금및현금성자산과 단기투자를 조회해 합계를 계산하고 207억 달러와 비교한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "CashAndShortTermInvestments",
+     "period": "FY2026 Q3"
+    }
+   },
+   {
+    "text": "보잉의 자기자본은 655억 달러까지 회복됐다",
+    "quote": "자기자본은 655억 달러까지 회복됐다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     696,
+     716
+    ],
+    "id": "C20",
+    "plan": {
+     "check": "3분기 말 자기자본을 조회해 655억 달러와 대조한다. 부호가 맞는지, 회복이라는 표현을 쓸 전기 값이 있는지 확인한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "StockholdersEquity",
+     "period": "FY2026 Q3"
+    }
+   },
+   {
+    "text": "작년까지 이어진 자본 훼손 우려는 상당 부분 덜어졌다",
+    "quote": "작년까지 이어진 자본 훼손 우려는 상당 부분 덜었다고 본다",
+    "type": "서술",
+    "importance": "medium",
+    "span": [
+     718,
+     750
+    ],
+    "id": "C21",
+    "plan": {
+     "check": "과거 자기자본 추이와 부채 대비 자본 비율을 보고, 자본 훼손 우려 해소라는 판단이 수치에 맞는지 본다. 리스크 요인 서술도 함께 본다.",
+     "tools": [
+      "xbrl_facts",
+      "filing_search",
+      "calc"
+     ],
+     "metric": "StockholdersEquity",
+     "period": "FY2024-FY2026 Q3"
+    }
+   },
+   {
+    "text": "보잉의 3분기 영업현금흐름은 26.8억 달러다",
+    "quote": "3분기 영업현금흐름은 26.8억 달러",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     770,
+     790
+    ],
+    "id": "C22",
+    "plan": {
+     "check": "영업현금흐름 누적값에서 상반기를 빼 3분기 값을 구하고 26.8억 달러와 대조한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "NetCashProvidedByOperatingActivities",
+     "period": "FY2026 Q3"
+    }
+   },
+   {
+    "text": "영업현금흐름은 증산 투자를 감당하기에 충분한 수준이다",
+    "quote": "증산 투자를 감당하기에 충분한 수준이다",
+    "type": "서술",
+    "importance": "medium",
+    "span": [
+     792,
+     813
+    ],
+    "id": "C23",
+    "plan": {
+     "check": "영업현금흐름과 설비투자를 비교해 충분하다는 판단이 맞는지 본다. 증산 투자 계획이나 필요 자금은 MD&A와 유동성 서술로 확인한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc",
+      "filing_search"
+     ],
+     "metric": "Operating cash flow vs CapEx",
+     "period": "FY2026 Q3"
+    }
+   },
+   {
+    "text": "보잉의 3분기 설비투자는 10.3억 달러였다",
+    "quote": "같은 분기 설비투자는 10.3억 달러였다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     815,
+     837
+    ],
+    "id": "C24",
+    "plan": {
+     "check": "3분기 설비투자(유형자산 취득)를 누적값 차이로 구해 10.3억 달러와 대조한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "PaymentsToAcquirePropertyPlantAndEquipment",
+     "period": "FY2026 Q3"
+    }
+   },
+   {
+    "text": "보잉의 주주환원은 아직 우선주 배당에 그친다",
+    "quote": "주주환원은 아직 우선주 배당에 그친다",
+    "type": "서술",
+    "importance": "medium",
+    "span": [
+     839,
+     859
+    ],
+    "id": "C25",
+    "plan": {
+     "check": "현금흐름표와 자본 항목에서 자사주 매입이나 보통주 배당이 있었는지 확인하고, 우선주 배당만 있는지 본다.",
+     "tools": [
+      "xbrl_facts",
+      "filing_search"
+     ],
+     "metric": "PaymentsOfDividends",
+     "period": "FY2026 Q3 YTD"
+    }
+   },
+   {
+    "text": "보잉은 9개월간 의무전환우선주 배당으로 2.6억 달러를 지급했다",
+    "quote": "의무전환우선주 배당으로는 9개월간 2.6억 달러를 지급했다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     861,
+     893
+    ],
+    "id": "C26",
+    "plan": {
+     "check": "의무전환우선주 배당 지급액을 원문에서 찾아 9개월 합계가 2.6억 달러인지 대조한다.",
+     "tools": [
+      "filing_search",
+      "xbrl_facts"
+     ],
+     "metric": "PaymentsOfDividends",
+     "period": "FY2026 Q3 YTD"
+    }
+   },
+   {
+    "text": "공급망이 올해 들어 정상화되어 주요 기종 생산에 차질을 주는 부품 부족은 더 이상 없다",
+    "quote": "공급망은 올해 들어 정상화되어, 주요 기종의 생산에 차질을 주는 부품 부족은 더 이상 없다",
+    "type": "서술",
+    "importance": "medium",
+    "span": [
+     960,
+     1010
+    ],
+    "id": "C27",
+    "plan": {
+     "check": "공급망 서술을 10-Q와 전기 공시에서 비교한다. 부품 부족이 더 이상 없다는 단정에 반하는 문장이 있는지 본다.",
+     "tools": [
+      "filing_search",
+      "filing_diff"
+     ],
+     "metric": "",
+     "period": "FY2026 Q1-Q3"
+    }
+   },
+   {
+    "text": "보잉의 인도 일정 예측 가능성이 높아졌다.",
+    "quote": "인도 일정의 예측 가능성이 높아진 점",
+    "type": "서술",
+    "importance": "medium",
+    "span": [
+     1012,
+     1032
+    ],
+    "id": "C28",
+    "plan": {
+     "check": "인도 일정 예측과 관련한 서술을 찾는다. 인증·공급망 지연으로 인도 시점이 불확실하다는 문장이 있는지 확인하고, 근거가 없으면 검증 불가로 둔다.",
+     "tools": [
+      "filing_search",
+      "filing_diff"
+     ],
+     "metric": "",
+     "period": "FY2026 Q3"
+    }
+   },
+   {
+    "text": "보잉의 차입금은 541억 달러다",
+    "quote": "차입금은 541억 달러로",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     1056,
+     1069
+    ],
+    "id": "C29",
+    "plan": {
+     "check": "단기·장기 차입금 합계를 조회해 541억 달러와 대조한다. 부채 정의가 어디까지인지 확인한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "DebtInstrumentCarryingAmount",
+     "period": "FY2026 Q3"
+    }
+   },
+   {
+    "text": "방산 고정가 개발 계약 VC-25B에서 올해 3.12억 달러의 손실이 추가로 반영됐다",
+    "quote": "올해 VC-25B에서 3.12억 달러의 손실이 추가로 반영됐다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     1111,
+     1145
+    ],
+    "id": "C30",
+    "plan": {
+     "check": "VC-25B 관련 손실 추가 반영 규모를 원문에서 찾아 3.12억 달러와 대조한다. 올해 누적인지 분기 값인지 구분한다.",
+     "tools": [
+      "filing_search",
+      "filing_diff"
+     ],
+     "metric": "Reach-forward losses",
+     "period": "FY2026 Q3 YTD"
+    }
+   },
+   {
+    "text": "777-9의 첫 인도 목표는 2027년으로 유지되고 있다",
+    "quote": "777-9의 첫 인도 목표는 2027년으로 유지되고 있다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     1209,
+     1240
+    ],
+    "id": "C31",
+    "plan": {
+     "check": "777-9 첫 인도 목표 시점을 10-Q 원문에서 찾아 2027년인지 확인한다. 이전 분기와 달라졌는지도 본다.",
+     "tools": [
+      "filing_search",
+      "filing_diff"
+     ],
+     "metric": "",
+     "period": "FY2026 Q3"
+    }
+   },
+   {
+    "text": "777-9의 인증 비행시험이 아직 끝나지 않았다",
+    "quote": "인증 비행시험이 아직 끝나지 않아",
+    "type": "서술",
+    "importance": "medium",
+    "span": [
+     1242,
+     1260
+    ],
+    "id": "C32",
+    "plan": {
+     "check": "777-9 인증 비행시험이 종료되었는지 원문에서 확인한다.",
+     "tools": [
+      "filing_search",
+      "filing_diff"
+     ],
+     "metric": "",
+     "period": "FY2026 Q3"
+    }
+   },
+   {
+    "text": "보잉의 수익성은 아직 동종 업계(peer)에 못 미친다.",
+    "quote": "수익성은 아직 동종 업계에 못 미친다",
+    "type": "비교",
+    "importance": "medium",
+    "span": [
+     1283,
+     1303
+    ],
+    "id": "C33",
+    "plan": {
+     "check": "3분기 및 연간 영업이익률을 peer와 비교해 순위와 중앙값을 확인한다. peer 집합이 SIC가 다른 점은 한계로 적는다.",
+     "tools": [
+      "peer_frames",
+      "xbrl_facts"
+     ],
+     "metric": "Operating margin",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "FY2025 영업이익률은 4.8%로 peer 가운데 가장 낮았다",
+    "quote": "FY2025 영업이익률은 4.8%로 peer 가운데 가장 낮았다",
+    "type": "비교",
+    "importance": "high",
+    "span": [
+     1305,
+     1340
+    ],
+    "id": "C34",
+    "plan": {
+     "check": "FY2025 영업이익률을 매출 대비 영업이익으로 직접 계산해 4.8%와 맞는지 본다. peer 5곳과 비교해 최하위인지 확인한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc",
+      "peer_frames"
+     ],
+     "metric": "Operating margin",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "737 월 47대 생산이 안정되는 2027년부터 이익 개선 폭이 커질 것이다",
+    "quote": "737 월 47대 생산이 안정되는 2027년부터 이익 개선 폭이 커질 것으로 예상한다",
+    "type": "전망",
+    "importance": "high",
+    "span": [
+     1353,
+     1400
+    ],
+    "id": "C35",
+    "plan": {
+     "check": "737 월 47대 생산 목표와 시점에 대한 회사 서술을 찾는다. 2027년 이익 개선 폭 전망은 공시 근거가 없으면 검증 불가가 될 수 있다.",
+     "tools": [
+      "filing_search"
+     ],
+     "metric": "",
+     "period": "FY2027"
+    }
+   },
+   {
+    "text": "설비투자가 늘어나 잉여현금흐름 개선 속도는 완만할 수 있다",
+    "quote": "잉여현금흐름의 개선 속도는 완만할 수 있다",
+    "type": "전망",
+    "importance": "medium",
+    "span": [
+     1461,
+     1484
+    ],
+    "id": "C36",
+    "plan": {
+     "check": "설비투자 증가 추이와 잉여현금흐름을 분기별로 계산해 본다. 개선 속도가 완만하다는 전망은 공시 근거가 없으면 검증 불가일 수 있다.",
+     "tools": [
+      "xbrl_facts",
+      "calc",
+      "filing_search"
+     ],
+     "metric": "Free cash flow",
+     "period": "FY2026 Q1-Q3"
+    }
+   }
+  ],
+  "plan": {
+   "batches": [
+    [
+     "C12",
+     "C13",
+     "C14",
+     "C15",
+     "C16",
+     "C17",
+     "C18"
+    ],
+    [
+     "C9",
+     "C10",
+     "C27",
+     "C28",
+     "C30",
+     "C31",
+     "C32",
+     "C35"
+    ],
+    [
+     "C22",
+     "C23",
+     "C24",
+     "C25",
+     "C26",
+     "C33",
+     "C34",
+     "C36"
+    ],
+    [
+     "C1",
+     "C2",
+     "C3",
+     "C4",
+     "C5"
+    ],
+    [
+     "C6",
+     "C7",
+     "C8",
+     "C11",
+     "C19",
+     "C20",
+     "C21",
+     "C29"
+    ]
+   ],
+   "probe_risks": [
+    "Boeing 737 MAX production rate cap and FAA oversight",
+    "Boeing 777X certification delay and reach-forward loss charges",
+    "Boeing supplier shortages and engine or fuselage supply disruption",
+    "Boeing defense fixed-price development program charges (KC-46, T-7, MQ-25)",
+    "Boeing debt maturities and credit rating risk",
+    "Boeing labor disputes and strike impact on production"
+   ]
+  },
+  "verifier": {
+   "C12": [
+    {
+     "claim_id": "C12",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "수치 오류",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F98802",
+       "company": "BA",
+       "tag": "OperatingIncomeLoss",
+       "period": "FY2026 Q3",
+       "value": 354000000.0,
+       "unit": "USD",
+       "display": "$354.0M",
+       "filed": "2026-10-27",
+       "source": "BA 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067508/ba-20260930.htm",
+       "text": "BA OperatingIncomeLoss FY2026 Q3 = $354.0M",
+       "id": "C12.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F98470",
+       "company": "BA",
+       "tag": "NetIncomeLoss",
+       "period": "FY2026 Q3",
+       "value": -116000000.0,
+       "unit": "USD",
+       "display": "$-116.0M",
+       "filed": "2026-10-27",
+       "source": "BA 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067508/ba-20260930.htm",
+       "text": "BA NetIncomeLoss FY2026 Q3 = $-116.0M",
+       "id": "C12.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "partially_supported",
+     "claimed": "3분기에 이익이 플러스 구간 진입",
+     "actual": "영업이익 +3.54억 달러, 순이익 -1.16억 달러(적자)",
+     "summary": "3분기 영업이익은 흑자(+3.54억 달러)지만 순이익은 -1.16억 달러 적자입니다. '이익'이 영업이익이면 맞고 순이익까지 포함하면 틀립니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C13": [
+    {
+     "claim_id": "C13",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K3",
+       "label": "분기 합산 9M",
+       "expression": "sum(a,b,c)",
+       "steps": "sum($448.0M,$156.0M,$354.0M) = $958.0M",
+       "result": 958000000.0,
+       "unit": "USD",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F98798",
+         "value": 448000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2026-03-31",
+         "what": "BA OperatingIncomeLoss FY2026 Q1"
+        },
+        {
+         "name": "b",
+         "ref": "F98800",
+         "value": 156000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2026-06-30",
+         "what": "BA OperatingIncomeLoss FY2026 Q2"
+        },
+        {
+         "name": "c",
+         "ref": "F98802",
+         "value": 354000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2026-09-30",
+         "what": "BA OperatingIncomeLoss FY2026 Q3"
+        }
+       ],
+       "text": "분기 합산 9M: sum($448.0M,$156.0M,$354.0M) = $958.0M",
+       "id": "C13.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F98802",
+       "company": "BA",
+       "tag": "OperatingIncomeLoss",
+       "period": "FY2026 Q3",
+       "value": 354000000.0,
+       "unit": "USD",
+       "display": "$354.0M",
+       "filed": "2026-10-27",
+       "source": "BA 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067508/ba-20260930.htm",
+       "text": "BA OperatingIncomeLoss FY2026 Q3 = $354.0M",
+       "id": "C13.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "3분기 영업이익 3.54억 달러",
+     "actual": "3.54억 달러",
+     "summary": "FY2026 3분기 영업이익은 3.54억 달러로 메모와 일치합니다. 분기 합산이 9개월 누적과도 맞습니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C14": [
+    {
+     "claim_id": "C14",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K1",
+       "label": "3분기 영업이익률",
+       "expression": "pct_of(F98802, F102447)",
+       "steps": "pct_of($354.0M, $24.188B) = 1.4635 percent",
+       "result": 1.463536,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "F98802",
+         "ref": "F98802",
+         "value": 354000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2026-09-30",
+         "what": "BA OperatingIncomeLoss FY2026 Q3"
+        },
+        {
+         "name": "F102447",
+         "ref": "F102447",
+         "value": 24188000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2026-09-30",
+         "what": "BA Revenues FY2026 Q3"
+        }
+       ],
+       "text": "3분기 영업이익률: pct_of($354.0M, $24.188B) = 1.4635 percent",
+       "id": "C14.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F98802",
+       "company": "BA",
+       "tag": "OperatingIncomeLoss",
+       "period": "FY2026 Q3",
+       "value": 354000000.0,
+       "unit": "USD",
+       "display": "$354.0M",
+       "filed": "2026-10-27",
+       "source": "BA 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067508/ba-20260930.htm",
+       "text": "BA OperatingIncomeLoss FY2026 Q3 = $354.0M",
+       "id": "C14.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F102447",
+       "company": "BA",
+       "tag": "Revenues",
+       "period": "FY2026 Q3",
+       "value": 24188000000.0,
+       "unit": "USD",
+       "display": "$24.188B",
+       "filed": "2026-10-27",
+       "source": "BA 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067508/ba-20260930.htm",
+       "text": "BA Revenues FY2026 Q3 = $24.188B",
+       "id": "C14.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "영업이익률 1.5%",
+     "actual": "1.46%",
+     "summary": "3.54억 달러를 매출 241.88억 달러로 나눈 값은 1.46%로, 반올림하면 1.5%입니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C15": [
+    {
+     "claim_id": "C15",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "수치 오류",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F98470",
+       "company": "BA",
+       "tag": "NetIncomeLoss",
+       "period": "FY2026 Q3",
+       "value": -116000000.0,
+       "unit": "USD",
+       "display": "$-116.0M",
+       "filed": "2026-10-27",
+       "source": "BA 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067508/ba-20260930.htm",
+       "text": "BA NetIncomeLoss FY2026 Q3 = $-116.0M",
+       "id": "C15.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F98468",
+       "company": "BA",
+       "tag": "NetIncomeLoss",
+       "period": "FY2026 Q2",
+       "value": -444000000.0,
+       "unit": "USD",
+       "display": "$-444.0M",
+       "filed": "2026-07-28",
+       "source": "BA 10-Q FY2026Q2 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026050038/ba-20260630.htm",
+       "text": "BA NetIncomeLoss FY2026 Q2 = $-444.0M",
+       "id": "C15.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "3분기 순이익 1.16억 달러, 흑자 전환",
+     "actual": "순이익 -1.16억 달러(순손실). 직전 분기는 -4.44억 달러",
+     "summary": "3분기 순이익은 -1.16억 달러로 부호가 반대입니다. 흑자로 돌아선 것이 아니라 손실이 2분기 -4.44억 달러에서 줄어든 것입니다.",
+     "diagnosis": "메모에 적힌 값과 일치하는 기간을 연간·분기·누적·시점 전체에서 찾지 못했습니다."
+    }
+   ],
+   "C16": [
+    {
+     "claim_id": "C16",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K3",
+       "label": "분기 합산 9M",
+       "expression": "sum(a,b,c)",
+       "steps": "sum($448.0M,$156.0M,$354.0M) = $958.0M",
+       "result": 958000000.0,
+       "unit": "USD",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F98798",
+         "value": 448000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2026-03-31",
+         "what": "BA OperatingIncomeLoss FY2026 Q1"
+        },
+        {
+         "name": "b",
+         "ref": "F98800",
+         "value": 156000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2026-06-30",
+         "what": "BA OperatingIncomeLoss FY2026 Q2"
+        },
+        {
+         "name": "c",
+         "ref": "F98802",
+         "value": 354000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2026-09-30",
+         "what": "BA OperatingIncomeLoss FY2026 Q3"
+        }
+       ],
+       "text": "분기 합산 9M: sum($448.0M,$156.0M,$354.0M) = $958.0M",
+       "id": "C16.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F98801",
+       "company": "BA",
+       "tag": "OperatingIncomeLoss",
+       "period": "FY2026 9M YTD",
+       "value": 958000000.0,
+       "unit": "USD",
+       "display": "$958.0M",
+       "filed": "2026-10-27",
+       "source": "BA 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067508/ba-20260930.htm",
+       "text": "BA OperatingIncomeLoss FY2026 9M YTD = $958.0M",
+       "id": "C16.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "9개월 누적 영업이익 9.6억 달러",
+     "actual": "9.58억 달러",
+     "summary": "9개월 누적 영업이익은 9.58억 달러로, 반올림하면 9.6억 달러입니다. 1~3분기 합산과도 같습니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C17": [
+    {
+     "claim_id": "C17",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K2",
+       "label": "9M 영업이익 변화",
+       "expression": "diff(F98801, F98794)",
+       "steps": "diff($958.0M, $-4.496B) = $5.454B",
+       "result": 5454000000.0,
+       "unit": "USD",
+       "operands": [
+        {
+         "name": "F98801",
+         "ref": "F98801",
+         "value": 958000000.0,
+         "unit": "USD",
+         "period": "9M",
+         "end": "2026-09-30",
+         "what": "BA OperatingIncomeLoss FY2026 9M YTD"
+        },
+        {
+         "name": "F98794",
+         "ref": "F98794",
+         "value": -4496000000.0,
+         "unit": "USD",
+         "period": "9M",
+         "end": "2025-09-30",
+         "what": "BA OperatingIncomeLoss FY2025 9M YTD"
+        }
+       ],
+       "text": "9M 영업이익 변화: diff($958.0M, $-4.496B) = $5.454B",
+       "id": "C17.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F98794",
+       "company": "BA",
+       "tag": "OperatingIncomeLoss",
+       "period": "FY2025 9M YTD",
+       "value": -4496000000.0,
+       "unit": "USD",
+       "display": "$-4.496B",
+       "filed": "2026-10-27",
+       "source": "BA 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067508/ba-20260930.htm",
+       "text": "BA OperatingIncomeLoss FY2025 9M YTD = $-4.496B",
+       "id": "C17.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F98801",
+       "company": "BA",
+       "tag": "OperatingIncomeLoss",
+       "period": "FY2026 9M YTD",
+       "value": 958000000.0,
+       "unit": "USD",
+       "display": "$958.0M",
+       "filed": "2026-10-27",
+       "source": "BA 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067508/ba-20260930.htm",
+       "text": "BA OperatingIncomeLoss FY2026 9M YTD = $958.0M",
+       "id": "C17.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "partially_supported",
+     "claimed": "전년 동기 45억 달러 적자에서 개선",
+     "actual": "전년 9M -44.96억 달러, 변화폭 +54.54억 달러",
+     "summary": "전년 9개월 영업손익은 -44.96억 달러로 약 45억 달러 적자가 맞습니다. 올해 9.58억 달러 흑자로 54.54억 달러 개선됐습니다. 다만 전년 3분기에 큰 일회성 손실(-47.81억 달러)이 있어 비교 기준이 낮다는 점은 짚어야 합니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C18": [
+    {
+     "claim_id": "C18",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "체리피킹",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F98798",
+       "company": "BA",
+       "tag": "OperatingIncomeLoss",
+       "period": "FY2026 Q1",
+       "value": 448000000.0,
+       "unit": "USD",
+       "display": "$448.0M",
+       "filed": "2026-04-22",
+       "source": "BA 10-Q FY2026Q1 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026026458/ba-20260331.htm",
+       "text": "BA OperatingIncomeLoss FY2026 Q1 = $448.0M",
+       "id": "C18.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F98800",
+       "company": "BA",
+       "tag": "OperatingIncomeLoss",
+       "period": "FY2026 Q2",
+       "value": 156000000.0,
+       "unit": "USD",
+       "display": "$156.0M",
+       "filed": "2026-07-28",
+       "source": "BA 10-Q FY2026Q2 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026050038/ba-20260630.htm",
+       "text": "BA OperatingIncomeLoss FY2026 Q2 = $156.0M",
+       "id": "C18.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F98802",
+       "company": "BA",
+       "tag": "OperatingIncomeLoss",
+       "period": "FY2026 Q3",
+       "value": 354000000.0,
+       "unit": "USD",
+       "display": "$354.0M",
+       "filed": "2026-10-27",
+       "source": "BA 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067508/ba-20260930.htm",
+       "text": "BA OperatingIncomeLoss FY2026 Q3 = $354.0M",
+       "id": "C18.V3"
+      },
+      {
+       "kind": "fact",
+       "ref": "F98466",
+       "company": "BA",
+       "tag": "NetIncomeLoss",
+       "period": "FY2026 Q1",
+       "value": -4000000.0,
+       "unit": "USD",
+       "display": "$-4.0M",
+       "filed": "2026-04-22",
+       "source": "BA 10-Q FY2026Q1 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026026458/ba-20260331.htm",
+       "text": "BA NetIncomeLoss FY2026 Q1 = $-4.0M",
+       "id": "C18.V4"
+      },
+      {
+       "kind": "fact",
+       "ref": "F98468",
+       "company": "BA",
+       "tag": "NetIncomeLoss",
+       "period": "FY2026 Q2",
+       "value": -444000000.0,
+       "unit": "USD",
+       "display": "$-444.0M",
+       "filed": "2026-07-28",
+       "source": "BA 10-Q FY2026Q2 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026050038/ba-20260630.htm",
+       "text": "BA NetIncomeLoss FY2026 Q2 = $-444.0M",
+       "id": "C18.V5"
+      },
+      {
+       "kind": "fact",
+       "ref": "F98470",
+       "company": "BA",
+       "tag": "NetIncomeLoss",
+       "period": "FY2026 Q3",
+       "value": -116000000.0,
+       "unit": "USD",
+       "display": "$-116.0M",
+       "filed": "2026-10-27",
+       "source": "BA 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067508/ba-20260930.htm",
+       "text": "BA NetIncomeLoss FY2026 Q3 = $-116.0M",
+       "id": "C18.V6"
+      }
+     ],
+     "discarded": [],
+     "status": "partially_supported",
+     "claimed": "손실 축소 단계에서 이익 누적 단계로 이행",
+     "actual": "영업이익은 3개 분기 연속 흑자(4.48억, 1.56억, 3.54억 달러). 순이익은 3개 분기 모두 적자(-0.04억, -4.44억, -1.16억 달러)",
+     "summary": "영업이익 기준으로는 올해 매 분기 흑자이고 누적도 쌓였습니다. 하지만 순이익은 3개 분기 모두 적자라 이익을 쌓는 단계라고 하기에는 이릅니다. 메모는 '넘어가는지'를 점검 초점으로 두었고, 이후 지속 여부는 공시로 확인할 수 없습니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C9": [
+    {
+     "claim_id": "C9",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "BA-10Q-FY2026Q3#223",
+       "quote": "In the third quarter of 2026, we achieved certification of the 737-7 and the engine anti-ice solution.",
+       "match": "exact",
+       "source": "BA 10-Q FY2026Q3 (접수 2026-10-27)",
+       "location": "Part I Item 2 MD&A › Program Highlights · 문단 388–390",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067508/ba-20260930.htm",
+       "filed": "2026-10-27",
+       "text": "BA 10-Q FY2026Q3 · Part I Item 2 MD&A › Program Highlights · 문단 388–390: \"In the third quarter of 2026, we achieved certification of the 737-7 and the engine anti-ice solution.\"",
+       "id": "C9.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "737-7 3분기 인증",
+     "actual": "2026년 3분기에 737-7 및 엔진 방빙 솔루션 인증 취득",
+     "summary": "FY2026 Q3 10-Q에 3분기 737-7 인증 취득이 명시되어 있다.",
+     "diagnosis": ""
+    }
+   ],
+   "C10": [
+    {
+     "claim_id": "C10",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "BA-10Q-FY2026Q3#223",
+       "quote": "In October 2026, we achieved certification of the 737-10.",
+       "match": "exact",
+       "source": "BA 10-Q FY2026Q3 (접수 2026-10-27)",
+       "location": "Part I Item 2 MD&A › Program Highlights · 문단 388–390",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067508/ba-20260930.htm",
+       "filed": "2026-10-27",
+       "text": "BA 10-Q FY2026Q3 · Part I Item 2 MD&A › Program Highlights · 문단 388–390: \"In October 2026, we achieved certification of the 737-10.\"",
+       "id": "C10.V1"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "BA-8K-20261027#19",
+       "quote": "737-10 achieved ATC in October",
+       "match": "exact",
+       "source": "BA 8-K 20261027 (접수 2026-10-27)",
+       "location": "Exhibit 99 Press release (Exhibit 99) › Third Quarter 2026 · 문단 39–42",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067411/ba-20261027.htm",
+       "filed": "2026-10-27",
+       "text": "BA 8-K 20261027 · Exhibit 99 Press release (Exhibit 99) › Third Quarter 2026 · 문단 39–42: \"737-10 achieved ATC in October\"",
+       "id": "C10.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "737-10 10월 인증",
+     "actual": "2026년 10월 737-10 인증 취득",
+     "summary": "10-Q와 10월 27일자 8-K 모두 10월 737-10 인증을 밝힌다. 접수일이 기준일 이전이다.",
+     "diagnosis": ""
+    }
+   ],
+   "C27": [
+    {
+     "claim_id": "C27",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "누락된 리스크",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "BA-10Q-FY2026Q3#225",
+       "quote": "In the third quarter of 2026, we began experiencing parts shortages from a key 777 supplier that has disrupted factory operations.",
+       "match": "exact",
+       "source": "BA 10-Q FY2026Q3 (접수 2026-10-27)",
+       "location": "Part I Item 2 MD&A › Program Highlights · 문단 396–397",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067508/ba-20260930.htm",
+       "filed": "2026-10-27",
+       "text": "BA 10-Q FY2026Q3 · Part I Item 2 MD&A › Program Highlights · 문단 396–397: \"In the third quarter of 2026, we began experiencing parts shortages from a key 777 supplier that has disrupted factory operations.\"",
+       "id": "C27.V1"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "BA-10Q-FY2026Q3#209",
+       "quote": "During the third quarter of 2026, we experienced supplier shortages which have disrupted factory operations.",
+       "match": "exact",
+       "source": "BA 10-Q FY2026Q3 (접수 2026-10-27)",
+       "location": "Part I Item 2 MD&A › Additional Considerations · 문단 366",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067508/ba-20260930.htm",
+       "filed": "2026-10-27",
+       "text": "BA 10-Q FY2026Q3 · Part I Item 2 MD&A › Additional Considerations · 문단 366: \"During the third quarter of 2026, we experienced supplier shortages which have disrupted factory operations.\"",
+       "id": "C27.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "부품 부족이 더 이상 없다",
+     "actual": "3분기에 777 핵심 공급업체 부품 부족으로 공장 차질 발생, 2027년 상반기까지 지속 예상",
+     "summary": "Q3 10-Q는 3분기에 핵심 777 공급업체의 부품 부족이 시작되어 공장 운영이 차질을 빚고 있고, KC-46A와 777 화물기에도 영향을 주며 2027년까지 이어질 것으로 본다고 밝힌다. 공급망 정상화·부품 부족 해소 주장과 어긋난다.",
+     "diagnosis": ""
+    }
+   ],
+   "C28": [
+    {
+     "claim_id": "C28",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "누락된 리스크",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "BA-10Q-FY2026Q3#223",
+       "quote": "We continue to work toward stabilizing production at 47 per month and now expect to stabilize in 2027.",
+       "match": "exact",
+       "source": "BA 10-Q FY2026Q3 (접수 2026-10-27)",
+       "location": "Part I Item 2 MD&A › Program Highlights · 문단 388–390",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067508/ba-20260930.htm",
+       "filed": "2026-10-27",
+       "text": "BA 10-Q FY2026Q3 · Part I Item 2 MD&A › Program Highlights · 문단 388–390: \"We continue to work toward stabilizing production at 47 per month and now expect to stabilize in 2027.\"",
+       "id": "C28.V1"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "BA-10Q-FY2026Q3#227",
+       "quote": "we decided to delay planned production rate increases",
+       "match": "exact",
+       "source": "BA 10-Q FY2026Q3 (접수 2026-10-27)",
+       "location": "Part I Item 2 MD&A › Program Highlights · 문단 399",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067508/ba-20260930.htm",
+       "filed": "2026-10-27",
+       "text": "BA 10-Q FY2026Q3 · Part I Item 2 MD&A › Program Highlights · 문단 399: \"we decided to delay planned production rate increases\"",
+       "id": "C28.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "인도 일정 예측 가능성 상승",
+     "actual": "737 생산 안정화 시점이 2027년으로 지연, 787 증산 연기, 777 공급 차질 지속",
+     "summary": "공시에는 예측 가능성이 높아졌다는 서술이 없다. 오히려 737 월 47대 안정화가 2027년으로 늦춰졌고 787 증산이 연기됐으며 777 공급 차질이 2027년 상반기까지 이어진다. 인도 일정 불확실성이 커졌음을 시사한다.",
+     "diagnosis": ""
+    }
+   ],
+   "C30": [
+    {
+     "claim_id": "C30",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "BA-10Q-FY2026Q3#108",
+       "quote": "During the nine months ended September 30, 2026, we increased the reach-forward loss by $312",
+       "match": "exact",
+       "source": "BA 10-Q FY2026Q3 (접수 2026-10-27)",
+       "location": "Part I Item 1 Financial Statements › VC-25B Presidential Aircraft · 문단 176–177",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067508/ba-20260930.htm",
+       "filed": "2026-10-27",
+       "text": "BA 10-Q FY2026Q3 · Part I Item 1 Financial Statements › VC-25B Presidential Aircraft · 문단 176–177: \"During the nine months ended September 30, 2026, we increased the reach-forward loss by $312\"",
+       "id": "C30.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "VC-25B 올해 3.12억 달러 손실 추가",
+     "actual": "2026년 9개월간 reach-forward loss $312 million 증가(2분기 $280M 포함)",
+     "summary": "Q3 10-Q에 2026년 9개월 누적 VC-25B 손실이 3.12억 달러 증가한 것으로 나온다. 분기 값이 아니라 올해 누적이므로 메모와 일치한다.",
+     "diagnosis": ""
+    }
+   ],
+   "C31": [
+    {
+     "claim_id": "C31",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "BA-10Q-FY2026Q3#225",
+       "quote": "We continue to expect first delivery of the 777-9 to occur in 2027.",
+       "match": "exact",
+       "source": "BA 10-Q FY2026Q3 (접수 2026-10-27)",
+       "location": "Part I Item 2 MD&A › Program Highlights · 문단 396–397",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067508/ba-20260930.htm",
+       "filed": "2026-10-27",
+       "text": "BA 10-Q FY2026Q3 · Part I Item 2 MD&A › Program Highlights · 문단 396–397: \"We continue to expect first delivery of the 777-9 to occur in 2027.\"",
+       "id": "C31.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "777-9 첫 인도 2027년 유지",
+     "actual": "Q3 10-Q: 777-9 첫 인도 2027년 예상 유지",
+     "summary": "10-K와 Q1~Q3 10-Q 모두 777-9 첫 인도를 2027년으로 계속 예상한다고 쓴다.",
+     "diagnosis": ""
+    }
+   ],
+   "C32": [
+    {
+     "claim_id": "C32",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "BA-10Q-FY2026Q3#225",
+       "quote": "we continue to work through certification flight testing and expect to receive approval on the final phases of flight testing by the end of 2026",
+       "match": "exact",
+       "source": "BA 10-Q FY2026Q3 (접수 2026-10-27)",
+       "location": "Part I Item 2 MD&A › Program Highlights · 문단 396–397",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067508/ba-20260930.htm",
+       "filed": "2026-10-27",
+       "text": "BA 10-Q FY2026Q3 · Part I Item 2 MD&A › Program Highlights · 문단 396–397: \"we continue to work through certification flight testing and expect to receive approval on the final phases of flight testing by the end of 2026\"",
+       "id": "C32.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "인증 비행시험 미종료",
+     "actual": "2026년 말까지 최종 단계 승인 예상, 시험 진행 중",
+     "summary": "Q3 10-Q는 인증 비행시험을 계속 진행 중이며 마지막 단계 승인을 2026년 말까지 받을 것으로 예상한다고 밝힌다. 아직 종료되지 않았다.",
+     "diagnosis": ""
+    }
+   ],
+   "C35": [
+    {
+     "claim_id": "C35",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "근거 없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "BA-10Q-FY2026Q3#223",
+       "quote": "We continue to work toward stabilizing production at 47 per month and now expect to stabilize in 2027.",
+       "match": "exact",
+       "source": "BA 10-Q FY2026Q3 (접수 2026-10-27)",
+       "location": "Part I Item 2 MD&A › Program Highlights · 문단 388–390",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067508/ba-20260930.htm",
+       "filed": "2026-10-27",
+       "text": "BA 10-Q FY2026Q3 · Part I Item 2 MD&A › Program Highlights · 문단 388–390: \"We continue to work toward stabilizing production at 47 per month and now expect to stabilize in 2027.\"",
+       "id": "C35.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "partially_supported",
+     "claimed": "737 월 47대 안정화되는 2027년부터 이익 개선 폭 확대",
+     "actual": "47대 안정화는 2027년으로 예상(지연). 2027년 이익 개선 폭 전망은 공시 근거 없음",
+     "summary": "Q3 10-Q는 737 월 47대 안정화를 2027년으로 예상한다고 밝혀 전제는 맞다. 다만 이전에는 2026년 중 증산 계획이었으므로 시점이 늦춰졌다. 2027년부터 이익 개선 폭이 커진다는 전망은 공시에서 확인되지 않는다.",
+     "diagnosis": ""
+    }
+   ],
+   "C22": [
+    {
+     "claim_id": "C22",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "기간 혼동",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F98386",
+       "company": "BA",
+       "tag": "NetCashProvidedByUsedInOperatingActivities",
+       "period": "FY2026 9M YTD",
+       "value": 2681000000.0,
+       "unit": "USD",
+       "display": "$2.681B",
+       "filed": "2026-10-27",
+       "source": "BA 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067508/ba-20260930.htm",
+       "text": "BA NetCashProvidedByUsedInOperatingActivities FY2026 9M YTD = $2.681B",
+       "id": "C22.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F98385",
+       "company": "BA",
+       "tag": "NetCashProvidedByUsedInOperatingActivities",
+       "period": "FY2026 6M YTD",
+       "value": 1185000000.0,
+       "unit": "USD",
+       "display": "$1.185B",
+       "filed": "2026-07-28",
+       "source": "BA 10-Q FY2026Q2 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026050038/ba-20260630.htm",
+       "text": "BA NetCashProvidedByUsedInOperatingActivities FY2026 6M YTD = $1.185B",
+       "id": "C22.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "D35",
+       "company": "BA",
+       "tag": "NetCashProvidedByUsedInOperatingActivities",
+       "period": "BA operating_cash_flow FY2026 Q3 (누적 차이로 계산)",
+       "value": 1496000000.0,
+       "unit": "USD",
+       "display": "$1.496B",
+       "filed": "2026-10-27",
+       "source": "XBRL 누적값의 차이로 계산",
+       "url": "",
+       "derived_from": [
+        "F98386",
+        "F98385"
+       ],
+       "text": "BA operating_cash_flow FY2026 Q3 (누적 차이로 계산) = $1.496B",
+       "id": "C22.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "3분기 영업현금흐름 26.8억 달러",
+     "actual": "3분기 단독 14.96억 달러; 26.81억 달러는 9개월 누적",
+     "summary": "9개월 누적 영업현금흐름 26.81억 달러에서 상반기 11.85억 달러를 빼면 3분기는 14.96억 달러다. 메모는 누적값을 3분기 값처럼 썼다.",
+     "diagnosis": "메모에 적힌 값은 FY2026 9M 누적 값 $2.681B (값이 일치, 다른 기간의 값이므로 기간 혼동에 해당) 과 일치합니다."
+    }
+   ],
+   "C23": [
+    {
+     "claim_id": "C23",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "수치 오류",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F98386",
+       "company": "BA",
+       "tag": "NetCashProvidedByUsedInOperatingActivities",
+       "period": "FY2026 9M YTD",
+       "value": 2681000000.0,
+       "unit": "USD",
+       "display": "$2.681B",
+       "filed": "2026-10-27",
+       "source": "BA 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067508/ba-20260930.htm",
+       "text": "BA NetCashProvidedByUsedInOperatingActivities FY2026 9M YTD = $2.681B",
+       "id": "C23.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F101153",
+       "company": "BA",
+       "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+       "period": "FY2026 9M YTD",
+       "value": 3040000000.0,
+       "unit": "USD",
+       "display": "$3.040B",
+       "filed": "2026-10-27",
+       "source": "BA 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067508/ba-20260930.htm",
+       "text": "BA PaymentsToAcquirePropertyPlantAndEquipment FY2026 9M YTD = $3.040B",
+       "id": "C23.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "D35",
+       "company": "BA",
+       "tag": "NetCashProvidedByUsedInOperatingActivities",
+       "period": "BA operating_cash_flow FY2026 Q3 (누적 차이로 계산)",
+       "value": 1496000000.0,
+       "unit": "USD",
+       "display": "$1.496B",
+       "filed": "2026-10-27",
+       "source": "XBRL 누적값의 차이로 계산",
+       "url": "",
+       "derived_from": [
+        "F98386",
+        "F98385"
+       ],
+       "text": "BA operating_cash_flow FY2026 Q3 (누적 차이로 계산) = $1.496B",
+       "id": "C23.V3"
+      },
+      {
+       "kind": "fact",
+       "ref": "D55",
+       "company": "BA",
+       "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+       "period": "BA capex FY2026 Q3 (누적 차이로 계산)",
+       "value": 1032000000.0,
+       "unit": "USD",
+       "display": "$1.032B",
+       "filed": "2026-10-27",
+       "source": "XBRL 누적값의 차이로 계산",
+       "url": "",
+       "derived_from": [
+        "F101153",
+        "F101152"
+       ],
+       "text": "BA capex FY2026 Q3 (누적 차이로 계산) = $1.032B",
+       "id": "C23.V4"
+      }
+     ],
+     "discarded": [],
+     "status": "partially_supported",
+     "claimed": "영업현금흐름은 증산 투자를 감당하기에 충분",
+     "actual": "3분기 OCF 14.96억 vs 설비투자 10.32억 달러로 커버. 9개월 누적은 OCF 26.81억 < 설비투자 30.40억 달러",
+     "summary": "3분기 단독으로는 영업현금흐름이 설비투자를 웃돈다. 그러나 9개월 누적으로는 설비투자가 영업현금흐름을 넘어 잉여현금흐름이 마이너스다. 또 메모가 쓴 26.8억은 누적값이라 '충분'이라는 판단 근거가 과장됐다.",
+     "diagnosis": ""
+    }
+   ],
+   "C24": [
+    {
+     "claim_id": "C24",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F101153",
+       "company": "BA",
+       "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+       "period": "FY2026 9M YTD",
+       "value": 3040000000.0,
+       "unit": "USD",
+       "display": "$3.040B",
+       "filed": "2026-10-27",
+       "source": "BA 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067508/ba-20260930.htm",
+       "text": "BA PaymentsToAcquirePropertyPlantAndEquipment FY2026 9M YTD = $3.040B",
+       "id": "C24.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F101152",
+       "company": "BA",
+       "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+       "period": "FY2026 6M YTD",
+       "value": 2008000000.0,
+       "unit": "USD",
+       "display": "$2.008B",
+       "filed": "2026-07-28",
+       "source": "BA 10-Q FY2026Q2 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026050038/ba-20260630.htm",
+       "text": "BA PaymentsToAcquirePropertyPlantAndEquipment FY2026 6M YTD = $2.008B",
+       "id": "C24.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "D55",
+       "company": "BA",
+       "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+       "period": "BA capex FY2026 Q3 (누적 차이로 계산)",
+       "value": 1032000000.0,
+       "unit": "USD",
+       "display": "$1.032B",
+       "filed": "2026-10-27",
+       "source": "XBRL 누적값의 차이로 계산",
+       "url": "",
+       "derived_from": [
+        "F101153",
+        "F101152"
+       ],
+       "text": "BA capex FY2026 Q3 (누적 차이로 계산) = $1.032B",
+       "id": "C24.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "3분기 설비투자 10.3억 달러",
+     "actual": "10.32억 달러",
+     "summary": "9개월 누적 30.40억에서 상반기 20.08억을 뺀 3분기 설비투자는 10.32억 달러로 메모와 일치한다.",
+     "diagnosis": ""
+    }
+   ],
+   "C25": [
+    {
+     "claim_id": "C25",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "BA-10Q-FY2026Q3#45",
+       "quote": "Cash dividends declared on Mandatory convertible preferred stock",
+       "match": "exact",
+       "source": "BA 10-Q FY2026Q3 (접수 2026-10-27)",
+       "location": "Part I Item 1 Financial Statements › For the three months ended September 30, 2026 and 2025 · 문단 62–63",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067508/ba-20260930.htm",
+       "filed": "2026-10-27",
+       "text": "BA 10-Q FY2026Q3 · Part I Item 1 Financial Statements › For the three months ended September 30, 2026 and 2025 · 문단 62–63: \"Cash dividends declared on Mandatory convertible preferred stock\"",
+       "id": "C25.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "partially_supported",
+     "claimed": "주주환원은 우선주 배당에 그침",
+     "actual": "자사주 매입 XBRL 값 없음; 자본변동표에 의무전환우선주 배당만 기재",
+     "summary": "자본변동표에는 의무전환우선주 배당만 나타나고 자사주 매입 값은 조회되지 않았다. 보통주 배당이 없다는 점을 직접 명시한 문장은 확인하지 못해 일부만 확인했다.",
+     "diagnosis": ""
+    }
+   ],
+   "C26": [
+    {
+     "claim_id": "C26",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "BA-10Q-FY2026Q3#124",
+       "quote": "Dividends paid on Mandatory convertible preferred stock were $259 and $86 for the nine and three months ended September 30, 2026",
+       "match": "exact",
+       "source": "BA 10-Q FY2026Q3 (접수 2026-10-27)",
+       "location": "Part I Item 1 Financial Statements › Mandatory Convertible Preferred Stock · 문단 209–211",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067508/ba-20260930.htm",
+       "filed": "2026-10-27",
+       "text": "BA 10-Q FY2026Q3 · Part I Item 1 Financial Statements › Mandatory Convertible Preferred Stock · 문단 209–211: \"Dividends paid on Mandatory convertible preferred stock were $259 and $86 for the nine and three months ended September 30, 2026\"",
+       "id": "C26.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "9개월 우선주 배당 2.6억 달러",
+     "actual": "$259 million (9개월)",
+     "summary": "10-Q 원문은 의무전환우선주 배당 지급액이 9개월 259(백만 달러)라고 밝힌다. 반올림하면 2.6억 달러로 일치한다.",
+     "diagnosis": ""
+    }
+   ],
+   "C33": [
+    {
+     "claim_id": "C33",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F98797",
+       "company": "BA",
+       "tag": "OperatingIncomeLoss",
+       "period": "FY2025",
+       "value": 4281000000.0,
+       "unit": "USD",
+       "display": "$4.281B",
+       "filed": "2026-01-30",
+       "source": "BA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "text": "BA OperatingIncomeLoss FY2025 = $4.281B",
+       "id": "C33.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F102442",
+       "company": "BA",
+       "tag": "Revenues",
+       "period": "FY2025",
+       "value": 89463000000.0,
+       "unit": "USD",
+       "display": "$89.463B",
+       "filed": "2026-01-30",
+       "source": "BA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "text": "BA Revenues FY2025 = $89.463B",
+       "id": "C33.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "수익성이 peer에 못 미침",
+     "actual": "FY2025 영업이익률 4.79%, peer 중앙값 10.40%, 5곳 중 5위",
+     "summary": "peer 4곳(GE는 값 없음)의 영업이익률은 10.19~10.75%이고 보잉은 4.79%로 중앙값보다 5.6%p 낮다. peer의 SIC가 달라 비교에 한계가 있다. 3분기 비교는 수행하지 않았다.",
+     "diagnosis": ""
+    }
+   ],
+   "C34": [
+    {
+     "claim_id": "C34",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F98797",
+       "company": "BA",
+       "tag": "OperatingIncomeLoss",
+       "period": "FY2025",
+       "value": 4281000000.0,
+       "unit": "USD",
+       "display": "$4.281B",
+       "filed": "2026-01-30",
+       "source": "BA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "text": "BA OperatingIncomeLoss FY2025 = $4.281B",
+       "id": "C34.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F102442",
+       "company": "BA",
+       "tag": "Revenues",
+       "period": "FY2025",
+       "value": 89463000000.0,
+       "unit": "USD",
+       "display": "$89.463B",
+       "filed": "2026-01-30",
+       "source": "BA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "text": "BA Revenues FY2025 = $89.463B",
+       "id": "C34.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "FY2025 영업이익률 4.8%, peer 중 최저",
+     "actual": "4.7852%, 최하위",
+     "summary": "peer_frames 기준 FY2025 보잉 영업이익률은 4.79%로 4.8%와 일치하고, 데이터가 있는 peer 4곳(GD, LMT, NOC, RTX) 모두 10% 이상이라 최하위다. GE는 값이 없다.",
+     "diagnosis": ""
+    }
+   ],
+   "C36": [
+    {
+     "claim_id": "C36",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "근거 없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F101153",
+       "company": "BA",
+       "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+       "period": "FY2026 9M YTD",
+       "value": 3040000000.0,
+       "unit": "USD",
+       "display": "$3.040B",
+       "filed": "2026-10-27",
+       "source": "BA 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067508/ba-20260930.htm",
+       "text": "BA PaymentsToAcquirePropertyPlantAndEquipment FY2026 9M YTD = $3.040B",
+       "id": "C36.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F101149",
+       "company": "BA",
+       "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+       "period": "FY2025 9M YTD",
+       "value": 1986000000.0,
+       "unit": "USD",
+       "display": "$1.986B",
+       "filed": "2026-10-27",
+       "source": "BA 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067508/ba-20260930.htm",
+       "text": "BA PaymentsToAcquirePropertyPlantAndEquipment FY2025 9M YTD = $1.986B",
+       "id": "C36.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "not_verifiable",
+     "claimed": "설비투자 증가로 FCF 개선 속도 완만",
+     "actual": "FY2026 설비투자 Q1 12.75억, Q2 7.33억, Q3 10.32억 달러; 전망은 공시 근거 없음",
+     "summary": "올해 9개월 설비투자는 30.40억 달러로 전년 동기 19.86억 달러보다 많다. 다만 잉여현금흐름 개선 속도가 완만하리라는 전망 자체는 공시로 확인되지 않는다.",
+     "diagnosis": ""
+    }
+   ],
+   "C1": [
+    {
+     "claim_id": "C1",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "체리피킹",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K6",
+       "label": "Q3 YoY",
+       "expression": "pct_change(a,b)",
+       "steps": "pct_change($24.188B,$23.270B) = 3.945 percent",
+       "result": 3.944994,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F102447",
+         "value": 24188000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2026-09-30",
+         "what": "BA Revenues FY2026 Q3"
+        },
+        {
+         "name": "b",
+         "ref": "F102441",
+         "value": 23270000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2025-09-30",
+         "what": "BA Revenues FY2025 Q3"
+        }
+       ],
+       "text": "Q3 YoY: pct_change($24.188B,$23.270B) = 3.945 percent",
+       "id": "C1.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F102447",
+       "company": "BA",
+       "tag": "Revenues",
+       "period": "FY2026 Q3",
+       "value": 24188000000.0,
+       "unit": "USD",
+       "display": "$24.188B",
+       "filed": "2026-10-27",
+       "source": "BA 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067508/ba-20260930.htm",
+       "text": "BA Revenues FY2026 Q3 = $24.188B",
+       "id": "C1.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F102445",
+       "company": "BA",
+       "tag": "Revenues",
+       "period": "FY2026 Q2",
+       "value": 24560000000.0,
+       "unit": "USD",
+       "display": "$24.560B",
+       "filed": "2026-07-28",
+       "source": "BA 10-Q FY2026Q2 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026050038/ba-20260630.htm",
+       "text": "BA Revenues FY2026 Q2 = $24.560B",
+       "id": "C1.V3"
+      },
+      {
+       "kind": "fact",
+       "ref": "F102441",
+       "company": "BA",
+       "tag": "Revenues",
+       "period": "FY2025 Q3",
+       "value": 23270000000.0,
+       "unit": "USD",
+       "display": "$23.270B",
+       "filed": "2026-10-27",
+       "source": "BA 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067508/ba-20260930.htm",
+       "text": "BA Revenues FY2025 Q3 = $23.270B",
+       "id": "C1.V4"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "BA-10Q-FY2026Q3#227",
+       "quote": "Delays in planned production rate increases are adversely affecting our financial position, results of operations and cash flows.",
+       "match": "exact",
+       "source": "BA 10-Q FY2026Q3 (접수 2026-10-27)",
+       "location": "Part I Item 2 MD&A › Program Highlights · 문단 399",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067508/ba-20260930.htm",
+       "filed": "2026-10-27",
+       "text": "BA 10-Q FY2026Q3 · Part I Item 2 MD&A › Program Highlights · 문단 399: \"Delays in planned production rate increases are adversely affecting our financial position, results of operations and cash flows.\"",
+       "id": "C1.V5"
+      }
+     ],
+     "discarded": [],
+     "status": "partially_supported",
+     "claimed": "3분기 실적은 회복 기조 유지",
+     "actual": "3분기 매출 241.88억달러, 전년동기 +3.9%, 직전 분기(245.6억)보다 감소; 787 증산 지연 언급",
+     "summary": "3분기 매출은 전년 동기보다 늘었지만 증가율이 둔화했고 직전 분기보다 줄었습니다. 787 증산 계획 지연이 재무에 불리하다는 서술도 있습니다. 영업손익과 현금흐름은 이번에 조회하지 않아 회복 기조는 일부만 확인됩니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C2": [
+    {
+     "claim_id": "C2",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "BA-10Q-FY2026Q3#190",
+       "quote": "primarily driven by higher revenues at Defense, Space & Security (BDS)",
+       "match": "exact",
+       "source": "BA 10-Q FY2026Q3 (접수 2026-10-27)",
+       "location": "Part I Item 2 MD&A › Revenues · 문단 325",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067508/ba-20260930.htm",
+       "filed": "2026-10-27",
+       "text": "BA 10-Q FY2026Q3 · Part I Item 2 MD&A › Revenues · 문단 325: \"primarily driven by higher revenues at Defense, Space & Security (BDS)\"",
+       "id": "C2.V1"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "BA-10Q-FY2026Q3#241",
+       "quote": "primarily due to higher commercial and government services revenue",
+       "match": "exact",
+       "source": "BA 10-Q FY2026Q3 (접수 2026-10-27)",
+       "location": "Part I Item 2 MD&A › Revenues · 문단 428–430",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067508/ba-20260930.htm",
+       "filed": "2026-10-27",
+       "text": "BA 10-Q FY2026Q3 · Part I Item 2 MD&A › Revenues · 문단 428–430: \"primarily due to higher commercial and government services revenue\"",
+       "id": "C2.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "partially_supported",
+     "claimed": "방산과 서비스 물량 증가가 매출 증가 요인",
+     "actual": "3분기 매출 증가 9.18억달러는 주로 BDS 증가(10.33억달러) 때문이며, BGS는 2.04억달러 증가",
+     "summary": "공시는 3분기 매출 증가가 주로 방산(BDS) 증가 때문이라고 설명합니다. BGS도 상업·정부 서비스 매출 증가로 2.04억달러 늘었습니다. 다만 BGS는 디지털 항공 솔루션 매각으로 3.37억달러가 빠졌고, BGS 증가폭은 BDS보다 작습니다. 방산이 주된 요인이고 서비스는 부분 기여입니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C3": [
+    {
+     "claim_id": "C3",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F102447",
+       "company": "BA",
+       "tag": "Revenues",
+       "period": "FY2026 Q3",
+       "value": 24188000000.0,
+       "unit": "USD",
+       "display": "$24.188B",
+       "filed": "2026-10-27",
+       "source": "BA 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067508/ba-20260930.htm",
+       "text": "BA Revenues FY2026 Q3 = $24.188B",
+       "id": "C3.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "3분기 매출 242억달러",
+     "actual": "241.88억달러 (분기 단독 보고값)",
+     "summary": "FY2026 3분기(7~9월) 매출은 241.88억달러로 반올림하면 242억달러와 일치합니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C4": [
+    {
+     "claim_id": "C4",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K4",
+       "label": "Q1 YoY",
+       "expression": "pct_change(a,b)",
+       "steps": "pct_change($22.217B,$19.496B) = 13.9567 percent",
+       "result": 13.956709,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F102443",
+         "value": 22217000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2026-03-31",
+         "what": "BA Revenues FY2026 Q1"
+        },
+        {
+         "name": "b",
+         "ref": "F102433",
+         "value": 19496000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2025-03-31",
+         "what": "BA Revenues FY2025 Q1"
+        }
+       ],
+       "text": "Q1 YoY: pct_change($22.217B,$19.496B) = 13.9567 percent",
+       "id": "C4.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F102443",
+       "company": "BA",
+       "tag": "Revenues",
+       "period": "FY2026 Q1",
+       "value": 22217000000.0,
+       "unit": "USD",
+       "display": "$22.217B",
+       "filed": "2026-04-22",
+       "source": "BA 10-Q FY2026Q1 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026026458/ba-20260331.htm",
+       "text": "BA Revenues FY2026 Q1 = $22.217B",
+       "id": "C4.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F102433",
+       "company": "BA",
+       "tag": "Revenues",
+       "period": "FY2025 Q1",
+       "value": 19496000000.0,
+       "unit": "USD",
+       "display": "$19.496B",
+       "filed": "2026-04-22",
+       "source": "BA 10-Q FY2026Q1 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026026458/ba-20260331.htm",
+       "text": "BA Revenues FY2025 Q1 = $19.496B",
+       "id": "C4.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "1분기 매출 전년 대비 +14%",
+     "actual": "222.17억 vs 194.96억달러, +13.96%",
+     "summary": "FY2026 1분기 매출은 전년 동기 대비 약 13.96% 증가해 14%와 일치합니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C5": [
+    {
+     "claim_id": "C5",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "체리피킹",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K4",
+       "label": "Q1 YoY",
+       "expression": "pct_change(a,b)",
+       "steps": "pct_change($22.217B,$19.496B) = 13.9567 percent",
+       "result": 13.956709,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F102443",
+         "value": 22217000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2026-03-31",
+         "what": "BA Revenues FY2026 Q1"
+        },
+        {
+         "name": "b",
+         "ref": "F102433",
+         "value": 19496000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2025-03-31",
+         "what": "BA Revenues FY2025 Q1"
+        }
+       ],
+       "text": "Q1 YoY: pct_change($22.217B,$19.496B) = 13.9567 percent",
+       "id": "C5.V1"
+      },
+      {
+       "kind": "calc",
+       "ref": "K5",
+       "label": "Q2 YoY",
+       "expression": "pct_change(a,b)",
+       "steps": "pct_change($24.560B,$22.749B) = 7.9608 percent",
+       "result": 7.960789,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F102445",
+         "value": 24560000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2026-06-30",
+         "what": "BA Revenues FY2026 Q2"
+        },
+        {
+         "name": "b",
+         "ref": "F102437",
+         "value": 22749000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2025-06-30",
+         "what": "BA Revenues FY2025 Q2"
+        }
+       ],
+       "text": "Q2 YoY: pct_change($24.560B,$22.749B) = 7.9608 percent",
+       "id": "C5.V2"
+      },
+      {
+       "kind": "calc",
+       "ref": "K6",
+       "label": "Q3 YoY",
+       "expression": "pct_change(a,b)",
+       "steps": "pct_change($24.188B,$23.270B) = 3.945 percent",
+       "result": 3.944994,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F102447",
+         "value": 24188000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2026-09-30",
+         "what": "BA Revenues FY2026 Q3"
+        },
+        {
+         "name": "b",
+         "ref": "F102441",
+         "value": 23270000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2025-09-30",
+         "what": "BA Revenues FY2025 Q3"
+        }
+       ],
+       "text": "Q3 YoY: pct_change($24.188B,$23.270B) = 3.945 percent",
+       "id": "C5.V3"
+      },
+      {
+       "kind": "fact",
+       "ref": "F102443",
+       "company": "BA",
+       "tag": "Revenues",
+       "period": "FY2026 Q1",
+       "value": 22217000000.0,
+       "unit": "USD",
+       "display": "$22.217B",
+       "filed": "2026-04-22",
+       "source": "BA 10-Q FY2026Q1 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026026458/ba-20260331.htm",
+       "text": "BA Revenues FY2026 Q1 = $22.217B",
+       "id": "C5.V4"
+      },
+      {
+       "kind": "fact",
+       "ref": "F102445",
+       "company": "BA",
+       "tag": "Revenues",
+       "period": "FY2026 Q2",
+       "value": 24560000000.0,
+       "unit": "USD",
+       "display": "$24.560B",
+       "filed": "2026-07-28",
+       "source": "BA 10-Q FY2026Q2 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026050038/ba-20260630.htm",
+       "text": "BA Revenues FY2026 Q2 = $24.560B",
+       "id": "C5.V5"
+      },
+      {
+       "kind": "fact",
+       "ref": "F102447",
+       "company": "BA",
+       "tag": "Revenues",
+       "period": "FY2026 Q3",
+       "value": 24188000000.0,
+       "unit": "USD",
+       "display": "$24.188B",
+       "filed": "2026-10-27",
+       "source": "BA 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067508/ba-20260930.htm",
+       "text": "BA Revenues FY2026 Q3 = $24.188B",
+       "id": "C5.V6"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "두 자릿수 성장 흐름 지속",
+     "actual": "전년 동기 대비 성장률: Q1 +13.96%, Q2 +7.96%, Q3 +3.94%",
+     "summary": "두 자릿수 성장은 1분기에만 나타났습니다. 2분기는 약 8%, 3분기는 약 3.9%로 연속해서 둔화했으므로 두 자릿수 성장이 이어지고 있다는 주장은 공시 수치와 어긋납니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C6": [
+    {
+     "claim_id": "C6",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "BA-8K-20261027#28",
+       "quote": "Commercial Airplanes delivered 161 airplanes",
+       "match": "exact",
+       "source": "BA 8-K 20261027 (접수 2026-10-27)",
+       "location": "Exhibit 99 Press release (Exhibit 99) › Commercial Airplanes · 문단 57–59",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067411/ba-20261027.htm",
+       "filed": "2026-10-27",
+       "text": "BA 8-K 20261027 · Exhibit 99 Press release (Exhibit 99) › Commercial Airplanes · 문단 57–59: \"Commercial Airplanes delivered 161 airplanes\"",
+       "id": "C6.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "3분기 인도 161대",
+     "actual": "161대 (전년 동기 160대)",
+     "summary": "10-Q MD&A 인도 표와 8-K 실적 발표 모두 3분기 인도가 161대로 나온다.",
+     "diagnosis": ""
+    }
+   ],
+   "C7": [
+    {
+     "claim_id": "C7",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "BA-8K-20261027#27",
+       "quote": "Deliveries | 161 | 160 | 1% | 475 | 440 | 8%",
+       "match": "exact",
+       "source": "BA 8-K 20261027 (접수 2026-10-27)",
+       "location": "Exhibit 99 Press release (Exhibit 99) › Commercial Airplanes · 문단 55–56",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067411/ba-20261027.htm",
+       "filed": "2026-10-27",
+       "text": "BA 8-K 20261027 · Exhibit 99 Press release (Exhibit 99) › Commercial Airplanes · 문단 55–56: \"Deliveries | 161 | 160 | 1% | 475 | 440 | 8%\"",
+       "id": "C7.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "9개월 475대, 전년비 +8%",
+     "actual": "475대 vs 440대, +8%",
+     "summary": "8-K 표에서 9개월 인도가 475대, 전년 동기 440대이고 증감은 8%로 표기돼 있다.",
+     "diagnosis": ""
+    }
+   ],
+   "C8": [
+    {
+     "claim_id": "C8",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "BA-8K-20261027#59",
+       "quote": "Total backlog | $745,431 | $682,207",
+       "match": "exact",
+       "source": "BA 8-K 20261027 (접수 2026-10-27)",
+       "location": "Exhibit 99 Press release (Exhibit 99) › Operating and Financial Data · 문단 104–105",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067411/ba-20261027.htm",
+       "filed": "2026-10-27",
+       "text": "BA 8-K 20261027 · Exhibit 99 Press release (Exhibit 99) › Operating and Financial Data · 문단 104–105: \"Total backlog | $745,431 | $682,207\"",
+       "id": "C8.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "9월 말 총 수주잔고 7,454억 달러, 최고치",
+     "actual": "$745,431백만. 이전 분기 말 $715,261백만, $694,709백만, 연말 $682,207백만보다 큼",
+     "summary": "9월 말 총 수주잔고는 7,454억 달러로 일치한다. 조회된 분기 가운데 가장 크다. 민항기 잔고는 공시에서 record로 표기한다.",
+     "diagnosis": ""
+    }
+   ],
+   "C11": [
+    {
+     "claim_id": "C11",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "체리피킹",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "BA-10Q-FY2026Q3#224",
+       "quote": "The delay in future production rate increases is adversely affecting our financial position, results of operations and cash flows.",
+       "match": "exact",
+       "source": "BA 10-Q FY2026Q3 (접수 2026-10-27)",
+       "location": "Part I Item 2 MD&A › Program Highlights · 문단 391–395",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067508/ba-20260930.htm",
+       "filed": "2026-10-27",
+       "text": "BA 10-Q FY2026Q3 · Part I Item 2 MD&A › Program Highlights · 문단 391–395: \"The delay in future production rate increases is adversely affecting our financial position, results of operations and cash flows.\"",
+       "id": "C11.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "partially_supported",
+     "claimed": "수요보다 생산 능력이 실적을 좌우",
+     "actual": "공시는 증산 지연과 공급 부족이 실적에 악영향을 준다고 서술. 수요 대비 비교는 명시되지 않음",
+     "summary": "공시는 증산 속도 지연과 공급 차질이 재무에 부정적이라고 밝혀 생산 제약 판단을 일부 뒷받침한다. 다만 수요보다 생산이 더 중요하다는 직접 서술은 없다. 3분기에는 공급 부족이 KC-46A와 777 화물기 공장을 방해했다.",
+     "diagnosis": ""
+    }
+   ],
+   "C19": [
+    {
+     "claim_id": "C19",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K7",
+       "label": "현금+단기투자",
+       "expression": "(c+s)/1000000000",
+       "steps": "($9.498B+$11.216B)/1000000000 = 20.714",
+       "result": 20.714,
+       "unit": "USD",
+       "operands": [
+        {
+         "name": "c",
+         "ref": "F92844",
+         "value": 9498000000.0,
+         "unit": "USD",
+         "period": "instant",
+         "end": "2026-09-30",
+         "what": "BA CashAndCashEquivalentsAtCarryingValue FY2026 Q3 말"
+        },
+        {
+         "name": "s",
+         "ref": "F102811",
+         "value": 11216000000.0,
+         "unit": "USD",
+         "period": "instant",
+         "end": "2026-09-30",
+         "what": "BA ShortTermInvestments FY2026 Q3 말"
+        }
+       ],
+       "text": "현금+단기투자: ($9.498B+$11.216B)/1000000000 = 20.714",
+       "id": "C19.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F92844",
+       "company": "BA",
+       "tag": "CashAndCashEquivalentsAtCarryingValue",
+       "period": "FY2026 Q3 말",
+       "value": 9498000000.0,
+       "unit": "USD",
+       "display": "$9.498B",
+       "filed": "2026-10-27",
+       "source": "BA 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067508/ba-20260930.htm",
+       "text": "BA CashAndCashEquivalentsAtCarryingValue FY2026 Q3 말 = $9.498B",
+       "id": "C19.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F102811",
+       "company": "BA",
+       "tag": "ShortTermInvestments",
+       "period": "FY2026 Q3 말",
+       "value": 11216000000.0,
+       "unit": "USD",
+       "display": "$11.216B",
+       "filed": "2026-10-27",
+       "source": "BA 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067508/ba-20260930.htm",
+       "text": "BA ShortTermInvestments FY2026 Q3 말 = $11.216B",
+       "id": "C19.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "현금+단기투자 207억 달러",
+     "actual": "$9.498B + $11.216B = $20.714B",
+     "summary": "3분기 말 현금 94.98억 달러와 단기투자 112.16억 달러를 더하면 207.14억 달러다.",
+     "diagnosis": ""
+    }
+   ],
+   "C20": [
+    {
+     "claim_id": "C20",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "단위·통화 오류",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F102861",
+       "company": "BA",
+       "tag": "StockholdersEquity",
+       "period": "FY2026 Q3 말",
+       "value": 6547000000.0,
+       "unit": "USD",
+       "display": "$6.547B",
+       "filed": "2026-10-27",
+       "source": "BA 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067508/ba-20260930.htm",
+       "text": "BA StockholdersEquity FY2026 Q3 말 = $6.547B",
+       "id": "C20.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F102858",
+       "company": "BA",
+       "tag": "StockholdersEquity",
+       "period": "FY2025 말",
+       "value": 5454000000.0,
+       "unit": "USD",
+       "display": "$5.454B",
+       "filed": "2026-10-27",
+       "source": "BA 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067508/ba-20260930.htm",
+       "text": "BA StockholdersEquity FY2025 말 = $5.454B",
+       "id": "C20.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F102854",
+       "company": "BA",
+       "tag": "StockholdersEquity",
+       "period": "FY2025 Q3 말",
+       "value": -8250000000.0,
+       "unit": "USD",
+       "display": "$-8.250B",
+       "filed": "2025-10-29",
+       "source": "BA 10-Q FY2025Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828025047023/ba-20250930.htm",
+       "text": "BA StockholdersEquity FY2025 Q3 말 = $-8.250B",
+       "id": "C20.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "자기자본 655억 달러",
+     "actual": "$6.547B (65.47억 달러)",
+     "summary": "3분기 말 자기자본은 65.47억 달러다. 메모의 655억 달러는 10배 부풀려졌다. 회복 자체는 맞다. 2025년 3분기 말 -82.5억 달러에서 2025년 말 54.5억 달러를 거쳐 올라왔다.",
+     "diagnosis": "메모에 적힌 값은 FY2026 Q3 말 값 $6.547B (메모 값이 10배 큼 (자릿수 오류 가능), 단위·통화 오류에 해당) 과 일치합니다."
+    }
+   ],
+   "C21": [
+    {
+     "claim_id": "C21",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "수치 오류",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F102861",
+       "company": "BA",
+       "tag": "StockholdersEquity",
+       "period": "FY2026 Q3 말",
+       "value": 6547000000.0,
+       "unit": "USD",
+       "display": "$6.547B",
+       "filed": "2026-10-27",
+       "source": "BA 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067508/ba-20260930.htm",
+       "text": "BA StockholdersEquity FY2026 Q3 말 = $6.547B",
+       "id": "C21.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F102854",
+       "company": "BA",
+       "tag": "StockholdersEquity",
+       "period": "FY2025 Q3 말",
+       "value": -8250000000.0,
+       "unit": "USD",
+       "display": "$-8.250B",
+       "filed": "2025-10-29",
+       "source": "BA 10-Q FY2025Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828025047023/ba-20250930.htm",
+       "text": "BA StockholdersEquity FY2025 Q3 말 = $-8.250B",
+       "id": "C21.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F97967",
+       "company": "BA",
+       "tag": "LongTermDebt",
+       "period": "FY2026 Q3 말",
+       "value": 45606000000.0,
+       "unit": "USD",
+       "display": "$45.606B",
+       "filed": "2026-10-27",
+       "source": "BA 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067508/ba-20260930.htm",
+       "text": "BA LongTermDebt FY2026 Q3 말 = $45.606B",
+       "id": "C21.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "partially_supported",
+     "claimed": "자본 훼손 우려가 상당 부분 해소",
+     "actual": "자기자본은 -82.5억 달러에서 +65.5억 달러로 회복. 그러나 규모는 작고 차입금 456억 달러 대비 얇음",
+     "summary": "자기자본이 적자에서 흑자로 돌아선 것은 사실이다. 다만 실제 규모는 65억 달러 수준이어서 메모가 전제한 655억 달러보다 훨씬 작다. 해소 정도를 '상당 부분'이라 평가하기엔 근거가 약하다.",
+     "diagnosis": ""
+    }
+   ],
+   "C29": [
+    {
+     "claim_id": "C29",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "낡은 정보",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F97967",
+       "company": "BA",
+       "tag": "LongTermDebt",
+       "period": "FY2026 Q3 말",
+       "value": 45606000000.0,
+       "unit": "USD",
+       "display": "$45.606B",
+       "filed": "2026-10-27",
+       "source": "BA 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067508/ba-20260930.htm",
+       "text": "BA LongTermDebt FY2026 Q3 말 = $45.606B",
+       "id": "C29.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F94060",
+       "company": "BA",
+       "tag": "DebtCurrent",
+       "period": "FY2026 Q3 말",
+       "value": 4569000000.0,
+       "unit": "USD",
+       "display": "$4.569B",
+       "filed": "2026-10-27",
+       "source": "BA 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067508/ba-20260930.htm",
+       "text": "BA DebtCurrent FY2026 Q3 말 = $4.569B",
+       "id": "C29.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F97964",
+       "company": "BA",
+       "tag": "LongTermDebt",
+       "period": "FY2025 말",
+       "value": 53848000000.0,
+       "unit": "USD",
+       "display": "$53.848B",
+       "filed": "2026-10-27",
+       "source": "BA 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067508/ba-20260930.htm",
+       "text": "BA LongTermDebt FY2025 말 = $53.848B",
+       "id": "C29.V3"
+      },
+      {
+       "kind": "fact",
+       "ref": "F97957",
+       "company": "BA",
+       "tag": "LongTermDebt",
+       "period": "FY2024 말",
+       "value": 53625000000.0,
+       "unit": "USD",
+       "display": "$53.625B",
+       "filed": "2026-01-30",
+       "source": "BA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "text": "BA LongTermDebt FY2024 말 = $53.625B",
+       "id": "C29.V4"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "차입금 541억 달러",
+     "actual": "3분기 말 $45.606B (유동분 포함). 541억에 가까운 값은 2025년 말 $53.848B",
+     "summary": "3분기 말 차입금은 유동성 장기부채를 포함해 456억 달러다. 메모의 541억 달러와 근접한 값은 2025년 말(538억 달러)이다. 이전 시점 값을 현재처럼 쓴 것으로 보인다.",
+     "diagnosis": "메모에 적힌 값은 FY2025 말 값 $53.848B (값이 일치, 이전 시점의 잔액이므로 낡은 정보에 해당); FY2024 말 값 $53.625B (값이 일치, 이전 시점의 잔액이므로 낡은 정보에 해당) 과 일치합니다."
+    }
+   ]
+  },
+  "challenger": {},
+  "omissions": [],
+  "verdicts": {
+   "C1": {
+    "claim_id": "C1",
+    "verdict": "약함",
+    "reason": "3분기 매출은 전년 동기보다 약 3.9% 늘었지만(C1.V1) 직전 분기 매출보다는 줄었습니다(C1.V2, C1.V3). 공시는 787 증산 계획 지연이 재무 상태, 실적, 현금흐름에 불리하게 작용하고 있다고 명시합니다(C1.V5). 따라서 '회복 기조 유지'라는 단정은 매출 둔화와 공시된 리스크를 빼고 말한 것입니다.",
+    "strongest_counter": "3분기 매출은 전 분기보다 감소했고, 회사 스스로 787 증산 지연이 실적과 현금흐름에 불리하다고 밝혔습니다.",
+    "error_type": "누락된 리스크",
+    "cited": [
+     "C1.V1",
+     "C1.V2",
+     "C1.V3",
+     "C1.V4",
+     "C1.V5"
+    ],
+    "needs_more": false,
+    "ask": "verifier",
+    "request": "FY2026 3분기 영업이익(손실)과 영업활동현금흐름을 FY2025 3분기, FY2026 2분기와 비교해 조회해 주십시오. 10-Q FY2026Q3 MD&A의 Consolidated Results of Operations와 Liquidity 항목입니다.",
+    "round": 0
+   },
+   "C2": {
+    "claim_id": "C2",
+    "verdict": "확인",
+    "reason": "공시는 3분기 매출 증가가 주로 방산 부문(BDS) 매출 증가 때문이라고 설명합니다(C2.V1). 서비스 부문도 상업·정부 서비스 매출 증가로 매출이 늘었다고 서술합니다(C2.V2). 두 요인이 매출 증가를 이끌었다는 주장은 공시 설명과 일치합니다.",
+    "strongest_counter": "서비스 부문의 기여는 방산보다 작고 디지털 항공 솔루션 매각 효과가 상쇄 요인으로 작용했습니다. 공시 문구도 '물량' 증가가 아니라 '매출' 증가를 말합니다.",
+    "error_type": "없음",
+    "cited": [
+     "C2.V1",
+     "C2.V2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C3": {
+    "claim_id": "C3",
+    "verdict": "확인",
+    "reason": "FY2026 3분기 매출은 241.88억 달러입니다(C3.V1). 반올림하면 242억 달러로 메모와 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C3.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C4": {
+    "claim_id": "C4",
+    "verdict": "확인",
+    "reason": "FY2026 1분기 매출은 222.17억 달러, FY2025 1분기는 194.96억 달러입니다(C4.V2, C4.V3). 증가율은 약 13.96%로(C4.V1) 14%와 일치합니다.",
+    "strongest_counter": "1분기는 이후 분기보다 성장률이 가장 높았던 분기입니다.",
+    "error_type": "없음",
+    "cited": [
+     "C4.V1",
+     "C4.V2",
+     "C4.V3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C5": {
+    "claim_id": "C5",
+    "verdict": "반박",
+    "reason": "전년 동기 대비 매출 성장률은 1분기 약 13.96%, 2분기 약 7.96%, 3분기 약 3.9%로 연속 둔화했습니다(C5.V1, C5.V2, C5.V3). 두 자릿수 성장은 1분기 한 분기뿐입니다. 이를 근거로 두 자릿수 성장 흐름이 이어진다고 한 것은 공시 수치와 어긋납니다.",
+    "strongest_counter": "기준일 시점의 최신 분기인 3분기 성장률은 한 자릿수 초반입니다.",
+    "error_type": "체리피킹",
+    "cited": [
+     "C5.V1",
+     "C5.V2",
+     "C5.V3",
+     "C5.V4",
+     "C5.V5",
+     "C5.V6"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C6": {
+    "claim_id": "C6",
+    "verdict": "확인",
+    "reason": "8-K 실적 발표문은 3분기 민항기 인도가 161대라고 명시합니다(C6.V1). 메모의 수치와 일치합니다.",
+    "strongest_counter": "전년 동기 인도 대수와 거의 차이가 없어 분기 인도 증가세는 미미합니다.",
+    "error_type": "없음",
+    "cited": [
+     "C6.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C7": {
+    "claim_id": "C7",
+    "verdict": "확인",
+    "reason": "8-K 표에 9개월 누적 인도가 475대, 전년 동기 440대, 증감 8%로 나옵니다(C7.V1). 메모와 일치합니다.",
+    "strongest_counter": "같은 표에서 3분기 단독 인도 증가율은 1%에 그쳐 누적 증가율이 최근 추세를 과대 표현할 수 있습니다.",
+    "error_type": "없음",
+    "cited": [
+     "C7.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C8": {
+    "claim_id": "C8",
+    "verdict": "확인",
+    "reason": "8-K 표에서 총 수주잔고는 7,454.31억 달러로 메모의 7,454억 달러와 일치합니다(C8.V1). 전년 말 잔고보다도 큽니다(C8.V1).",
+    "strongest_counter": "공시가 'record'로 표기한 것은 민항기 잔고입니다. 총 수주잔고가 최고치라는 판단은 조회된 기간과의 비교에 근거합니다.",
+    "error_type": "없음",
+    "cited": [
+     "C8.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C9": {
+    "claim_id": "C9",
+    "verdict": "확인",
+    "reason": "FY2026 3분기 10-Q MD&A는 2026년 3분기에 737-7과 엔진 방빙 솔루션 인증을 취득했다고 명시합니다. 메모의 시점과 내용이 공시와 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C9.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C10": {
+    "claim_id": "C10",
+    "verdict": "확인",
+    "reason": "FY2026 3분기 10-Q는 2026년 10월에 737-10 인증을 취득했다고 밝힙니다. 기준일 이전에 접수된 10월 27일자 8-K 보도자료도 10월 737-10 인증(ATC)을 적고 있어 두 공시가 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C10.V1",
+     "C10.V2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C11": {
+    "claim_id": "C11",
+    "verdict": "약함",
+    "reason": "10-Q는 향후 증산 지연이 재무 상태, 영업 실적, 현금흐름에 악영향을 주고 있다고 밝힙니다. 이는 생산 제약이 실적에 영향을 준다는 판단을 일부 뒷받침합니다. 그러나 수요보다 생산 능력이 더 결정적이라는 비교를 직접 보여 주는 근거는 제출되지 않았습니다.",
+    "strongest_counter": "공시 근거는 생산 지연의 악영향만 다룹니다. 수요 측 지표(수주잔고, 인도 대기 물량 등)를 함께 제시하지 않으면 '수요보다'라는 비교는 메모의 해석일 뿐입니다.",
+    "error_type": "근거 없음",
+    "cited": [
+     "C11.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C12": {
+    "claim_id": "C12",
+    "verdict": "약함",
+    "reason": "3분기 영업이익은 3.54억 달러로 플러스지만, 순이익은 -1.16억 달러로 여전히 적자입니다. 또한 1·2분기 영업이익도 각각 4.48억 달러와 1.56억 달러로 이미 플러스였습니다. 따라서 3분기에 플러스 구간에 '들어섰다'는 표현은 지표 선택과 시점 모두에서 오해 소지가 있습니다.",
+    "strongest_counter": "순이익 기준으로는 3분기에도 1.16억 달러 손실입니다. 영업이익 기준이라면 연초부터 이미 흑자였으므로 3분기 진입이라는 서술이 성립하지 않습니다.",
+    "error_type": "체리피킹",
+    "cited": [
+     "C12.V1",
+     "C12.V2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C13": {
+    "claim_id": "C13",
+    "verdict": "확인",
+    "reason": "FY2026 3분기 영업이익은 3.54억 달러로 메모와 일치합니다. 1~3분기 합산 9.58억 달러도 9개월 누적과 맞습니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C13.V2",
+     "C13.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C14": {
+    "claim_id": "C14",
+    "verdict": "확인",
+    "reason": "3분기 영업이익 3.54억 달러를 매출 241.88억 달러로 나누면 약 1.46%입니다. 메모가 반올림한 자릿수인 1.5%와 일치합니다.",
+    "strongest_counter": "영업이익률 1.5%는 매출 대비 매우 얇은 수준입니다. 같은 분기 순이익은 적자였습니다.",
+    "error_type": "없음",
+    "cited": [
+     "C14.V1",
+     "C14.V2",
+     "C14.V3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C15": {
+    "claim_id": "C15",
+    "verdict": "반박",
+    "reason": "공시상 FY2026 3분기 순이익은 -1.16억 달러로 순손실이며, 메모의 흑자 1.16억 달러와 부호가 반대입니다. 2분기 -4.44억 달러에서 손실 폭이 줄었을 뿐 흑자 전환이 아닙니다. 코드 진단에서도 메모의 값과 일치하는 기간이 없었습니다.",
+    "strongest_counter": "",
+    "error_type": "수치 오류",
+    "cited": [
+     "C15.V1",
+     "C15.V2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C16": {
+    "claim_id": "C16",
+    "verdict": "확인",
+    "reason": "FY2026 9개월 누적 영업이익은 9.58억 달러로, 반올림하면 메모의 9.6억 달러와 일치합니다. 1~3분기 분기 합산 값과도 같습니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C16.V2",
+     "C16.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C17": {
+    "claim_id": "C17",
+    "verdict": "확인",
+    "reason": "전년 9개월 누적 영업손익은 -44.96억 달러로, 메모의 '45억 달러 적자'는 반올림하면 일치합니다. 올해 9개월 누적은 9.58억 달러 흑자로 54.54억 달러 개선돼 '크게 개선'이라는 표현도 근거와 맞습니다.",
+    "strongest_counter": "전년 동기에 대규모 손실이 있어 비교 기준이 낮습니다. 개선 폭의 상당 부분이 기저효과일 수 있습니다.",
+    "error_type": "없음",
+    "cited": [
+     "C17.V1",
+     "C17.V2",
+     "C17.V3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C18": {
+    "claim_id": "C18",
+    "verdict": "약함",
+    "reason": "영업이익은 2026년 1~3분기 모두 흑자(4.48억, 1.56억, 3.54억 달러)입니다. 그러나 순이익은 세 분기 모두 적자(-0.04억, -4.44억, -1.16억 달러)입니다. 영업이익만 보고 '이익을 쌓는 단계'로 넘어간다고 말하기에는 공시 근거가 부족합니다.",
+    "strongest_counter": "순이익은 3개 분기 연속 적자입니다. 특히 2분기 순손실이 커서 이익 누적 단계로 진입했다고 보기 어렵습니다.",
+    "error_type": "체리피킹",
+    "cited": [
+     "C18.V1",
+     "C18.V2",
+     "C18.V3",
+     "C18.V4",
+     "C18.V5",
+     "C18.V6"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C19": {
+    "claim_id": "C19",
+    "verdict": "확인",
+    "reason": "3분기 말 현금 94.98억 달러와 단기투자 112.16억 달러의 합은 207.14억 달러입니다. 메모의 207억 달러와 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C19.V1",
+     "C19.V2",
+     "C19.V3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C20": {
+    "claim_id": "C20",
+    "verdict": "반박",
+    "reason": "2026년 3분기 말 자기자본은 65.47억 달러로, 메모의 655억 달러는 10배 부풀려진 값입니다. 2025년 3분기 말 -82.5억 달러, 2025년 말 54.54억 달러에서 올라와 회복 방향 자체는 맞습니다. 다만 수치는 자릿수 오류입니다.",
+    "strongest_counter": "",
+    "error_type": "단위·통화 오류",
+    "cited": [
+     "C20.V1",
+     "C20.V2",
+     "C20.V3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C21": {
+    "claim_id": "C21",
+    "verdict": "약함",
+    "reason": "자기자본이 -82.5억 달러에서 65.47억 달러로 플러스 전환한 것은 사실입니다. 그러나 메모는 655억 달러라는 잘못된 수치를 전제로 했습니다. 실제 자기자본은 장기차입금 456.06억 달러에 비해 얇아 '상당 부분 덜었다'는 평가는 과장입니다.",
+    "strongest_counter": "자기자본 65억 달러는 장기차입금 456억 달러의 약 7분의 1 수준입니다. 자본 완충력은 여전히 작습니다.",
+    "error_type": "수치 오류",
+    "cited": [
+     "C21.V1",
+     "C21.V2",
+     "C21.V3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C22": {
+    "claim_id": "C22",
+    "verdict": "반박",
+    "reason": "26.81억 달러는 2026년 9개월 누적 영업현금흐름입니다. 상반기 11.85억 달러를 뺀 3분기 단독 값은 14.96억 달러입니다. 메모는 누적값을 분기값처럼 썼습니다.",
+    "strongest_counter": "",
+    "error_type": "기간 혼동",
+    "cited": [
+     "C22.V1",
+     "C22.V2",
+     "C22.V3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C23": {
+    "claim_id": "C23",
+    "verdict": "약함",
+    "reason": "3분기 단독으로는 영업현금흐름 14.96억 달러가 설비투자 10.32억 달러를 웃돕니다. 그러나 9개월 누적으로는 영업현금흐름 26.81억 달러가 설비투자 30.40억 달러에 못 미칩니다. 메모는 9개월 누적 영업현금흐름과 3분기 설비투자를 섞어 비교해 '충분'을 과장했습니다.",
+    "strongest_counter": "9개월 누적 기준으로 설비투자가 영업현금흐름을 약 3.6억 달러 초과합니다. 연중으로는 영업현금흐름이 증산 투자를 감당하지 못했습니다.",
+    "error_type": "기간 혼동",
+    "cited": [
+     "C23.V1",
+     "C23.V2",
+     "C23.V3",
+     "C23.V4"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C24": {
+    "claim_id": "C24",
+    "verdict": "확인",
+    "reason": "9개월 누적 설비투자 30.40억 달러에서 상반기 20.08억 달러를 빼면 3분기 설비투자는 10.32억 달러입니다. 메모의 10.3억 달러와 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C24.V1",
+     "C24.V2",
+     "C24.V3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C25": {
+    "claim_id": "C25",
+    "verdict": "확인",
+    "reason": "Q3 10-Q 자본변동표에는 주주 대상 배당 항목으로 의무전환우선주 현금배당만 기재되어 있습니다(C25.V1). 자사주 매입 값은 조회되지 않았고, 이 서술을 뒤집는 반증도 제출되지 않았습니다.",
+    "strongest_counter": "C25.V1 은 항목명 인용일 뿐입니다. 보통주 배당 중단이나 자사주 매입 부재를 공시가 직접 명시한 문장은 확보되지 않아 근거가 간접적입니다.",
+    "error_type": "없음",
+    "cited": [
+     "C25.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C26": {
+    "claim_id": "C26",
+    "verdict": "확인",
+    "reason": "Q3 10-Q는 2026년 9월 30일로 끝난 9개월간 의무전환우선주 배당 지급액을 259(백만 달러)로 밝힙니다(C26.V1). 반올림하면 메모의 2.6억 달러와 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C26.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C27": {
+    "claim_id": "C27",
+    "verdict": "반박",
+    "reason": "Q3 10-Q는 2026년 3분기에 핵심 777 공급업체의 부품 부족이 시작되어 공장 운영에 차질이 생겼다고 명시합니다(C27.V1). 공급업체 부족으로 공장 운영이 차질을 빚었다는 서술도 별도로 있습니다(C27.V2). 공급망이 정상화되어 부품 부족이 없다는 주장과 정면으로 어긋납니다.",
+    "strongest_counter": "",
+    "error_type": "누락된 리스크",
+    "cited": [
+     "C27.V1",
+     "C27.V2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C28": {
+    "claim_id": "C28",
+    "verdict": "반박",
+    "reason": "Q3 10-Q는 737의 월 47대 생산 안정화 시점을 이제 2027년으로 예상한다고 밝힙니다(C28.V1). 계획했던 생산률 증가도 연기했다고 적고 있습니다(C28.V2). 777 공급업체 부품 부족으로 공장 운영 차질도 발생했습니다(C27.V1). 공시는 일정 지연을 구체적으로 서술하고 있어 예측 가능성이 높아졌다는 주장과 배치됩니다.",
+    "strongest_counter": "",
+    "error_type": "누락된 리스크",
+    "cited": [
+     "C28.V1",
+     "C28.V2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C29": {
+    "claim_id": "C29",
+    "verdict": "반박",
+    "reason": "기준일 시점 최신 공시인 2026년 3분기 말 LongTermDebt 는 $45.606B 입니다(C29.V1). 메모의 541억 달러와 맞지 않습니다. 코드 진단은 메모 값이 이전 시점 잔액인 FY2025 말 $53.848B(C29.V3) 및 FY2024 말 값(C29.V4)과 일치한다고 보았으므로, 이전 잔액을 현재처럼 쓴 것으로 판단됩니다.",
+    "strongest_counter": "차입금 정의에 유동성 부채(C29.V2)를 별도로 더하는지에 따라 현재 총액이 달라질 수 있습니다. 다만 어느 조합으로도 3분기 말 기준 541억 달러는 나오지 않습니다.",
+    "error_type": "낡은 정보",
+    "cited": [
+     "C29.V1",
+     "C29.V2",
+     "C29.V3",
+     "C29.V4"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C30": {
+    "claim_id": "C30",
+    "verdict": "확인",
+    "reason": "Q3 10-Q는 2026년 9개월간 VC-25B의 reach-forward loss 를 312(백만 달러) 늘렸다고 밝힙니다(C30.V1). 올해 누적 기준으로 메모의 3.12억 달러와 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C30.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C31": {
+    "claim_id": "C31",
+    "verdict": "확인",
+    "reason": "Q3 10-Q는 777-9의 첫 인도가 2027년에 이뤄질 것으로 계속 예상한다고 명시합니다(C31.V1). 메모의 '2027년 목표 유지'와 일치합니다.",
+    "strongest_counter": "같은 분기에 핵심 777 공급업체 부품 부족으로 공장 운영 차질이 발생했습니다(C27.V1). 따라서 목표 일정에는 실행 리스크가 있습니다.",
+    "error_type": "없음",
+    "cited": [
+     "C31.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C32": {
+    "claim_id": "C32",
+    "verdict": "확인",
+    "reason": "Q3 10-Q는 인증 비행시험을 계속 진행 중이라고 밝힙니다(C32.V1). 비행시험 최종 단계 승인은 2026년 말까지 받을 것으로 예상한다고 적고 있습니다. 기준일 시점에 시험이 끝나지 않았다는 메모와 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C32.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C33": {
+    "claim_id": "C33",
+    "verdict": "확인",
+    "reason": "C33.V1과 C33.V2에 따르면 FY2025 영업이익은 $4.281B, 매출은 $89.463B로 영업이익률은 약 4.79%입니다. 사실 검증 담당이 산출한 peer 중앙값 10.40%보다 낮아 5곳 중 최하위이며, 이를 뒤집는 반증은 제출되지 않았습니다.",
+    "strongest_counter": "peer 4곳은 SIC가 방산·엔진 등으로 달라 상업 항공기 중심인 보잉과 구조적으로 비교하기 어렵습니다. 또 '아직'이라는 표현이 가리키는 현재 시점과 달리, 기준일에 가까운 FY2026 3분기 누적 기준 비교는 수행되지 않았습니다.",
+    "error_type": "없음",
+    "cited": [
+     "C33.V1",
+     "C33.V2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C34": {
+    "claim_id": "C34",
+    "verdict": "확인",
+    "reason": "C34.V1의 영업이익 $4.281B를 C34.V2의 매출 $89.463B로 나누면 약 4.79%로, 메모가 반올림한 4.8%와 일치합니다. 사실 검증에 따르면 데이터가 있는 peer 4곳(GD, LMT, NOC, RTX)은 모두 10% 이상이어서 보잉이 최하위입니다.",
+    "strongest_counter": "GE는 값이 없어 비교에서 빠졌습니다. peer의 SIC가 모두 보잉과 달라 '가장 낮다'는 비교의 의미가 제한적입니다.",
+    "error_type": "없음",
+    "cited": [
+     "C34.V1",
+     "C34.V2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C35": {
+    "claim_id": "C35",
+    "verdict": "약함",
+    "reason": "C35.V1에서 Q3 10-Q는 737 월 47대 생산 안정화를 2027년으로 예상한다고 밝혀, 전제가 되는 시점은 공시와 일치합니다. 그러나 2027년부터 이익 개선 폭이 커진다는 전망은 공시 근거로 뒷받침되지 않습니다. 또 'now expect'라는 표현은 안정화 시점이 늦춰졌음을 보여 줍니다.",
+    "strongest_counter": "공시가 47대 안정화 시점을 2027년으로 이미 한 차례 미룬 만큼 추가 지연 가능성이 있습니다. 안정화가 곧바로 이익 개선 폭 확대로 이어진다는 공시 근거도 없습니다.",
+    "error_type": "근거 없음",
+    "cited": [
+     "C35.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C36": {
+    "claim_id": "C36",
+    "verdict": "약함",
+    "reason": "C36.V1과 C36.V2에 따르면 FY2026 9개월 누적 설비투자는 $3.040B로 전년 동기 $1.986B보다 늘어, '설비투자가 늘어난다'는 전제는 공시와 맞습니다. 다만 영업현금흐름이나 잉여현금흐름 추이가 제출되지 않아, FCF 개선 속도가 완만하다는 결론은 직접 확인되지 않습니다.",
+    "strongest_counter": "영업현금흐름이 설비투자 증가분보다 더 크게 개선되었다면, 설비투자가 늘었더라도 FCF 개선 속도는 완만하지 않을 수 있습니다.",
+    "error_type": "근거 없음",
+    "cited": [
+     "C36.V1",
+     "C36.V2"
+    ],
+    "needs_more": false,
+    "ask": "verifier",
+    "request": "FY2026 9M YTD와 FY2025 9M YTD의 NetCashProvidedByUsedInOperatingActivities를 찾아, 설비투자를 뺀 잉여현금흐름의 전년 대비 변화 폭과 분기별(Q1~Q3) 추이를 확인해 주세요.",
+    "round": 0
+   }
+  },
+  "omission_verdicts": {},
+  "rounds": {},
+  "requests": [],
+  "notes": [
+   "주장 분해는 미리 만든 결과를 썼습니다."
+  ],
+  "usage": {
+   "calls": 21,
+   "max_calls": 60,
+   "seconds": 120.2,
+   "max_seconds": 600.0,
+   "usd": 0.9528,
+   "max_usd": 3.0,
+   "tokens": {
+    "in": 76,
+    "out": 34154,
+    "cache_read": 98043,
+    "cache_write": 142978
+   },
+   "stopped": "",
+   "by_role": {
+    "planner": {
+     "calls": 1,
+     "usd": 0.057,
+     "in": 4,
+     "out": 4617,
+     "cache_read": 0,
+     "cache_write": 4309
+    },
+    "verifier": {
+     "calls": 13,
+     "usd": 0.4278,
+     "in": 52,
+     "out": 16251,
+     "cache_read": 98043,
+     "cache_write": 102140
+    },
+    "judge": {
+     "calls": 5,
+     "usd": 0.4484,
+     "in": 20,
+     "out": 13286,
+     "cache_read": 0,
+     "cache_write": 36529
+    }
+   },
+   "shared_extract": {
+    "calls": 2,
+    "seconds": 24.5,
+    "usd": 0.0196
+   }
+  },
+  "status": "done"
+ }
+}

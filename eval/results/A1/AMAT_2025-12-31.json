@@ -1,0 +1,4015 @@
+{
+ "system": "A1",
+ "memo_id": "AMAT_2025-12-31",
+ "ticker": "AMAT",
+ "as_of": "2025-12-31",
+ "split": "eval",
+ "finished_at": "2026-12-04T17:07:24",
+ "flags": [
+  {
+   "id": "C1",
+   "text": "Applied Materials의 FY2025(2025년 10월 종료) 매출은 283.7억 달러로 전년 대비 4.4% 늘었다.",
+   "span": [
+    254,
+    304
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C1.V1",
+    "C1.V2",
+    "C1.V3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C2",
+   "text": "Semiconductor Systems 부문이 FY2025 전체 매출의 73%를 차지한다.",
+   "span": [
+    310,
+    352
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C2.V1",
+    "C2.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C3",
+   "text": "서비스 부문인 Applied Global Services가 FY2025 매출의 23%를 차지한다.",
+   "span": [
+    354,
+    398
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C3.V1",
+    "C3.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C4",
+   "text": "FY2025 3분기 전년 동기 대비 분기 매출 증가율은 7.7%였다.",
+   "span": [
+    436,
+    457
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C4.V1",
+    "C4.V2",
+    "C4.V3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C5",
+   "text": "분기 매출 증가율이 높아져 성장에 속도가 붙고 있다.",
+   "span": [
+    458,
+    471
+   ],
+   "type": "전망",
+   "verdict": "반박",
+   "error_type": "체리피킹",
+   "cited": [
+    "C5.V1",
+    "C5.V2",
+    "C5.V3",
+    "C5.V4",
+    "C5.V11",
+    "C5.V12"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C6",
+   "text": "FY2025 매출총이익률은 48.7%로 전년 47.5%보다 높아졌다.",
+   "span": [
+    488,
+    525
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C6.V1",
+    "C6.V2",
+    "C6.V3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C7",
+   "text": "FY2025 영업이익은 82.9억 달러로 전년 78.7억 달러보다 5.4% 늘었다.",
+   "span": [
+    527,
+    565
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C7.V1",
+    "C7.V2",
+    "C7.V3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C8",
+   "text": "FY2025 영업이익률은 29.2%다.",
+   "span": [
+    567,
+    579
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C8.V1",
+    "C8.V2",
+    "C8.V3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C9",
+   "text": "FY2025 영업이익률 29.2%는 장비 peer 중앙값을 웃돈다.",
+   "span": [
+    580,
+    596
+   ],
+   "type": "비교",
+   "verdict": "약함",
+   "error_type": "근거 없음",
+   "cited": [
+    "C9.V1",
+    "C9.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C10",
+   "text": "FY2025 순이익은 전년보다 2.5% 늘었다.",
+   "span": [
+    598,
+    615
+   ],
+   "type": "수치",
+   "verdict": "반박",
+   "error_type": "수치 오류",
+   "cited": [
+    "C10.V1",
+    "C10.V2",
+    "C10.V3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C11",
+   "text": "FY2025 순이익 증가로 이익 성장이 이어지고 있다.",
+   "span": [
+    616,
+    627
+   ],
+   "type": "수치",
+   "verdict": "반박",
+   "error_type": "수치 오류",
+   "cited": [
+    "C11.V1",
+    "C11.V2",
+    "C11.V3",
+    "C11.V4",
+    "C11.V5",
+    "C11.V6"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C12",
+   "text": "FY2025 희석 주당순이익은 8.66달러로 전년 8.61달러와 비슷하다.",
+   "span": [
+    629,
+    662
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C12.V1",
+    "C12.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C13",
+   "text": "FY2025 연구개발비는 35.7억 달러로 매출의 12.6%에 해당한다.",
+   "span": [
+    678,
+    710
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C13.V1",
+    "C13.V2",
+    "C13.V3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C14",
+   "text": "FY2025 연구개발비는 전년 32.3억 달러보다 늘었다.",
+   "span": [
+    712,
+    729
+   ],
+   "type": "비교",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C14.V1",
+    "C14.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C15",
+   "text": "재무 구조는 안정적이다.",
+   "span": [
+    752,
+    768
+   ],
+   "type": "서술",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C15.V1",
+    "C15.V2",
+    "C15.V3",
+    "C15.V4",
+    "C15.V5"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C16",
+   "text": "FY2025 말 현금과 단기 투자자산은 70.1억 달러다.",
+   "span": [
+    779,
+    801
+   ],
+   "type": "수치",
+   "verdict": "반박",
+   "error_type": "수치 오류",
+   "cited": [
+    "C16.V1",
+    "C16.V2",
+    "C16.V3",
+    "C16.V4"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C17",
+   "text": "FY2025 말 장기차입금은 64.6억 달러이며 자기자본 204.2억 달러의 3분의 1에 못 미친다.",
+   "span": [
+    803,
+    848
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C17.V1",
+    "C17.V2",
+    "C17.V3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C18",
+   "text": "Applied Materials의 영업현금흐름은 FY2025에 대규모 수준이다.",
+   "span": [
+    851,
+    869
+   ],
+   "type": "서술",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C18.V1",
+    "C18.V2",
+    "C18.V3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C19",
+   "text": "FY2025 영업현금흐름은 79.6억 달러로 전년 86.8억 달러보다 줄었다.",
+   "span": [
+    877,
+    913
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C19.V1",
+    "C19.V2",
+    "C19.V3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C20",
+   "text": "FY2025 설비투자는 11.9억 달러였다.",
+   "span": [
+    921,
+    939
+   ],
+   "type": "수치",
+   "verdict": "반박",
+   "error_type": "기간 혼동",
+   "cited": [
+    "C20.V1",
+    "C20.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C21",
+   "text": "설비투자 규모가 작아 잉여현금흐름 여력이 넉넉하다.",
+   "span": [
+    940,
+    955
+   ],
+   "type": "수치",
+   "verdict": "약함",
+   "error_type": "기간 혼동",
+   "cited": [
+    "C21.V1",
+    "C21.V2",
+    "C21.V4"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C22",
+   "text": "Applied Materials는 FY2025에 벌어들인 현금을 자사주 매입과 배당으로 주주에게 적극적으로 환원하고 있다.",
+   "span": [
+    958,
+    987
+   ],
+   "type": "서술",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C22.V1",
+    "C22.V2",
+    "C22.V3",
+    "C22.V4",
+    "C22.V5"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C23",
+   "text": "FY2025 자사주 매입은 49.0억 달러였다.",
+   "span": [
+    995,
+    1011
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C23.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C24",
+   "text": "FY2025 배당금 지급은 13.8억 달러였다.",
+   "span": [
+    1013,
+    1031
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C24.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C25",
+   "text": "FY2025에 두 고객이 매출의 약 19%와 15%를 차지했다.",
+   "span": [
+    1073,
+    1098
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C25.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C26",
+   "text": "두 고객의 매출 비중은 전년의 12%와 11%보다 높아졌다.",
+   "span": [
+    1099,
+    1122
+   ],
+   "type": "비교",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C26.V1",
+    "C26.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C27",
+   "text": "중국 매출 비중이 낮아 미국의 대중 수출 규제가 실적에 미치는 영향은 제한적이다.",
+   "span": [
+    1179,
+    1223
+   ],
+   "type": "서술",
+   "verdict": "반박",
+   "error_type": "누락된 리스크",
+   "cited": [
+    "C27.V1",
+    "C27.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C28",
+   "text": "Applied Materials는 2025년 10월 인력 감축을 발표했으며 이와 관련해 비용 구조 조정이 진행 중이다.",
+   "span": [
+    1284,
+    1301
+   ],
+   "type": "서술",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C28.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C29",
+   "text": "10월 발표한 인력 감축과 관련해 구조조정 비용으로 18.1억 달러를 반영했다.",
+   "span": [
+    1321,
+    1345
+   ],
+   "type": "수치",
+   "verdict": "반박",
+   "error_type": "단위·통화 오류",
+   "cited": [
+    "C29.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C30",
+   "text": "회사는 FY2026 1분기 매출을 68.5억 달러(±5억 달러)로 제시했다.",
+   "span": [
+    1362,
+    1399
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C30.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C31",
+   "text": "AI 반도체와 첨단 패키징 투자가 이어지면 FY2026 하반기에 장비 주문이 다시 늘 것으로 예상한다.",
+   "span": [
+    1427,
+    1460
+   ],
+   "type": "전망",
+   "verdict": "약함",
+   "error_type": "기간 혼동",
+   "cited": [
+    "C31.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C32",
+   "text": "메모리 투자 회복 속도는 시장 기대보다 더딜 수 있다.",
+   "span": [
+    1465,
+    1500
+   ],
+   "type": "전망",
+   "verdict": "검증 불가",
+   "error_type": "없음",
+   "cited": [],
+   "round": 0
+  }
+ ],
+ "usage": {
+  "calls": 18,
+  "max_calls": 60,
+  "seconds": 101.9,
+  "max_seconds": 600.0,
+  "usd": 0.7993,
+  "max_usd": 3.0,
+  "tokens": {
+   "in": 64,
+   "out": 30902,
+   "cache_read": 88667,
+   "cache_write": 112456
+  },
+  "stopped": "",
+  "by_role": {
+   "planner": {
+    "calls": 1,
+    "usd": 0.0545,
+    "in": 4,
+    "out": 4398,
+    "cache_read": 0,
+    "cache_write": 4222
+   },
+   "verifier": {
+    "calls": 11,
+    "usd": 0.361,
+    "in": 44,
+    "out": 15975,
+    "cache_read": 88667,
+    "cache_write": 76933
+   },
+   "judge": {
+    "calls": 4,
+    "usd": 0.3671,
+    "in": 16,
+    "out": 10529,
+    "cache_read": 0,
+    "cache_write": 31301
+   }
+  },
+  "shared_extract": {
+   "calls": 2,
+   "seconds": 16.5,
+   "usd": 0.0166
+  }
+ },
+ "status": "done",
+ "run_id": "R20261204-170558-9c53",
+ "state": {
+  "run_id": "R20261204-170558-9c53",
+  "mode": "verify_only",
+  "ticker": "AMAT",
+  "as_of": "2025-12-31",
+  "memo": {
+   "title": "Applied Materials(AMAT) 신규 편입 검토 메모",
+   "text": "# Applied Materials(AMAT) 신규 편입 검토 메모\n\n작성 기준일: 2025년 12월 31일 · 해외주식운용 · 합성 메모 (데모·평가용, 실제 투자 의견이 아님)\n\n## 1. 투자 포인트\n\nApplied Materials는 반도체 제조 장비와 서비스를 공급하는 업체다. 최종 수요처는 파운드리·로직과 메모리 업체이며, 이들의 설비투자 계획에 실적이 좌우된다. 이 메모는 12월에 나온 연간 보고서를 바탕으로 신규 편입 여부를 검토한다. FY2025(2025년 10월 종료) 매출은 283.7억 달러로 전년 대비 4.4% 늘었다. 주력인 Semiconductor Systems 부문이 전체 매출의 73%를 차지하고, 서비스 부문인 Applied Global Services가 23%로 뒤를 잇는다.\n\n성장 흐름도 나쁘지 않다. 전년 동기 대비 분기 매출 증가율은 FY2025 3분기 7.7%까지 높아져 성장에 속도가 붙고 있다.\n\n수익성 지표도 양호하다. FY2025 매출총이익률은 48.7%로 전년 47.5%보다 높아졌다. 영업이익은 82.9억 달러로 전년 78.7억 달러보다 5.4% 늘었다. 영업이익률 29.2%는 장비 peer 중앙값을 웃돈다. 순이익도 전년보다 2.5% 늘어 이익 성장이 이어졌다. 희석 주당순이익은 8.66달러로 전년 8.61달러와 비슷하다.\n\n기술 투자도 꾸준하다. 연구개발비는 35.7억 달러로 매출의 12.6%에 해당하며, 전년 32.3억 달러보다 늘었다.\n\n## 2. 재무 건전성과 주주환원\n\n재무 구조는 안정적이라고 본다. FY2025 말 현금과 단기 투자자산은 70.1억 달러다. 장기차입금은 64.6억 달러로 자기자본 204.2억 달러의 3분의 1에 못 미친다.\n\n영업에서 벌어들이는 현금도 크다. FY2025 영업현금흐름은 79.6억 달러로 전년 86.8억 달러보다는 줄었다. 같은 기간 설비투자는 11.9억 달러에 그쳐 잉여현금흐름 여력도 넉넉하다.\n\n회사는 이 현금을 주주에게 적극적으로 돌려주고 있다. FY2025 자사주 매입은 49.0억 달러, 배당금 지급은 13.8억 달러였다.\n\n## 3. 리스크 점검\n\n고객 집중도는 높은 편이다. FY2025에는 두 고객이 매출의 약 19%와 15%를 차지해 전년의 12%와 11%보다 비중이 높아졌다. 이들의 투자 계획이 바뀌면 분기 실적 변동이 커질 수 있다는 점도 감안해야 한다.\n\n지역별로 보면 중국 매출 비중이 낮아 미국의 대중 수출 규제가 실적에 미치는 영향은 제한적이다. 관세와 무역 정책 변화는 부품 조달 비용과 고객의 투자 계획에 영향을 줄 수 있어 계속 지켜봐야 한다.\n\n비용 구조 조정도 진행 중이다. 10월 발표한 인력 감축과 관련해 구조조정 비용으로 18.1억 달러를 반영했다.\n\n## 4. 전망\n\n회사는 FY2026 1분기 매출을 68.5억 달러(±5억 달러)로 제시했다. AI 반도체와 첨단 패키징 투자가 이어지는 한 FY2026 하반기에는 장비 주문이 다시 늘 것으로 예상한다. 다만 메모리 투자 회복 속도는 시장 기대보다 더딜 수 있다고 판단한다. 실적 가시성이 높아지는 시점에 맞춰 분할 매수로 편입을 시작하는 방안을 제안한다. 편입 초기 비중은 벤치마크 수준으로 두고, 분기 실적을 확인한 뒤 조정 여부를 다시 논의한다.",
+   "sha256": "3d94dca14cf5c05c195204b305e0b6edfb8881936a63e365e1129938c126141e"
+  },
+  "claims": [
+   {
+    "text": "Applied Materials의 FY2025(2025년 10월 종료) 매출은 283.7억 달러로 전년 대비 4.4% 늘었다.",
+    "quote": "FY2025(2025년 10월 종료) 매출은 283.7억 달러로 전년 대비 4.4% 늘었다",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     254,
+     304
+    ],
+    "id": "C1",
+    "plan": {
+     "check": "FY2025와 FY2024 매출을 xbrl_facts로 조회한 뒤 calc로 증감률을 계산해 283.7억 달러와 4.4%를 대조한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "Revenues",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "Semiconductor Systems 부문이 FY2025 전체 매출의 73%를 차지한다.",
+    "quote": "Semiconductor Systems 부문이 전체 매출의 73%를 차지하고",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     310,
+     352
+    ],
+    "id": "C2",
+    "plan": {
+     "check": "10-K 부문 주석에서 Semiconductor Systems 매출을 찾아 전체 매출 대비 비중을 calc로 계산한다.",
+     "tools": [
+      "filing_search",
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "SegmentRevenue",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "서비스 부문인 Applied Global Services가 FY2025 매출의 23%를 차지한다.",
+    "quote": "서비스 부문인 Applied Global Services가 23%로 뒤를 잇는다",
+    "type": "수치",
+    "importance": "low",
+    "span": [
+     354,
+     398
+    ],
+    "id": "C3",
+    "plan": {
+     "check": "10-K 부문 주석에서 Applied Global Services 매출을 찾아 전체 매출 대비 비중을 calc로 계산한다.",
+     "tools": [
+      "filing_search",
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "SegmentRevenue",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "FY2025 3분기 전년 동기 대비 분기 매출 증가율은 7.7%였다.",
+    "quote": "FY2025 3분기 7.7%까지 높아져",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     436,
+     457
+    ],
+    "id": "C4",
+    "plan": {
+     "check": "FY2025 Q3(10-Q)와 FY2024 Q3 분기 매출을 조회해 calc로 전년 동기 대비 증가율을 계산한다. 분기 기간 라벨이 맞는지 먼저 확인한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "Revenues",
+     "period": "FY2025 Q3"
+    }
+   },
+   {
+    "text": "분기 매출 증가율이 높아져 성장에 속도가 붙고 있다.",
+    "quote": "성장에 속도가 붙고 있다",
+    "type": "전망",
+    "importance": "medium",
+    "span": [
+     458,
+     471
+    ],
+    "id": "C5",
+    "plan": {
+     "check": "FY2025 Q1~Q4의 전년 동기 대비 증가율을 각각 계산해 추세가 실제로 가속인지 확인한다. 4분기 값은 연간 값에서 Q1~Q3 합계를 빼서 구하고, 한 분기 수치만으로 추세를 판단할 수 있는지도 본다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "Revenues",
+     "period": "FY2025 Q1-Q4"
+    }
+   },
+   {
+    "text": "FY2025 매출총이익률은 48.7%로 전년 47.5%보다 높아졌다.",
+    "quote": "FY2025 매출총이익률은 48.7%로 전년 47.5%보다 높아졌다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     488,
+     525
+    ],
+    "id": "C6",
+    "plan": {
+     "check": "FY2025와 FY2024의 매출총이익과 매출을 조회해 calc로 매출총이익률을 계산하고 48.7%, 47.5%와 대조한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "GrossProfit",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "FY2025 영업이익은 82.9억 달러로 전년 78.7억 달러보다 5.4% 늘었다.",
+    "quote": "영업이익은 82.9억 달러로 전년 78.7억 달러보다 5.4% 늘었다",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     527,
+     565
+    ],
+    "id": "C7",
+    "plan": {
+     "check": "FY2025와 FY2024 영업이익을 조회해 82.9억, 78.7억 달러와 대조하고 calc로 증감률 5.4%를 확인한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "OperatingIncomeLoss",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "FY2025 영업이익률은 29.2%다.",
+    "quote": "영업이익률 29.2%는",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     567,
+     579
+    ],
+    "id": "C8",
+    "plan": {
+     "check": "영업이익을 매출로 나눠 영업이익률 29.2%를 calc로 재계산한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "OperatingIncomeLoss",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "FY2025 영업이익률 29.2%는 장비 peer 중앙값을 웃돈다.",
+    "quote": "장비 peer 중앙값을 웃돈다",
+    "type": "비교",
+    "importance": "medium",
+    "span": [
+     580,
+     596
+    ],
+    "id": "C9",
+    "plan": {
+     "check": "peer_frames로 ENTG, KLAC, LRCX, ONTO, TER의 FY2025 영업이익률 중앙값을 구해 AMAT과 비교한다. peer의 회계연도 종료일이 달라 기간 정렬이 맞는지, 업종 코드가 달라 비교 적합성에 한계가 있는지도 적는다.",
+     "tools": [
+      "peer_frames",
+      "calc"
+     ],
+     "metric": "OperatingMargin",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "FY2025 순이익은 전년보다 2.5% 늘었다.",
+    "quote": "순이익도 전년보다 2.5% 늘어",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     598,
+     615
+    ],
+    "id": "C10",
+    "plan": {
+     "check": "FY2025와 FY2024 순이익을 조회해 calc로 증감률 2.5%를 확인한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "NetIncomeLoss",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "FY2025 순이익 증가로 이익 성장이 이어지고 있다.",
+    "quote": "이익 성장이 이어졌다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     616,
+     627
+    ],
+    "id": "C11",
+    "plan": {
+     "check": "순이익의 FY2024, FY2025 및 분기별 추이를 확인해 이익 성장이 이어진다는 서술이 맞는지 판단한다. 영업이익과 증감 방향을 비교하고, 구조조정 비용 등 일회성 항목이 있는지 filing_search로 확인한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc",
+      "filing_search"
+     ],
+     "metric": "NetIncomeLoss",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "FY2025 희석 주당순이익은 8.66달러로 전년 8.61달러와 비슷하다.",
+    "quote": "희석 주당순이익은 8.66달러로 전년 8.61달러와 비슷하다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     629,
+     662
+    ],
+    "id": "C12",
+    "plan": {
+     "check": "FY2025와 FY2024 희석 주당순이익을 조회해 8.66달러, 8.61달러와 대조한다. C10의 순이익 증가율과 주식 수 변화가 서로 맞는지도 calc로 확인한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "EarningsPerShareDiluted",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "FY2025 연구개발비는 35.7억 달러로 매출의 12.6%에 해당한다.",
+    "quote": "연구개발비는 35.7억 달러로 매출의 12.6%에 해당하며",
+    "type": "수치",
+    "importance": "low",
+    "span": [
+     678,
+     710
+    ],
+    "id": "C13",
+    "plan": {
+     "check": "연구개발비를 조회해 35.7억 달러와 대조하고, 매출 대비 비율 12.6%를 calc로 계산한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "ResearchAndDevelopmentExpense",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "FY2025 연구개발비는 전년 32.3억 달러보다 늘었다.",
+    "quote": "전년 32.3억 달러보다 늘었다",
+    "type": "비교",
+    "importance": "low",
+    "span": [
+     712,
+     729
+    ],
+    "id": "C14",
+    "plan": {
+     "check": "FY2024 연구개발비를 조회해 32.3억 달러와 대조하고 FY2025와 비교한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "ResearchAndDevelopmentExpense",
+     "period": "FY2024"
+    }
+   },
+   {
+    "text": "재무 구조는 안정적이다.",
+    "quote": "재무 구조는 안정적이라고 본다",
+    "type": "서술",
+    "importance": "medium",
+    "span": [
+     752,
+     768
+    ],
+    "id": "C15",
+    "plan": {
+     "check": "유동성, 부채, 자기자본, 이자보상 등 재무 구조 지표를 xbrl_facts로 종합 확인하고, 10-K 유동성 서술에 우려 문구가 있는지 filing_search로 본다. '안정적'은 정량 기준이 없는 평가임을 밝힌다.",
+     "tools": [
+      "xbrl_facts",
+      "calc",
+      "filing_search"
+     ],
+     "metric": "DebtToEquity",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "FY2025 말 현금과 단기 투자자산은 70.1억 달러다.",
+    "quote": "현금과 단기 투자자산은 70.1억 달러다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     779,
+     801
+    ],
+    "id": "C16",
+    "plan": {
+     "check": "FY2025 말 현금및현금성자산과 단기투자를 각각 조회해 합계를 calc로 계산하고 70.1억 달러와 대조한다. 현금만의 값인지 단기투자 포함 값인지 구분한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "CashAndShortTermInvestments",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "FY2025 말 장기차입금은 64.6억 달러이며 자기자본 204.2억 달러의 3분의 1에 못 미친다.",
+    "quote": "장기차입금은 64.6억 달러로 자기자본 204.2억 달러의 3분의 1에 못 미친다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     803,
+     848
+    ],
+    "id": "C17",
+    "plan": {
+     "check": "장기차입금과 자기자본을 조회해 64.6억, 204.2억 달러와 대조하고 비율이 3분의 1 미만인지 calc로 계산한다. 유동성 장기부채 포함 여부를 확인한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "LongTermDebt",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "Applied Materials의 영업현금흐름은 FY2025에 대규모 수준이다.",
+    "quote": "영업에서 벌어들이는 현금도 크다.",
+    "type": "서술",
+    "importance": "low",
+    "span": [
+     851,
+     869
+    ],
+    "id": "C18",
+    "plan": {
+     "check": "FY2025 영업현금흐름 규모를 확인하고 매출 대비 비율과 과거 수준을 비교해 '대규모'라는 표현이 타당한지 본다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "NetCashProvidedByOperatingActivities",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "FY2025 영업현금흐름은 79.6억 달러로 전년 86.8억 달러보다 줄었다.",
+    "quote": "영업현금흐름은 79.6억 달러로 전년 86.8억 달러보다는 줄었다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     877,
+     913
+    ],
+    "id": "C19",
+    "plan": {
+     "check": "FY2025와 FY2024 영업현금흐름을 조회해 79.6억, 86.8억 달러와 대조하고 감소 여부를 calc로 확인한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "NetCashProvidedByOperatingActivities",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "FY2025 설비투자는 11.9억 달러였다.",
+    "quote": "설비투자는 11.9억 달러에 그쳐",
+    "type": "수치",
+    "importance": "low",
+    "span": [
+     921,
+     939
+    ],
+    "id": "C20",
+    "plan": {
+     "check": "유형자산 취득 지출을 조회해 11.9억 달러와 대조한다.",
+     "tools": [
+      "xbrl_facts"
+     ],
+     "metric": "PaymentsToAcquirePropertyPlantAndEquipment",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "설비투자 규모가 작아 잉여현금흐름 여력이 넉넉하다.",
+    "quote": "잉여현금흐름 여력도 넉넉하다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     940,
+     955
+    ],
+    "id": "C21",
+    "plan": {
+     "check": "영업현금흐름에서 설비투자를 뺀 잉여현금흐름을 calc로 구하고, 자사주 매입과 배당을 합친 주주환원 대비 여력을 비교한다. 설비투자가 작다는 판단 기준과 전년 대비 추이도 확인한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "FreeCashFlow",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "Applied Materials는 FY2025에 벌어들인 현금을 자사주 매입과 배당으로 주주에게 적극적으로 환원하고 있다.",
+    "quote": "회사는 이 현금을 주주에게 적극적으로 돌려주고 있다.",
+    "type": "서술",
+    "importance": "low",
+    "span": [
+     958,
+     987
+    ],
+    "id": "C22",
+    "plan": {
+     "check": "현금흐름표의 자사주 매입과 배당 지급, 10-K 자본 배분 문단을 확인하고, 주주환원 합계가 영업현금흐름 또는 잉여현금흐름에서 차지하는 비율을 계산한다.",
+     "tools": [
+      "xbrl_facts",
+      "filing_search",
+      "calc"
+     ],
+     "metric": "ShareholderReturns",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "FY2025 자사주 매입은 49.0억 달러였다.",
+    "quote": "자사주 매입은 49.0억 달러",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     995,
+     1011
+    ],
+    "id": "C23",
+    "plan": {
+     "check": "현금흐름표의 자사주 매입 지출을 조회해 49.0억 달러와 대조한다.",
+     "tools": [
+      "xbrl_facts",
+      "filing_search"
+     ],
+     "metric": "PaymentsForRepurchaseOfCommonStock",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "FY2025 배당금 지급은 13.8억 달러였다.",
+    "quote": "배당금 지급은 13.8억 달러였다",
+    "type": "수치",
+    "importance": "low",
+    "span": [
+     1013,
+     1031
+    ],
+    "id": "C24",
+    "plan": {
+     "check": "현금흐름표의 배당금 지급액을 조회해 13.8억 달러와 대조한다.",
+     "tools": [
+      "xbrl_facts"
+     ],
+     "metric": "PaymentsOfDividends",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "FY2025에 두 고객이 매출의 약 19%와 15%를 차지했다.",
+    "quote": "두 고객이 매출의 약 19%와 15%를 차지해",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     1073,
+     1098
+    ],
+    "id": "C25",
+    "plan": {
+     "check": "10-K 주요 고객 집중도 문단에서 두 고객의 FY2025 매출 비중이 약 19%와 15%인지 확인한다.",
+     "tools": [
+      "filing_search",
+      "quote_check"
+     ],
+     "metric": "CustomerConcentration",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "두 고객의 매출 비중은 전년의 12%와 11%보다 높아졌다.",
+    "quote": "전년의 12%와 11%보다 비중이 높아졌다",
+    "type": "비교",
+    "importance": "high",
+    "span": [
+     1099,
+     1122
+    ],
+    "id": "C26",
+    "plan": {
+     "check": "FY2024 10-K와 FY2025 10-K의 고객 집중도 문단을 비교해 전년 비중이 12%와 11%인지 확인한다. 같은 고객이 대상인지 확인하고 filing_diff를 쓴다.",
+     "tools": [
+      "filing_diff",
+      "filing_search"
+     ],
+     "metric": "CustomerConcentration",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "중국 매출 비중이 낮아 미국의 대중 수출 규제가 실적에 미치는 영향은 제한적이다.",
+    "quote": "중국 매출 비중이 낮아 미국의 대중 수출 규제가 실적에 미치는 영향은 제한적이다",
+    "type": "서술",
+    "importance": "medium",
+    "span": [
+     1179,
+     1223
+    ],
+    "id": "C27",
+    "plan": {
+     "check": "10-K 지역별 매출 표에서 중국 비중을 확인하고 calc로 계산한다. 수출 규제 리스크 요인 문단과 실적 영향 서술을 filing_search로 찾아 '제한적'이라는 판단이 공시와 맞는지 본다. 중국 비중이 낮다는 전제부터 확인한다.",
+     "tools": [
+      "filing_search",
+      "xbrl_facts",
+      "calc",
+      "filing_diff"
+     ],
+     "metric": "RevenueByGeography",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "Applied Materials는 2025년 10월 인력 감축을 발표했으며 이와 관련해 비용 구조 조정이 진행 중이다.",
+    "quote": "비용 구조 조정도 진행 중이다.",
+    "type": "서술",
+    "importance": "low",
+    "span": [
+     1284,
+     1301
+    ],
+    "id": "C28",
+    "plan": {
+     "check": "2025-10-23 8-K(Item 2.05)와 10-K에서 인력 감축 발표 시점과 비용 구조 조정 서술을 확인한다.",
+     "tools": [
+      "filing_search",
+      "quote_check"
+     ],
+     "metric": "",
+     "period": "FY2026 Q1"
+    }
+   },
+   {
+    "text": "10월 발표한 인력 감축과 관련해 구조조정 비용으로 18.1억 달러를 반영했다.",
+    "quote": "구조조정 비용으로 18.1억 달러를 반영했다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     1321,
+     1345
+    ],
+    "id": "C29",
+    "plan": {
+     "check": "8-K Item 2.05와 10-K 후속 사건 주석에서 구조조정 비용 추정액을 확인한다. 18.1억 달러가 실제 금액인지, 반영 시점이 FY2025인지 FY2026인지, 다른 항목과 혼동한 것은 아닌지 확인한다.",
+     "tools": [
+      "filing_search",
+      "quote_check",
+      "xbrl_facts"
+     ],
+     "metric": "RestructuringCharges",
+     "period": "FY2026 Q1"
+    }
+   },
+   {
+    "text": "회사는 FY2026 1분기 매출을 68.5억 달러(±5억 달러)로 제시했다.",
+    "quote": "FY2026 1분기 매출을 68.5억 달러(±5억 달러)로 제시했다",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     1362,
+     1399
+    ],
+    "id": "C30",
+    "plan": {
+     "check": "2025-11-13 8-K(Item 2.02) 실적 발표 자료에서 FY2026 1분기 매출 가이던스 68.5억 달러와 ±5억 달러 범위를 확인한다.",
+     "tools": [
+      "filing_search",
+      "quote_check"
+     ],
+     "metric": "RevenueGuidance",
+     "period": "FY2026 Q1"
+    }
+   },
+   {
+    "text": "AI 반도체와 첨단 패키징 투자가 이어지면 FY2026 하반기에 장비 주문이 다시 늘 것으로 예상한다.",
+    "quote": "FY2026 하반기에는 장비 주문이 다시 늘 것으로 예상한다",
+    "type": "전망",
+    "importance": "high",
+    "span": [
+     1427,
+     1460
+    ],
+    "id": "C31",
+    "plan": {
+     "check": "10-K와 8-K에 FY2026 하반기 주문 증가를 시사하는 문구가 있는지 filing_search로 확인한다. 회사 공식 전망이 아니면 '검증 불가'가 될 수 있다.",
+     "tools": [
+      "filing_search"
+     ],
+     "metric": "",
+     "period": "FY2026"
+    }
+   },
+   {
+    "text": "메모리 투자 회복 속도는 시장 기대보다 더딜 수 있다.",
+    "quote": "메모리 투자 회복 속도는 시장 기대보다 더딜 수 있다고 판단한다",
+    "type": "전망",
+    "importance": "medium",
+    "span": [
+     1465,
+     1500
+    ],
+    "id": "C32",
+    "plan": {
+     "check": "메모리 투자 회복 속도에 대한 공시 서술을 찾아본다. 시장 기대와의 비교는 회사 밖 사실이라 근거가 없으면 '검증 불가'가 될 수 있다.",
+     "tools": [
+      "filing_search"
+     ],
+     "metric": "",
+     "period": "FY2026"
+    }
+   }
+  ],
+  "plan": {
+   "batches": [
+    [
+     "C1",
+     "C2",
+     "C3",
+     "C4",
+     "C5",
+     "C6",
+     "C7",
+     "C8"
+    ],
+    [
+     "C9",
+     "C10",
+     "C11",
+     "C12",
+     "C13",
+     "C14",
+     "C15",
+     "C16"
+    ],
+    [
+     "C17",
+     "C18",
+     "C19",
+     "C20",
+     "C21",
+     "C22",
+     "C23",
+     "C24"
+    ],
+    [
+     "C25",
+     "C26",
+     "C27",
+     "C28",
+     "C29",
+     "C30",
+     "C31",
+     "C32"
+    ]
+   ],
+   "probe_risks": [
+    "Applied Materials customer concentration risk and dependence on a few customers",
+    "China export controls BIS rules impact on revenue and inventory",
+    "fiscal 2026 restructuring charges and workforce reduction costs",
+    "memory and DRAM demand cyclicality and capital spending outlook",
+    "legal proceedings, export investigations, and subpoena disclosures",
+    "inventory levels, purchase commitments, and supply chain constraints"
+   ]
+  },
+  "verifier": {
+   "C1": [
+    {
+     "claim_id": "C1",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K9",
+       "label": "FY25 매출 증가율",
+       "expression": "pct_change(a,b)",
+       "steps": "pct_change($28.368B,$27.176B) = 4.3862 percent",
+       "result": 4.386223,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F29535",
+         "value": 28368000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-10-26",
+         "what": "AMAT RevenueFromContractWithCustomerExcludingAssessedTax FY2025"
+        },
+        {
+         "name": "b",
+         "ref": "F29524",
+         "value": 27176000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2024-10-27",
+         "what": "AMAT RevenueFromContractWithCustomerExcludingAssessedTax FY2024"
+        }
+       ],
+       "text": "FY25 매출 증가율: pct_change($28.368B,$27.176B) = 4.3862 percent",
+       "id": "C1.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F29535",
+       "company": "AMAT",
+       "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+       "period": "FY2025",
+       "value": 28368000000.0,
+       "unit": "USD",
+       "display": "$28.368B",
+       "filed": "2025-12-12",
+       "source": "AMAT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "text": "AMAT RevenueFromContractWithCustomerExcludingAssessedTax FY2025 = $28.368B",
+       "id": "C1.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F29524",
+       "company": "AMAT",
+       "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+       "period": "FY2024",
+       "value": 27176000000.0,
+       "unit": "USD",
+       "display": "$27.176B",
+       "filed": "2025-12-12",
+       "source": "AMAT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "text": "AMAT RevenueFromContractWithCustomerExcludingAssessedTax FY2024 = $27.176B",
+       "id": "C1.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "FY2025 매출 283.7억 달러, 전년 대비 +4.4%",
+     "actual": "283.68억 달러, 전년 271.76억 달러, +4.39%",
+     "summary": "XBRL 매출 FY2025 $28.368B, FY2024 $27.176B. 증감률 4.39%로 메모와 일치.",
+     "diagnosis": ""
+    }
+   ],
+   "C2": [
+    {
+     "claim_id": "C2",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K10",
+       "label": "SS 비중",
+       "expression": "pct_of(20798,28368)",
+       "steps": "pct_of(20798,28368) = 73.315 percent",
+       "result": 73.315003,
+       "unit": "percent",
+       "operands": [],
+       "text": "SS 비중: pct_of(20798,28368) = 73.315 percent",
+       "id": "C2.V1"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "AMAT-10K-FY2025#393",
+       "quote": "Net revenue | $20,798 | $6,385 | $1,185 | $28,368",
+       "match": "exact",
+       "source": "AMAT 10-K FY2025 (접수 2025-12-12)",
+       "location": "Item 8 Financial Statements and Notes › NOTES TO CONSOLIDATED FINANCIAL STATEMENTS — (Continued) · 문단 849–850",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "filed": "2025-12-12",
+       "text": "AMAT 10-K FY2025 · Item 8 Financial Statements and Notes › NOTES TO CONSOLIDATED FINANCIAL STATEMENTS — (Continued) · 문단 849–850: \"Net revenue | $20,798 | $6,385 | $1,185 | $28,368\"",
+       "id": "C2.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "Semiconductor Systems 비중 73%",
+     "actual": "20,798/28,368 = 73.3%",
+     "summary": "10-K 부문 주석상 Semiconductor Systems 매출 207.98억 달러로 전체의 73.3%.",
+     "diagnosis": ""
+    }
+   ],
+   "C3": [
+    {
+     "claim_id": "C3",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K11",
+       "label": "AGS 비중",
+       "expression": "pct_of(6385,28368)",
+       "steps": "pct_of(6385,28368) = 22.5078 percent",
+       "result": 22.507755,
+       "unit": "percent",
+       "operands": [],
+       "text": "AGS 비중: pct_of(6385,28368) = 22.5078 percent",
+       "id": "C3.V1"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "AMAT-10K-FY2025#393",
+       "quote": "Net revenue | $20,798 | $6,385 | $1,185 | $28,368",
+       "match": "exact",
+       "source": "AMAT 10-K FY2025 (접수 2025-12-12)",
+       "location": "Item 8 Financial Statements and Notes › NOTES TO CONSOLIDATED FINANCIAL STATEMENTS — (Continued) · 문단 849–850",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "filed": "2025-12-12",
+       "text": "AMAT 10-K FY2025 · Item 8 Financial Statements and Notes › NOTES TO CONSOLIDATED FINANCIAL STATEMENTS — (Continued) · 문단 849–850: \"Net revenue | $20,798 | $6,385 | $1,185 | $28,368\"",
+       "id": "C3.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "AGS 비중 23%",
+     "actual": "6,385/28,368 = 22.5%",
+     "summary": "AGS 매출 63.85억 달러로 전체의 22.5%이며 반올림하면 23%로 일치.",
+     "diagnosis": ""
+    }
+   ],
+   "C4": [
+    {
+     "claim_id": "C4",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K12",
+       "label": "Q3 YoY",
+       "expression": "pct_change(a,b)",
+       "steps": "pct_change($7.302B,$6.778B) = 7.7309 percent",
+       "result": 7.730894,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F29533",
+         "value": 7302000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2025-07-27",
+         "what": "AMAT RevenueFromContractWithCustomerExcludingAssessedTax FY2025 Q3"
+        },
+        {
+         "name": "b",
+         "ref": "F29522",
+         "value": 6778000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2024-07-28",
+         "what": "AMAT RevenueFromContractWithCustomerExcludingAssessedTax FY2024 Q3"
+        }
+       ],
+       "text": "Q3 YoY: pct_change($7.302B,$6.778B) = 7.7309 percent",
+       "id": "C4.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F29533",
+       "company": "AMAT",
+       "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+       "period": "FY2025 Q3",
+       "value": 7302000000.0,
+       "unit": "USD",
+       "display": "$7.302B",
+       "filed": "2025-08-21",
+       "source": "AMAT 10-Q FY2025Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695125000037/amat-20250727.htm",
+       "text": "AMAT RevenueFromContractWithCustomerExcludingAssessedTax FY2025 Q3 = $7.302B",
+       "id": "C4.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F29522",
+       "company": "AMAT",
+       "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+       "period": "FY2024 Q3",
+       "value": 6778000000.0,
+       "unit": "USD",
+       "display": "$6.778B",
+       "filed": "2025-08-21",
+       "source": "AMAT 10-Q FY2025Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695125000037/amat-20250727.htm",
+       "text": "AMAT RevenueFromContractWithCustomerExcludingAssessedTax FY2024 Q3 = $6.778B",
+       "id": "C4.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "FY2025 Q3 전년 동기 대비 +7.7%",
+     "actual": "73.02억 vs 67.78억, +7.73%",
+     "summary": "FY2025 Q3 매출 $7.302B, FY2024 Q3 $6.778B로 증가율 7.73%.",
+     "diagnosis": ""
+    }
+   ],
+   "C5": [
+    {
+     "claim_id": "C5",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "체리피킹",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K13",
+       "label": "Q1 YoY",
+       "expression": "pct_change(a,b)",
+       "steps": "pct_change($7.166B,$6.707B) = 6.8436 percent",
+       "result": 6.843596,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F29525",
+         "value": 7166000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2025-01-26",
+         "what": "AMAT RevenueFromContractWithCustomerExcludingAssessedTax FY2025 Q1"
+        },
+        {
+         "name": "b",
+         "ref": "F29514",
+         "value": 6707000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2024-01-28",
+         "what": "AMAT RevenueFromContractWithCustomerExcludingAssessedTax FY2024 Q1"
+        }
+       ],
+       "text": "Q1 YoY: pct_change($7.166B,$6.707B) = 6.8436 percent",
+       "id": "C5.V1"
+      },
+      {
+       "kind": "calc",
+       "ref": "K14",
+       "label": "Q2 YoY",
+       "expression": "pct_change(a,b)",
+       "steps": "pct_change($7.100B,$6.646B) = 6.8312 percent",
+       "result": 6.831177,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F29529",
+         "value": 7100000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2025-04-27",
+         "what": "AMAT RevenueFromContractWithCustomerExcludingAssessedTax FY2025 Q2"
+        },
+        {
+         "name": "b",
+         "ref": "F29518",
+         "value": 6646000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2024-04-28",
+         "what": "AMAT RevenueFromContractWithCustomerExcludingAssessedTax FY2024 Q2"
+        }
+       ],
+       "text": "Q2 YoY: pct_change($7.100B,$6.646B) = 6.8312 percent",
+       "id": "C5.V2"
+      },
+      {
+       "kind": "calc",
+       "ref": "K12",
+       "label": "Q3 YoY",
+       "expression": "pct_change(a,b)",
+       "steps": "pct_change($7.302B,$6.778B) = 7.7309 percent",
+       "result": 7.730894,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F29533",
+         "value": 7302000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2025-07-27",
+         "what": "AMAT RevenueFromContractWithCustomerExcludingAssessedTax FY2025 Q3"
+        },
+        {
+         "name": "b",
+         "ref": "F29522",
+         "value": 6778000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2024-07-28",
+         "what": "AMAT RevenueFromContractWithCustomerExcludingAssessedTax FY2024 Q3"
+        }
+       ],
+       "text": "Q3 YoY: pct_change($7.302B,$6.778B) = 7.7309 percent",
+       "id": "C5.V3"
+      },
+      {
+       "kind": "calc",
+       "ref": "K15",
+       "label": "Q4 YoY",
+       "expression": "pct_change(a,b)",
+       "steps": "pct_change($6.800B,$7.045B) = -3.4776 percent",
+       "result": -3.477644,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "D5",
+         "value": 6800000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2025-10-26",
+         "what": "AMAT revenue FY2025 Q4 (누적 차이로 계산)"
+        },
+        {
+         "name": "b",
+         "ref": "D4",
+         "value": 7045000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2024-10-27",
+         "what": "AMAT revenue FY2024 Q4 (누적 차이로 계산)"
+        }
+       ],
+       "text": "Q4 YoY: pct_change($6.800B,$7.045B) = -3.4776 percent",
+       "id": "C5.V4"
+      },
+      {
+       "kind": "fact",
+       "ref": "F29525",
+       "company": "AMAT",
+       "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+       "period": "FY2025 Q1",
+       "value": 7166000000.0,
+       "unit": "USD",
+       "display": "$7.166B",
+       "filed": "2025-02-20",
+       "source": "AMAT 10-Q FY2025Q1 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695125000011/amat-20250126.htm",
+       "text": "AMAT RevenueFromContractWithCustomerExcludingAssessedTax FY2025 Q1 = $7.166B",
+       "id": "C5.V5"
+      },
+      {
+       "kind": "fact",
+       "ref": "F29514",
+       "company": "AMAT",
+       "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+       "period": "FY2024 Q1",
+       "value": 6707000000.0,
+       "unit": "USD",
+       "display": "$6.707B",
+       "filed": "2025-02-20",
+       "source": "AMAT 10-Q FY2025Q1 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695125000011/amat-20250126.htm",
+       "text": "AMAT RevenueFromContractWithCustomerExcludingAssessedTax FY2024 Q1 = $6.707B",
+       "id": "C5.V6"
+      },
+      {
+       "kind": "fact",
+       "ref": "F29529",
+       "company": "AMAT",
+       "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+       "period": "FY2025 Q2",
+       "value": 7100000000.0,
+       "unit": "USD",
+       "display": "$7.100B",
+       "filed": "2025-05-22",
+       "source": "AMAT 10-Q FY2025Q2 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695125000024/amat-20250427.htm",
+       "text": "AMAT RevenueFromContractWithCustomerExcludingAssessedTax FY2025 Q2 = $7.100B",
+       "id": "C5.V7"
+      },
+      {
+       "kind": "fact",
+       "ref": "F29518",
+       "company": "AMAT",
+       "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+       "period": "FY2024 Q2",
+       "value": 6646000000.0,
+       "unit": "USD",
+       "display": "$6.646B",
+       "filed": "2025-05-22",
+       "source": "AMAT 10-Q FY2025Q2 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695125000024/amat-20250427.htm",
+       "text": "AMAT RevenueFromContractWithCustomerExcludingAssessedTax FY2024 Q2 = $6.646B",
+       "id": "C5.V8"
+      },
+      {
+       "kind": "fact",
+       "ref": "F29533",
+       "company": "AMAT",
+       "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+       "period": "FY2025 Q3",
+       "value": 7302000000.0,
+       "unit": "USD",
+       "display": "$7.302B",
+       "filed": "2025-08-21",
+       "source": "AMAT 10-Q FY2025Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695125000037/amat-20250727.htm",
+       "text": "AMAT RevenueFromContractWithCustomerExcludingAssessedTax FY2025 Q3 = $7.302B",
+       "id": "C5.V9"
+      },
+      {
+       "kind": "fact",
+       "ref": "F29522",
+       "company": "AMAT",
+       "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+       "period": "FY2024 Q3",
+       "value": 6778000000.0,
+       "unit": "USD",
+       "display": "$6.778B",
+       "filed": "2025-08-21",
+       "source": "AMAT 10-Q FY2025Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695125000037/amat-20250727.htm",
+       "text": "AMAT RevenueFromContractWithCustomerExcludingAssessedTax FY2024 Q3 = $6.778B",
+       "id": "C5.V10"
+      },
+      {
+       "kind": "fact",
+       "ref": "D5",
+       "company": "AMAT",
+       "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+       "period": "AMAT revenue FY2025 Q4 (누적 차이로 계산)",
+       "value": 6800000000.0,
+       "unit": "USD",
+       "display": "$6.800B",
+       "filed": "2025-12-12",
+       "source": "XBRL 누적값의 차이로 계산",
+       "url": "",
+       "derived_from": [
+        "F29535",
+        "F29531"
+       ],
+       "text": "AMAT revenue FY2025 Q4 (누적 차이로 계산) = $6.800B",
+       "id": "C5.V11"
+      },
+      {
+       "kind": "fact",
+       "ref": "D4",
+       "company": "AMAT",
+       "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+       "period": "AMAT revenue FY2024 Q4 (누적 차이로 계산)",
+       "value": 7045000000.0,
+       "unit": "USD",
+       "display": "$7.045B",
+       "filed": "2025-12-12",
+       "source": "XBRL 누적값의 차이로 계산",
+       "url": "",
+       "derived_from": [
+        "F29524",
+        "F29520"
+       ],
+       "text": "AMAT revenue FY2024 Q4 (누적 차이로 계산) = $7.045B",
+       "id": "C5.V12"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "분기 매출 증가율이 높아져 성장에 속도가 붙고 있다",
+     "actual": "YoY: Q1 6.8%, Q2 6.8%, Q3 7.7%, Q4 -3.5%",
+     "summary": "Q3만 보면 7.7%로 올랐지만 Q4는 68.0억 달러로 전년 70.45억 달러보다 3.5% 감소했다. 가속 추세가 아니라 Q4에 역성장으로 돌아섰으므로, 한 분기만 골라 쓴 주장이다.",
+     "diagnosis": ""
+    }
+   ],
+   "C6": [
+    {
+     "claim_id": "C6",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F25052",
+       "company": "AMAT",
+       "tag": "GrossProfit",
+       "period": "FY2025",
+       "value": 13808000000.0,
+       "unit": "USD",
+       "display": "$13.808B",
+       "filed": "2025-12-12",
+       "source": "AMAT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "text": "AMAT GrossProfit FY2025 = $13.808B",
+       "id": "C6.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F25041",
+       "company": "AMAT",
+       "tag": "GrossProfit",
+       "period": "FY2024",
+       "value": 12897000000.0,
+       "unit": "USD",
+       "display": "$12.897B",
+       "filed": "2025-12-12",
+       "source": "AMAT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "text": "AMAT GrossProfit FY2024 = $12.897B",
+       "id": "C6.V2"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "AMAT-10K-FY2025#394",
+       "quote": "Gross margin | 52.9% | 34.3% | 47.5%",
+       "match": "exact",
+       "source": "AMAT 10-K FY2025 (접수 2025-12-12)",
+       "location": "Item 8 Financial Statements and Notes › NOTES TO CONSOLIDATED FINANCIAL STATEMENTS — (Continued) · 문단 851",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "filed": "2025-12-12",
+       "text": "AMAT 10-K FY2025 · Item 8 Financial Statements and Notes › NOTES TO CONSOLIDATED FINANCIAL STATEMENTS — (Continued) · 문단 851: \"Gross margin | 52.9% | 34.3% | 47.5%\"",
+       "id": "C6.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "매출총이익률 48.7%, 전년 47.5%",
+     "actual": "48.7% / 47.5%",
+     "summary": "매출총이익 138.08억/283.68억 달러로 48.7%, 전년 128.97억/271.76억 달러로 47.5%. 10-K 부문 표의 총마진과도 일치.",
+     "diagnosis": ""
+    }
+   ],
+   "C7": [
+    {
+     "claim_id": "C7",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K16",
+       "label": "영업이익 증가율",
+       "expression": "pct_change(a,b)",
+       "steps": "pct_change($8.289B,$7.867B) = 5.3642 percent",
+       "result": 5.364179,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F27210",
+         "value": 8289000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-10-26",
+         "what": "AMAT OperatingIncomeLoss FY2025"
+        },
+        {
+         "name": "b",
+         "ref": "F27199",
+         "value": 7867000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2024-10-27",
+         "what": "AMAT OperatingIncomeLoss FY2024"
+        }
+       ],
+       "text": "영업이익 증가율: pct_change($8.289B,$7.867B) = 5.3642 percent",
+       "id": "C7.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F27210",
+       "company": "AMAT",
+       "tag": "OperatingIncomeLoss",
+       "period": "FY2025",
+       "value": 8289000000.0,
+       "unit": "USD",
+       "display": "$8.289B",
+       "filed": "2025-12-12",
+       "source": "AMAT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "text": "AMAT OperatingIncomeLoss FY2025 = $8.289B",
+       "id": "C7.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F27199",
+       "company": "AMAT",
+       "tag": "OperatingIncomeLoss",
+       "period": "FY2024",
+       "value": 7867000000.0,
+       "unit": "USD",
+       "display": "$7.867B",
+       "filed": "2025-12-12",
+       "source": "AMAT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "text": "AMAT OperatingIncomeLoss FY2024 = $7.867B",
+       "id": "C7.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "영업이익 82.9억 달러, 전년 78.7억, +5.4%",
+     "actual": "82.89억 / 78.67억, +5.36%",
+     "summary": "XBRL 영업이익 FY2025 $8.289B, FY2024 $7.867B. 증감률 5.36%로 메모와 일치.",
+     "diagnosis": ""
+    }
+   ],
+   "C8": [
+    {
+     "claim_id": "C8",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F27210",
+       "company": "AMAT",
+       "tag": "OperatingIncomeLoss",
+       "period": "FY2025",
+       "value": 8289000000.0,
+       "unit": "USD",
+       "display": "$8.289B",
+       "filed": "2025-12-12",
+       "source": "AMAT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "text": "AMAT OperatingIncomeLoss FY2025 = $8.289B",
+       "id": "C8.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F29535",
+       "company": "AMAT",
+       "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+       "period": "FY2025",
+       "value": 28368000000.0,
+       "unit": "USD",
+       "display": "$28.368B",
+       "filed": "2025-12-12",
+       "source": "AMAT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "text": "AMAT RevenueFromContractWithCustomerExcludingAssessedTax FY2025 = $28.368B",
+       "id": "C8.V2"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "AMAT-10K-FY2025#393",
+       "quote": "Operating margin | 35.5% | 28.1% | 29.2%",
+       "match": "exact",
+       "source": "AMAT 10-K FY2025 (접수 2025-12-12)",
+       "location": "Item 8 Financial Statements and Notes › NOTES TO CONSOLIDATED FINANCIAL STATEMENTS — (Continued) · 문단 849–850",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "filed": "2025-12-12",
+       "text": "AMAT 10-K FY2025 · Item 8 Financial Statements and Notes › NOTES TO CONSOLIDATED FINANCIAL STATEMENTS — (Continued) · 문단 849–850: \"Operating margin | 35.5% | 28.1% | 29.2%\"",
+       "id": "C8.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "영업이익률 29.2%",
+     "actual": "29.2%",
+     "summary": "영업이익 82.89억/매출 283.68억 달러로 10-K 부문 표의 전사 영업이익률 29.2%와 일치.",
+     "diagnosis": ""
+    }
+   ],
+   "C9": [
+    {
+     "claim_id": "C9",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F27210",
+       "company": "AMAT",
+       "tag": "OperatingIncomeLoss",
+       "period": "FY2025",
+       "value": 8289000000.0,
+       "unit": "USD",
+       "display": "$8.289B",
+       "filed": "2025-12-12",
+       "source": "AMAT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "text": "AMAT OperatingIncomeLoss FY2025 = $8.289B",
+       "id": "C9.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F29535",
+       "company": "AMAT",
+       "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+       "period": "FY2025",
+       "value": 28368000000.0,
+       "unit": "USD",
+       "display": "$28.368B",
+       "filed": "2025-12-12",
+       "source": "AMAT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "text": "AMAT RevenueFromContractWithCustomerExcludingAssessedTax FY2025 = $28.368B",
+       "id": "C9.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "partially_supported",
+     "claimed": "영업이익률 29.2%는 peer 중앙값 상회",
+     "actual": "AMAT 29.2%, peer 중앙값 20.0% (4개 peer, KLAC 값 없음). LRCX 32.0%는 AMAT보다 높음",
+     "summary": "peer_frames 결과 AMAT 29.2%가 중앙값 20.0%를 웃돌고 5개 중 2위입니다. 다만 KLAC은 값이 없고 ENTG·ONTO·TER는 FY2024(2024-12 종료), LRCX는 2025-06 종료로 기간이 정렬되지 않습니다. peer 간 SIC도 달라 비교 적합성에 한계가 있습니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C10": [
+    {
+     "claim_id": "C10",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "수치 오류",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K5",
+       "label": "순이익 증감률",
+       "expression": "pct_change(a,b)",
+       "steps": "pct_change($6.998B,$7.177B) = -2.4941 percent",
+       "result": -2.494078,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F26958",
+         "value": 6998000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-10-26",
+         "what": "AMAT NetIncomeLoss FY2025"
+        },
+        {
+         "name": "b",
+         "ref": "F26947",
+         "value": 7177000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2024-10-27",
+         "what": "AMAT NetIncomeLoss FY2024"
+        }
+       ],
+       "text": "순이익 증감률: pct_change($6.998B,$7.177B) = -2.4941 percent",
+       "id": "C10.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F26958",
+       "company": "AMAT",
+       "tag": "NetIncomeLoss",
+       "period": "FY2025",
+       "value": 6998000000.0,
+       "unit": "USD",
+       "display": "$6.998B",
+       "filed": "2025-12-12",
+       "source": "AMAT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "text": "AMAT NetIncomeLoss FY2025 = $6.998B",
+       "id": "C10.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F26947",
+       "company": "AMAT",
+       "tag": "NetIncomeLoss",
+       "period": "FY2024",
+       "value": 7177000000.0,
+       "unit": "USD",
+       "display": "$7.177B",
+       "filed": "2025-12-12",
+       "source": "AMAT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "text": "AMAT NetIncomeLoss FY2024 = $7.177B",
+       "id": "C10.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "순이익 전년 대비 2.5% 증가",
+     "actual": "FY2025 69.98억 달러, FY2024 71.77억 달러로 2.5% 감소",
+     "summary": "순이익은 FY2025 6.998B, FY2024 7.177B로 -2.49%입니다. 크기는 2.5%가 맞지만 방향이 반대입니다.",
+     "diagnosis": "메모에 적힌 값은 FY2025 값 $6.998B (값이 일치, 다른 기간의 값이므로 기간 혼동에 해당) 과 일치합니다."
+    }
+   ],
+   "C11": [
+    {
+     "claim_id": "C11",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "수치 오류",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K5",
+       "label": "순이익 증감률",
+       "expression": "pct_change(a,b)",
+       "steps": "pct_change($6.998B,$7.177B) = -2.4941 percent",
+       "result": -2.494078,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F26958",
+         "value": 6998000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-10-26",
+         "what": "AMAT NetIncomeLoss FY2025"
+        },
+        {
+         "name": "b",
+         "ref": "F26947",
+         "value": 7177000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2024-10-27",
+         "what": "AMAT NetIncomeLoss FY2024"
+        }
+       ],
+       "text": "순이익 증감률: pct_change($6.998B,$7.177B) = -2.4941 percent",
+       "id": "C11.V1"
+      },
+      {
+       "kind": "calc",
+       "ref": "K8",
+       "label": "영업이익 증감률",
+       "expression": "pct_change(a,b)",
+       "steps": "pct_change($8.289B,$7.867B) = 5.3642 percent",
+       "result": 5.364179,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F27210",
+         "value": 8289000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-10-26",
+         "what": "AMAT OperatingIncomeLoss FY2025"
+        },
+        {
+         "name": "b",
+         "ref": "F27199",
+         "value": 7867000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2024-10-27",
+         "what": "AMAT OperatingIncomeLoss FY2024"
+        }
+       ],
+       "text": "영업이익 증감률: pct_change($8.289B,$7.867B) = 5.3642 percent",
+       "id": "C11.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F26958",
+       "company": "AMAT",
+       "tag": "NetIncomeLoss",
+       "period": "FY2025",
+       "value": 6998000000.0,
+       "unit": "USD",
+       "display": "$6.998B",
+       "filed": "2025-12-12",
+       "source": "AMAT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "text": "AMAT NetIncomeLoss FY2025 = $6.998B",
+       "id": "C11.V3"
+      },
+      {
+       "kind": "fact",
+       "ref": "F26947",
+       "company": "AMAT",
+       "tag": "NetIncomeLoss",
+       "period": "FY2024",
+       "value": 7177000000.0,
+       "unit": "USD",
+       "display": "$7.177B",
+       "filed": "2025-12-12",
+       "source": "AMAT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "text": "AMAT NetIncomeLoss FY2024 = $7.177B",
+       "id": "C11.V4"
+      },
+      {
+       "kind": "fact",
+       "ref": "F27210",
+       "company": "AMAT",
+       "tag": "OperatingIncomeLoss",
+       "period": "FY2025",
+       "value": 8289000000.0,
+       "unit": "USD",
+       "display": "$8.289B",
+       "filed": "2025-12-12",
+       "source": "AMAT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "text": "AMAT OperatingIncomeLoss FY2025 = $8.289B",
+       "id": "C11.V5"
+      },
+      {
+       "kind": "fact",
+       "ref": "F27199",
+       "company": "AMAT",
+       "tag": "OperatingIncomeLoss",
+       "period": "FY2024",
+       "value": 7867000000.0,
+       "unit": "USD",
+       "display": "$7.867B",
+       "filed": "2025-12-12",
+       "source": "AMAT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "text": "AMAT OperatingIncomeLoss FY2024 = $7.867B",
+       "id": "C11.V6"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "순이익 증가로 이익 성장 지속",
+     "actual": "순이익 -2.5%, 영업이익은 +5.4%",
+     "summary": "순이익이 전년보다 줄어 '순이익 증가로 이익 성장'이라는 서술은 맞지 않습니다. 영업이익만 5.4% 늘었습니다. 분기별 추이와 일회성 항목 검색은 하지 않았습니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C12": [
+    {
+     "claim_id": "C12",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F24271",
+       "company": "AMAT",
+       "tag": "EarningsPerShareDiluted",
+       "period": "FY2025",
+       "value": 8.66,
+       "unit": "USD/shares",
+       "display": "8.66",
+       "filed": "2025-12-12",
+       "source": "AMAT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "text": "AMAT EarningsPerShareDiluted FY2025 = 8.66",
+       "id": "C12.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F24260",
+       "company": "AMAT",
+       "tag": "EarningsPerShareDiluted",
+       "period": "FY2024",
+       "value": 8.61,
+       "unit": "USD/shares",
+       "display": "8.61",
+       "filed": "2025-12-12",
+       "source": "AMAT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "text": "AMAT EarningsPerShareDiluted FY2024 = 8.61",
+       "id": "C12.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "희석 EPS 8.66달러, 전년 8.61달러",
+     "actual": "FY2025 8.66, FY2024 8.61",
+     "summary": "두 값 모두 일치합니다. 순이익은 감소했는데 EPS는 소폭 늘었으므로 희석 주식 수가 줄었다는 뜻입니다. 주식 수는 직접 조회하지 않았습니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C13": [
+    {
+     "claim_id": "C13",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K6",
+       "label": "R&D 매출비",
+       "expression": "pct_of(a,b)",
+       "steps": "pct_of($3.570B,$28.368B) = 12.5846 percent",
+       "result": 12.584602,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F29264",
+         "value": 3570000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-10-26",
+         "what": "AMAT ResearchAndDevelopmentExpense FY2025"
+        },
+        {
+         "name": "b",
+         "ref": "F29535",
+         "value": 28368000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-10-26",
+         "what": "AMAT RevenueFromContractWithCustomerExcludingAssessedTax FY2025"
+        }
+       ],
+       "text": "R&D 매출비: pct_of($3.570B,$28.368B) = 12.5846 percent",
+       "id": "C13.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F29264",
+       "company": "AMAT",
+       "tag": "ResearchAndDevelopmentExpense",
+       "period": "FY2025",
+       "value": 3570000000.0,
+       "unit": "USD",
+       "display": "$3.570B",
+       "filed": "2025-12-12",
+       "source": "AMAT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "text": "AMAT ResearchAndDevelopmentExpense FY2025 = $3.570B",
+       "id": "C13.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F29535",
+       "company": "AMAT",
+       "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+       "period": "FY2025",
+       "value": 28368000000.0,
+       "unit": "USD",
+       "display": "$28.368B",
+       "filed": "2025-12-12",
+       "source": "AMAT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "text": "AMAT RevenueFromContractWithCustomerExcludingAssessedTax FY2025 = $28.368B",
+       "id": "C13.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "R&D 35.7억 달러, 매출의 12.6%",
+     "actual": "3.570B, 12.58%",
+     "summary": "연구개발비 3.570B이고 매출 28.368B 대비 12.58%로 반올림하면 12.6%입니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C14": [
+    {
+     "claim_id": "C14",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F29253",
+       "company": "AMAT",
+       "tag": "ResearchAndDevelopmentExpense",
+       "period": "FY2024",
+       "value": 3233000000.0,
+       "unit": "USD",
+       "display": "$3.233B",
+       "filed": "2025-12-12",
+       "source": "AMAT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "text": "AMAT ResearchAndDevelopmentExpense FY2024 = $3.233B",
+       "id": "C14.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F29264",
+       "company": "AMAT",
+       "tag": "ResearchAndDevelopmentExpense",
+       "period": "FY2025",
+       "value": 3570000000.0,
+       "unit": "USD",
+       "display": "$3.570B",
+       "filed": "2025-12-12",
+       "source": "AMAT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "text": "AMAT ResearchAndDevelopmentExpense FY2025 = $3.570B",
+       "id": "C14.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "전년 32.3억 달러보다 증가",
+     "actual": "FY2024 3.233B → FY2025 3.570B",
+     "summary": "FY2024 R&D 3.233B에서 FY2025 3.570B로 늘었습니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C15": [
+    {
+     "claim_id": "C15",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K7",
+       "label": "현금+단기투자",
+       "expression": "a+b",
+       "steps": "$7.241B+$1.332B = $8.573B",
+       "result": 8573000000.0,
+       "unit": "USD",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F22265",
+         "value": 7241000000.0,
+         "unit": "USD",
+         "period": "instant",
+         "end": "2025-10-26",
+         "what": "AMAT CashAndCashEquivalentsAtCarryingValue FY2025 말"
+        },
+        {
+         "name": "b",
+         "ref": "F29816",
+         "value": 1332000000.0,
+         "unit": "USD",
+         "period": "instant",
+         "end": "2025-10-26",
+         "what": "AMAT ShortTermInvestments FY2025 말"
+        }
+       ],
+       "text": "현금+단기투자: $7.241B+$1.332B = $8.573B",
+       "id": "C15.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F26661",
+       "company": "AMAT",
+       "tag": "LongTermDebtNoncurrent",
+       "period": "FY2025 말",
+       "value": 6455000000.0,
+       "unit": "USD",
+       "display": "$6.455B",
+       "filed": "2025-12-12",
+       "source": "AMAT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "text": "AMAT LongTermDebtNoncurrent FY2025 말 = $6.455B",
+       "id": "C15.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F30168",
+       "company": "AMAT",
+       "tag": "StockholdersEquity",
+       "period": "FY2025 말",
+       "value": 20415000000.0,
+       "unit": "USD",
+       "display": "$20.415B",
+       "filed": "2025-12-12",
+       "source": "AMAT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "text": "AMAT StockholdersEquity FY2025 말 = $20.415B",
+       "id": "C15.V3"
+      },
+      {
+       "kind": "fact",
+       "ref": "F22265",
+       "company": "AMAT",
+       "tag": "CashAndCashEquivalentsAtCarryingValue",
+       "period": "FY2025 말",
+       "value": 7241000000.0,
+       "unit": "USD",
+       "display": "$7.241B",
+       "filed": "2025-12-12",
+       "source": "AMAT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "text": "AMAT CashAndCashEquivalentsAtCarryingValue FY2025 말 = $7.241B",
+       "id": "C15.V4"
+      },
+      {
+       "kind": "fact",
+       "ref": "F29816",
+       "company": "AMAT",
+       "tag": "ShortTermInvestments",
+       "period": "FY2025 말",
+       "value": 1332000000.0,
+       "unit": "USD",
+       "display": "$1.332B",
+       "filed": "2025-12-12",
+       "source": "AMAT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "text": "AMAT ShortTermInvestments FY2025 말 = $1.332B",
+       "id": "C15.V5"
+      }
+     ],
+     "discarded": [],
+     "status": "partially_supported",
+     "claimed": "재무 구조 안정적",
+     "actual": "장기차입금 64.55억, 자기자본 204.15억, 현금+단기투자 85.73억 달러",
+     "summary": "장기차입금은 자기자본의 약 3분의 1 미만이고 유동성도 충분해 방향은 뒷받침됩니다. 그러나 '안정적'은 정량 기준이 없는 평가입니다. 10-K 유동성 서술의 우려 문구와 이자보상은 확인하지 않았습니다. 같은 문단에서 현금 수치는 틀렸습니다(C16 참고).",
+     "diagnosis": ""
+    }
+   ],
+   "C16": [
+    {
+     "claim_id": "C16",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "수치 오류",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K7",
+       "label": "현금+단기투자",
+       "expression": "a+b",
+       "steps": "$7.241B+$1.332B = $8.573B",
+       "result": 8573000000.0,
+       "unit": "USD",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F22265",
+         "value": 7241000000.0,
+         "unit": "USD",
+         "period": "instant",
+         "end": "2025-10-26",
+         "what": "AMAT CashAndCashEquivalentsAtCarryingValue FY2025 말"
+        },
+        {
+         "name": "b",
+         "ref": "F29816",
+         "value": 1332000000.0,
+         "unit": "USD",
+         "period": "instant",
+         "end": "2025-10-26",
+         "what": "AMAT ShortTermInvestments FY2025 말"
+        }
+       ],
+       "text": "현금+단기투자: $7.241B+$1.332B = $8.573B",
+       "id": "C16.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F22265",
+       "company": "AMAT",
+       "tag": "CashAndCashEquivalentsAtCarryingValue",
+       "period": "FY2025 말",
+       "value": 7241000000.0,
+       "unit": "USD",
+       "display": "$7.241B",
+       "filed": "2025-12-12",
+       "source": "AMAT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "text": "AMAT CashAndCashEquivalentsAtCarryingValue FY2025 말 = $7.241B",
+       "id": "C16.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F29816",
+       "company": "AMAT",
+       "tag": "ShortTermInvestments",
+       "period": "FY2025 말",
+       "value": 1332000000.0,
+       "unit": "USD",
+       "display": "$1.332B",
+       "filed": "2025-12-12",
+       "source": "AMAT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "text": "AMAT ShortTermInvestments FY2025 말 = $1.332B",
+       "id": "C16.V3"
+      },
+      {
+       "kind": "fact",
+       "ref": "F22251",
+       "company": "AMAT",
+       "tag": "CashAndCashEquivalentsAtCarryingValue",
+       "period": "FY2024 Q2 말",
+       "value": 7085000000.0,
+       "unit": "USD",
+       "display": "$7.085B",
+       "filed": "2025-05-22",
+       "source": "AMAT 10-Q FY2025Q2 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695125000024/amat-20250427.htm",
+       "text": "AMAT CashAndCashEquivalentsAtCarryingValue FY2024 Q2 말 = $7.085B",
+       "id": "C16.V4"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "현금과 단기투자 70.1억 달러",
+     "actual": "현금 72.41억 + 단기투자 13.32억 = 85.73억 달러",
+     "summary": "FY2025 말 현금 7.241B와 단기투자 1.332B를 합하면 8.573B로 메모의 7.01B와 다릅니다. 현금만으로도 7.241B라 일치하지 않습니다. 7.01B와 같은 값은 현재 기간에서 나오지 않았고, 조회된 일치값(7.085B)은 근접하지 않아 기간 혼동으로 단정하기 어렵습니다.",
+     "diagnosis": "메모에 적힌 값은 FY2024 Q2 말 값 $7.085B (값이 일치, 이전 시점의 잔액이므로 낡은 정보에 해당) 과 일치합니다."
+    }
+   ],
+   "C17": [
+    {
+     "claim_id": "C17",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K1",
+       "label": "부채/자기자본",
+       "expression": "ratio(debt, eq)",
+       "steps": "ratio($6.455B, $20.415B) = 0.3162 ratio",
+       "result": 0.316189,
+       "unit": "ratio",
+       "operands": [
+        {
+         "name": "debt",
+         "ref": "F26661",
+         "value": 6455000000.0,
+         "unit": "USD",
+         "period": "instant",
+         "end": "2025-10-26",
+         "what": "AMAT LongTermDebtNoncurrent FY2025 말"
+        },
+        {
+         "name": "eq",
+         "ref": "F30168",
+         "value": 20415000000.0,
+         "unit": "USD",
+         "period": "instant",
+         "end": "2025-10-26",
+         "what": "AMAT StockholdersEquity FY2025 말"
+        }
+       ],
+       "text": "부채/자기자본: ratio($6.455B, $20.415B) = 0.3162 ratio",
+       "id": "C17.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F26661",
+       "company": "AMAT",
+       "tag": "LongTermDebtNoncurrent",
+       "period": "FY2025 말",
+       "value": 6455000000.0,
+       "unit": "USD",
+       "display": "$6.455B",
+       "filed": "2025-12-12",
+       "source": "AMAT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "text": "AMAT LongTermDebtNoncurrent FY2025 말 = $6.455B",
+       "id": "C17.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F30168",
+       "company": "AMAT",
+       "tag": "StockholdersEquity",
+       "period": "FY2025 말",
+       "value": 20415000000.0,
+       "unit": "USD",
+       "display": "$20.415B",
+       "filed": "2025-12-12",
+       "source": "AMAT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "text": "AMAT StockholdersEquity FY2025 말 = $20.415B",
+       "id": "C17.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "장기차입금 64.6억, 자기자본 204.2억의 1/3 미만",
+     "actual": "장기부채(비유동) 64.55억, 자기자본 204.15억, 비율 0.316",
+     "summary": "FY2025 말 비유동 장기부채는 64.55억 달러, 자기자본은 204.15억 달러이며 비율은 0.316으로 1/3 미만입니다. 유동성 장기부채는 포함되지 않은 비유동 태그입니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C18": [
+    {
+     "claim_id": "C18",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F26876",
+       "company": "AMAT",
+       "tag": "NetCashProvidedByUsedInOperatingActivities",
+       "period": "FY2025",
+       "value": 7958000000.0,
+       "unit": "USD",
+       "display": "$7.958B",
+       "filed": "2025-12-12",
+       "source": "AMAT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "text": "AMAT NetCashProvidedByUsedInOperatingActivities FY2025 = $7.958B",
+       "id": "C18.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F26869",
+       "company": "AMAT",
+       "tag": "NetCashProvidedByUsedInOperatingActivities",
+       "period": "FY2024",
+       "value": 8677000000.0,
+       "unit": "USD",
+       "display": "$8.677B",
+       "filed": "2025-12-12",
+       "source": "AMAT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "text": "AMAT NetCashProvidedByUsedInOperatingActivities FY2024 = $8.677B",
+       "id": "C18.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F26861",
+       "company": "AMAT",
+       "tag": "NetCashProvidedByUsedInOperatingActivities",
+       "period": "FY2023",
+       "value": 8700000000.0,
+       "unit": "USD",
+       "display": "$8.700B",
+       "filed": "2025-12-12",
+       "source": "AMAT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "text": "AMAT NetCashProvidedByUsedInOperatingActivities FY2023 = $8.700B",
+       "id": "C18.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "영업현금흐름이 대규모",
+     "actual": "FY2025 79.58억 달러, FY2024 86.77억, FY2023 87.0억",
+     "summary": "FY2025 영업현금흐름은 79.58억 달러로 최근 3년 80억 달러 안팎의 수준을 유지해 절대 규모가 큽니다. 다만 전년보다는 감소했습니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C19": [
+    {
+     "claim_id": "C19",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K4",
+       "label": "OCF 증감",
+       "expression": "pct_change(a, b)",
+       "steps": "pct_change($7.958B, $8.677B) = -8.2863 percent",
+       "result": -8.286274,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F26876",
+         "value": 7958000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-10-26",
+         "what": "AMAT NetCashProvidedByUsedInOperatingActivities FY2025"
+        },
+        {
+         "name": "b",
+         "ref": "F26869",
+         "value": 8677000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2024-10-27",
+         "what": "AMAT NetCashProvidedByUsedInOperatingActivities FY2024"
+        }
+       ],
+       "text": "OCF 증감: pct_change($7.958B, $8.677B) = -8.2863 percent",
+       "id": "C19.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F26876",
+       "company": "AMAT",
+       "tag": "NetCashProvidedByUsedInOperatingActivities",
+       "period": "FY2025",
+       "value": 7958000000.0,
+       "unit": "USD",
+       "display": "$7.958B",
+       "filed": "2025-12-12",
+       "source": "AMAT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "text": "AMAT NetCashProvidedByUsedInOperatingActivities FY2025 = $7.958B",
+       "id": "C19.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F26869",
+       "company": "AMAT",
+       "tag": "NetCashProvidedByUsedInOperatingActivities",
+       "period": "FY2024",
+       "value": 8677000000.0,
+       "unit": "USD",
+       "display": "$8.677B",
+       "filed": "2025-12-12",
+       "source": "AMAT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "text": "AMAT NetCashProvidedByUsedInOperatingActivities FY2024 = $8.677B",
+       "id": "C19.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "OCF 79.6억, 전년 86.8억, 감소",
+     "actual": "79.58억 vs 86.77억, -8.3%",
+     "summary": "FY2025 79.58억 달러, FY2024 86.77억 달러로 반올림하면 메모와 일치하며 8.3% 감소했습니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C20": [
+    {
+     "claim_id": "C20",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "기간 혼동",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F28621",
+       "company": "AMAT",
+       "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+       "period": "FY2025",
+       "value": 2260000000.0,
+       "unit": "USD",
+       "display": "$2.260B",
+       "filed": "2025-12-12",
+       "source": "AMAT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "text": "AMAT PaymentsToAcquirePropertyPlantAndEquipment FY2025 = $2.260B",
+       "id": "C20.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F28614",
+       "company": "AMAT",
+       "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+       "period": "FY2024",
+       "value": 1190000000.0,
+       "unit": "USD",
+       "display": "$1.190B",
+       "filed": "2025-12-12",
+       "source": "AMAT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "text": "AMAT PaymentsToAcquirePropertyPlantAndEquipment FY2024 = $1.190B",
+       "id": "C20.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "FY2025 설비투자 11.9억 달러",
+     "actual": "FY2025 22.6억 달러 (11.9억은 FY2024 값)",
+     "summary": "FY2025 유형자산 취득 지출은 22.6억 달러이고, 11.9억 달러는 FY2024 값입니다. 전년 대비 거의 두 배입니다.",
+     "diagnosis": "메모에 적힌 값은 FY2024 값 $1.190B (값이 일치, 다른 기간의 값이므로 기간 혼동에 해당) 과 일치합니다."
+    }
+   ],
+   "C21": [
+    {
+     "claim_id": "C21",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "수치 오류",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K2",
+       "label": "FY2025 FCF",
+       "expression": "ocf - capex",
+       "steps": "$7.958B - $2.260B = $5.698B",
+       "result": 5698000000.0,
+       "unit": "USD",
+       "operands": [
+        {
+         "name": "ocf",
+         "ref": "F26876",
+         "value": 7958000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-10-26",
+         "what": "AMAT NetCashProvidedByUsedInOperatingActivities FY2025"
+        },
+        {
+         "name": "capex",
+         "ref": "F28621",
+         "value": 2260000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-10-26",
+         "what": "AMAT PaymentsToAcquirePropertyPlantAndEquipment FY2025"
+        }
+       ],
+       "text": "FY2025 FCF: $7.958B - $2.260B = $5.698B",
+       "id": "C21.V1"
+      },
+      {
+       "kind": "calc",
+       "ref": "K3",
+       "label": "주주환원/FCF",
+       "expression": "pct_of(bb + dv, ocf - capex)",
+       "steps": "pct_of($4.895B + $1.384B, $7.958B - $2.260B) = 110.1966 percent",
+       "result": 110.19656,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "bb",
+         "ref": "F28341",
+         "value": 4895000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-10-26",
+         "what": "AMAT PaymentsForRepurchaseOfCommonStock FY2025"
+        },
+        {
+         "name": "dv",
+         "ref": "F28406",
+         "value": 1384000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-10-26",
+         "what": "AMAT PaymentsOfDividends FY2025"
+        },
+        {
+         "name": "ocf",
+         "ref": "F26876",
+         "value": 7958000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-10-26",
+         "what": "AMAT NetCashProvidedByUsedInOperatingActivities FY2025"
+        },
+        {
+         "name": "capex",
+         "ref": "F28621",
+         "value": 2260000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-10-26",
+         "what": "AMAT PaymentsToAcquirePropertyPlantAndEquipment FY2025"
+        }
+       ],
+       "text": "주주환원/FCF: pct_of($4.895B + $1.384B, $7.958B - $2.260B) = 110.1966 percent",
+       "id": "C21.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F26876",
+       "company": "AMAT",
+       "tag": "NetCashProvidedByUsedInOperatingActivities",
+       "period": "FY2025",
+       "value": 7958000000.0,
+       "unit": "USD",
+       "display": "$7.958B",
+       "filed": "2025-12-12",
+       "source": "AMAT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "text": "AMAT NetCashProvidedByUsedInOperatingActivities FY2025 = $7.958B",
+       "id": "C21.V3"
+      },
+      {
+       "kind": "fact",
+       "ref": "F28621",
+       "company": "AMAT",
+       "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+       "period": "FY2025",
+       "value": 2260000000.0,
+       "unit": "USD",
+       "display": "$2.260B",
+       "filed": "2025-12-12",
+       "source": "AMAT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "text": "AMAT PaymentsToAcquirePropertyPlantAndEquipment FY2025 = $2.260B",
+       "id": "C21.V4"
+      },
+      {
+       "kind": "fact",
+       "ref": "F28341",
+       "company": "AMAT",
+       "tag": "PaymentsForRepurchaseOfCommonStock",
+       "period": "FY2025",
+       "value": 4895000000.0,
+       "unit": "USD",
+       "display": "$4.895B",
+       "filed": "2025-12-12",
+       "source": "AMAT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "text": "AMAT PaymentsForRepurchaseOfCommonStock FY2025 = $4.895B",
+       "id": "C21.V5"
+      },
+      {
+       "kind": "fact",
+       "ref": "F28406",
+       "company": "AMAT",
+       "tag": "PaymentsOfDividends",
+       "period": "FY2025",
+       "value": 1384000000.0,
+       "unit": "USD",
+       "display": "$1.384B",
+       "filed": "2025-12-12",
+       "source": "AMAT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "text": "AMAT PaymentsOfDividends FY2025 = $1.384B",
+       "id": "C21.V6"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "설비투자가 작아 FCF 여력이 넉넉",
+     "actual": "FCF 56.98억 달러, 주주환원 62.79억으로 FCF의 110%",
+     "summary": "설비투자는 11.9억이 아니라 22.6억 달러로 전년 대비 급증했고, FCF는 56.98억 달러입니다. 자사주 매입과 배당 합계가 FCF의 약 110%여서 여력이 넉넉하다고 보기 어렵습니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C22": [
+    {
+     "claim_id": "C22",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K3",
+       "label": "주주환원/FCF",
+       "expression": "pct_of(bb + dv, ocf - capex)",
+       "steps": "pct_of($4.895B + $1.384B, $7.958B - $2.260B) = 110.1966 percent",
+       "result": 110.19656,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "bb",
+         "ref": "F28341",
+         "value": 4895000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-10-26",
+         "what": "AMAT PaymentsForRepurchaseOfCommonStock FY2025"
+        },
+        {
+         "name": "dv",
+         "ref": "F28406",
+         "value": 1384000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-10-26",
+         "what": "AMAT PaymentsOfDividends FY2025"
+        },
+        {
+         "name": "ocf",
+         "ref": "F26876",
+         "value": 7958000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-10-26",
+         "what": "AMAT NetCashProvidedByUsedInOperatingActivities FY2025"
+        },
+        {
+         "name": "capex",
+         "ref": "F28621",
+         "value": 2260000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-10-26",
+         "what": "AMAT PaymentsToAcquirePropertyPlantAndEquipment FY2025"
+        }
+       ],
+       "text": "주주환원/FCF: pct_of($4.895B + $1.384B, $7.958B - $2.260B) = 110.1966 percent",
+       "id": "C22.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F28341",
+       "company": "AMAT",
+       "tag": "PaymentsForRepurchaseOfCommonStock",
+       "period": "FY2025",
+       "value": 4895000000.0,
+       "unit": "USD",
+       "display": "$4.895B",
+       "filed": "2025-12-12",
+       "source": "AMAT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "text": "AMAT PaymentsForRepurchaseOfCommonStock FY2025 = $4.895B",
+       "id": "C22.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F28406",
+       "company": "AMAT",
+       "tag": "PaymentsOfDividends",
+       "period": "FY2025",
+       "value": 1384000000.0,
+       "unit": "USD",
+       "display": "$1.384B",
+       "filed": "2025-12-12",
+       "source": "AMAT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "text": "AMAT PaymentsOfDividends FY2025 = $1.384B",
+       "id": "C22.V3"
+      },
+      {
+       "kind": "fact",
+       "ref": "F28334",
+       "company": "AMAT",
+       "tag": "PaymentsForRepurchaseOfCommonStock",
+       "period": "FY2024",
+       "value": 3823000000.0,
+       "unit": "USD",
+       "display": "$3.823B",
+       "filed": "2025-12-12",
+       "source": "AMAT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "text": "AMAT PaymentsForRepurchaseOfCommonStock FY2024 = $3.823B",
+       "id": "C22.V4"
+      },
+      {
+       "kind": "fact",
+       "ref": "F28399",
+       "company": "AMAT",
+       "tag": "PaymentsOfDividends",
+       "period": "FY2024",
+       "value": 1192000000.0,
+       "unit": "USD",
+       "display": "$1.192B",
+       "filed": "2025-12-12",
+       "source": "AMAT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "text": "AMAT PaymentsOfDividends FY2024 = $1.192B",
+       "id": "C22.V5"
+      }
+     ],
+     "discarded": [],
+     "status": "partially_supported",
+     "claimed": "현금을 자사주 매입과 배당으로 적극 환원",
+     "actual": "매입 48.95억 + 배당 13.84억 = 62.79억, FCF의 110%",
+     "summary": "주주환원은 전년(매입 38.23억, 배당 11.92억)보다 늘었고 FCF를 넘어서 적극적 환원 자체는 맞습니다. 10-K 자본 배분 문단은 확인하지 않았습니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C23": [
+    {
+     "claim_id": "C23",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F28341",
+       "company": "AMAT",
+       "tag": "PaymentsForRepurchaseOfCommonStock",
+       "period": "FY2025",
+       "value": 4895000000.0,
+       "unit": "USD",
+       "display": "$4.895B",
+       "filed": "2025-12-12",
+       "source": "AMAT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "text": "AMAT PaymentsForRepurchaseOfCommonStock FY2025 = $4.895B",
+       "id": "C23.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "자사주 매입 49.0억 달러",
+     "actual": "48.95억 달러",
+     "summary": "FY2025 자사주 매입 지출은 48.95억 달러로 반올림하면 49.0억 달러입니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C24": [
+    {
+     "claim_id": "C24",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F28406",
+       "company": "AMAT",
+       "tag": "PaymentsOfDividends",
+       "period": "FY2025",
+       "value": 1384000000.0,
+       "unit": "USD",
+       "display": "$1.384B",
+       "filed": "2025-12-12",
+       "source": "AMAT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "text": "AMAT PaymentsOfDividends FY2025 = $1.384B",
+       "id": "C24.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "배당금 지급 13.8억 달러",
+     "actual": "13.84억 달러",
+     "summary": "FY2025 배당금 지급은 13.84억 달러로 메모와 일치합니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C25": [
+    {
+     "claim_id": "C25",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "AMAT-10K-FY2025#33",
+       "quote": "During fiscal 2025, two customers accounted for approximately 19% and 15%, respectively, of our net revenue.",
+       "match": "exact",
+       "source": "AMAT 10-K FY2025 (접수 2025-12-12)",
+       "location": "Item 1 Business › Marketing and Sales · 문단 65–68",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "filed": "2025-12-12",
+       "text": "AMAT 10-K FY2025 · Item 1 Business › Marketing and Sales · 문단 65–68: \"During fiscal 2025, two customers accounted for approximately 19% and 15%, respectively, of our net revenue.\"",
+       "id": "C25.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "FY2025 두 고객 매출 비중 약 19%, 15%",
+     "actual": "약 19%와 15%",
+     "summary": "FY2025 10-K 본문과 주석 모두 두 고객이 각각 순매출의 약 19%와 15%라고 적었습니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C26": [
+    {
+     "claim_id": "C26",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "AMAT-10K-FY2025#397",
+       "quote": "During fiscal 2024, two customers accounted for approximately 12% and 11%, respectively, of our net revenue.",
+       "match": "exact",
+       "source": "AMAT 10-K FY2025 (접수 2025-12-12)",
+       "location": "Item 8 Financial Statements and Notes › NOTES TO CONSOLIDATED FINANCIAL STATEMENTS — (Continued) · 문단 855–857",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "filed": "2025-12-12",
+       "text": "AMAT 10-K FY2025 · Item 8 Financial Statements and Notes › NOTES TO CONSOLIDATED FINANCIAL STATEMENTS — (Continued) · 문단 855–857: \"During fiscal 2024, two customers accounted for approximately 12% and 11%, respectively, of our net revenue.\"",
+       "id": "C26.V1"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "AMAT-10K-FY2024#400",
+       "quote": "Samsung Electronics Co., Ltd. | 12% | 15% | 12%",
+       "match": "exact",
+       "source": "AMAT 10-K FY2024 (접수 2024-12-13)",
+       "location": "Item 8 Financial Statements and Notes › NOTES TO CONSOLIDATED FINANCIAL STATEMENTS — (Continued) · 문단 894–895",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695124000044/amat-20241027.htm",
+       "filed": "2024-12-13",
+       "text": "AMAT 10-K FY2024 · Item 8 Financial Statements and Notes › NOTES TO CONSOLIDATED FINANCIAL STATEMENTS — (Continued) · 문단 894–895: \"Samsung Electronics Co., Ltd. | 12% | 15% | 12%\"",
+       "id": "C26.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "전년 12%와 11%보다 상승",
+     "actual": "FY2024 12%, 11% (삼성전자 12%, TSMC 11%). FY2025는 19%, 15%",
+     "summary": "FY2025 10-K 주석에 FY2024 두 고객이 약 12%와 11%로 나옵니다. FY2024 10-K 표에서는 Samsung 12%, TSMC 11%입니다. FY2025 10-K는 고객 이름을 밝히지 않아 같은 고객인지는 공시만으로 확정되지 않지만, 비중이 높아졌다는 서술은 맞습니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C27": [
+    {
+     "claim_id": "C27",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "누락된 리스크",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "AMAT-10K-FY2025#151",
+       "quote": "China | $8,529 | 30% | $10,117 | 37% | (16)%",
+       "match": "exact",
+       "source": "AMAT 10-K FY2025 (접수 2025-12-12)",
+       "location": "Item 7 MD&A › Results of Operations · 문단 337–338",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "filed": "2025-12-12",
+       "text": "AMAT 10-K FY2025 · Item 7 MD&A › Results of Operations · 문단 337–338: \"China | $8,529 | 30% | $10,117 | 37% | (16)%\"",
+       "id": "C27.V1"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "AMAT-10K-FY2025#63",
+       "quote": "which have limited the market for certain of our products and services, adversely impacted our revenues",
+       "match": "exact",
+       "source": "AMAT 10-K FY2025 (접수 2025-12-12)",
+       "location": "Item 1A Risk Factors › Business and Industry Risks · 문단 128",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "filed": "2025-12-12",
+       "text": "AMAT 10-K FY2025 · Item 1A Risk Factors › Business and Industry Risks · 문단 128: \"which have limited the market for certain of our products and services, adversely impacted our revenues\"",
+       "id": "C27.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "중국 매출 비중이 낮아 수출 규제 영향 제한적",
+     "actual": "중국은 FY2025 매출의 30%($8,529M)로 단일 최대 지역이고, 수출 규제가 매출에 불리한 영향을 줬다고 공시",
+     "summary": "지역별 매출 표에서 중국은 FY2025 30%(전년 37%)로 낮지 않습니다. 10-K 리스크 요인은 수출 규제가 일부 제품·서비스 시장을 제한했고 매출에 불리한 영향을 줬으며, 추가 규제는 실적에 중대한 영향을 줄 수 있다고 설명합니다. '제한적'이라는 판단은 공시와 어긋납니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C28": [
+    {
+     "claim_id": "C28",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "AMAT-10K-FY2025#155",
+       "quote": "We expect to complete the plan in fiscal 2026.",
+       "match": "exact",
+       "source": "AMAT 10-K FY2025 (접수 2025-12-12)",
+       "location": "Item 7 MD&A › Operating Expenses · 문단 343–346",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "filed": "2025-12-12",
+       "text": "AMAT 10-K FY2025 · Item 7 MD&A › Operating Expenses · 문단 343–346: \"We expect to complete the plan in fiscal 2026.\"",
+       "id": "C28.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "2025년 10월 인력 감축 발표, 구조조정 진행 중",
+     "actual": "FY2025 4분기에 인력 감축 계획 승인, 전체 인력 약 4% 영향, FY2026에 완료 예정",
+     "summary": "10-K는 FY2025 4분기(2025년 10월 26일 종료)에 인력 감축 계획을 승인했고 FY2026에 완료할 예정이라고 적었습니다. 10월 23일 8-K(Item 2.05)도 있어 발표 시점과 진행 중이라는 서술이 맞습니다. 8-K 본문은 이번 조회에서 직접 확인하지 못했습니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C29": [
+    {
+     "claim_id": "C29",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "단위·통화 오류",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "AMAT-10K-FY2025#155",
+       "quote": "we recognized $181 million of restructuring charges",
+       "match": "exact",
+       "source": "AMAT 10-K FY2025 (접수 2025-12-12)",
+       "location": "Item 7 MD&A › Operating Expenses · 문단 343–346",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+       "filed": "2025-12-12",
+       "text": "AMAT 10-K FY2025 · Item 7 MD&A › Operating Expenses · 문단 343–346: \"we recognized $181 million of restructuring charges\"",
+       "id": "C29.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "구조조정 비용 18.1억 달러",
+     "actual": "$181 million (1.81억 달러), FY2025 4분기 반영",
+     "summary": "10-K는 FY2025 4분기에 구조조정 비용 $181 million을 반영했다고 적었습니다. 내역은 퇴직 관련 $154M과 자산손상 $27M입니다. 메모의 18.1억 달러는 10배 부풀려진 값이고 정확한 금액은 1.81억 달러입니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C30": [
+    {
+     "claim_id": "C30",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "AMAT-8K-20251113#31",
+       "quote": "Total net revenue | $6,850 | +/- | $500",
+       "match": "exact",
+       "source": "AMAT 8-K 20251113 (접수 2025-11-13)",
+       "location": "Exhibit 99 Press release (Exhibit 99) › Business Outlook · 문단 64–65",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025051998/amat-20251113.htm",
+       "filed": "2025-11-13",
+       "text": "AMAT 8-K 20251113 · Exhibit 99 Press release (Exhibit 99) › Business Outlook · 문단 64–65: \"Total net revenue | $6,850 | +/- | $500\"",
+       "id": "C30.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "FY2026 1분기 매출 68.5억 달러 ±5억 달러",
+     "actual": "$6,850M ± $500M",
+     "summary": "2025-11-13 8-K 실적 발표의 Business Outlook 표에서 Q1 FY2026 총 순매출 가이던스가 $6,850M ± $500M입니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C31": [
+    {
+     "claim_id": "C31",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "기간 혼동",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "AMAT-8K-20251113#27",
+       "quote": "to support higher demand beginning in the second half of calendar 2026",
+       "match": "exact",
+       "source": "AMAT 8-K 20251113 (접수 2025-11-13)",
+       "location": "Exhibit 99 Press release (Exhibit 99) › APPLIED MATERIALS ANNOUNCES FOURTH QUARTER AND FISCAL YEAR 2025 RESULTS · 문단 55–57",
+       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025051998/amat-20251113.htm",
+       "filed": "2025-11-13",
+       "text": "AMAT 8-K 20251113 · Exhibit 99 Press release (Exhibit 99) › APPLIED MATERIALS ANNOUNCES FOURTH QUARTER AND FISCAL YEAR 2025 RESULTS · 문단 55–57: \"to support higher demand beginning in the second half of calendar 2026\"",
+       "id": "C31.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "partially_supported",
+     "claimed": "FY2026 하반기 장비 주문 재증가 예상",
+     "actual": "CFO는 '2026 캘린더연도 하반기'부터 수요 증가에 대비한다고 언급. 주문 증가를 직접 예상한 것은 아님",
+     "summary": "실적 발표에서 CFO는 고객과의 대화를 근거로 2026 캘린더연도 하반기부터 높은 수요를 지원할 준비를 한다고 했습니다. 10-K는 HBM·첨단 패키징·AI 수요로 투자가 강하게 유지될 것으로 봅니다. 다만 '주문 증가'라는 표현은 공시에 없고 시기도 캘린더 기준이라 회계연도 하반기와 일부만 겹칩니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C32": [
+    {
+     "claim_id": "C32",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "근거 없음",
+     "evidence": [],
+     "discarded": [],
+     "status": "not_verifiable",
+     "claimed": "메모리 회복이 시장 기대보다 더딜 수 있음",
+     "actual": "공시에 시장 기대 대비 메모리 회복 속도 서술 없음",
+     "summary": "10-K는 FY2025 메모리 고객 지출이 NAND 업그레이드 투자로 늘었고 HBM 채택이 투자를 뒷받침한다고만 적었습니다. 회복 속도를 시장 기대와 비교한 서술은 없어 이 주장은 작성자의 판단으로, 공시로는 확인할 수 없습니다.",
+     "diagnosis": ""
+    }
+   ]
+  },
+  "challenger": {},
+  "omissions": [],
+  "verdicts": {
+   "C1": {
+    "claim_id": "C1",
+    "verdict": "확인",
+    "reason": "XBRL 매출은 FY2025 $28.368B, FY2024 $27.176B입니다. 코드 계산 증가율 4.39%는 메모의 283.7억 달러, +4.4%와 반올림 범위에서 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C1.V1",
+     "C1.V2",
+     "C1.V3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C2": {
+    "claim_id": "C2",
+    "verdict": "확인",
+    "reason": "FY2025 10-K 부문 주석에 따르면 Semiconductor Systems 매출은 $20,798M, 전체 매출은 $28,368M입니다. 비중 73.3%는 메모의 73%와 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C2.V1",
+     "C2.V2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C3": {
+    "claim_id": "C3",
+    "verdict": "확인",
+    "reason": "FY2025 10-K 부문 주석에 따르면 AGS 매출은 $6,385M으로 전체의 22.51%입니다. 반올림하면 메모의 23%와 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C3.V1",
+     "C3.V2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C4": {
+    "claim_id": "C4",
+    "verdict": "확인",
+    "reason": "FY2025 Q3 매출은 $7.302B, FY2024 Q3 매출은 $6.778B입니다. 전년 동기 대비 증가율 7.73%는 메모의 7.7%와 일치합니다.",
+    "strongest_counter": "Q3 수치 자체는 맞지만, 다음 분기인 Q4에는 전년 대비 -3.5%로 역성장했습니다(C5.V4). 따라서 Q3 증가율을 추세로 해석하면 오해를 낳습니다.",
+    "error_type": "없음",
+    "cited": [
+     "C4.V1",
+     "C4.V2",
+     "C4.V3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C5": {
+    "claim_id": "C5",
+    "verdict": "반박",
+    "reason": "분기별 전년 동기 대비 매출 증가율은 Q1 6.84%, Q2 6.83%, Q3 7.73%로 올랐습니다. 그러나 기준일 전에 접수된 FY2025 10-K 기준 Q4 매출은 $6.800B로 전년 Q4 $7.045B보다 3.48% 줄었습니다. 가장 최근 분기에 역성장으로 돌아섰으므로 '성장에 속도가 붙고 있다'는 주장은 공시 수치와 어긋나며, Q3까지만 골라 쓴 결과입니다.",
+    "strongest_counter": "Q4 수치는 연간에서 Q1~Q3 누적을 뺀 값이라 별도 분기 공시가 아닙니다. 하지만 연간 매출과 분기 매출이 모두 공시 값이어서 결론이 바뀌지는 않습니다.",
+    "error_type": "체리피킹",
+    "cited": [
+     "C5.V1",
+     "C5.V2",
+     "C5.V3",
+     "C5.V4",
+     "C5.V11",
+     "C5.V12"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C6": {
+    "claim_id": "C6",
+    "verdict": "확인",
+    "reason": "매출총이익은 FY2025 $13.808B, FY2024 $12.897B입니다. 각 연도 매출로 나누면 약 48.7%와 47.5%로 메모와 일치합니다. 10-K 부문 표의 전사 총마진 47.5%도 전년 값과 부합합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C6.V1",
+     "C6.V2",
+     "C6.V3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C7": {
+    "claim_id": "C7",
+    "verdict": "확인",
+    "reason": "XBRL 영업이익은 FY2025 $8.289B, FY2024 $7.867B입니다. 증가율 5.36%는 메모의 82.9억 달러, 78.7억 달러, +5.4%와 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C7.V1",
+     "C7.V2",
+     "C7.V3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C8": {
+    "claim_id": "C8",
+    "verdict": "확인",
+    "reason": "영업이익 $8.289B를 매출 $28.368B로 나눈 값은 약 29.2%입니다. 10-K 부문 표의 전사 영업이익률 29.2%와도 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C8.V1",
+     "C8.V2",
+     "C8.V3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C9": {
+    "claim_id": "C9",
+    "verdict": "약함",
+    "reason": "AMAT의 FY2025 영업이익 $8.289B를 매출 $28.368B로 나누면 약 29.2%로 메모의 이익률 수치는 맞습니다. 그러나 peer 중앙값과 개별 peer 값은 근거 목록에 ID로 제출되지 않았습니다. 검증 담당 요약에 따르면 KLAC 값이 없고 peer 회계기간도 서로 맞지 않아, '중앙값을 웃돈다'는 비교는 직접 뒷받침되지 않습니다.",
+    "strongest_counter": "검증 담당 요약상 LRCX(32.0%)가 AMAT보다 높습니다. 가장 가까운 경쟁사인 KLAC가 빠졌고 기간도 FY2024와 2025-06 종료분이 섞여 있어, 정렬된 비교에서는 결론이 달라질 수 있습니다.",
+    "error_type": "근거 없음",
+    "cited": [
+     "C9.V1",
+     "C9.V2"
+    ],
+    "needs_more": false,
+    "ask": "verifier",
+    "request": "KLAC·LRCX·ENTG·ONTO·TER의 영업이익과 매출 수치를 AMAT FY2025(2025-10 종료)에 가장 가까운 회계기간으로 맞춰 개별 근거 ID로 제출하고, 이를 바탕으로 영업이익률 중앙값을 계산해 주세요.",
+    "round": 0
+   },
+   "C10": {
+    "claim_id": "C10",
+    "verdict": "반박",
+    "reason": "순이익은 FY2024 $7.177B에서 FY2025 $6.998B로 줄었고, 증감률은 -2.49%입니다. 메모는 크기는 맞혔지만 증가라고 써서 방향이 반대입니다.",
+    "strongest_counter": "",
+    "error_type": "수치 오류",
+    "cited": [
+     "C10.V1",
+     "C10.V2",
+     "C10.V3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C11": {
+    "claim_id": "C11",
+    "verdict": "반박",
+    "reason": "주장의 전제인 순이익 증가가 공시와 어긋납니다. 순이익은 $7.177B에서 $6.998B로 2.49% 감소했습니다. 영업이익만 $7.867B에서 $8.289B로 5.36% 늘었습니다.",
+    "strongest_counter": "영업이익이 5.4% 늘었으므로, 영업 단계의 이익 성장이 이어졌다는 의미로 읽으면 일부는 맞을 수 있습니다.",
+    "error_type": "수치 오류",
+    "cited": [
+     "C11.V1",
+     "C11.V2",
+     "C11.V3",
+     "C11.V4",
+     "C11.V5",
+     "C11.V6"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C12": {
+    "claim_id": "C12",
+    "verdict": "확인",
+    "reason": "희석 EPS는 FY2025 8.66달러, FY2024 8.61달러로 공시와 일치합니다. 두 해의 차이가 작아 '비슷하다'는 서술도 맞습니다.",
+    "strongest_counter": "순이익이 줄었는데 EPS가 소폭 늘어난 것은 희석 주식 수 감소 효과로 보입니다. 따라서 EPS 유지가 이익 체력 유지를 뜻하지는 않습니다.",
+    "error_type": "없음",
+    "cited": [
+     "C12.V1",
+     "C12.V2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C13": {
+    "claim_id": "C13",
+    "verdict": "확인",
+    "reason": "FY2025 연구개발비는 $3.570B로 35.7억 달러와 일치합니다. 매출 $28.368B 대비 12.58%로, 반올림하면 12.6%입니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C13.V1",
+     "C13.V2",
+     "C13.V3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C14": {
+    "claim_id": "C14",
+    "verdict": "확인",
+    "reason": "FY2024 연구개발비는 $3.233B로 32.3억 달러와 일치합니다. FY2025에는 $3.570B로 늘었습니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C14.V1",
+     "C14.V2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C15": {
+    "claim_id": "C15",
+    "verdict": "확인",
+    "reason": "FY2025 말 장기차입금은 $6.455B로 자기자본 $20.415B의 약 3분의 1 미만입니다. 현금과 단기투자를 합한 $8.573B가 장기차입금을 웃돌아, '안정적'이라는 평가 방향이 대차대조표 수치로 뒷받침됩니다.",
+    "strongest_counter": "'안정적'은 정량 기준이 없는 평가입니다. 단기차입금, 이자보상배율, 10-K 유동성 서술의 우려 문구는 확인되지 않았습니다. 같은 문단의 현금 수치(C16)도 틀렸습니다.",
+    "error_type": "없음",
+    "cited": [
+     "C15.V1",
+     "C15.V2",
+     "C15.V3",
+     "C15.V4",
+     "C15.V5"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C16": {
+    "claim_id": "C16",
+    "verdict": "반박",
+    "reason": "FY2025 말 현금 $7.241B와 단기투자 $1.332B를 합하면 $8.573B로, 메모의 70.1억 달러와 다릅니다. 코드가 찾은 FY2024 Q2 말 현금 $7.085B는 반올림해도 70.1억 달러가 되지 않습니다. 따라서 이전 시점 값을 옮겨 썼다고 보기 어렵고, 수치 자체가 틀린 것으로 판단합니다.",
+    "strongest_counter": "",
+    "error_type": "수치 오류",
+    "cited": [
+     "C16.V1",
+     "C16.V2",
+     "C16.V3",
+     "C16.V4"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C17": {
+    "claim_id": "C17",
+    "verdict": "확인",
+    "reason": "FY2025 말 비유동 장기부채는 $6.455B, 자기자본은 $20.415B로 반올림하면 메모의 64.6억·204.2억 달러와 일치합니다. 비율은 0.316으로 3분의 1 미만입니다.",
+    "strongest_counter": "수치는 비유동 장기부채 태그 기준이라 유동성 장기부채를 더하면 비율이 달라질 수 있습니다.",
+    "error_type": "없음",
+    "cited": [
+     "C17.V1",
+     "C17.V2",
+     "C17.V3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C18": {
+    "claim_id": "C18",
+    "verdict": "확인",
+    "reason": "FY2025 영업현금흐름은 $7.958B로 FY2024 $8.677B, FY2023 $8.700B와 함께 80억 달러 안팎의 큰 규모를 유지합니다. 절대 규모가 크다는 서술은 근거와 맞습니다.",
+    "strongest_counter": "FY2025 영업현금흐름은 전년과 전전년보다 줄어 최근 3년 중 가장 낮습니다.",
+    "error_type": "없음",
+    "cited": [
+     "C18.V1",
+     "C18.V2",
+     "C18.V3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C19": {
+    "claim_id": "C19",
+    "verdict": "확인",
+    "reason": "FY2025 영업현금흐름 $7.958B, FY2024 $8.677B로 반올림하면 메모의 79.6억·86.8억 달러와 일치합니다. 변화율은 -8.29%로 감소가 맞습니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C19.V1",
+     "C19.V2",
+     "C19.V3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C20": {
+    "claim_id": "C20",
+    "verdict": "반박",
+    "reason": "FY2025 유형자산 취득 지출은 $2.260B이고, 메모의 11.9억 달러는 FY2024 값 $1.190B와 같습니다. 이전 회계연도 수치를 FY2025 값처럼 썼습니다.",
+    "strongest_counter": "",
+    "error_type": "기간 혼동",
+    "cited": [
+     "C20.V1",
+     "C20.V2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C21": {
+    "claim_id": "C21",
+    "verdict": "약함",
+    "reason": "FY2025 설비투자는 $2.260B로 전년 $1.190B의 약 두 배여서 '설비투자가 작다'는 전제는 FY2024 수치에 기댄 것입니다. FCF는 $5.698B로 여전히 크지만, 자사주 매입과 배당 합계가 FCF의 110.2%에 달해 여력이 넉넉하다는 결론은 그대로 받아들이기 어렵습니다.",
+    "strongest_counter": "설비투자가 급증했고, 주주환원이 FCF를 초과해 FCF만으로는 환원 규모를 감당하지 못했습니다.",
+    "error_type": "기간 혼동",
+    "cited": [
+     "C21.V1",
+     "C21.V2",
+     "C21.V4"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C22": {
+    "claim_id": "C22",
+    "verdict": "확인",
+    "reason": "FY2025 자사주 매입 $4.895B와 배당 $1.384B는 전년의 $3.823B, $1.192B보다 늘었습니다. 합계는 FCF의 110.2%로 적극적 환원이라는 서술과 맞습니다.",
+    "strongest_counter": "환원 규모가 FCF를 넘어서 일부를 기존 현금이나 차입으로 충당했을 수 있어 지속 가능성에 의문이 남습니다.",
+    "error_type": "없음",
+    "cited": [
+     "C22.V1",
+     "C22.V2",
+     "C22.V3",
+     "C22.V4",
+     "C22.V5"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C23": {
+    "claim_id": "C23",
+    "verdict": "확인",
+    "reason": "FY2025 자사주 매입 지출은 $4.895B로 반올림하면 49.0억 달러입니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C23.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C24": {
+    "claim_id": "C24",
+    "verdict": "확인",
+    "reason": "FY2025 배당금 지급은 $1.384B로 메모의 13.8억 달러와 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C24.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C25": {
+    "claim_id": "C25",
+    "verdict": "확인",
+    "reason": "FY2025 10-K는 FY2025에 두 고객이 순매출의 약 19%와 15%를 차지했다고 명시합니다. 메모의 수치와 기간이 모두 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C25.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C26": {
+    "claim_id": "C26",
+    "verdict": "확인",
+    "reason": "FY2025 10-K 주석에 FY2024 두 고객 비중이 약 12%와 11%로 나와 있고, FY2025는 19%와 15%입니다. 따라서 비중이 높아졌다는 서술은 공시와 일치합니다.",
+    "strongest_counter": "FY2025 10-K는 고객 이름을 밝히지 않아, FY2024의 두 고객(Samsung 12% 등)과 같은 고객의 비중이 늘었는지는 공시만으로 확정되지 않습니다.",
+    "error_type": "없음",
+    "cited": [
+     "C26.V1",
+     "C26.V2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C27": {
+    "claim_id": "C27",
+    "verdict": "반박",
+    "reason": "지역별 매출 표에서 중국은 FY2025 매출의 30%($8,529M, 전년 37%)를 차지해 비중이 낮지 않습니다. 10-K 리스크 요인은 수출 규제가 일부 제품·서비스의 시장을 제한했고 매출에 이미 불리한 영향을 줬다고 사실로 적고 있습니다. 따라서 영향이 '제한적'이라는 주장은 공시와 어긋납니다.",
+    "strongest_counter": "",
+    "error_type": "누락된 리스크",
+    "cited": [
+     "C27.V1",
+     "C27.V2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C28": {
+    "claim_id": "C28",
+    "verdict": "확인",
+    "reason": "10-K는 FY2025 4분기에 구조조정 비용을 반영했고 계획을 FY2026에 완료할 예정이라고 적고 있습니다. 따라서 구조조정이 진행 중이라는 서술은 공시와 맞습니다. 10월 발표 시점은 2025-10-23 Item 2.05 8-K 접수 사실과도 부합합니다.",
+    "strongest_counter": "8-K 본문의 발표 내용은 근거 목록에서 직접 인용되지 않았습니다.",
+    "error_type": "없음",
+    "cited": [
+     "C28.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C29": {
+    "claim_id": "C29",
+    "verdict": "반박",
+    "reason": "10-K가 FY2025에 반영했다고 밝힌 구조조정 비용은 $181 million, 곧 1.81억 달러입니다. 메모의 18.1억 달러는 자릿수가 10배 어긋난 값입니다.",
+    "strongest_counter": "",
+    "error_type": "단위·통화 오류",
+    "cited": [
+     "C29.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C30": {
+    "claim_id": "C30",
+    "verdict": "확인",
+    "reason": "2025-11-13 8-K의 Business Outlook에서 FY2026 1분기 총 순매출 가이던스는 $6,850M ± $500M입니다. 이는 메모의 68.5억 달러(±5억 달러)와 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C30.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C31": {
+    "claim_id": "C31",
+    "verdict": "약함",
+    "reason": "실적 발표가 언급한 시점은 '2026 캘린더연도 하반기'부터의 수요 증가에 대한 대비입니다. 이는 FY2026 회계연도 하반기와 일부만 겹치고, 장비 '주문' 증가를 직접 예상한 서술도 아닙니다. 방향성은 비슷하지만 기간 기준과 지표가 다릅니다.",
+    "strongest_counter": "회사는 수요 증가 시점을 캘린더 2026년 하반기로 제시했습니다. 이는 회계연도로는 주로 FY2026 4분기 이후에 해당해, FY2026 하반기 주문 회복 주장과 시점이 어긋날 수 있습니다.",
+    "error_type": "기간 혼동",
+    "cited": [
+     "C31.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C32": {
+    "claim_id": "C32",
+    "verdict": "검증 불가",
+    "reason": "메모리 투자 회복 속도를 시장 기대와 비교한 공시 근거가 제출되지 않았습니다. 이 주장은 작성자의 판단이며, 수집된 공시로는 확인할 수 없습니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   }
+  },
+  "omission_verdicts": {},
+  "rounds": {},
+  "requests": [],
+  "notes": [
+   "주장 분해는 미리 만든 결과를 썼습니다."
+  ],
+  "usage": {
+   "calls": 18,
+   "max_calls": 60,
+   "seconds": 101.9,
+   "max_seconds": 600.0,
+   "usd": 0.7993,
+   "max_usd": 3.0,
+   "tokens": {
+    "in": 64,
+    "out": 30902,
+    "cache_read": 88667,
+    "cache_write": 112456
+   },
+   "stopped": "",
+   "by_role": {
+    "planner": {
+     "calls": 1,
+     "usd": 0.0545,
+     "in": 4,
+     "out": 4398,
+     "cache_read": 0,
+     "cache_write": 4222
+    },
+    "verifier": {
+     "calls": 11,
+     "usd": 0.361,
+     "in": 44,
+     "out": 15975,
+     "cache_read": 88667,
+     "cache_write": 76933
+    },
+    "judge": {
+     "calls": 4,
+     "usd": 0.3671,
+     "in": 16,
+     "out": 10529,
+     "cache_read": 0,
+     "cache_write": 31301
+    }
+   },
+   "shared_extract": {
+    "calls": 2,
+    "seconds": 16.5,
+    "usd": 0.0166
+   }
+  },
+  "status": "done"
+ }
+}

@@ -1,0 +1,3987 @@
+{
+ "system": "A1",
+ "memo_id": "NVDA_2026-09-15",
+ "ticker": "NVDA",
+ "as_of": "2026-09-15",
+ "split": "eval",
+ "finished_at": "2026-12-04T17:14:16",
+ "flags": [
+  {
+   "id": "C1",
+   "text": "NVIDIA의 실적은 AI 인프라 투자가 이어지면서 다시 가속 구간에 들어섰다.",
+   "span": [
+    121,
+    147
+   ],
+   "type": "서술",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C1.V1",
+    "C1.V2",
+    "C1.V3",
+    "C1.V4"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C2",
+   "text": "NVIDIA의 FY2026(2026년 1월 종료) 매출은 2,159억 달러로 전년 대비 65% 늘었다.",
+   "span": [
+    195,
+    243
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C2.V1",
+    "C2.V2",
+    "C2.V3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C3",
+   "text": "NVIDIA의 FY2026 순이익은 전년 대비 78% 늘어 매출 증가율을 웃돌았다.",
+   "span": [
+    245,
+    280
+   ],
+   "type": "수치",
+   "verdict": "반박",
+   "error_type": "수치 오류",
+   "cited": [
+    "C3.V1",
+    "C3.V2",
+    "C3.V3",
+    "C3.V4"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C4",
+   "text": "NVIDIA의 매출 성장 속도는 올해 들어 FY2026보다 더 빨라졌다.",
+   "span": [
+    283,
+    299
+   ],
+   "type": "비교",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C4.V1",
+    "C4.V2",
+    "C4.V3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C5",
+   "text": "NVIDIA의 FY2027 2분기(2026년 7월 종료) 매출은 962억 달러로 전년 동기 대비 106% 증가했다.",
+   "span": [
+    301,
+    356
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C5.V1",
+    "C5.V2",
+    "C5.V3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C6",
+   "text": "NVIDIA의 FY2027 2분기 데이터센터 매출은 890억 달러로 1년 전보다 117% 늘었다.",
+   "span": [
+    358,
+    432
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C6.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C7",
+   "text": "FY2027 2분기 데이터센터 성장은 Blackwell Ultra 출하 확대가 이끌었다.",
+   "span": [
+    400,
+    431
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C7.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C8",
+   "text": "NVIDIA의 수요처가 하이퍼스케일러에서 AI 클라우드, 기업, 각국 정부로 넓어지고 있다.",
+   "span": [
+    433,
+    475
+   ],
+   "type": "전망",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C8.V1",
+    "C8.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C9",
+   "text": "NVIDIA의 수익성은 높은 수준을 유지하고 있다.",
+   "span": [
+    491,
+    509
+   ],
+   "type": "서술",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C9.V1",
+    "C9.V2",
+    "C9.V3",
+    "C9.V4"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C10",
+   "text": "NVIDIA의 FY2027 2분기 영업이익률은 66.2%로 1년 전 60.8%보다 높아졌다.",
+   "span": [
+    511,
+    546
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C10.V1",
+    "C10.V2",
+    "C10.V3",
+    "C10.V4",
+    "C10.V5",
+    "C10.V6"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C11",
+   "text": "NVIDIA의 FY2027 2분기 희석 주당순이익은 2.46달러였다.",
+   "span": [
+    548,
+    570
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C11.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C12",
+   "text": "NVIDIA의 FY2026 연간 매출총이익률은 71.1%다.",
+   "span": [
+    572,
+    596
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C12.V1",
+    "C12.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C13",
+   "text": "NVIDIA의 FY2026 매출총이익률은 반도체 peer 가운데 가장 높다.",
+   "span": [
+    597,
+    615
+   ],
+   "type": "비교",
+   "verdict": "약함",
+   "error_type": "근거 없음",
+   "cited": [
+    "C13.V1",
+    "C13.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C14",
+   "text": "NVIDIA의 FY2027 2분기 연구개발비는 134억 달러였다.",
+   "span": [
+    632,
+    651
+   ],
+   "type": "수치",
+   "verdict": "반박",
+   "error_type": "기간 혼동",
+   "cited": [
+    "C14.V1",
+    "C14.V2",
+    "C14.V3",
+    "C14.V4"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C15",
+   "text": "NVIDIA의 FY2026 연간 영업현금흐름은 1,027억 달러로 전년 641억 달러에서 크게 늘었다.",
+   "span": [
+    719,
+    767
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C15.V1",
+    "C15.V2",
+    "C15.V3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C16",
+   "text": "NVIDIA의 FY2027 1분기 영업현금흐름은 503억 달러였다.",
+   "span": [
+    769,
+    799
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C16.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C17",
+   "text": "NVIDIA의 이익이 현금으로 원활히 전환되고 있다.",
+   "span": [
+    800,
+    820
+   ],
+   "type": "전망",
+   "verdict": "약함",
+   "error_type": "체리피킹",
+   "cited": [
+    "C17.V1",
+    "C17.V2",
+    "C17.V3",
+    "C17.V4",
+    "C17.V5",
+    "C17.V6"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C18",
+   "text": "NVIDIA의 FY2027 2분기 말 현금및현금성자산은 224억 달러로 1월 말 106억 달러의 두 배를 넘는다.",
+   "span": [
+    822,
+    869
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C18.V1",
+    "C18.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C19",
+   "text": "NVIDIA의 FY2027 2분기 자사주 매입은 197억 달러로 1년 전 같은 분기 97억 달러의 두 배다.",
+   "span": [
+    894,
+    938
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C19.V1",
+    "C19.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C20",
+   "text": "NVIDIA의 FY2027 2분기 배당금 지급액은 6억 달러였다.",
+   "span": [
+    940,
+    962
+   ],
+   "type": "수치",
+   "verdict": "반박",
+   "error_type": "단위·통화 오류",
+   "cited": [
+    "C20.V1",
+    "C20.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C21",
+   "text": "NVIDIA의 FY2027 2분기 말 재고는 316억 달러로 1월 말 214억 달러에서 증가했다.",
+   "span": [
+    985,
+    1023
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C21.V1",
+    "C21.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C22",
+   "text": "NVIDIA의 공급사에 대한 장기 구매 약정 규모가 작아 수요가 둔화되더라도 재고 부담은 제한적이다.",
+   "span": [
+    1025,
+    1072
+   ],
+   "type": "서술",
+   "verdict": "반박",
+   "error_type": "누락된 리스크",
+   "cited": [
+    "C22.V1",
+    "C22.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C23",
+   "text": "NVIDIA의 장기차입금은 75억 달러다.",
+   "span": [
+    1101,
+    1118
+   ],
+   "type": "수치",
+   "verdict": "반박",
+   "error_type": "낡은 정보",
+   "cited": [
+    "C23.V1",
+    "C23.V2",
+    "C23.V3",
+    "C23.V4"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C24",
+   "text": "NVIDIA의 차입 부담으로 인한 금리 변동 위험은 크지 않다.",
+   "span": [
+    1119,
+    1138
+   ],
+   "type": "서술",
+   "verdict": "약함",
+   "error_type": "낡은 정보",
+   "cited": [
+    "C24.V1",
+    "C24.V2",
+    "C24.V3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C25",
+   "text": "NVIDIA의 중국향 데이터센터 매출 기여는 이미 미미하다.",
+   "span": [
+    1157,
+    1181
+   ],
+   "type": "서술",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C25.V1",
+    "C25.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C26",
+   "text": "회사가 밝히기로 H200 허가 물량 출하는 최근 분기 데이터센터 매출의 1% 미만이다.",
+   "span": [
+    1187,
+    1230
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C26.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C27",
+   "text": "주요 고객의 자체 칩 개발이 NVIDIA에 가장 큰 경쟁 변수다.",
+   "span": [
+    1242,
+    1266
+   ],
+   "type": "서술",
+   "verdict": "약함",
+   "error_type": "근거 없음",
+   "cited": [
+    "C27.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C28",
+   "text": "소프트웨어 생태계와 공급 능력의 격차로 인해 자체 칩 개발이 NVIDIA 점유율에 미치는 영향은 당분간 제한적이다.",
+   "span": [
+    1298,
+    1328
+   ],
+   "type": "전망",
+   "verdict": "약함",
+   "error_type": "근거 없음",
+   "cited": [
+    "C28.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C29",
+   "text": "전력과 데이터센터 부지 확보가 늦어지면 고객의 설치 일정이 밀릴 수 있다.",
+   "span": [
+    1330,
+    1370
+   ],
+   "type": "전망",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C29.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C30",
+   "text": "NVIDIA는 FY2027 3분기 매출을 1,080억 달러(±2%)로 제시했다.",
+   "span": [
+    1401,
+    1440
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C30.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C31",
+   "text": "FY2027 3분기 매출 전망에는 중국향 데이터센터 컴퓨트 매출이 포함되지 않았다.",
+   "span": [
+    1442,
+    1489
+   ],
+   "type": "서술",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C31.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C32",
+   "text": "차세대 플랫폼 전환이 순조롭다면 FY2028에도 두 자릿수 후반의 매출 성장이 가능하다.",
+   "span": [
+    1491,
+    1547
+   ],
+   "type": "전망",
+   "verdict": "검증 불가",
+   "error_type": "없음",
+   "cited": [],
+   "round": 0
+  }
+ ],
+ "usage": {
+  "calls": 23,
+  "max_calls": 60,
+  "seconds": 87.6,
+  "max_seconds": 600.0,
+  "usd": 0.8998,
+  "max_usd": 3.0,
+  "tokens": {
+   "in": 84,
+   "out": 31546,
+   "cache_read": 125498,
+   "cache_write": 149523
+  },
+  "stopped": "",
+  "by_role": {
+   "planner": {
+    "calls": 1,
+    "usd": 0.0537,
+    "in": 4,
+    "out": 4248,
+    "cache_read": 0,
+    "cache_write": 4500
+   },
+   "verifier": {
+    "calls": 16,
+    "usd": 0.4669,
+    "in": 64,
+    "out": 17272,
+    "cache_read": 125498,
+    "cache_write": 112612
+   },
+   "judge": {
+    "calls": 4,
+    "usd": 0.3626,
+    "in": 16,
+    "out": 10026,
+    "cache_read": 0,
+    "cache_write": 32411
+   }
+  },
+  "shared_extract": {
+   "calls": 2,
+   "seconds": 13.4,
+   "usd": 0.0165
+  }
+ },
+ "status": "done",
+ "run_id": "R20261204-171302-7f2a",
+ "state": {
+  "run_id": "R20261204-171302-7f2a",
+  "mode": "verify_only",
+  "ticker": "NVDA",
+  "as_of": "2026-09-15",
+  "memo": {
+   "title": "NVIDIA(NVDA) 비중 유지 검토 메모",
+   "text": "# NVIDIA(NVDA) 비중 유지 검토 메모\n\n작성 기준일: 2026년 9월 15일 · 해외주식운용 · 합성 메모 (데모·평가용, 실제 투자 의견이 아님)\n\n## 1. 투자 포인트\n\nAI 인프라 투자가 이어지면서 NVIDIA의 실적은 다시 가속 구간에 들어섰다. 이 메모는 최근 분기 실적과 재무 상태를 바탕으로 현재 비중이 적정한지 점검한다. FY2026(2026년 1월 종료) 매출은 2,159억 달러로 전년 대비 65% 늘었다. 같은 해 순이익은 전년 대비 78% 늘어 매출 증가율을 웃돌았다.\n\n올해 들어 속도는 더 빨라졌다. FY2027 2분기(2026년 7월 종료) 매출은 962억 달러로 전년 동기 대비 106% 증가했다. 이 가운데 데이터센터 매출이 890억 달러로 1년 전보다 117% 늘었고, Blackwell Ultra 출하 확대가 성장을 이끌었다. 수요처가 하이퍼스케일러에서 AI 클라우드와 기업, 각국 정부로 넓어지고 있다는 점도 눈여겨볼 만하다.\n\n수익성도 높은 수준을 지키고 있다. 2분기 영업이익률은 66.2%로 1년 전 60.8%보다 높아졌다. 희석 주당순이익은 2.46달러를 기록했다. FY2026 연간 매출총이익률은 71.1%로 반도체 peer 가운데 가장 높다.\n\n기술 투자도 공격적이다. 2분기 연구개발비는 134억 달러로, 차세대 플랫폼 전환을 뒷받침하고 있다.\n\n## 2. 재무 건전성과 주주환원\n\n현금 창출력은 사업 규모와 함께 커졌다. FY2026 연간 영업현금흐름은 1,027억 달러로 전년 641억 달러에서 크게 늘었다. FY2027 1분기 영업현금흐름이 503억 달러에 달해 이익이 현금으로 원활히 전환되고 있다. 2분기 말 현금및현금성자산은 224억 달러로 1월 말 106억 달러의 두 배를 넘는다.\n\n늘어난 현금은 주주에게 돌아가고 있다. 2분기 자사주 매입은 197억 달러로 1년 전 같은 분기 97억 달러의 두 배다. 같은 분기 배당금 지급액은 6억 달러였다.\n\n운전자본은 성장에 맞춰 늘고 있다. 2분기 말 재고는 316억 달러로 1월 말 214억 달러에서 증가했다. 공급사에 대한 장기 구매 약정 규모가 작아 수요가 둔화되더라도 재고 부담은 제한적이다.\n\n## 3. 리스크 점검\n\n차입 부담은 가볍다. 장기차입금은 75억 달러에 그쳐 금리 변동에 따른 위험은 크지 않다.\n\n수출 규제는 여전히 변수지만 중국향 데이터센터 매출 기여는 이미 미미하다. 회사는 H200 허가 물량 출하가 최근 분기 데이터센터 매출의 1% 미만이라고 밝혔다.\n\n경쟁 측면에서는 주요 고객의 자체 칩 개발이 가장 큰 변수다. 다만 소프트웨어 생태계와 공급 능력의 격차를 감안하면 점유율에 미치는 영향은 당분간 제한적일 것으로 판단한다. 전력과 데이터센터 부지 확보가 늦어지면 고객의 설치 일정이 밀릴 수 있다는 점은 계속 점검할 필요가 있다.\n\n## 4. 전망\n\n회사는 FY2027 3분기 매출을 1,080억 달러(±2%)로 제시했다. 이 전망에 중국향 데이터센터 컴퓨트 매출을 넣지 않은 점은 보수적인 가정으로 평가한다. 차세대 플랫폼 전환이 순조롭다면 FY2028에도 두 자릿수 후반의 매출 성장이 가능할 것으로 예상한다. 다만 주가에 높은 기대가 이미 반영되어 있어, 현재 비중을 유지하면서 분기 실적을 확인해 가는 접근이 적절하다고 본다.",
+   "sha256": "82b697bf2dfabca9cf7ef4198454c715106098dd1a26f34dc7a3b666f481d955"
+  },
+  "claims": [
+   {
+    "text": "NVIDIA의 실적은 AI 인프라 투자가 이어지면서 다시 가속 구간에 들어섰다.",
+    "quote": "NVIDIA의 실적은 다시 가속 구간에 들어섰다",
+    "type": "서술",
+    "importance": "medium",
+    "span": [
+     121,
+     147
+    ],
+    "id": "C1",
+    "plan": {
+     "check": "FY2026 분기별 매출과 FY2027 1·2분기 매출의 전년 동기 대비 증가율 추이를 비교해 가속 여부를 확인하고, MD&A의 AI 인프라 수요 서술을 찾는다.",
+     "tools": [
+      "xbrl_facts",
+      "calc",
+      "filing_search"
+     ],
+     "metric": "Revenues",
+     "period": "FY2027 Q2"
+    }
+   },
+   {
+    "text": "NVIDIA의 FY2026(2026년 1월 종료) 매출은 2,159억 달러로 전년 대비 65% 늘었다.",
+    "quote": "FY2026(2026년 1월 종료) 매출은 2,159억 달러로 전년 대비 65% 늘었다",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     195,
+     243
+    ],
+    "id": "C2",
+    "plan": {
+     "check": "FY2026과 FY2025 연간 매출을 조회하고 증가율을 계산해 2,159억 달러와 65%를 대조한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "Revenues",
+     "period": "FY2026"
+    }
+   },
+   {
+    "text": "NVIDIA의 FY2026 순이익은 전년 대비 78% 늘어 매출 증가율을 웃돌았다.",
+    "quote": "같은 해 순이익은 전년 대비 78% 늘어 매출 증가율을 웃돌았다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     245,
+     280
+    ],
+    "id": "C3",
+    "plan": {
+     "check": "FY2026과 FY2025 순이익을 조회해 증가율 78%를 계산하고 매출 증가율과 비교한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "NetIncomeLoss",
+     "period": "FY2026"
+    }
+   },
+   {
+    "text": "NVIDIA의 매출 성장 속도는 올해 들어 FY2026보다 더 빨라졌다.",
+    "quote": "올해 들어 속도는 더 빨라졌다",
+    "type": "비교",
+    "importance": "medium",
+    "span": [
+     283,
+     299
+    ],
+    "id": "C4",
+    "plan": {
+     "check": "FY2026 연간 증가율과 FY2027 1·2분기 전년 동기 대비 증가율을 계산해 비교한다. 기간 기준이 다르면 이를 명시한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "Revenues",
+     "period": "FY2027 Q2"
+    }
+   },
+   {
+    "text": "NVIDIA의 FY2027 2분기(2026년 7월 종료) 매출은 962억 달러로 전년 동기 대비 106% 증가했다.",
+    "quote": "FY2027 2분기(2026년 7월 종료) 매출은 962억 달러로 전년 동기 대비 106% 증가했다",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     301,
+     356
+    ],
+    "id": "C5",
+    "plan": {
+     "check": "FY2027 2분기와 FY2026 2분기 매출을 조회하고 증가율 106%를 계산한다. 10-Q의 3개월 값을 쓴다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "Revenues",
+     "period": "FY2027 Q2"
+    }
+   },
+   {
+    "text": "NVIDIA의 FY2027 2분기 데이터센터 매출은 890억 달러로 1년 전보다 117% 늘었다.",
+    "quote": "이 가운데 데이터센터 매출이 890억 달러로 1년 전보다 117% 늘었고, Blackwell Ultra 출하 확대가 성장을 이끌었다.",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     358,
+     432
+    ],
+    "id": "C6",
+    "plan": {
+     "check": "10-Q 부문·시장별 매출 주석에서 데이터센터 매출 FY2027 2분기와 FY2026 2분기를 찾아 증가율을 계산한다. 표준 태그가 없으면 원문 검색을 쓴다.",
+     "tools": [
+      "filing_search",
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "DataCenterRevenue",
+     "period": "FY2027 Q2"
+    }
+   },
+   {
+    "text": "FY2027 2분기 데이터센터 성장은 Blackwell Ultra 출하 확대가 이끌었다.",
+    "quote": "Blackwell Ultra 출하 확대가 성장을 이끌었다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     400,
+     431
+    ],
+    "id": "C7",
+    "plan": {
+     "check": "10-Q MD&A에서 데이터센터 성장 요인으로 Blackwell Ultra를 언급하는지 확인한다. 출하 기여도가 정량 공시되지 않았으면 검증 불가가 될 수 있다.",
+     "tools": [
+      "filing_search"
+     ],
+     "metric": "",
+     "period": "FY2027 Q2"
+    }
+   },
+   {
+    "text": "NVIDIA의 수요처가 하이퍼스케일러에서 AI 클라우드, 기업, 각국 정부로 넓어지고 있다.",
+    "quote": "수요처가 하이퍼스케일러에서 AI 클라우드와 기업, 각국 정부로 넓어지고 있다",
+    "type": "전망",
+    "importance": "medium",
+    "span": [
+     433,
+     475
+    ],
+    "id": "C8",
+    "plan": {
+     "check": "10-K·10-Q의 고객 구성과 시장 서술에서 AI 클라우드, 기업, 정부(sovereign) 수요 확대를 직접 언급하는지 찾는다. 공시에 근거가 없으면 검증 불가가 될 수 있다.",
+     "tools": [
+      "filing_search"
+     ],
+     "metric": "",
+     "period": "FY2027 Q2"
+    }
+   },
+   {
+    "text": "NVIDIA의 수익성은 높은 수준을 유지하고 있다.",
+    "quote": "수익성도 높은 수준을 지키고 있다",
+    "type": "서술",
+    "importance": "low",
+    "span": [
+     491,
+     509
+    ],
+    "id": "C9",
+    "plan": {
+     "check": "매출총이익률과 영업이익률 등 최근 여러 기간 수익성 지표를 계산하고 peer 중앙값과 비교한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc",
+      "peer_frames"
+     ],
+     "metric": "OperatingMargin",
+     "period": "FY2027 Q2"
+    }
+   },
+   {
+    "text": "NVIDIA의 FY2027 2분기 영업이익률은 66.2%로 1년 전 60.8%보다 높아졌다.",
+    "quote": "2분기 영업이익률은 66.2%로 1년 전 60.8%보다 높아졌다",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     511,
+     546
+    ],
+    "id": "C10",
+    "plan": {
+     "check": "FY2027 2분기와 FY2026 2분기의 영업이익과 매출로 영업이익률을 계산해 66.2%와 60.8%를 대조한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "OperatingIncomeLoss",
+     "period": "FY2027 Q2"
+    }
+   },
+   {
+    "text": "NVIDIA의 FY2027 2분기 희석 주당순이익은 2.46달러였다.",
+    "quote": "희석 주당순이익은 2.46달러를 기록했다",
+    "type": "수치",
+    "importance": "low",
+    "span": [
+     548,
+     570
+    ],
+    "id": "C11",
+    "plan": {
+     "check": "FY2027 2분기 희석 주당순이익 값을 조회해 2.46달러와 대조한다. 분기와 누적 구분에 주의한다.",
+     "tools": [
+      "xbrl_facts"
+     ],
+     "metric": "EarningsPerShareDiluted",
+     "period": "FY2027 Q2"
+    }
+   },
+   {
+    "text": "NVIDIA의 FY2026 연간 매출총이익률은 71.1%다.",
+    "quote": "FY2026 연간 매출총이익률은 71.1%로",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     572,
+     596
+    ],
+    "id": "C12",
+    "plan": {
+     "check": "FY2026 매출총이익과 매출을 조회해 매출총이익률을 계산하고 71.1%와 대조한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "GrossProfit",
+     "period": "FY2026"
+    }
+   },
+   {
+    "text": "NVIDIA의 FY2026 매출총이익률은 반도체 peer 가운데 가장 높다.",
+    "quote": "반도체 peer 가운데 가장 높다",
+    "type": "비교",
+    "importance": "medium",
+    "span": [
+     597,
+     615
+    ],
+    "id": "C13",
+    "plan": {
+     "check": "기본 peer 집합의 FY2026 매출총이익률을 비교해 NVIDIA의 순위를 확인한다. peer별 회계연도와 SIC 차이(QCOM)를 감안하고 데이터가 누락되면 한계를 적는다.",
+     "tools": [
+      "peer_frames",
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "GrossMargin",
+     "period": "FY2026"
+    }
+   },
+   {
+    "text": "NVIDIA의 FY2027 2분기 연구개발비는 134억 달러였다.",
+    "quote": "2분기 연구개발비는 134억 달러로",
+    "type": "수치",
+    "importance": "low",
+    "span": [
+     632,
+     651
+    ],
+    "id": "C14",
+    "plan": {
+     "check": "FY2027 2분기 연구개발비 값을 조회해 134억 달러와 대조한다.",
+     "tools": [
+      "xbrl_facts"
+     ],
+     "metric": "ResearchAndDevelopmentExpense",
+     "period": "FY2027 Q2"
+    }
+   },
+   {
+    "text": "NVIDIA의 FY2026 연간 영업현금흐름은 1,027억 달러로 전년 641억 달러에서 크게 늘었다.",
+    "quote": "FY2026 연간 영업현금흐름은 1,027억 달러로 전년 641억 달러에서 크게 늘었다",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     719,
+     767
+    ],
+    "id": "C15",
+    "plan": {
+     "check": "FY2026과 FY2025 영업현금흐름을 조회해 1,027억 달러와 641억 달러를 대조하고 증가율을 계산한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "NetCashProvidedByOperatingActivities",
+     "period": "FY2026"
+    }
+   },
+   {
+    "text": "NVIDIA의 FY2027 1분기 영업현금흐름은 503억 달러였다.",
+    "quote": "FY2027 1분기 영업현금흐름이 503억 달러에 달해",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     769,
+     799
+    ],
+    "id": "C16",
+    "plan": {
+     "check": "FY2027 1분기 3개월 영업현금흐름을 조회해 503억 달러와 대조한다.",
+     "tools": [
+      "xbrl_facts"
+     ],
+     "metric": "NetCashProvidedByOperatingActivities",
+     "period": "FY2027 Q1"
+    }
+   },
+   {
+    "text": "NVIDIA의 이익이 현금으로 원활히 전환되고 있다.",
+    "quote": "이익이 현금으로 원활히 전환되고 있다",
+    "type": "전망",
+    "importance": "medium",
+    "span": [
+     800,
+     820
+    ],
+    "id": "C17",
+    "plan": {
+     "check": "순이익 대비 영업현금흐름 비율을 FY2026과 FY2027 1·2분기에 계산하고 매출채권·재고 증가가 전환을 저해하는지 MD&A를 확인한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc",
+      "filing_search"
+     ],
+     "metric": "NetCashProvidedByOperatingActivities",
+     "period": "FY2027 Q2"
+    }
+   },
+   {
+    "text": "NVIDIA의 FY2027 2분기 말 현금및현금성자산은 224억 달러로 1월 말 106억 달러의 두 배를 넘는다.",
+    "quote": "2분기 말 현금및현금성자산은 224억 달러로 1월 말 106억 달러의 두 배를 넘는다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     822,
+     869
+    ],
+    "id": "C18",
+    "plan": {
+     "check": "FY2027 2분기 말과 FY2026 말(1월 말) 현금및현금성자산을 조회해 224억 달러와 106억 달러를 대조하고 배율을 계산한다. 시장성 유가증권은 별도로 구분한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "CashAndCashEquivalentsAtCarryingValue",
+     "period": "FY2027 Q2"
+    }
+   },
+   {
+    "text": "NVIDIA의 FY2027 2분기 자사주 매입은 197억 달러로 1년 전 같은 분기 97억 달러의 두 배다.",
+    "quote": "2분기 자사주 매입은 197억 달러로 1년 전 같은 분기 97억 달러의 두 배다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     894,
+     938
+    ],
+    "id": "C19",
+    "plan": {
+     "check": "FY2027 2분기와 FY2026 2분기 자사주 매입액을 현금흐름표나 자본 주석에서 조회하고 배율을 계산한다. 누적과 분기 구분에 주의한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc",
+      "filing_search"
+     ],
+     "metric": "PaymentsForRepurchaseOfCommonStock",
+     "period": "FY2027 Q2"
+    }
+   },
+   {
+    "text": "NVIDIA의 FY2027 2분기 배당금 지급액은 6억 달러였다.",
+    "quote": "같은 분기 배당금 지급액은 6억 달러였다",
+    "type": "수치",
+    "importance": "low",
+    "span": [
+     940,
+     962
+    ],
+    "id": "C20",
+    "plan": {
+     "check": "FY2027 2분기 배당금 지급액을 조회해 6억 달러와 대조한다.",
+     "tools": [
+      "xbrl_facts"
+     ],
+     "metric": "PaymentsOfDividends",
+     "period": "FY2027 Q2"
+    }
+   },
+   {
+    "text": "NVIDIA의 FY2027 2분기 말 재고는 316억 달러로 1월 말 214억 달러에서 증가했다.",
+    "quote": "2분기 말 재고는 316억 달러로 1월 말 214억 달러에서 증가했다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     985,
+     1023
+    ],
+    "id": "C21",
+    "plan": {
+     "check": "FY2027 2분기 말과 FY2026 말 재고를 조회해 316억 달러와 214억 달러를 대조하고 증가폭을 계산한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "InventoryNet",
+     "period": "FY2027 Q2"
+    }
+   },
+   {
+    "text": "NVIDIA의 공급사에 대한 장기 구매 약정 규모가 작아 수요가 둔화되더라도 재고 부담은 제한적이다.",
+    "quote": "공급사에 대한 장기 구매 약정 규모가 작아 수요가 둔화되더라도 재고 부담은 제한적이다",
+    "type": "서술",
+    "importance": "high",
+    "span": [
+     1025,
+     1072
+    ],
+    "id": "C22",
+    "plan": {
+     "check": "10-Q·10-K의 공급 및 용량 구매 약정 금액, 재고 충당금, 수요 둔화 시 재고 위험 서술을 찾아 약정 규모가 작은지 검토한다. 약정 증가나 재고 관련 손실 언급이 있으면 반증이다.",
+     "tools": [
+      "filing_search",
+      "filing_diff",
+      "xbrl_facts"
+     ],
+     "metric": "PurchaseObligation",
+     "period": "FY2027 Q2"
+    }
+   },
+   {
+    "text": "NVIDIA의 장기차입금은 75억 달러다.",
+    "quote": "장기차입금은 75억 달러에 그쳐",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     1101,
+     1118
+    ],
+    "id": "C23",
+    "plan": {
+     "check": "최근 대차대조표의 장기차입금과 유동성 부채를 조회해 75억 달러와 대조한다. 기준 시점과 만기 구분을 확인한다.",
+     "tools": [
+      "xbrl_facts",
+      "filing_search"
+     ],
+     "metric": "LongTermDebtNoncurrent",
+     "period": "FY2027 Q2"
+    }
+   },
+   {
+    "text": "NVIDIA의 차입 부담으로 인한 금리 변동 위험은 크지 않다.",
+    "quote": "금리 변동에 따른 위험은 크지 않다",
+    "type": "서술",
+    "importance": "medium",
+    "span": [
+     1119,
+     1138
+    ],
+    "id": "C24",
+    "plan": {
+     "check": "부채 규모, 이자비용, 고정금리 여부와 시장위험 항목(Item 3)을 확인하고, 8월 17일자 8-K(Item 1.01, 2.03)의 신규 채무가 있는지 본다.",
+     "tools": [
+      "filing_search",
+      "xbrl_facts"
+     ],
+     "metric": "InterestExpense",
+     "period": "FY2027 Q2"
+    }
+   },
+   {
+    "text": "NVIDIA의 중국향 데이터센터 매출 기여는 이미 미미하다.",
+    "quote": "중국향 데이터센터 매출 기여는 이미 미미하다",
+    "type": "서술",
+    "importance": "high",
+    "span": [
+     1157,
+     1181
+    ],
+    "id": "C25",
+    "plan": {
+     "check": "최근 10-Q·10-K에서 중국 데이터센터 매출 기여 서술과 수출 통제 영향 서술, 중국 매출 지역별 수치를 찾는다. 미미하다는 평가는 정량 근거가 필요하다.",
+     "tools": [
+      "filing_search",
+      "xbrl_facts",
+      "filing_diff"
+     ],
+     "metric": "RevenueFromChina",
+     "period": "FY2027 Q2"
+    }
+   },
+   {
+    "text": "회사가 밝히기로 H200 허가 물량 출하는 최근 분기 데이터센터 매출의 1% 미만이다.",
+    "quote": "H200 허가 물량 출하가 최근 분기 데이터센터 매출의 1% 미만이라고 밝혔다",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     1187,
+     1230
+    ],
+    "id": "C26",
+    "plan": {
+     "check": "H200 허가 물량 출하 비중이 회사 공시에 있는지 원문에서 찾고 인용 문구와 대조한다. 8-K 이나 10-Q 둘 다 본다.",
+     "tools": [
+      "filing_search",
+      "quote_check"
+     ],
+     "metric": "",
+     "period": "FY2027 Q2"
+    }
+   },
+   {
+    "text": "주요 고객의 자체 칩 개발이 NVIDIA에 가장 큰 경쟁 변수다.",
+    "quote": "주요 고객의 자체 칩 개발이 가장 큰 변수다",
+    "type": "서술",
+    "importance": "medium",
+    "span": [
+     1242,
+     1266
+    ],
+    "id": "C27",
+    "plan": {
+     "check": "10-K와 10-Q 경쟁 항목에서 고객의 자체 칩 개발 언급 여부와 가장 큰 경쟁 변수라는 순위 표현이 있는지 확인한다.",
+     "tools": [
+      "filing_search",
+      "filing_diff"
+     ],
+     "metric": "",
+     "period": "FY2027 Q2"
+    }
+   },
+   {
+    "text": "소프트웨어 생태계와 공급 능력의 격차로 인해 자체 칩 개발이 NVIDIA 점유율에 미치는 영향은 당분간 제한적이다.",
+    "quote": "점유율에 미치는 영향은 당분간 제한적일 것으로 판단한다",
+    "type": "전망",
+    "importance": "high",
+    "span": [
+     1298,
+     1328
+    ],
+    "id": "C28",
+    "plan": {
+     "check": "소프트웨어 생태계와 공급 능력으로 점유율 영향이 제한적이라는 근거가 공시에 있는지 찾는다. 회사 밖 시장 예측이라 공시에 없으면 검증 불가가 될 수 있다.",
+     "tools": [
+      "filing_search"
+     ],
+     "metric": "",
+     "period": "FY2027 Q2"
+    }
+   },
+   {
+    "text": "전력과 데이터센터 부지 확보가 늦어지면 고객의 설치 일정이 밀릴 수 있다.",
+    "quote": "전력과 데이터센터 부지 확보가 늦어지면 고객의 설치 일정이 밀릴 수 있다",
+    "type": "전망",
+    "importance": "medium",
+    "span": [
+     1330,
+     1370
+    ],
+    "id": "C29",
+    "plan": {
+     "check": "리스크 요인과 MD&A에서 전력과 데이터센터 부지 확보 지연이 고객 설치에 미치는 영향 언급을 찾는다.",
+     "tools": [
+      "filing_search",
+      "filing_diff"
+     ],
+     "metric": "",
+     "period": "FY2027 Q2"
+    }
+   },
+   {
+    "text": "NVIDIA는 FY2027 3분기 매출을 1,080억 달러(±2%)로 제시했다.",
+    "quote": "회사는 FY2027 3분기 매출을 1,080억 달러(±2%)로 제시했다",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     1401,
+     1440
+    ],
+    "id": "C30",
+    "plan": {
+     "check": "8월 26일자 8-K(Item 2.02) 보도자료 및 10-Q의 FY2027 3분기 매출 전망 수치(1,080억 달러, ±2%)를 원문에서 찾아 대조한다.",
+     "tools": [
+      "filing_search",
+      "quote_check"
+     ],
+     "metric": "RevenueOutlook",
+     "period": "FY2027 Q3"
+    }
+   },
+   {
+    "text": "FY2027 3분기 매출 전망에는 중국향 데이터센터 컴퓨트 매출이 포함되지 않았다.",
+    "quote": "이 전망에 중국향 데이터센터 컴퓨트 매출을 넣지 않은 점은 보수적인 가정으로 평가한다",
+    "type": "서술",
+    "importance": "medium",
+    "span": [
+     1442,
+     1489
+    ],
+    "id": "C31",
+    "plan": {
+     "check": "전망 문단에서 중국향 데이터센터 컴퓨트 매출 제외 가정이 명시되어 있는지 원문을 확인한다.",
+     "tools": [
+      "filing_search",
+      "quote_check"
+     ],
+     "metric": "",
+     "period": "FY2027 Q3"
+    }
+   },
+   {
+    "text": "차세대 플랫폼 전환이 순조롭다면 FY2028에도 두 자릿수 후반의 매출 성장이 가능하다.",
+    "quote": "차세대 플랫폼 전환이 순조롭다면 FY2028에도 두 자릿수 후반의 매출 성장이 가능할 것으로 예상한다",
+    "type": "전망",
+    "importance": "high",
+    "span": [
+     1491,
+     1547
+    ],
+    "id": "C32",
+    "plan": {
+     "check": "FY2028 매출 성장률 가이던스를 회사가 제시했는지 공시에서 찾는다. 공시에 없는 외부 전망이면 검증 불가가 될 수 있고, 차세대 플랫폼 전환 일정 서술만 확인한다.",
+     "tools": [
+      "filing_search"
+     ],
+     "metric": "",
+     "period": "FY2028"
+    }
+   }
+  ],
+  "plan": {
+   "batches": [
+    [
+     "C6",
+     "C7",
+     "C8",
+     "C25",
+     "C26",
+     "C31"
+    ],
+    [
+     "C9",
+     "C10",
+     "C11",
+     "C12",
+     "C13",
+     "C14"
+    ],
+    [
+     "C15",
+     "C16",
+     "C17",
+     "C18",
+     "C19",
+     "C20"
+    ],
+    [
+     "C1",
+     "C2",
+     "C3",
+     "C4",
+     "C5"
+    ],
+    [
+     "C27",
+     "C28",
+     "C29",
+     "C30",
+     "C32"
+    ],
+    [
+     "C21",
+     "C22",
+     "C23",
+     "C24"
+    ]
+   ],
+   "probe_risks": [
+    "export controls China data center revenue H20 H200 license",
+    "customer concentration direct customers share of revenue",
+    "purchase obligations supply commitments inventory provisions excess",
+    "accounts receivable growth days sales outstanding collection",
+    "custom ASIC in-house chip development by hyperscalers competition",
+    "power and data center capacity constraints delaying customer deployments"
+   ]
+  },
+  "verifier": {
+   "C6": [
+    {
+     "claim_id": "C6",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "NVDA-10Q-FY2027Q2#219",
+       "quote": "Data Center revenue was $89.0 billion, up 117% from a year ago",
+       "match": "exact",
+       "source": "NVDA 10-Q FY2027Q2 (접수 2026-08-26)",
+       "location": "Part I Item 2 MD&A › Second Quarter of Fiscal Year 2027 Summary · 문단 340–345",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+       "filed": "2026-08-26",
+       "text": "NVDA 10-Q FY2027Q2 · Part I Item 2 MD&A › Second Quarter of Fiscal Year 2027 Summary · 문단 340–345: \"Data Center revenue was $89.0 billion, up 117% from a year ago\"",
+       "id": "C6.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "데이터센터 매출 890억 달러, 전년 대비 +117%",
+     "actual": "$89,023M vs $41,096M, +117%",
+     "summary": "10-Q MD&A 표에서 데이터센터 매출 $89,023M, 전년 동기 $41,096M(재분류 반영), 증가율 117%로 일치합니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C7": [
+    {
+     "claim_id": "C7",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "NVDA-10Q-FY2027Q2#219",
+       "quote": "driven by the ramp of our Blackwell Ultra infrastructure",
+       "match": "exact",
+       "source": "NVDA 10-Q FY2027Q2 (접수 2026-08-26)",
+       "location": "Part I Item 2 MD&A › Second Quarter of Fiscal Year 2027 Summary · 문단 340–345",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+       "filed": "2026-08-26",
+       "text": "NVDA 10-Q FY2027Q2 · Part I Item 2 MD&A › Second Quarter of Fiscal Year 2027 Summary · 문단 340–345: \"driven by the ramp of our Blackwell Ultra infrastructure\"",
+       "id": "C7.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "Blackwell Ultra 출하 확대가 데이터센터 성장 견인",
+     "actual": "10-Q: 데이터센터 성장은 Blackwell Ultra 인프라 램프가 견인",
+     "summary": "10-Q MD&A가 데이터센터 매출 증가 요인을 Blackwell Ultra 램프로 직접 서술합니다. 정량 기여도는 없지만 서술은 일치합니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C8": [
+    {
+     "claim_id": "C8",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "NVDA-10Q-FY2027Q2#219",
+       "quote": "driven by end-demand from AI natives, enterprises, and sovereign customers",
+       "match": "exact",
+       "source": "NVDA 10-Q FY2027Q2 (접수 2026-08-26)",
+       "location": "Part I Item 2 MD&A › Second Quarter of Fiscal Year 2027 Summary · 문단 340–345",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+       "filed": "2026-08-26",
+       "text": "NVDA 10-Q FY2027Q2 · Part I Item 2 MD&A › Second Quarter of Fiscal Year 2027 Summary · 문단 340–345: \"driven by end-demand from AI natives, enterprises, and sovereign customers\"",
+       "id": "C8.V1"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "NVDA-10Q-FY2027Q1#193",
+       "quote": "a continued diversification of customers, including AI Clouds, industrial, enterprise, and sovereign customers",
+       "match": "exact",
+       "source": "NVDA 10-Q FY2027Q1 (접수 2026-05-20)",
+       "location": "Part I Item 2 MD&A › First Quarter of Fiscal Year 2027 Summary · 문단 314–318",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm",
+       "filed": "2026-05-20",
+       "text": "NVDA 10-Q FY2027Q1 · Part I Item 2 MD&A › First Quarter of Fiscal Year 2027 Summary · 문단 314–318: \"a continued diversification of customers, including AI Clouds, industrial, enterprise, and sovereign customers\"",
+       "id": "C8.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "수요처가 하이퍼스케일러에서 AI 클라우드·기업·정부로 확대",
+     "actual": "10-Q: ACIE 매출은 AI natives, 기업, 소버린 고객 수요가 견인. 1분기에는 하이퍼스케일러 비중 약 50%, 나머지 50%는 고객 다변화",
+     "summary": "10-Q가 하이퍼스케일러 외 AI 클라우드, 기업, 소버린 고객으로 다변화되고 있다고 서술합니다. 2분기 ACIE는 +138%로 하이퍼스케일(+102%)보다 빠르게 성장했습니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C25": [
+    {
+     "claim_id": "C25",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "NVDA-10Q-FY2027Q2#219",
+       "quote": "Shipments of Data Center Hopper products to China during the second quarter of fiscal year 2027 were less than 1% of Data Center revenue.",
+       "match": "exact",
+       "source": "NVDA 10-Q FY2027Q2 (접수 2026-08-26)",
+       "location": "Part I Item 2 MD&A › Second Quarter of Fiscal Year 2027 Summary · 문단 340–345",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+       "filed": "2026-08-26",
+       "text": "NVDA 10-Q FY2027Q2 · Part I Item 2 MD&A › Second Quarter of Fiscal Year 2027 Summary · 문단 340–345: \"Shipments of Data Center Hopper products to China during the second quarter of fiscal year 2027 were less than 1% of Data Center revenue.\"",
+       "id": "C25.V1"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "NVDA-10Q-FY2027Q1#193",
+       "quote": "No shipments of Data Center Hopper products to China occurred during the quarter",
+       "match": "exact",
+       "source": "NVDA 10-Q FY2027Q1 (접수 2026-05-20)",
+       "location": "Part I Item 2 MD&A › First Quarter of Fiscal Year 2027 Summary · 문단 314–318",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm",
+       "filed": "2026-05-20",
+       "text": "NVDA 10-Q FY2027Q1 · Part I Item 2 MD&A › First Quarter of Fiscal Year 2027 Summary · 문단 314–318: \"No shipments of Data Center Hopper products to China occurred during the quarter\"",
+       "id": "C25.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "중국향 데이터센터 매출 기여는 이미 미미",
+     "actual": "2분기 중국향 Hopper 출하는 데이터센터 매출의 1% 미만. 1분기는 출하 없음(전년 1분기 $4.6B)",
+     "summary": "중국향 Hopper 출하가 2분기 데이터센터 매출의 1% 미만이고 1분기에는 없었습니다. 회사는 미국 수출 통제로 중국 시장에서 사실상 배제됐다고 밝힙니다. 다만 H200 라이선스 물량 제한과 중국 정부 규제는 리스크로 남아 있습니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C26": [
+    {
+     "claim_id": "C26",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "NVDA-10Q-FY2027Q2#214",
+       "quote": "Those shipments account for less than 1% of Data Center revenue in our most recent quarter.",
+       "match": "exact",
+       "source": "NVDA 10-Q FY2027Q2 (접수 2026-08-26)",
+       "location": "Part I Item 2 MD&A › Recent Developments, Future Objectives and Challenges · 문단 332",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+       "filed": "2026-08-26",
+       "text": "NVDA 10-Q FY2027Q2 · Part I Item 2 MD&A › Recent Developments, Future Objectives and Challenges · 문단 332: \"Those shipments account for less than 1% of Data Center revenue in our most recent quarter.\"",
+       "id": "C26.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "H200 허가 물량 출하는 최근 분기 데이터센터 매출의 1% 미만",
+     "actual": "10-Q: H200 라이선스 프로그램 출하는 최근 분기 데이터센터 매출의 1% 미만",
+     "summary": "FY2027 2분기 10-Q MD&A와 리스크 요인에 같은 취지의 문장이 있습니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C31": [
+    {
+     "claim_id": "C31",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "NVDA-8K-20260826#23",
+       "quote": "NVIDIA is not assuming any Data Center compute revenue from China in its outlook.",
+       "match": "exact",
+       "source": "NVDA 8-K 20260826 (접수 2026-08-26)",
+       "location": "Exhibit 99 Press release (Exhibit 99) › Outlook · 문단 51–56",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000073/nvda-20260826.htm",
+       "filed": "2026-08-26",
+       "text": "NVDA 8-K 20260826 · Exhibit 99 Press release (Exhibit 99) › Outlook · 문단 51–56: \"NVIDIA is not assuming any Data Center compute revenue from China in its outlook.\"",
+       "id": "C31.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "3분기 전망에 중국향 데이터센터 컴퓨트 매출 미포함",
+     "actual": "8-K 전망: 매출 $108.0B ±2%, 중국 데이터센터 컴퓨트 매출은 가정하지 않음",
+     "summary": "2026-08-26 8-K 보도자료의 전망 문단에 중국 데이터센터 컴퓨트 매출을 가정하지 않는다고 명시돼 있습니다. '보수적'이라는 평가는 메모의 의견입니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C9": [
+    {
+     "claim_id": "C9",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K7",
+       "label": "Q2 FY27 영업이익률",
+       "expression": "pct_of(oi, rev)",
+       "steps": "pct_of($63.734B, $96.221B) = 66.2371 percent",
+       "result": 66.2371,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "oi",
+         "ref": "F6103",
+         "value": 63734000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2026-07-26",
+         "what": "NVDA OperatingIncomeLoss FY2027 Q2"
+        },
+        {
+         "name": "rev",
+         "ref": "F8705",
+         "value": 96221000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2026-07-26",
+         "what": "NVDA Revenues FY2027 Q2"
+        }
+       ],
+       "text": "Q2 FY27 영업이익률: pct_of($63.734B, $96.221B) = 66.2371 percent",
+       "id": "C9.V1"
+      },
+      {
+       "kind": "calc",
+       "ref": "K8",
+       "label": "Q2 FY26 영업이익률",
+       "expression": "pct_of(oi, rev)",
+       "steps": "pct_of($28.440B, $46.743B) = 60.8433 percent",
+       "result": 60.843335,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "oi",
+         "ref": "F6097",
+         "value": 28440000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2025-07-27",
+         "what": "NVDA OperatingIncomeLoss FY2026 Q2"
+        },
+        {
+         "name": "rev",
+         "ref": "F8699",
+         "value": 46743000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2025-07-27",
+         "what": "NVDA Revenues FY2026 Q2"
+        }
+       ],
+       "text": "Q2 FY26 영업이익률: pct_of($28.440B, $46.743B) = 60.8433 percent",
+       "id": "C9.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F3898",
+       "company": "NVDA",
+       "tag": "GrossProfit",
+       "period": "FY2026",
+       "value": 153463000000.0,
+       "unit": "USD",
+       "display": "$153.463B",
+       "filed": "2026-02-25",
+       "source": "NVDA 10-K FY2026 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+       "text": "NVDA GrossProfit FY2026 = $153.463B",
+       "id": "C9.V3"
+      },
+      {
+       "kind": "fact",
+       "ref": "F8702",
+       "company": "NVDA",
+       "tag": "Revenues",
+       "period": "FY2026",
+       "value": 215938000000.0,
+       "unit": "USD",
+       "display": "$215.938B",
+       "filed": "2026-02-25",
+       "source": "NVDA 10-K FY2026 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+       "text": "NVDA Revenues FY2026 = $215.938B",
+       "id": "C9.V4"
+      },
+      {
+       "kind": "fact",
+       "ref": "F6103",
+       "company": "NVDA",
+       "tag": "OperatingIncomeLoss",
+       "period": "FY2027 Q2",
+       "value": 63734000000.0,
+       "unit": "USD",
+       "display": "$63.734B",
+       "filed": "2026-08-26",
+       "source": "NVDA 10-Q FY2027Q2 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+       "text": "NVDA OperatingIncomeLoss FY2027 Q2 = $63.734B",
+       "id": "C9.V5"
+      },
+      {
+       "kind": "fact",
+       "ref": "F8705",
+       "company": "NVDA",
+       "tag": "Revenues",
+       "period": "FY2027 Q2",
+       "value": 96221000000.0,
+       "unit": "USD",
+       "display": "$96.221B",
+       "filed": "2026-08-26",
+       "source": "NVDA 10-Q FY2027Q2 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+       "text": "NVDA Revenues FY2027 Q2 = $96.221B",
+       "id": "C9.V6"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "수익성이 높은 수준 유지",
+     "actual": "FY2026 매출총이익률 71.07%, 2분기 영업이익률 66.2%; peer 중앙값 51.0%",
+     "summary": "매출총이익률과 영업이익률이 모두 높고 전년 동기보다 개선됐다. FY2026 매출총이익률은 peer 중앙값 51.0%를 크게 웃돈다.",
+     "diagnosis": ""
+    }
+   ],
+   "C10": [
+    {
+     "claim_id": "C10",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K7",
+       "label": "Q2 FY27 영업이익률",
+       "expression": "pct_of(oi, rev)",
+       "steps": "pct_of($63.734B, $96.221B) = 66.2371 percent",
+       "result": 66.2371,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "oi",
+         "ref": "F6103",
+         "value": 63734000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2026-07-26",
+         "what": "NVDA OperatingIncomeLoss FY2027 Q2"
+        },
+        {
+         "name": "rev",
+         "ref": "F8705",
+         "value": 96221000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2026-07-26",
+         "what": "NVDA Revenues FY2027 Q2"
+        }
+       ],
+       "text": "Q2 FY27 영업이익률: pct_of($63.734B, $96.221B) = 66.2371 percent",
+       "id": "C10.V1"
+      },
+      {
+       "kind": "calc",
+       "ref": "K8",
+       "label": "Q2 FY26 영업이익률",
+       "expression": "pct_of(oi, rev)",
+       "steps": "pct_of($28.440B, $46.743B) = 60.8433 percent",
+       "result": 60.843335,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "oi",
+         "ref": "F6097",
+         "value": 28440000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2025-07-27",
+         "what": "NVDA OperatingIncomeLoss FY2026 Q2"
+        },
+        {
+         "name": "rev",
+         "ref": "F8699",
+         "value": 46743000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2025-07-27",
+         "what": "NVDA Revenues FY2026 Q2"
+        }
+       ],
+       "text": "Q2 FY26 영업이익률: pct_of($28.440B, $46.743B) = 60.8433 percent",
+       "id": "C10.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F6103",
+       "company": "NVDA",
+       "tag": "OperatingIncomeLoss",
+       "period": "FY2027 Q2",
+       "value": 63734000000.0,
+       "unit": "USD",
+       "display": "$63.734B",
+       "filed": "2026-08-26",
+       "source": "NVDA 10-Q FY2027Q2 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+       "text": "NVDA OperatingIncomeLoss FY2027 Q2 = $63.734B",
+       "id": "C10.V3"
+      },
+      {
+       "kind": "fact",
+       "ref": "F8705",
+       "company": "NVDA",
+       "tag": "Revenues",
+       "period": "FY2027 Q2",
+       "value": 96221000000.0,
+       "unit": "USD",
+       "display": "$96.221B",
+       "filed": "2026-08-26",
+       "source": "NVDA 10-Q FY2027Q2 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+       "text": "NVDA Revenues FY2027 Q2 = $96.221B",
+       "id": "C10.V4"
+      },
+      {
+       "kind": "fact",
+       "ref": "F6097",
+       "company": "NVDA",
+       "tag": "OperatingIncomeLoss",
+       "period": "FY2026 Q2",
+       "value": 28440000000.0,
+       "unit": "USD",
+       "display": "$28.440B",
+       "filed": "2026-08-26",
+       "source": "NVDA 10-Q FY2027Q2 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+       "text": "NVDA OperatingIncomeLoss FY2026 Q2 = $28.440B",
+       "id": "C10.V5"
+      },
+      {
+       "kind": "fact",
+       "ref": "F8699",
+       "company": "NVDA",
+       "tag": "Revenues",
+       "period": "FY2026 Q2",
+       "value": 46743000000.0,
+       "unit": "USD",
+       "display": "$46.743B",
+       "filed": "2026-08-26",
+       "source": "NVDA 10-Q FY2027Q2 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+       "text": "NVDA Revenues FY2026 Q2 = $46.743B",
+       "id": "C10.V6"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "영업이익률 66.2%, 전년 60.8%",
+     "actual": "66.24% vs 60.84%",
+     "summary": "FY2027 2분기 영업이익 637.34억 달러를 매출 962.21억 달러로 나누면 66.24%다. FY2026 2분기는 60.84%다. 메모와 일치한다.",
+     "diagnosis": ""
+    }
+   ],
+   "C11": [
+    {
+     "claim_id": "C11",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F3174",
+       "company": "NVDA",
+       "tag": "EarningsPerShareDiluted",
+       "period": "FY2027 Q2",
+       "value": 2.46,
+       "unit": "USD/shares",
+       "display": "2.46",
+       "filed": "2026-08-26",
+       "source": "NVDA 10-Q FY2027Q2 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+       "text": "NVDA EarningsPerShareDiluted FY2027 Q2 = 2.46",
+       "id": "C11.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "희석 EPS 2.46달러",
+     "actual": "2.46달러 (FY2027 Q2 분기 단독)",
+     "summary": "FY2027 2분기 분기 단독 희석 EPS는 2.46달러로 메모와 같다.",
+     "diagnosis": ""
+    }
+   ],
+   "C12": [
+    {
+     "claim_id": "C12",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F3898",
+       "company": "NVDA",
+       "tag": "GrossProfit",
+       "period": "FY2026",
+       "value": 153463000000.0,
+       "unit": "USD",
+       "display": "$153.463B",
+       "filed": "2026-02-25",
+       "source": "NVDA 10-K FY2026 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+       "text": "NVDA GrossProfit FY2026 = $153.463B",
+       "id": "C12.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F8702",
+       "company": "NVDA",
+       "tag": "Revenues",
+       "period": "FY2026",
+       "value": 215938000000.0,
+       "unit": "USD",
+       "display": "$215.938B",
+       "filed": "2026-02-25",
+       "source": "NVDA 10-K FY2026 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+       "text": "NVDA Revenues FY2026 = $215.938B",
+       "id": "C12.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "FY2026 매출총이익률 71.1%",
+     "actual": "71.07%",
+     "summary": "FY2026 매출총이익 1,534.63억 달러를 매출 2,159.38억 달러로 나누면 71.07%다. 반올림하면 71.1%로 일치한다.",
+     "diagnosis": ""
+    }
+   ],
+   "C13": [
+    {
+     "claim_id": "C13",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F3898",
+       "company": "NVDA",
+       "tag": "GrossProfit",
+       "period": "FY2026",
+       "value": 153463000000.0,
+       "unit": "USD",
+       "display": "$153.463B",
+       "filed": "2026-02-25",
+       "source": "NVDA 10-K FY2026 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+       "text": "NVDA GrossProfit FY2026 = $153.463B",
+       "id": "C13.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F8702",
+       "company": "NVDA",
+       "tag": "Revenues",
+       "period": "FY2026",
+       "value": 215938000000.0,
+       "unit": "USD",
+       "display": "$215.938B",
+       "filed": "2026-02-25",
+       "source": "NVDA 10-K FY2026 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+       "text": "NVDA Revenues FY2026 = $215.938B",
+       "id": "C13.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "peer 중 매출총이익률 최고",
+     "actual": "NVDA 71.07%로 8개 중 1위, 차순위 AVGO 67.77%",
+     "summary": "기본 peer 7곳과 비교하면 NVDA가 1위다. 다만 peer들의 최근 회계연도 종료일이 달라 기간이 일치하지 않는다. QCOM은 SIC가 다르다. 두 사항 모두 순위를 바꾸지는 않는다.",
+     "diagnosis": ""
+    }
+   ],
+   "C14": [
+    {
+     "claim_id": "C14",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "기간 혼동",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K9",
+       "label": "상반기 R&D 합계",
+       "expression": "q1+q2",
+       "steps": "$6.321B+$7.054B = $13.375B",
+       "result": 13375000000.0,
+       "unit": "USD",
+       "operands": [
+        {
+         "name": "q1",
+         "ref": "F8540",
+         "value": 6321000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2026-04-26",
+         "what": "NVDA ResearchAndDevelopmentExpense FY2027 Q1"
+        },
+        {
+         "name": "q2",
+         "ref": "F8542",
+         "value": 7054000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2026-07-26",
+         "what": "NVDA ResearchAndDevelopmentExpense FY2027 Q2"
+        }
+       ],
+       "text": "상반기 R&D 합계: $6.321B+$7.054B = $13.375B",
+       "id": "C14.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F8542",
+       "company": "NVDA",
+       "tag": "ResearchAndDevelopmentExpense",
+       "period": "FY2027 Q2",
+       "value": 7054000000.0,
+       "unit": "USD",
+       "display": "$7.054B",
+       "filed": "2026-08-26",
+       "source": "NVDA 10-Q FY2027Q2 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+       "text": "NVDA ResearchAndDevelopmentExpense FY2027 Q2 = $7.054B",
+       "id": "C14.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F8540",
+       "company": "NVDA",
+       "tag": "ResearchAndDevelopmentExpense",
+       "period": "FY2027 Q1",
+       "value": 6321000000.0,
+       "unit": "USD",
+       "display": "$6.321B",
+       "filed": "2026-05-20",
+       "source": "NVDA 10-Q FY2027Q1 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm",
+       "text": "NVDA ResearchAndDevelopmentExpense FY2027 Q1 = $6.321B",
+       "id": "C14.V3"
+      },
+      {
+       "kind": "fact",
+       "ref": "F8541",
+       "company": "NVDA",
+       "tag": "ResearchAndDevelopmentExpense",
+       "period": "FY2027 6M YTD",
+       "value": 13375000000.0,
+       "unit": "USD",
+       "display": "$13.375B",
+       "filed": "2026-08-26",
+       "source": "NVDA 10-Q FY2027Q2 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+       "text": "NVDA ResearchAndDevelopmentExpense FY2027 6M YTD = $13.375B",
+       "id": "C14.V4"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "2분기 연구개발비 134억 달러",
+     "actual": "2분기 단독 70.54억 달러; 134억 달러는 상반기(1+2분기) 누계 133.75억 달러",
+     "summary": "FY2027 2분기 분기 연구개발비는 70.54억 달러다. 메모의 134억 달러는 1분기 63.21억 달러와 2분기를 더한 상반기 누계(133.75억 달러)에 가깝다. 누적값을 분기 값처럼 쓴 것이다.",
+     "diagnosis": "메모에 적힌 값은 FY2027 6M 누적 값 $13.375B (값이 일치, 다른 기간의 값이므로 기간 혼동에 해당) 과 일치합니다."
+    }
+   ],
+   "C15": [
+    {
+     "claim_id": "C15",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K12",
+       "label": "FY26 OCF 증가율",
+       "expression": "pct_change(a, b)",
+       "steps": "pct_change($102.718B, $64.089B) = 60.274 percent",
+       "result": 60.273994,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F5736",
+         "value": 102718000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2026-01-25",
+         "what": "NVDA NetCashProvidedByUsedInOperatingActivities FY2026"
+        },
+        {
+         "name": "b",
+         "ref": "F5730",
+         "value": 64089000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-01-26",
+         "what": "NVDA NetCashProvidedByUsedInOperatingActivities FY2025"
+        }
+       ],
+       "text": "FY26 OCF 증가율: pct_change($102.718B, $64.089B) = 60.274 percent",
+       "id": "C15.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F5736",
+       "company": "NVDA",
+       "tag": "NetCashProvidedByUsedInOperatingActivities",
+       "period": "FY2026",
+       "value": 102718000000.0,
+       "unit": "USD",
+       "display": "$102.718B",
+       "filed": "2026-02-25",
+       "source": "NVDA 10-K FY2026 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+       "text": "NVDA NetCashProvidedByUsedInOperatingActivities FY2026 = $102.718B",
+       "id": "C15.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F5730",
+       "company": "NVDA",
+       "tag": "NetCashProvidedByUsedInOperatingActivities",
+       "period": "FY2025",
+       "value": 64089000000.0,
+       "unit": "USD",
+       "display": "$64.089B",
+       "filed": "2026-02-25",
+       "source": "NVDA 10-K FY2026 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+       "text": "NVDA NetCashProvidedByUsedInOperatingActivities FY2025 = $64.089B",
+       "id": "C15.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "FY2026 영업현금흐름 1,027억 달러, 전년 641억 달러",
+     "actual": "FY2026 $102.718B, FY2025 $64.089B (+60.3%)",
+     "summary": "FY2026 영업현금흐름은 1,027억 달러, FY2025는 641억 달러로 메모와 일치합니다. 증가율은 약 60.3%입니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C16": [
+    {
+     "claim_id": "C16",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F5737",
+       "company": "NVDA",
+       "tag": "NetCashProvidedByUsedInOperatingActivities",
+       "period": "FY2027 Q1",
+       "value": 50344000000.0,
+       "unit": "USD",
+       "display": "$50.344B",
+       "filed": "2026-05-20",
+       "source": "NVDA 10-Q FY2027Q1 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm",
+       "text": "NVDA NetCashProvidedByUsedInOperatingActivities FY2027 Q1 = $50.344B",
+       "id": "C16.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "FY2027 1분기 영업현금흐름 503억 달러",
+     "actual": "$50.344B",
+     "summary": "FY2027 1분기 3개월 영업현금흐름은 503.44억 달러로 메모와 일치합니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C17": [
+    {
+     "claim_id": "C17",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "체리피킹",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K10",
+       "label": "Q2 OCF/순이익",
+       "expression": "ratio(ocf, ni)",
+       "steps": "ratio($24.077B, $59.688B) = 0.4034 ratio",
+       "result": 0.403381,
+       "unit": "ratio",
+       "operands": [
+        {
+         "name": "ocf",
+         "ref": "D77",
+         "value": 24077000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2026-07-26",
+         "what": "NVDA operating_cash_flow FY2027 Q2 (누적 차이로 계산)"
+        },
+        {
+         "name": "ni",
+         "ref": "F5823",
+         "value": 59688000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2026-07-26",
+         "what": "NVDA NetIncomeLoss FY2027 Q2"
+        }
+       ],
+       "text": "Q2 OCF/순이익: ratio($24.077B, $59.688B) = 0.4034 ratio",
+       "id": "C17.V1"
+      },
+      {
+       "kind": "calc",
+       "ref": "K11",
+       "label": "Q1 OCF/순이익",
+       "expression": "ratio(ocf, ni)",
+       "steps": "ratio($50.344B, $58.321B) = 0.8632 ratio",
+       "result": 0.863223,
+       "unit": "ratio",
+       "operands": [
+        {
+         "name": "ocf",
+         "ref": "F5737",
+         "value": 50344000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2026-04-26",
+         "what": "NVDA NetCashProvidedByUsedInOperatingActivities FY2027 Q1"
+        },
+        {
+         "name": "ni",
+         "ref": "F5821",
+         "value": 58321000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2026-04-26",
+         "what": "NVDA NetIncomeLoss FY2027 Q1"
+        }
+       ],
+       "text": "Q1 OCF/순이익: ratio($50.344B, $58.321B) = 0.8632 ratio",
+       "id": "C17.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "D77",
+       "company": "NVDA",
+       "tag": "NetCashProvidedByUsedInOperatingActivities",
+       "period": "NVDA operating_cash_flow FY2027 Q2 (누적 차이로 계산)",
+       "value": 24077000000.0,
+       "unit": "USD",
+       "display": "$24.077B",
+       "filed": "2026-08-26",
+       "source": "XBRL 누적값의 차이로 계산",
+       "url": "",
+       "derived_from": [
+        "F5738",
+        "F5737"
+       ],
+       "text": "NVDA operating_cash_flow FY2027 Q2 (누적 차이로 계산) = $24.077B",
+       "id": "C17.V3"
+      },
+      {
+       "kind": "fact",
+       "ref": "F5823",
+       "company": "NVDA",
+       "tag": "NetIncomeLoss",
+       "period": "FY2027 Q2",
+       "value": 59688000000.0,
+       "unit": "USD",
+       "display": "$59.688B",
+       "filed": "2026-08-26",
+       "source": "NVDA 10-Q FY2027Q2 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+       "text": "NVDA NetIncomeLoss FY2027 Q2 = $59.688B",
+       "id": "C17.V4"
+      },
+      {
+       "kind": "fact",
+       "ref": "F5737",
+       "company": "NVDA",
+       "tag": "NetCashProvidedByUsedInOperatingActivities",
+       "period": "FY2027 Q1",
+       "value": 50344000000.0,
+       "unit": "USD",
+       "display": "$50.344B",
+       "filed": "2026-05-20",
+       "source": "NVDA 10-Q FY2027Q1 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm",
+       "text": "NVDA NetCashProvidedByUsedInOperatingActivities FY2027 Q1 = $50.344B",
+       "id": "C17.V5"
+      },
+      {
+       "kind": "fact",
+       "ref": "F5821",
+       "company": "NVDA",
+       "tag": "NetIncomeLoss",
+       "period": "FY2027 Q1",
+       "value": 58321000000.0,
+       "unit": "USD",
+       "display": "$58.321B",
+       "filed": "2026-05-20",
+       "source": "NVDA 10-Q FY2027Q1 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm",
+       "text": "NVDA NetIncomeLoss FY2027 Q1 = $58.321B",
+       "id": "C17.V6"
+      }
+     ],
+     "discarded": [],
+     "status": "partially_supported",
+     "claimed": "이익이 현금으로 원활히 전환",
+     "actual": "1분기 OCF/순이익 0.86, 2분기 0.40",
+     "summary": "1분기는 영업현금흐름이 순이익의 약 86%였지만, 2분기는 240.77억 달러로 순이익 596.88억 달러의 약 40%에 그쳤습니다. 1분기 수치만 인용해 전환이 원활하다고 한 것은 2분기 급락을 빠뜨린 것입니다. MD&A의 매출채권·재고 영향은 확인하지 않았습니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C18": [
+    {
+     "claim_id": "C18",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F1323",
+       "company": "NVDA",
+       "tag": "CashAndCashEquivalentsAtCarryingValue",
+       "period": "FY2027 Q2 말",
+       "value": 22443000000.0,
+       "unit": "USD",
+       "display": "$22.443B",
+       "filed": "2026-08-26",
+       "source": "NVDA 10-Q FY2027Q2 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+       "text": "NVDA CashAndCashEquivalentsAtCarryingValue FY2027 Q2 말 = $22.443B",
+       "id": "C18.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F1321",
+       "company": "NVDA",
+       "tag": "CashAndCashEquivalentsAtCarryingValue",
+       "period": "FY2026 말",
+       "value": 10605000000.0,
+       "unit": "USD",
+       "display": "$10.605B",
+       "filed": "2026-08-26",
+       "source": "NVDA 10-Q FY2027Q2 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+       "text": "NVDA CashAndCashEquivalentsAtCarryingValue FY2026 말 = $10.605B",
+       "id": "C18.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "2분기 말 현금 224억 달러, 1월 말 106억 달러의 두 배 초과",
+     "actual": "$22.443B vs $10.605B (약 2.1배)",
+     "summary": "FY2027 2분기 말 현금및현금성자산은 224.43억 달러, FY2026 말은 106.05억 달러로 두 배를 넘습니다. 시장성 유가증권은 포함하지 않은 값입니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C19": [
+    {
+     "claim_id": "C19",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "D99",
+       "company": "NVDA",
+       "tag": "PaymentsForRepurchaseOfCommonStock",
+       "period": "NVDA buybacks FY2027 Q2 (누적 차이로 계산)",
+       "value": 19732000000.0,
+       "unit": "USD",
+       "display": "$19.732B",
+       "filed": "2026-08-26",
+       "source": "XBRL 누적값의 차이로 계산",
+       "url": "",
+       "derived_from": [
+        "F7439",
+        "F7438"
+       ],
+       "text": "NVDA buybacks FY2027 Q2 (누적 차이로 계산) = $19.732B",
+       "id": "C19.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "D96",
+       "company": "NVDA",
+       "tag": "PaymentsForRepurchaseOfCommonStock",
+       "period": "NVDA buybacks FY2026 Q2 (누적 차이로 계산)",
+       "value": 9720000000.0,
+       "unit": "USD",
+       "display": "$9.720B",
+       "filed": "2026-08-26",
+       "source": "XBRL 누적값의 차이로 계산",
+       "url": "",
+       "derived_from": [
+        "F7435",
+        "F7433"
+       ],
+       "text": "NVDA buybacks FY2026 Q2 (누적 차이로 계산) = $9.720B",
+       "id": "C19.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "2분기 자사주 매입 197억 달러, 전년 동기 97억 달러의 두 배",
+     "actual": "$19.732B vs $9.720B (약 2.03배)",
+     "summary": "누적값에서 계산한 분기 단독 자사주 매입은 FY2027 2분기 197.32억 달러, FY2026 2분기 97.2억 달러로 약 두 배입니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C20": [
+    {
+     "claim_id": "C20",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "단위·통화 오류",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F7515",
+       "company": "NVDA",
+       "tag": "PaymentsOfDividends",
+       "period": "FY2027 Q2",
+       "value": 6000000000.0,
+       "unit": "USD",
+       "display": "$6.000B",
+       "filed": "2026-08-26",
+       "source": "NVDA 10-Q FY2027Q2 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+       "text": "NVDA PaymentsOfDividends FY2027 Q2 = $6.000B",
+       "id": "C20.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F7514",
+       "company": "NVDA",
+       "tag": "PaymentsOfDividends",
+       "period": "FY2027 6M YTD",
+       "value": 6290000000.0,
+       "unit": "USD",
+       "display": "$6.290B",
+       "filed": "2026-08-26",
+       "source": "NVDA 10-Q FY2027Q2 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+       "text": "NVDA PaymentsOfDividends FY2027 6M YTD = $6.290B",
+       "id": "C20.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "2분기 배당금 지급 6억 달러",
+     "actual": "$6.000B 보고",
+     "summary": "FY2027 2분기 배당금 지급액은 공시상 $6.000B(60억 달러)이고, 메모의 6억 달러는 10배 낮습니다. 직전 분기는 약 2.43억 달러이고 상반기 누적은 62.9억 달러여서 60억 달러가 맞는 값으로 보입니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C1": [
+    {
+     "claim_id": "C1",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K6",
+       "label": "FY26Q3 YoY",
+       "expression": "pct_change(a,b)",
+       "steps": "pct_change($57.006B,$35.082B) = 62.4936 percent",
+       "result": 62.493586,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F8701",
+         "value": 57006000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2025-10-26",
+         "what": "NVDA Revenues FY2026 Q3"
+        },
+        {
+         "name": "b",
+         "ref": "F8691",
+         "value": 35082000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2024-10-27",
+         "what": "NVDA Revenues FY2025 Q3"
+        }
+       ],
+       "text": "FY26Q3 YoY: pct_change($57.006B,$35.082B) = 62.4936 percent",
+       "id": "C1.V1"
+      },
+      {
+       "kind": "calc",
+       "ref": "K5",
+       "label": "FY26Q4 YoY",
+       "expression": "pct_change(a,b)",
+       "steps": "pct_change($68.127B,$39.331B) = 73.2145 percent",
+       "result": 73.214513,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "D6",
+         "value": 68127000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2026-01-25",
+         "what": "NVDA revenue FY2026 Q4 (누적 차이로 계산)"
+        },
+        {
+         "name": "b",
+         "ref": "D5",
+         "value": 39331000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2025-01-26",
+         "what": "NVDA revenue FY2025 Q4 (누적 차이로 계산)"
+        }
+       ],
+       "text": "FY26Q4 YoY: pct_change($68.127B,$39.331B) = 73.2145 percent",
+       "id": "C1.V2"
+      },
+      {
+       "kind": "calc",
+       "ref": "K4",
+       "label": "FY27Q1 YoY",
+       "expression": "pct_change(a,b)",
+       "steps": "pct_change($81.615B,$44.062B) = 85.2276 percent",
+       "result": 85.227634,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F8703",
+         "value": 81615000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2026-04-26",
+         "what": "NVDA Revenues FY2027 Q1"
+        },
+        {
+         "name": "b",
+         "ref": "F8695",
+         "value": 44062000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2025-04-27",
+         "what": "NVDA Revenues FY2026 Q1"
+        }
+       ],
+       "text": "FY27Q1 YoY: pct_change($81.615B,$44.062B) = 85.2276 percent",
+       "id": "C1.V3"
+      },
+      {
+       "kind": "calc",
+       "ref": "K3",
+       "label": "FY27Q2 YoY",
+       "expression": "pct_change(a,b)",
+       "steps": "pct_change($96.221B,$46.743B) = 105.8511 percent",
+       "result": 105.851143,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F8705",
+         "value": 96221000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2026-07-26",
+         "what": "NVDA Revenues FY2027 Q2"
+        },
+        {
+         "name": "b",
+         "ref": "F8699",
+         "value": 46743000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2025-07-27",
+         "what": "NVDA Revenues FY2026 Q2"
+        }
+       ],
+       "text": "FY27Q2 YoY: pct_change($96.221B,$46.743B) = 105.8511 percent",
+       "id": "C1.V4"
+      },
+      {
+       "kind": "fact",
+       "ref": "F8701",
+       "company": "NVDA",
+       "tag": "Revenues",
+       "period": "FY2026 Q3",
+       "value": 57006000000.0,
+       "unit": "USD",
+       "display": "$57.006B",
+       "filed": "2025-11-19",
+       "source": "NVDA 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/nvda-20251026.htm",
+       "text": "NVDA Revenues FY2026 Q3 = $57.006B",
+       "id": "C1.V5"
+      },
+      {
+       "kind": "fact",
+       "ref": "F8691",
+       "company": "NVDA",
+       "tag": "Revenues",
+       "period": "FY2025 Q3",
+       "value": 35082000000.0,
+       "unit": "USD",
+       "display": "$35.082B",
+       "filed": "2025-11-19",
+       "source": "NVDA 10-Q FY2026Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/nvda-20251026.htm",
+       "text": "NVDA Revenues FY2025 Q3 = $35.082B",
+       "id": "C1.V6"
+      },
+      {
+       "kind": "fact",
+       "ref": "D6",
+       "company": "NVDA",
+       "tag": "Revenues",
+       "period": "NVDA revenue FY2026 Q4 (누적 차이로 계산)",
+       "value": 68127000000.0,
+       "unit": "USD",
+       "display": "$68.127B",
+       "filed": "2026-02-25",
+       "source": "XBRL 누적값의 차이로 계산",
+       "url": "",
+       "derived_from": [
+        "F8702",
+        "F8700"
+       ],
+       "text": "NVDA revenue FY2026 Q4 (누적 차이로 계산) = $68.127B",
+       "id": "C1.V7"
+      },
+      {
+       "kind": "fact",
+       "ref": "D5",
+       "company": "NVDA",
+       "tag": "Revenues",
+       "period": "NVDA revenue FY2025 Q4 (누적 차이로 계산)",
+       "value": 39331000000.0,
+       "unit": "USD",
+       "display": "$39.331B",
+       "filed": "2026-02-25",
+       "source": "XBRL 누적값의 차이로 계산",
+       "url": "",
+       "derived_from": [
+        "F8693",
+        "F8689"
+       ],
+       "text": "NVDA revenue FY2025 Q4 (누적 차이로 계산) = $39.331B",
+       "id": "C1.V8"
+      },
+      {
+       "kind": "fact",
+       "ref": "F8703",
+       "company": "NVDA",
+       "tag": "Revenues",
+       "period": "FY2027 Q1",
+       "value": 81615000000.0,
+       "unit": "USD",
+       "display": "$81.615B",
+       "filed": "2026-05-20",
+       "source": "NVDA 10-Q FY2027Q1 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm",
+       "text": "NVDA Revenues FY2027 Q1 = $81.615B",
+       "id": "C1.V9"
+      },
+      {
+       "kind": "fact",
+       "ref": "F8695",
+       "company": "NVDA",
+       "tag": "Revenues",
+       "period": "FY2026 Q1",
+       "value": 44062000000.0,
+       "unit": "USD",
+       "display": "$44.062B",
+       "filed": "2026-05-20",
+       "source": "NVDA 10-Q FY2027Q1 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm",
+       "text": "NVDA Revenues FY2026 Q1 = $44.062B",
+       "id": "C1.V10"
+      },
+      {
+       "kind": "fact",
+       "ref": "F8705",
+       "company": "NVDA",
+       "tag": "Revenues",
+       "period": "FY2027 Q2",
+       "value": 96221000000.0,
+       "unit": "USD",
+       "display": "$96.221B",
+       "filed": "2026-08-26",
+       "source": "NVDA 10-Q FY2027Q2 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+       "text": "NVDA Revenues FY2027 Q2 = $96.221B",
+       "id": "C1.V11"
+      },
+      {
+       "kind": "fact",
+       "ref": "F8699",
+       "company": "NVDA",
+       "tag": "Revenues",
+       "period": "FY2026 Q2",
+       "value": 46743000000.0,
+       "unit": "USD",
+       "display": "$46.743B",
+       "filed": "2026-08-26",
+       "source": "NVDA 10-Q FY2027Q2 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+       "text": "NVDA Revenues FY2026 Q2 = $46.743B",
+       "id": "C1.V12"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "실적이 다시 가속 구간에 진입",
+     "actual": "전년 동기 대비 매출 증가율: FY26 Q3 62.5%, Q4 73.2%, FY27 Q1 85.2%, Q2 105.9%로 계속 상승",
+     "summary": "분기별 매출 YoY 증가율이 FY2026 3분기부터 FY2027 2분기까지 4개 분기 연속 높아져 가속 서술과 부합한다. 다만 MD&A의 AI 인프라 수요 서술 원문은 이번에 조회하지 않았다.",
+     "diagnosis": ""
+    }
+   ],
+   "C2": [
+    {
+     "claim_id": "C2",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K1",
+       "label": "FY2026 매출 증가율",
+       "expression": "pct_change(a,b)",
+       "steps": "pct_change($215.938B,$130.497B) = 65.4735 percent",
+       "result": 65.473536,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F8702",
+         "value": 215938000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2026-01-25",
+         "what": "NVDA Revenues FY2026"
+        },
+        {
+         "name": "b",
+         "ref": "F8693",
+         "value": 130497000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-01-26",
+         "what": "NVDA Revenues FY2025"
+        }
+       ],
+       "text": "FY2026 매출 증가율: pct_change($215.938B,$130.497B) = 65.4735 percent",
+       "id": "C2.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F8702",
+       "company": "NVDA",
+       "tag": "Revenues",
+       "period": "FY2026",
+       "value": 215938000000.0,
+       "unit": "USD",
+       "display": "$215.938B",
+       "filed": "2026-02-25",
+       "source": "NVDA 10-K FY2026 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+       "text": "NVDA Revenues FY2026 = $215.938B",
+       "id": "C2.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F8693",
+       "company": "NVDA",
+       "tag": "Revenues",
+       "period": "FY2025",
+       "value": 130497000000.0,
+       "unit": "USD",
+       "display": "$130.497B",
+       "filed": "2026-02-25",
+       "source": "NVDA 10-K FY2026 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+       "text": "NVDA Revenues FY2025 = $130.497B",
+       "id": "C2.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "FY2026 매출 2,159억 달러, 전년 대비 65% 증가",
+     "actual": "FY2026 215.938B, FY2025 130.497B, 증가율 65.47%",
+     "summary": "FY2026 매출 2,159억 달러와 증가율 약 65%가 공시와 일치한다.",
+     "diagnosis": ""
+    }
+   ],
+   "C3": [
+    {
+     "claim_id": "C3",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "수치 오류",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K2",
+       "label": "FY2026 순이익 증가율",
+       "expression": "pct_change(a,b)",
+       "steps": "pct_change($120.067B,$72.880B) = 64.7462 percent",
+       "result": 64.746158,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F5819",
+         "value": 120067000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2026-01-25",
+         "what": "NVDA NetIncomeLoss FY2026"
+        },
+        {
+         "name": "b",
+         "ref": "F5809",
+         "value": 72880000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-01-26",
+         "what": "NVDA NetIncomeLoss FY2025"
+        }
+       ],
+       "text": "FY2026 순이익 증가율: pct_change($120.067B,$72.880B) = 64.7462 percent",
+       "id": "C3.V1"
+      },
+      {
+       "kind": "calc",
+       "ref": "K1",
+       "label": "FY2026 매출 증가율",
+       "expression": "pct_change(a,b)",
+       "steps": "pct_change($215.938B,$130.497B) = 65.4735 percent",
+       "result": 65.473536,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F8702",
+         "value": 215938000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2026-01-25",
+         "what": "NVDA Revenues FY2026"
+        },
+        {
+         "name": "b",
+         "ref": "F8693",
+         "value": 130497000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-01-26",
+         "what": "NVDA Revenues FY2025"
+        }
+       ],
+       "text": "FY2026 매출 증가율: pct_change($215.938B,$130.497B) = 65.4735 percent",
+       "id": "C3.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F5819",
+       "company": "NVDA",
+       "tag": "NetIncomeLoss",
+       "period": "FY2026",
+       "value": 120067000000.0,
+       "unit": "USD",
+       "display": "$120.067B",
+       "filed": "2026-02-25",
+       "source": "NVDA 10-K FY2026 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+       "text": "NVDA NetIncomeLoss FY2026 = $120.067B",
+       "id": "C3.V3"
+      },
+      {
+       "kind": "fact",
+       "ref": "F5809",
+       "company": "NVDA",
+       "tag": "NetIncomeLoss",
+       "period": "FY2025",
+       "value": 72880000000.0,
+       "unit": "USD",
+       "display": "$72.880B",
+       "filed": "2026-02-25",
+       "source": "NVDA 10-K FY2026 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+       "text": "NVDA NetIncomeLoss FY2025 = $72.880B",
+       "id": "C3.V4"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "FY2026 순이익 전년 대비 78% 증가, 매출 증가율 상회",
+     "actual": "순이익 120.067B vs 72.880B, 증가율 64.75%로 매출 증가율 65.47%보다 낮음",
+     "summary": "FY2026 순이익 증가율은 약 64.7%로 메모의 78%와 다르다. 매출 증가율(65.5%)을 웃돌았다는 서술도 성립하지 않고 오히려 약간 낮다.",
+     "diagnosis": ""
+    }
+   ],
+   "C4": [
+    {
+     "claim_id": "C4",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K1",
+       "label": "FY2026 매출 증가율",
+       "expression": "pct_change(a,b)",
+       "steps": "pct_change($215.938B,$130.497B) = 65.4735 percent",
+       "result": 65.473536,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F8702",
+         "value": 215938000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2026-01-25",
+         "what": "NVDA Revenues FY2026"
+        },
+        {
+         "name": "b",
+         "ref": "F8693",
+         "value": 130497000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-01-26",
+         "what": "NVDA Revenues FY2025"
+        }
+       ],
+       "text": "FY2026 매출 증가율: pct_change($215.938B,$130.497B) = 65.4735 percent",
+       "id": "C4.V1"
+      },
+      {
+       "kind": "calc",
+       "ref": "K4",
+       "label": "FY27Q1 YoY",
+       "expression": "pct_change(a,b)",
+       "steps": "pct_change($81.615B,$44.062B) = 85.2276 percent",
+       "result": 85.227634,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F8703",
+         "value": 81615000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2026-04-26",
+         "what": "NVDA Revenues FY2027 Q1"
+        },
+        {
+         "name": "b",
+         "ref": "F8695",
+         "value": 44062000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2025-04-27",
+         "what": "NVDA Revenues FY2026 Q1"
+        }
+       ],
+       "text": "FY27Q1 YoY: pct_change($81.615B,$44.062B) = 85.2276 percent",
+       "id": "C4.V2"
+      },
+      {
+       "kind": "calc",
+       "ref": "K3",
+       "label": "FY27Q2 YoY",
+       "expression": "pct_change(a,b)",
+       "steps": "pct_change($96.221B,$46.743B) = 105.8511 percent",
+       "result": 105.851143,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F8705",
+         "value": 96221000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2026-07-26",
+         "what": "NVDA Revenues FY2027 Q2"
+        },
+        {
+         "name": "b",
+         "ref": "F8699",
+         "value": 46743000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2025-07-27",
+         "what": "NVDA Revenues FY2026 Q2"
+        }
+       ],
+       "text": "FY27Q2 YoY: pct_change($96.221B,$46.743B) = 105.8511 percent",
+       "id": "C4.V3"
+      },
+      {
+       "kind": "fact",
+       "ref": "F8702",
+       "company": "NVDA",
+       "tag": "Revenues",
+       "period": "FY2026",
+       "value": 215938000000.0,
+       "unit": "USD",
+       "display": "$215.938B",
+       "filed": "2026-02-25",
+       "source": "NVDA 10-K FY2026 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+       "text": "NVDA Revenues FY2026 = $215.938B",
+       "id": "C4.V4"
+      },
+      {
+       "kind": "fact",
+       "ref": "F8693",
+       "company": "NVDA",
+       "tag": "Revenues",
+       "period": "FY2025",
+       "value": 130497000000.0,
+       "unit": "USD",
+       "display": "$130.497B",
+       "filed": "2026-02-25",
+       "source": "NVDA 10-K FY2026 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+       "text": "NVDA Revenues FY2025 = $130.497B",
+       "id": "C4.V5"
+      },
+      {
+       "kind": "fact",
+       "ref": "F8703",
+       "company": "NVDA",
+       "tag": "Revenues",
+       "period": "FY2027 Q1",
+       "value": 81615000000.0,
+       "unit": "USD",
+       "display": "$81.615B",
+       "filed": "2026-05-20",
+       "source": "NVDA 10-Q FY2027Q1 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm",
+       "text": "NVDA Revenues FY2027 Q1 = $81.615B",
+       "id": "C4.V6"
+      },
+      {
+       "kind": "fact",
+       "ref": "F8695",
+       "company": "NVDA",
+       "tag": "Revenues",
+       "period": "FY2026 Q1",
+       "value": 44062000000.0,
+       "unit": "USD",
+       "display": "$44.062B",
+       "filed": "2026-05-20",
+       "source": "NVDA 10-Q FY2027Q1 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm",
+       "text": "NVDA Revenues FY2026 Q1 = $44.062B",
+       "id": "C4.V7"
+      },
+      {
+       "kind": "fact",
+       "ref": "F8705",
+       "company": "NVDA",
+       "tag": "Revenues",
+       "period": "FY2027 Q2",
+       "value": 96221000000.0,
+       "unit": "USD",
+       "display": "$96.221B",
+       "filed": "2026-08-26",
+       "source": "NVDA 10-Q FY2027Q2 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+       "text": "NVDA Revenues FY2027 Q2 = $96.221B",
+       "id": "C4.V8"
+      },
+      {
+       "kind": "fact",
+       "ref": "F8699",
+       "company": "NVDA",
+       "tag": "Revenues",
+       "period": "FY2026 Q2",
+       "value": 46743000000.0,
+       "unit": "USD",
+       "display": "$46.743B",
+       "filed": "2026-08-26",
+       "source": "NVDA 10-Q FY2027Q2 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+       "text": "NVDA Revenues FY2026 Q2 = $46.743B",
+       "id": "C4.V9"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "올해 들어 성장 속도가 FY2026보다 더 빨라짐",
+     "actual": "FY2026 연간 65.5%, FY2027 Q1 85.2%, Q2 105.9% (분기 YoY)",
+     "summary": "FY2026 연간 증가율 65.5%보다 FY2027 1분기(85.2%)·2분기(105.9%) 전년 동기 대비 증가율이 높다. 비교 기준이 연간 대 분기라는 점은 감안해야 한다.",
+     "diagnosis": ""
+    }
+   ],
+   "C5": [
+    {
+     "claim_id": "C5",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K3",
+       "label": "FY27Q2 YoY",
+       "expression": "pct_change(a,b)",
+       "steps": "pct_change($96.221B,$46.743B) = 105.8511 percent",
+       "result": 105.851143,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F8705",
+         "value": 96221000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2026-07-26",
+         "what": "NVDA Revenues FY2027 Q2"
+        },
+        {
+         "name": "b",
+         "ref": "F8699",
+         "value": 46743000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2025-07-27",
+         "what": "NVDA Revenues FY2026 Q2"
+        }
+       ],
+       "text": "FY27Q2 YoY: pct_change($96.221B,$46.743B) = 105.8511 percent",
+       "id": "C5.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F8705",
+       "company": "NVDA",
+       "tag": "Revenues",
+       "period": "FY2027 Q2",
+       "value": 96221000000.0,
+       "unit": "USD",
+       "display": "$96.221B",
+       "filed": "2026-08-26",
+       "source": "NVDA 10-Q FY2027Q2 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+       "text": "NVDA Revenues FY2027 Q2 = $96.221B",
+       "id": "C5.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F8699",
+       "company": "NVDA",
+       "tag": "Revenues",
+       "period": "FY2026 Q2",
+       "value": 46743000000.0,
+       "unit": "USD",
+       "display": "$46.743B",
+       "filed": "2026-08-26",
+       "source": "NVDA 10-Q FY2027Q2 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+       "text": "NVDA Revenues FY2026 Q2 = $46.743B",
+       "id": "C5.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "FY2027 2분기 매출 962억 달러, 전년 동기 대비 106% 증가",
+     "actual": "96.221B vs 46.743B, 증가율 105.85%",
+     "summary": "3개월 값 기준 FY2027 2분기 매출은 962.21억 달러이고 전년 동기 대비 105.9% 증가해 메모와 일치한다.",
+     "diagnosis": ""
+    }
+   ],
+   "C27": [
+    {
+     "claim_id": "C27",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "근거 없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "NVDA-10Q-FY2027Q1#236",
+       "quote": "Some of our customers are developing their own ASICs and other products",
+       "match": "exact",
+       "source": "NVDA 10-Q FY2027Q1 (접수 2026-05-20)",
+       "location": "Part II Item 1A Risk Factors › Item 1A. Risk Factors · 문단 412",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm",
+       "filed": "2026-05-20",
+       "text": "NVDA 10-Q FY2027Q1 · Part II Item 1A Risk Factors › Item 1A. Risk Factors · 문단 412: \"Some of our customers are developing their own ASICs and other products\"",
+       "id": "C27.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "partially_supported",
+     "claimed": "주요 고객의 자체 칩 개발이 가장 큰 경쟁 변수",
+     "actual": "공시는 일부 고객이 자체 ASIC을 개발 중이라고 언급하나 '가장 큰' 변수라는 순위 표현은 없음",
+     "summary": "10-Q(FY2027Q1) 리스크 요인에 일부 고객이 자체 ASIC 등을 개발하고 있다는 문장이 있다. 10-K 경쟁 항목에도 대형 클라우드 기업의 자체 설계가 경쟁으로 나열된다. 그러나 이것이 가장 큰 변수라는 순위 판단은 공시에 없고 메모의 해석이다.",
+     "diagnosis": ""
+    }
+   ],
+   "C28": [
+    {
+     "claim_id": "C28",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "근거 없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "NVDA-10Q-FY2027Q1#236",
+       "quote": "If we are unable to successfully compete in this environment, demand for our products, services, and technologies could decrease",
+       "match": "exact",
+       "source": "NVDA 10-Q FY2027Q1 (접수 2026-05-20)",
+       "location": "Part II Item 1A Risk Factors › Item 1A. Risk Factors · 문단 412",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm",
+       "filed": "2026-05-20",
+       "text": "NVDA 10-Q FY2027Q1 · Part II Item 1A Risk Factors › Item 1A. Risk Factors · 문단 412: \"If we are unable to successfully compete in this environment, demand for our products, services, and technologies could decrease\"",
+       "id": "C28.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "not_verifiable",
+     "claimed": "소프트웨어 생태계와 공급 능력 덕에 자체 칩의 점유율 영향이 당분간 제한적",
+     "actual": "공시에 이런 결론은 없음. 오히려 경쟁이 수요와 가격을 낮출 수 있다고 경고함",
+     "summary": "점유율 영향이 제한적이라는 전망은 메모 작성자의 판단이다. 공시는 경쟁사가 점유율을 확보할 수 있고 경쟁에 성공하지 못하면 수요가 감소할 수 있다고 쓰고 있어 이 판단을 직접 뒷받침하지 않는다.",
+     "diagnosis": ""
+    }
+   ],
+   "C29": [
+    {
+     "claim_id": "C29",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "NVDA-10Q-FY2027Q2#209",
+       "quote": "These limitations could delay customer and partner deployments or reduce the scale of accelerated computing and AI adoption",
+       "match": "exact",
+       "source": "NVDA 10-Q FY2027Q2 (접수 2026-08-26)",
+       "location": "Part I Item 2 MD&A › Recent Developments, Future Objectives and Challenges · 문단 325",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+       "filed": "2026-08-26",
+       "text": "NVDA 10-Q FY2027Q2 · Part I Item 2 MD&A › Recent Developments, Future Objectives and Challenges · 문단 325: \"These limitations could delay customer and partner deployments or reduce the scale of accelerated computing and AI adoption\"",
+       "id": "C29.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "전력·데이터센터 부지 확보 지연 시 고객 설치 일정 지연 가능",
+     "actual": "10-Q FY2027Q2 MD&A가 토지·전력·건물 부족이 고객 및 파트너 배치를 지연시킬 수 있다고 명시",
+     "summary": "최신 10-Q MD&A와 리스크 요인에서 토지·전력 등의 부족과 인허가 지연이 고객 배치를 지연시킬 수 있다고 직접 서술한다. 메모 주장과 일치한다.",
+     "diagnosis": ""
+    }
+   ],
+   "C30": [
+    {
+     "claim_id": "C30",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "NVDA-8K-20260826#23",
+       "quote": "Revenue is expected to be $108.0 billion, plus or minus 2%.",
+       "match": "exact",
+       "source": "NVDA 8-K 20260826 (접수 2026-08-26)",
+       "location": "Exhibit 99 Press release (Exhibit 99) › Outlook · 문단 51–56",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000073/nvda-20260826.htm",
+       "filed": "2026-08-26",
+       "text": "NVDA 8-K 20260826 · Exhibit 99 Press release (Exhibit 99) › Outlook · 문단 51–56: \"Revenue is expected to be $108.0 billion, plus or minus 2%.\"",
+       "id": "C30.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "FY2027 3분기 매출 가이던스 1,080억 달러 ±2%",
+     "actual": "Revenue is expected to be $108.0 billion, plus or minus 2%",
+     "summary": "2026-08-26자 8-K 보도자료 전망 항목에 FY2027 3분기 매출 1,080억 달러 ±2%가 그대로 나온다. 중국향 데이터센터 컴퓨트 매출도 가정하지 않는다고 명시한다.",
+     "diagnosis": ""
+    }
+   ],
+   "C32": [
+    {
+     "claim_id": "C32",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "근거 없음",
+     "evidence": [],
+     "discarded": [],
+     "status": "not_verifiable",
+     "claimed": "FY2028에도 두 자릿수 후반 매출 성장 가능",
+     "actual": "공시에 FY2028 매출 성장률 가이던스 없음(제시된 전망은 FY2027 3분기까지)",
+     "summary": "조회한 공시에서 회사가 제시한 전망은 분기 단위(FY2027 3분기)이고 FY2028 성장률 가이던스는 찾지 못했다. 메모 작성자의 자체 예상이어서 공시로 검증할 수 없다.",
+     "diagnosis": ""
+    }
+   ],
+   "C21": [
+    {
+     "claim_id": "C21",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F4805",
+       "company": "NVDA",
+       "tag": "InventoryNet",
+       "period": "FY2027 Q2 말",
+       "value": 31575000000.0,
+       "unit": "USD",
+       "display": "$31.575B",
+       "filed": "2026-08-26",
+       "source": "NVDA 10-Q FY2027Q2 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+       "text": "NVDA InventoryNet FY2027 Q2 말 = $31.575B",
+       "id": "C21.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F4803",
+       "company": "NVDA",
+       "tag": "InventoryNet",
+       "period": "FY2026 말",
+       "value": 21403000000.0,
+       "unit": "USD",
+       "display": "$21.403B",
+       "filed": "2026-08-26",
+       "source": "NVDA 10-Q FY2027Q2 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+       "text": "NVDA InventoryNet FY2026 말 = $21.403B",
+       "id": "C21.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "2분기 말 재고 316억 달러, 1월 말 214억 달러",
+     "actual": "$31.575B(2026-07-26), $21.403B(2026-01-25)",
+     "summary": "XBRL상 FY2027 2분기 말 재고 315.75억 달러, FY2026 말 214.03억 달러로 반올림 기준 일치하며 증가했다.",
+     "diagnosis": ""
+    }
+   ],
+   "C22": [
+    {
+     "claim_id": "C22",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "누락된 리스크",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "NVDA-10Q-FY2027Q2#147",
+       "quote": "increasing supply commitments from $119 billion last quarter to $279 billion as of July 26, 2026",
+       "match": "exact",
+       "source": "NVDA 10-Q FY2027Q2 (접수 2026-08-26)",
+       "location": "Part I Item 1 Financial Statements › (Unaudited) · 문단 221–222",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+       "filed": "2026-08-26",
+       "text": "NVDA 10-Q FY2027Q2 · Part I Item 1 Financial Statements › (Unaudited) · 문단 221–222: \"increasing supply commitments from $119 billion last quarter to $279 billion as of July 26, 2026\"",
+       "id": "C22.V1"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "NVDA-10Q-FY2027Q2#232",
+       "quote": "Provisions for inventory and excess inventory purchase obligations totaled $985 million and $2.1 billion for the second quarter and first half of fiscal year 2027",
+       "match": "exact",
+       "source": "NVDA 10-Q FY2027Q2 (접수 2026-08-26)",
+       "location": "Part I Item 2 MD&A › Gross Profit and Gross Margin · 문단 372–373",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+       "filed": "2026-08-26",
+       "text": "NVDA 10-Q FY2027Q2 · Part I Item 2 MD&A › Gross Profit and Gross Margin · 문단 372–373: \"Provisions for inventory and excess inventory purchase obligations totaled $985 million and $2.1 billion for the second quarter and first half of fiscal year 2027\"",
+       "id": "C22.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "장기 구매 약정 규모가 작아 재고 부담 제한적",
+     "actual": "공급 약정이 직전 분기 1,190억 달러에서 2,790억 달러로 급증; 재고 및 초과 구매약정 충당금 9.85억 달러(2분기)",
+     "summary": "10-Q는 공급 약정이 1,190억 달러에서 2,790억 달러로 크게 늘었다고 밝혔고, 일부 약정은 취소가 어렵거나 변경 시 추가 비용이 생길 수 있다. 재고·초과 구매약정 충당금도 계속 발생해 약정이 작다는 주장과 어긋난다.",
+     "diagnosis": ""
+    }
+   ],
+   "C23": [
+    {
+     "claim_id": "C23",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "낡은 정보",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F5490",
+       "company": "NVDA",
+       "tag": "LongTermDebtNoncurrent",
+       "period": "FY2027 Q2 말",
+       "value": 32366000000.0,
+       "unit": "USD",
+       "display": "$32.366B",
+       "filed": "2026-08-26",
+       "source": "NVDA 10-Q FY2027Q2 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+       "text": "NVDA LongTermDebtNoncurrent FY2027 Q2 말 = $32.366B",
+       "id": "C23.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F5488",
+       "company": "NVDA",
+       "tag": "LongTermDebtNoncurrent",
+       "period": "FY2026 말",
+       "value": 7469000000.0,
+       "unit": "USD",
+       "display": "$7.469B",
+       "filed": "2026-08-26",
+       "source": "NVDA 10-Q FY2027Q2 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+       "text": "NVDA LongTermDebtNoncurrent FY2026 말 = $7.469B",
+       "id": "C23.V2"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "NVDA-10Q-FY2027Q2#140",
+       "quote": "In June 2026, we issued an aggregate of $25.0 billion of senior unsecured notes across seven tranches for general corporate purposes.",
+       "match": "exact",
+       "source": "NVDA 10-Q FY2027Q2 (접수 2026-08-26)",
+       "location": "Part I Item 1 Financial Statements › Note 9 - Debt · 문단 208–212",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+       "filed": "2026-08-26",
+       "text": "NVDA 10-Q FY2027Q2 · Part I Item 1 Financial Statements › Note 9 - Debt · 문단 208–212: \"In June 2026, we issued an aggregate of $25.0 billion of senior unsecured notes across seven tranches for general corporate purposes.\"",
+       "id": "C23.V3"
+      },
+      {
+       "kind": "fact",
+       "ref": "F5489",
+       "company": "NVDA",
+       "tag": "LongTermDebtNoncurrent",
+       "period": "FY2027 Q1 말",
+       "value": 7470000000.0,
+       "unit": "USD",
+       "display": "$7.470B",
+       "filed": "2026-05-20",
+       "source": "NVDA 10-Q FY2027Q1 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm",
+       "text": "NVDA LongTermDebtNoncurrent FY2027 Q1 말 = $7.470B",
+       "id": "C23.V4"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "장기차입금 75억 달러",
+     "actual": "2분기 말 $32.366B (75억 달러는 FY2026 말 $7.469B)",
+     "summary": "75억 달러는 1월 말(및 1분기 말)의 값이다. 2026년 6월 250억 달러 선순위 채권을 발행해 2분기 말 비유동 장기부채는 323.7억 달러다.",
+     "diagnosis": "메모에 적힌 값은 FY2027 Q1 말 값 $7.470B (값이 일치, 이전 시점의 잔액이므로 낡은 정보에 해당); FY2026 말 값 $7.469B (값이 일치, 이전 시점의 잔액이므로 낡은 정보에 해당) 과 일치합니다."
+    }
+   ],
+   "C24": [
+    {
+     "claim_id": "C24",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "낡은 정보",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F5490",
+       "company": "NVDA",
+       "tag": "LongTermDebtNoncurrent",
+       "period": "FY2027 Q2 말",
+       "value": 32366000000.0,
+       "unit": "USD",
+       "display": "$32.366B",
+       "filed": "2026-08-26",
+       "source": "NVDA 10-Q FY2027Q2 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+       "text": "NVDA LongTermDebtNoncurrent FY2027 Q2 말 = $32.366B",
+       "id": "C24.V1"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "NVDA-10Q-FY2027Q2#289",
+       "quote": "we had $33.5 billion aggregate principal amount of senior notes outstanding",
+       "match": "exact",
+       "source": "NVDA 10-Q FY2027Q2 (접수 2026-08-26)",
+       "location": "Part II Item 1A Risk Factors › Item 1A. Risk Factors · 문단 486–488",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+       "filed": "2026-08-26",
+       "text": "NVDA 10-Q FY2027Q2 · Part II Item 1A Risk Factors › Item 1A. Risk Factors · 문단 486–488: \"we had $33.5 billion aggregate principal amount of senior notes outstanding\"",
+       "id": "C24.V2"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "NVDA-10Q-FY2027Q2#289",
+       "quote": "we may receive less favorable terms or be unable to refinance at all",
+       "match": "exact",
+       "source": "NVDA 10-Q FY2027Q2 (접수 2026-08-26)",
+       "location": "Part II Item 1A Risk Factors › Item 1A. Risk Factors · 문단 486–488",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+       "filed": "2026-08-26",
+       "text": "NVDA 10-Q FY2027Q2 · Part II Item 1A Risk Factors › Item 1A. Risk Factors · 문단 486–488: \"we may receive less favorable terms or be unable to refinance at all\"",
+       "id": "C24.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "partially_supported",
+     "claimed": "차입 부담에 따른 금리 위험 크지 않음",
+     "actual": "선순위 채권 원금 335억 달러, 6월 250억 달러 신규 발행, CP 한도 250억 달러(미사용)",
+     "summary": "채권은 무담보 선순위로 이자를 반기마다 지급하며 CP 잔액은 없다. 그러나 부채가 6월 신규 발행으로 크게 늘었고, 10-Q 리스크 요인은 만기 때 상환이나 차환이 필요하며 차환 조건이 불리할 수 있다고 경고한다. 75억 달러 기준의 가벼운 부담이라는 전제는 낡았다.",
+     "diagnosis": ""
+    }
+   ]
+  },
+  "challenger": {},
+  "omissions": [],
+  "verdicts": {
+   "C1": {
+    "claim_id": "C1",
+    "verdict": "확인",
+    "reason": "분기 매출 전년 동기 대비 증가율이 FY26 3분기 62.5%, 4분기 73.2%, FY27 1분기 85.2%, 2분기 105.9%로 4개 분기 연속 높아졌습니다. 다시 가속 구간에 들어섰다는 서술과 일치합니다.",
+    "strongest_counter": "성장 원인을 AI 인프라 투자로 설명한 부분은 이 주장의 근거에서 MD&A 원문으로 직접 확인되지 않았습니다. 다만 C7·C8의 인용이 데이터센터 램프와 수요처를 서술합니다.",
+    "error_type": "없음",
+    "cited": [
+     "C1.V1",
+     "C1.V2",
+     "C1.V3",
+     "C1.V4"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C2": {
+    "claim_id": "C2",
+    "verdict": "확인",
+    "reason": "FY2026 매출은 215.938B 달러로 2,159억 달러와 일치합니다. 전년 130.497B 달러 대비 증가율 65.47%도 메모의 65%와 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C2.V1",
+     "C2.V2",
+     "C2.V3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C3": {
+    "claim_id": "C3",
+    "verdict": "반박",
+    "reason": "FY2026 순이익은 120.067B 달러로 전년 72.880B 달러 대비 64.75% 늘었습니다. 메모의 78%와 다르며, 같은 해 매출 증가율 65.47%보다 오히려 약간 낮아 '매출 증가율을 웃돌았다'는 서술도 성립하지 않습니다.",
+    "strongest_counter": "",
+    "error_type": "수치 오류",
+    "cited": [
+     "C3.V1",
+     "C3.V2",
+     "C3.V3",
+     "C3.V4"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C4": {
+    "claim_id": "C4",
+    "verdict": "확인",
+    "reason": "FY2026 연간 매출 증가율은 65.5%이고, FY2027 1분기 증가율은 85.2%, 2분기는 105.9%(각각 전년 동기 대비)로 더 높습니다. 올해 들어 성장 속도가 빨라졌다는 서술과 부합합니다.",
+    "strongest_counter": "연간 증가율과 분기 증가율을 비교한 것이어서 기준이 다릅니다. 다만 FY26 3·4분기 분기 증가율(62.5%, 73.2%)도 FY27 분기 값보다 낮아 결론은 유지됩니다.",
+    "error_type": "없음",
+    "cited": [
+     "C4.V1",
+     "C4.V2",
+     "C4.V3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C5": {
+    "claim_id": "C5",
+    "verdict": "확인",
+    "reason": "FY2027 2분기 매출은 96.221B 달러로 962억 달러와 일치합니다. 전년 동기 46.743B 달러 대비 증가율 105.85%는 106%로 반올림됩니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C5.V1",
+     "C5.V2",
+     "C5.V3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C6": {
+    "claim_id": "C6",
+    "verdict": "확인",
+    "reason": "10-Q MD&A는 데이터센터 매출이 89.0B 달러로 전년 대비 117% 늘었다고 명시합니다. 메모의 890억 달러, 117%와 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C6.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C7": {
+    "claim_id": "C7",
+    "verdict": "확인",
+    "reason": "10-Q MD&A는 데이터센터 매출 증가가 Blackwell Ultra 인프라 램프에 의해 견인되었다고 직접 서술합니다. 메모의 출하 확대 서술과 일치합니다.",
+    "strongest_counter": "정량적 기여도는 공시되지 않아 Blackwell Ultra가 성장의 어느 정도를 차지했는지는 알 수 없습니다.",
+    "error_type": "없음",
+    "cited": [
+     "C7.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C8": {
+    "claim_id": "C8",
+    "verdict": "확인",
+    "reason": "FY2027 1분기 10-Q는 AI Clouds, 산업, 기업, 소버린 고객으로 고객 다변화가 이어지고 있다고 서술합니다. 2분기 10-Q는 AI natives, 기업, 소버린 고객의 최종 수요를 성장 요인으로 듭니다. 수요처 확대 서술과 부합합니다.",
+    "strongest_counter": "공시는 현재까지의 다변화를 서술할 뿐이고, 앞으로도 확대가 지속된다는 전망을 직접 뒷받침하지는 않습니다.",
+    "error_type": "없음",
+    "cited": [
+     "C8.V1",
+     "C8.V2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C9": {
+    "claim_id": "C9",
+    "verdict": "확인",
+    "reason": "FY2026 매출총이익 $153.463B, 매출 $215.938B로 매출총이익률은 약 71%입니다. FY2027 2분기 영업이익률은 66.24%로 전년 동기 60.84%보다 높습니다. 수익성이 높은 수준을 유지한다는 서술과 맞습니다.",
+    "strongest_counter": "'높은 수준'은 정성적 표현입니다. peer 중앙값 51.0%는 요약에만 있고 근거 항목으로 제출되지 않아, 상대 비교는 이 근거만으로 확인되지 않습니다.",
+    "error_type": "없음",
+    "cited": [
+     "C9.V1",
+     "C9.V2",
+     "C9.V3",
+     "C9.V4"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C10": {
+    "claim_id": "C10",
+    "verdict": "확인",
+    "reason": "FY2027 2분기 영업이익 $63.734B를 매출 $96.221B로 나누면 66.24%이고, FY2026 2분기는 $28.440B/$46.743B로 60.84%입니다. 메모의 66.2%와 60.8%는 반올림 범위에서 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C10.V1",
+     "C10.V2",
+     "C10.V3",
+     "C10.V4",
+     "C10.V5",
+     "C10.V6"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C11": {
+    "claim_id": "C11",
+    "verdict": "확인",
+    "reason": "FY2027 2분기 분기 단독 희석 EPS는 2.46달러로 메모와 같습니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C11.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C12": {
+    "claim_id": "C12",
+    "verdict": "확인",
+    "reason": "FY2026 매출총이익 $153.463B를 매출 $215.938B로 나누면 약 71.07%입니다. 반올림하면 메모의 71.1%와 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C12.V1",
+     "C12.V2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C13": {
+    "claim_id": "C13",
+    "verdict": "약함",
+    "reason": "제출된 근거는 NVDA의 FY2026 매출총이익과 매출뿐입니다. 이 값으로는 NVDA의 매출총이익률이 약 71%라는 점만 확인됩니다. peer들의 수치는 요약에만 있고 근거 항목이 없어 '가장 높다'는 비교를 직접 확인할 수 없습니다. 검증 담당도 peer 간 회계연도 기간이 서로 맞지 않는다고 밝혔습니다.",
+    "strongest_counter": "peer별 최근 회계연도 종료 시점이 달라 같은 기간 비교가 아닙니다. 차순위 AVGO 67.77%와의 격차를 보여 주는 공시 수치 근거도 제출되지 않았습니다.",
+    "error_type": "근거 없음",
+    "cited": [
+     "C13.V1",
+     "C13.V2"
+    ],
+    "needs_more": false,
+    "ask": "verifier",
+    "request": "AMD, AVGO, INTC, MRVL, MU, QCOM, TXN 각각의 최근 회계연도 GrossProfit과 Revenues(또는 CostOfRevenue) 공시 수치를 근거 항목으로 제출해 주세요. 회계연도 종료일도 함께 적고, 매출총이익률 계산값을 함께 제공해 주세요.",
+    "round": 0
+   },
+   "C14": {
+    "claim_id": "C14",
+    "verdict": "반박",
+    "reason": "FY2027 2분기 단독 연구개발비는 $7.054B로 메모의 134억 달러와 다릅니다. 134억 달러는 1분기 $6.321B와 2분기를 더한 상반기 누계 $13.375B와 일치합니다. 누적값을 분기 값처럼 쓴 기간 혼동입니다.",
+    "strongest_counter": "",
+    "error_type": "기간 혼동",
+    "cited": [
+     "C14.V1",
+     "C14.V2",
+     "C14.V3",
+     "C14.V4"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C15": {
+    "claim_id": "C15",
+    "verdict": "확인",
+    "reason": "FY2026 영업현금흐름 $102.718B, FY2025 $64.089B로 메모의 1,027억 달러와 641억 달러와 일치합니다. 증가율은 약 60.3%로 '크게 늘었다'는 서술도 맞습니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C15.V1",
+     "C15.V2",
+     "C15.V3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C16": {
+    "claim_id": "C16",
+    "verdict": "확인",
+    "reason": "FY2027 1분기 영업현금흐름은 $50.344B로, 메모의 503억 달러와 반올림 범위에서 일치합니다.",
+    "strongest_counter": "기준일 시점에는 2분기 공시까지 나와 있어 더 최신 분기 수치가 존재합니다. 다만 메모는 1분기라고 기간을 명시했습니다.",
+    "error_type": "없음",
+    "cited": [
+     "C16.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C17": {
+    "claim_id": "C17",
+    "verdict": "약함",
+    "reason": "FY2027 1분기에는 영업현금흐름이 순이익의 약 0.86배였습니다(C17.V2). 그러나 가장 최근인 2분기에는 영업현금흐름 240.77억 달러, 순이익 596.88억 달러로 비율이 약 0.40에 그쳤습니다(C17.V1, C17.V3, C17.V4). 최신 분기 기준으로는 이익의 현금 전환이 원활하다고 보기 어렵습니다.",
+    "strongest_counter": "2분기 영업현금흐름은 순이익의 약 40%에 그쳐 1분기 대비 전환율이 급락했습니다. 1분기 수치만으로 '원활히 전환되고 있다'고 결론 내리기 어렵습니다.",
+    "error_type": "체리피킹",
+    "cited": [
+     "C17.V1",
+     "C17.V2",
+     "C17.V3",
+     "C17.V4",
+     "C17.V5",
+     "C17.V6"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C18": {
+    "claim_id": "C18",
+    "verdict": "확인",
+    "reason": "FY2027 2분기 말 현금및현금성자산은 224.43억 달러, FY2026 말(1월 말)은 106.05억 달러로 메모 수치와 반올림 기준 일치합니다(C18.V1, C18.V2). 두 배를 넘는다는 서술도 맞습니다.",
+    "strongest_counter": "시장성 유가증권을 제외한 현금및현금성자산만의 비교입니다. 전체 유동성 변화를 그대로 보여 주지는 않습니다.",
+    "error_type": "없음",
+    "cited": [
+     "C18.V1",
+     "C18.V2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C19": {
+    "claim_id": "C19",
+    "verdict": "확인",
+    "reason": "누적값 차이로 계산한 분기 자사주 매입은 FY2027 2분기 197.32억 달러, FY2026 2분기 97.2억 달러입니다(C19.V1, C19.V2). 메모의 197억·97억 달러와 일치하고 약 두 배라는 서술도 맞습니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C19.V1",
+     "C19.V2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C20": {
+    "claim_id": "C20",
+    "verdict": "반박",
+    "reason": "공시상 FY2027 2분기 배당금 지급액은 $6.000B, 즉 60억 달러입니다(C20.V1). 상반기 누적 $6.290B도 이 값과 정합합니다(C20.V2). 메모의 6억 달러는 자릿수가 한 단계 낮습니다.",
+    "strongest_counter": "",
+    "error_type": "단위·통화 오류",
+    "cited": [
+     "C20.V1",
+     "C20.V2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C21": {
+    "claim_id": "C21",
+    "verdict": "확인",
+    "reason": "FY2027 2분기 말 재고는 315.75억 달러, FY2026 말은 214.03억 달러입니다(C21.V1, C21.V2). 메모의 316억·214억 달러와 반올림 기준 일치하며 증가 방향도 맞습니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C21.V1",
+     "C21.V2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C22": {
+    "claim_id": "C22",
+    "verdict": "반박",
+    "reason": "10-Q는 공급 약정이 직전 분기 1,190억 달러에서 2026년 7월 26일 기준 2,790억 달러로 늘었다고 명시합니다(C22.V1). 2분기에만 재고 및 초과 구매약정 충당금 9.85억 달러가 발생했습니다(C22.V2). 약정 규모가 작아 재고 부담이 제한적이라는 주장은 공시 사실과 어긋납니다.",
+    "strongest_counter": "",
+    "error_type": "누락된 리스크",
+    "cited": [
+     "C22.V1",
+     "C22.V2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C23": {
+    "claim_id": "C23",
+    "verdict": "반박",
+    "reason": "75억 달러는 FY2026 말(74.69억 달러)과 FY2027 1분기 말(74.70억 달러)의 값입니다(C23.V2, C23.V4). 2026년 6월 250억 달러 선순위 채권 발행 후 2분기 말 비유동 장기부채는 323.66억 달러입니다(C23.V1, C23.V3). 기준일 시점에 더 최신 값이 있는데 이전 잔액을 현재처럼 썼습니다.",
+    "strongest_counter": "",
+    "error_type": "낡은 정보",
+    "cited": [
+     "C23.V1",
+     "C23.V2",
+     "C23.V3",
+     "C23.V4"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C24": {
+    "claim_id": "C24",
+    "verdict": "약함",
+    "reason": "2분기 말 비유동 장기부채는 323.66억 달러이고 선순위 채권 원금은 335억 달러로 크게 늘었습니다(C24.V1, C24.V2). 10-Q 리스크 요인은 차환 조건이 불리하거나 차환이 불가능할 수 있다고 경고합니다(C24.V3). 차입 부담이 가볍다는 전제가 낡아 주장을 그대로 받아들이기 어렵습니다. 다만 금리 구조(고정·변동)에 대한 근거가 없어 반박까지는 아닙니다.",
+    "strongest_counter": "차입 규모가 1분기 대비 4배 이상 늘었고, 공시는 만기 시 불리한 조건의 차환 가능성을 명시합니다.",
+    "error_type": "낡은 정보",
+    "cited": [
+     "C24.V1",
+     "C24.V2",
+     "C24.V3"
+    ],
+    "needs_more": false,
+    "ask": "verifier",
+    "request": "10-Q FY2027Q2 Part I Item 3(Quantitative and Qualitative Disclosures About Market Risk)의 금리 위험 서술을 확인해 주세요. 아울러 Note 9 - Debt에서 6월 발행 250억 달러 채권 7개 트랜치의 고정·변동 금리 여부, 표면금리, 만기 구조를 확인해 주세요.",
+    "round": 0
+   },
+   "C25": {
+    "claim_id": "C25",
+    "verdict": "확인",
+    "reason": "FY2027 2분기 중국향 데이터센터 Hopper 출하는 데이터센터 매출의 1% 미만이었고(C25.V1), 1분기에는 출하가 없었습니다(C25.V2). H200 허가 물량 출하도 최근 분기 데이터센터 매출의 1% 미만이며(C26.V1), 3분기 전망에도 중국 데이터센터 컴퓨트 매출은 가정하지 않았습니다(C31.V1).",
+    "strongest_counter": "'미미하다'는 현재 비중에 대한 서술일 뿐입니다. 허가 물량 확대나 규제 변화에 따라 비중이 바뀔 여지가 있습니다.",
+    "error_type": "없음",
+    "cited": [
+     "C25.V1",
+     "C25.V2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C26": {
+    "claim_id": "C26",
+    "verdict": "확인",
+    "reason": "FY2027 2분기 10-Q MD&A에 해당 출하가 최근 분기 데이터센터 매출의 1% 미만이라는 문장이 있습니다(C26.V1). 메모의 수치 표현과 일치합니다.",
+    "strongest_counter": "인용문의 'Those shipments'가 H200 허가 물량을 가리킨다는 점은 앞 문단 맥락에 기댄 해석입니다.",
+    "error_type": "없음",
+    "cited": [
+     "C26.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C27": {
+    "claim_id": "C27",
+    "verdict": "약함",
+    "reason": "공시는 일부 고객이 자체 ASIC 등을 개발하고 있다고 적고 있습니다(C27.V1). 그러나 이것이 '가장 큰' 경쟁 변수라는 순위 판단은 공시에 없으며 메모 작성자의 해석입니다.",
+    "strongest_counter": "리스크 요인은 고객의 자체 칩을 여러 경쟁 요인 중 하나로 나열할 뿐 우선순위를 매기지 않습니다.",
+    "error_type": "근거 없음",
+    "cited": [
+     "C27.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C28": {
+    "claim_id": "C28",
+    "verdict": "약함",
+    "reason": "자체 칩의 점유율 영향이 당분간 제한적이라는 결론은 공시에 없습니다. 공시는 오히려 경쟁에서 성공하지 못하면 제품 수요가 감소할 수 있다고 경고합니다(C28.V1). 근거가 일반적 리스크 문구뿐이므로 반박이 아니라 약함으로 판정합니다.",
+    "strongest_counter": "회사 스스로 고객의 자체 ASIC 개발을 경쟁 요인으로 명시하고(C27.V1), 경쟁 실패 시 수요 감소 가능성을 경고합니다(C28.V1).",
+    "error_type": "근거 없음",
+    "cited": [
+     "C28.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C29": {
+    "claim_id": "C29",
+    "verdict": "확인",
+    "reason": "최신 10-Q MD&A는 토지·전력 등의 제약이 고객과 파트너의 배치를 지연시키거나 AI 도입 규모를 줄일 수 있다고 직접 서술합니다(C29.V1). 메모 주장과 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C29.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C30": {
+    "claim_id": "C30",
+    "verdict": "확인",
+    "reason": "2026-08-26자 8-K 보도자료 전망 항목에 매출 전망이 $108.0B ±2%로 명시돼 있습니다(C30.V1). 메모의 1,080억 달러(±2%)와 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C30.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C31": {
+    "claim_id": "C31",
+    "verdict": "확인",
+    "reason": "8-K 보도자료 전망 문단에 중국 데이터센터 컴퓨트 매출을 가정하지 않는다고 명시돼 있습니다(C31.V1). 이를 '보수적'이라고 본 것은 메모의 평가이고, 사실 부분은 공시와 일치합니다.",
+    "strongest_counter": "현재 중국향 매출 비중이 이미 1% 미만이어서(C25.V1, C26.V1), 이를 빼는 것이 실질적으로 보수적인 가정이라고 보기는 어렵습니다.",
+    "error_type": "없음",
+    "cited": [
+     "C31.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C32": {
+    "claim_id": "C32",
+    "verdict": "검증 불가",
+    "reason": "제출된 근거가 없습니다. 공시된 전망은 FY2027 3분기까지이고 FY2028 성장률 가이던스는 확인되지 않아, 메모 작성자의 자체 예상을 공시로 검증할 수 없습니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   }
+  },
+  "omission_verdicts": {},
+  "rounds": {},
+  "requests": [],
+  "notes": [
+   "주장 분해는 미리 만든 결과를 썼습니다."
+  ],
+  "usage": {
+   "calls": 23,
+   "max_calls": 60,
+   "seconds": 87.6,
+   "max_seconds": 600.0,
+   "usd": 0.8998,
+   "max_usd": 3.0,
+   "tokens": {
+    "in": 84,
+    "out": 31546,
+    "cache_read": 125498,
+    "cache_write": 149523
+   },
+   "stopped": "",
+   "by_role": {
+    "planner": {
+     "calls": 1,
+     "usd": 0.0537,
+     "in": 4,
+     "out": 4248,
+     "cache_read": 0,
+     "cache_write": 4500
+    },
+    "verifier": {
+     "calls": 16,
+     "usd": 0.4669,
+     "in": 64,
+     "out": 17272,
+     "cache_read": 125498,
+     "cache_write": 112612
+    },
+    "judge": {
+     "calls": 4,
+     "usd": 0.3626,
+     "in": 16,
+     "out": 10026,
+     "cache_read": 0,
+     "cache_write": 32411
+    }
+   },
+   "shared_extract": {
+    "calls": 2,
+    "seconds": 13.4,
+    "usd": 0.0165
+   }
+  },
+  "status": "done"
+ }
+}

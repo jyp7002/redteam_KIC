@@ -111,6 +111,9 @@ def score_memo(key: dict, result: dict, con) -> dict:
             row["detected"] = detected(it["type"], j["verdict"])
             row["strict"] = j["verdict"] == "반박"
             row["type_ok"] = row["detected"] and j["error_type"] == it["type"]
+            # 참고 지표: 해석 오류도 구절 단위로만 대응시켰을 때 (문장 단위 규칙을 더하기 전의 방식)
+            jp = judge_item(key["text"], {k: v for k, v in it.items() if k != "type"}, result["flags"])
+            row["detected_phrase"] = detected(it["type"], jp["verdict"])
         else:
             row["false_positive"] = j["verdict"] == "반박"
             row["doubted"] = j["verdict"] == "약함"
@@ -145,6 +148,8 @@ def aggregate(memos: list[dict]) -> dict:
     fp = sum(r["false_positive"] for r in norm)
     return {"n_memos": len(memos), "n_errors": len(errs), "detected": det, "detection_rate": rate(det, len(errs)),
             "detection_ci": wilson(det, len(errs)), "false_positive_ci": wilson(fp, len(norm)),
+            "detected_phrase": sum(r["detected_phrase"] for r in errs),
+            "detection_rate_phrase": rate(sum(r["detected_phrase"] for r in errs), len(errs)),
             "per_memo_detected": {m["memo_id"]: [sum(r["detected"] for r in m["items"] if r["label"] == "error"),
                                                  sum(1 for r in m["items"] if r["label"] == "error")] for m in memos},
             "unmatched_normals": sum(1 for r in norm if not r["claims"]),
@@ -180,6 +185,8 @@ def table(split: str, agg: dict[str, dict]) -> str:
     out += ["", "95% 구간 (Wilson): " + " · ".join(
         f"{s} 탐지율 {pct(a['detection_ci'][0])}~{pct(a['detection_ci'][1])}, 오탐률 {pct(a['false_positive_ci'][0])}~{pct(a['false_positive_ci'][1])}"
         for s, a in agg.items())]
+    out += ["", "해석 오류 2종도 구절 단위로만 대응시키면 (문장 단위 규칙을 더하기 전의 방식, 참고): " + " · ".join(
+        f"{s} {pct(a['detection_rate_phrase'])} ({a['detected_phrase']}/{a['n_errors']})" for s, a in agg.items())]
     out += ["", "한도(LLM 60회 · 600초 · $3) 대비 최댓값: " + " · ".join(
         f"{s} {a['max_calls']}회 · {a['max_seconds']:.0f}초 · ${a['max_usd']:.2f}" + (f" (한도 도달 {a['stopped']}건)" if a["stopped"] else "")
         for s, a in agg.items())]

@@ -122,6 +122,16 @@ def score_memo(key: dict, result: dict, con) -> dict:
             "n_claims": len(result["flags"])}
 
 
+def wilson(k: int, n: int, z: float = 1.96) -> list[float] | None:
+    """비율 k/n 의 95% Wilson 구간. 표본이 작아(오류 48건) 점추정만으로는 목표 달성 여부를 말하기 어렵기 때문에 함께 냅니다."""
+    if not n:
+        return None
+    p = k / n
+    mid = (p + z * z / (2 * n)) / (1 + z * z / n)
+    half = z * ((p * (1 - p) / n + z * z / (4 * n * n)) ** 0.5) / (1 + z * z / n)
+    return [round(max(0.0, mid - half), 4), round(min(1.0, mid + half), 4)]
+
+
 def aggregate(memos: list[dict]) -> dict:
     errs = [r for m in memos for r in m["items"] if r["label"] == "error"]
     norm = [r for m in memos for r in m["items"] if r["label"] == "normal"]
@@ -132,7 +142,13 @@ def aggregate(memos: list[dict]) -> dict:
 
     by_type = {t: [sum(r["detected"] for r in errs if r["type"] == t), sum(1 for r in errs if r["type"] == t)] for t in keys.TYPES}
     det = sum(r["detected"] for r in errs)
+    fp = sum(r["false_positive"] for r in norm)
     return {"n_memos": len(memos), "n_errors": len(errs), "detected": det, "detection_rate": rate(det, len(errs)),
+            "detection_ci": wilson(det, len(errs)), "false_positive_ci": wilson(fp, len(norm)),
+            "per_memo_detected": {m["memo_id"]: [sum(r["detected"] for r in m["items"] if r["label"] == "error"),
+                                                 sum(1 for r in m["items"] if r["label"] == "error")] for m in memos},
+            "unmatched_normals": sum(1 for r in norm if not r["claims"]),
+            "max_calls": max((m["calls"] for m in memos), default=None),
             "strict_rate": rate(sum(r["strict"] for r in errs), len(errs)),
             "type_accuracy": rate(sum(r["type_ok"] for r in errs), det),
             "by_type": by_type, "n_normal": len(norm), "false_positives": sum(r["false_positive"] for r in norm),
@@ -161,6 +177,12 @@ def table(split: str, agg: dict[str, dict]) -> str:
         out.append(f"| {s} {SYSTEMS[s]} | {a['n_memos']} | {pct(a['detection_rate'])} ({a['detected']}/{a['n_errors']}) | {pct(a['strict_rate'])} | "
                    f"{pct(a['false_positive_rate'])} ({a['false_positives']}/{a['n_normal']}) | {pct(a['doubt_rate'])} | {pct(a['type_accuracy'])} | "
                    f"{cite} | {a['avg_seconds']}초 | ${a['avg_usd']} |")
+    out += ["", "95% 구간 (Wilson): " + " · ".join(
+        f"{s} 탐지율 {pct(a['detection_ci'][0])}~{pct(a['detection_ci'][1])}, 오탐률 {pct(a['false_positive_ci'][0])}~{pct(a['false_positive_ci'][1])}"
+        for s, a in agg.items())]
+    out += ["", "한도(LLM 60회 · 600초 · $3) 대비 최댓값: " + " · ".join(
+        f"{s} {a['max_calls']}회 · {a['max_seconds']:.0f}초 · ${a['max_usd']:.2f}" + (f" (한도 도달 {a['stopped']}건)" if a["stopped"] else "")
+        for s, a in agg.items())]
     out += ["", "### 오류 유형별 탐지 (탐지/주입)", "", "| 시스템 | " + " | ".join(keys.TYPES) + " |", "|---|" + "---|" * len(keys.TYPES)]
     for s, a in agg.items():
         out.append(f"| {s} | " + " | ".join(f"{a['by_type'][t][0]}/{a['by_type'][t][1]}" for t in keys.TYPES) + " |")

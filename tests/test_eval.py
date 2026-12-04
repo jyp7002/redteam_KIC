@@ -69,3 +69,9 @@ def test_altered_quote_falls_back_to_the_closest_sentence():
     span, exact = memo_mod.locate(memo, "FY2025 매출은 895억 달러 기록")          # 조사 하나가 빠진 인용
     assert not exact and memo[span[0]:span[1]] == "FY2025 매출은 895억 달러를 기록했다."
     assert memo_mod.locate(memo, "메모에 없는 전혀 다른 문장입니다") == (None, False)
+
+
+def test_wilson_interval():
+    lo, hi = score.wilson(44, 48)
+    assert 0.80 < lo < 0.81 and 0.96 < hi < 0.97          # 44/48 = 91.7%, 구간 80.4%~96.7%
+    assert score.wilson(0, 97)[0] == 0.0 and score.wilson(0, 97)[1] < 0.04 and score.wilson(0, 0) is None

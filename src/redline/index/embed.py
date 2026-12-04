@@ -20,13 +20,15 @@ DIM = 384
 class Embedder:
     def __init__(self, model_dir: Path | None = None, max_length: int = 512, threads: int | None = None):
         import onnxruntime as ort
-        from huggingface_hub import hf_hub_download
         from tokenizers import Tokenizer
 
         d = Path(model_dir or config.MODEL_DIR) / "multilingual-e5-small"
         d.mkdir(parents=True, exist_ok=True)
-        model_p = hf_hub_download(REPO, MODEL_FILE, local_dir=d)
-        tok_p = hf_hub_download(REPO, "onnx/tokenizer.json", local_dir=d)
+        model_p, tok_p = d / MODEL_FILE, d / "onnx/tokenizer.json"
+        if not (model_p.exists() and tok_p.exists()):       # 이미 받아 둔 파일이 있으면 실행 중에 Hub 에 접속하지 않습니다
+            from huggingface_hub import hf_hub_download
+            model_p = hf_hub_download(REPO, MODEL_FILE, local_dir=d)
+            tok_p = hf_hub_download(REPO, "onnx/tokenizer.json", local_dir=d)
         # 경로에 한글이 있어도 안전하도록 파일 내용을 직접 넘깁니다
         self.tok = Tokenizer.from_str(Path(tok_p).read_text(encoding="utf-8"))
         self.tok.enable_truncation(max_length=max_length)

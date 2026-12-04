@@ -36,7 +36,7 @@ flowchart LR
 ```
 
 - **검증과 반증의 분리**: Verifier 와 Challenger 는 같은 주장을 따로 조사하고, 서로의 결과를 보지 못합니다.
-- **판정 모델의 분리**: 조사는 Sonnet, 판정과 사전 부검은 Opus 가 맡습니다. 주장 분해는 Haiku.
+- **판정 모델의 분리**: 조사는 Sonnet, 판정과 사전 부검은 Opus 가 맡습니다. 주장 분해는 Haiku, 분해에서 빠진 문장의 재확인은 Sonnet.
 - **사람 승인**: 승인 전에는 원장에 아무것도 기록되지 않고 감시도 시작되지 않습니다 (LangGraph `interrupt`).
 
 ### 모델이 아니라 코드가 강제하는 것
@@ -45,6 +45,7 @@ flowchart LR
 |---|---|
 | 기준일 차단 | 도구가 접수일이 기준일보다 늦은 공시·수치를 돌려주지 않음 (`tools/context.py`, `tools/facts.py`, `tools/text.py`) |
 | 계산 | 모든 계산은 `calc` 도구가 수행. 단위·기간·통화가 맞지 않으면 계산을 거부 (`tools/calc.py`) |
+| 분해 누락 점검 | 어느 주장에도 덮이지 않은 문장·구절을 코드가 찾아 한 번 더 분해하게 함. 주장으로 뽑히지 않은 문장은 검증도 받지 못하기 때문 (`agents/planner.py`) |
 | 인용 대조 | 인용문이 원문에 글자 그대로 없으면 근거에서 폐기 (`evidence.py`) |
 | 근거 없는 판정 폐기 | 유효한 근거를 인용하지 못한 확인·약함·반박 판정은 '검증 불가'로 처리 (`agents/judge.py`) |
 | 숫자 역추적 | 메모의 숫자가 공시와 다르면, 같은 값을 가진 다른 기간을 코드가 찾아 기간 혼동·낡은 정보·단위 오류의 단서로 제시 (`agents/research.py`) |
@@ -134,7 +135,7 @@ Python 3.12 · LangGraph · Claude API (Anthropic Python SDK) · SQLite · Strea
 | 역할 | 모델 |
 |---|---|
 | 주장 분해 | Claude Haiku 5.5 |
-| 검증 계획 · 사실 검증 · 반증 탐색 · 새 공시 읽기 | Claude Sonnet 5.5 |
+| 분해 누락 점검 · 검증 계획 · 사실 검증 · 반증 탐색 · 새 공시 읽기 | Claude Sonnet 5.5 |
 | 판정 · 사전 부검 | Claude Opus 5.5 |
 
 ## 데이터와 한계

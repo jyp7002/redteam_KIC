@@ -1,0 +1,288 @@
+{
+ "memo_id": "AMAT_2026-09-15",
+ "claims": [
+  {
+   "text": "AI 관련 설비 투자가 장비 주문으로 이어지면서 Applied Materials의 실적이 빠르게 좋아지고 있다.",
+   "quote": "AI 관련 설비 투자가 장비 주문으로 이어지면서 Applied Materials의 실적이 빠르게 좋아지고 있다",
+   "type": "서술",
+   "importance": "high",
+   "span": [
+    115,
+    176
+   ],
+   "id": "C1"
+  },
+  {
+   "text": "Applied Materials의 FY2026 3분기(2026년 7월 종료) 매출은 91.2억 달러로 전년 동기 대비 25% 늘었다.",
+   "quote": "FY2026 3분기(2026년 7월 종료) 매출은 91.2억 달러로 전년 동기 대비 25% 늘었다",
+   "type": "수치",
+   "importance": "high",
+   "span": [
+    220,
+    274
+   ],
+   "id": "C2"
+  },
+  {
+   "text": "Applied Materials의 FY2026 3분기 Semiconductor Systems 부문 매출은 70.4억 달러로 전체 매출의 77%를 차지했다.",
+   "quote": "Semiconductor Systems 부문 매출이 70.4억 달러로 77%를 차지했고",
+   "type": "수치",
+   "importance": "medium",
+   "span": [
+    282,
+    330
+   ],
+   "id": "C3"
+  },
+  {
+   "text": "Applied Materials의 FY2026 3분기 Semiconductor Systems 부문 매출은 전년 동기보다 27% 늘었다.",
+   "quote": "1년 전보다 27% 늘었다",
+   "type": "수치",
+   "importance": "medium",
+   "span": [
+    331,
+    345
+   ],
+   "id": "C4"
+  },
+  {
+   "text": "Applied Materials의 FY2026 3분기 매출총이익률은 50.3%로 전년 동기 48.8%보다 높아졌다.",
+   "quote": "3분기 매출총이익률은 50.3%로 1년 전 48.8%보다 높아졌다",
+   "type": "수치",
+   "importance": "medium",
+   "span": [
+    405,
+    441
+   ],
+   "id": "C5"
+  },
+  {
+   "text": "Applied Materials의 FY2026 3분기 영업이익은 30.8억 달러이다.",
+   "quote": "영업이익은 30.8억 달러",
+   "type": "수치",
+   "importance": "medium",
+   "span": [
+    443,
+    457
+   ],
+   "id": "C6"
+  },
+  {
+   "text": "Applied Materials의 FY2026 3분기 영업이익률은 33.7%로 전년 동기 30.6%를 웃돌았다.",
+   "quote": "영업이익률이 33.7%에 이르러 1년 전 30.6%를 웃돌았다",
+   "type": "수치",
+   "importance": "medium",
+   "span": [
+    459,
+    493
+   ],
+   "id": "C7"
+  },
+  {
+   "text": "Applied Materials의 FY2026 9개월 누적 매출은 240.4억 달러로 전년 동기보다 11% 많다.",
+   "quote": "9개월 누적으로는 매출이 240.4억 달러, 순이익이 73.7억 달러로 각각 전년 동기보다 11%, 44% 많다",
+   "type": "수치",
+   "importance": "medium",
+   "span": [
+    495,
+    557
+   ],
+   "id": "C8"
+  },
+  {
+   "text": "Applied Materials의 FY2026 9개월 누적 순이익은 73.7억 달러로 전년 동기보다 44% 많다.",
+   "quote": "순이익이 73.7억 달러로 각각 전년 동기보다 11%, 44% 많다",
+   "type": "수치",
+   "importance": "medium",
+   "span": [
+    520,
+    557
+   ],
+   "id": "C9"
+  },
+  {
+   "text": "Applied Materials의 FY2025 연간 영업이익률은 장비 peer 가운데 가장 높다.",
+   "quote": "FY2025 연간 영업이익률은 장비 peer 가운데 가장 높아",
+   "type": "비교",
+   "importance": "high",
+   "span": [
+    580,
+    614
+   ],
+   "id": "C10"
+  },
+  {
+   "text": "Applied Materials의 FY2025 연간 영업이익률이 장비 peer 가운데 가장 높아 사업 모델의 우위가 확인된다.",
+   "quote": "사업 모델의 우위가 확인된다",
+   "type": "비교",
+   "importance": "medium",
+   "span": [
+    615,
+    630
+   ],
+   "id": "C11"
+  },
+  {
+   "text": "Applied Materials의 FY2025 매출 대비 연구개발비 비중은 peer 중앙값을 웃돈다.",
+   "quote": "같은 해 매출 대비 연구개발비 비중도 peer 중앙값을 웃돈다",
+   "type": "비교",
+   "importance": "medium",
+   "span": [
+    632,
+    666
+   ],
+   "id": "C12"
+  },
+  {
+   "text": "Applied Materials의 3분기 말 현금및현금성자산은 70.4억 달러로 FY2025 말 72.4억 달러와 비슷하다.",
+   "quote": "3분기 말 현금및현금성자산은 70.4억 달러로 FY2025 말 72.4억 달러와 비슷하다",
+   "type": "수치",
+   "importance": "medium",
+   "span": [
+    748,
+    797
+   ],
+   "id": "C13"
+  },
+  {
+   "text": "Applied Materials가 보유한 단기 투자자산은 2.2억 달러이다.",
+   "quote": "보유한 단기 투자자산은 2.2억 달러다",
+   "type": "수치",
+   "importance": "low",
+   "span": [
+    806,
+    827
+   ],
+   "id": "C14"
+  },
+  {
+   "text": "Applied Materials의 9개월 누적 영업현금흐름은 30.4억 달러이다.",
+   "quote": "9개월 누적 영업현금흐름은 30.4억 달러다",
+   "type": "수치",
+   "importance": "medium",
+   "span": [
+    846,
+    870
+   ],
+   "id": "C15"
+  },
+  {
+   "text": "Applied Materials의 9개월 누적 설비투자는 19.9억 달러로 전년 동기 14.8억 달러보다 늘었다.",
+   "quote": "같은 기간 설비투자는 19.9억 달러로 1년 전 14.8억 달러보다 늘었다",
+   "type": "수치",
+   "importance": "medium",
+   "span": [
+    872,
+    913
+   ],
+   "id": "C16"
+  },
+  {
+   "text": "Applied Materials의 자사주 매입 규모는 FY2026 1분기 3.37억 달러에서 3분기 4.40억 달러로 매 분기 늘었다.",
+   "quote": "자사주 매입은 FY2026 1분기 3.37억 달러에서 3분기 4.40억 달러로 매 분기 늘어",
+   "type": "수치",
+   "importance": "medium",
+   "span": [
+    940,
+    991
+   ],
+   "id": "C17"
+  },
+  {
+   "text": "Applied Materials의 분기 배당은 주당 0.46달러에서 0.53달러로 올랐다.",
+   "quote": "분기 배당도 주당 0.46달러에서 0.53달러로 올랐다",
+   "type": "수치",
+   "importance": "medium",
+   "span": [
+    1007,
+    1037
+   ],
+   "id": "C18"
+  },
+  {
+   "text": "Applied Materials의 9개월 누적 기준 두 고객이 매출의 약 20%와 14%를 차지했다.",
+   "quote": "9개월 누적 기준 두 고객이 매출의 약 20%와 14%를 차지했다",
+   "type": "수치",
+   "importance": "high",
+   "span": [
+    1106,
+    1142
+   ],
+   "id": "C19"
+  },
+  {
+   "text": "Applied Materials의 3분기 말 매출채권은 63.7억 달러이다.",
+   "quote": "3분기 말 매출채권은 63.7억 달러로",
+   "type": "수치",
+   "importance": "medium",
+   "span": [
+    1182,
+    1203
+   ],
+   "id": "C20"
+  },
+  {
+   "text": "Applied Materials의 매출채권 부담은 매출 급증에도 크지 않다.",
+   "quote": "매출 급증에도 운전자본 부담은 크지 않다",
+   "type": "수치",
+   "importance": "medium",
+   "span": [
+    1205,
+    1227
+   ],
+   "id": "C21"
+  },
+  {
+   "text": "Applied Materials는 2026년 2월 미국 상무부 산업안보국(BIS)과 합의해 2.53억 달러를 2분기에 전액 납부했다.",
+   "quote": "2026년 2월 미국 상무부 산업안보국(BIS)과 합의해 2.53억 달러를 2분기에 전액 납부했다",
+   "type": "수치",
+   "importance": "high",
+   "span": [
+    1247,
+    1301
+   ],
+   "id": "C22"
+  },
+  {
+   "text": "Applied Materials의 수출 통제 관련 사안은 완전히 종결되어 남은 제재 위험이 없다.",
+   "quote": "이 합의로 수출 통제 관련 사안은 완전히 종결되어 남은 제재 위험은 없다",
+   "type": "서술",
+   "importance": "high",
+   "span": [
+    1303,
+    1343
+   ],
+   "id": "C23"
+  },
+  {
+   "text": "회사는 FY2026 4분기 매출을 102.5억 달러(±5억 달러)로 제시했다.",
+   "quote": "회사는 FY2026 4분기 매출을 102.5억 달러(±5억 달러)로 제시했다",
+   "type": "수치",
+   "importance": "high",
+   "span": [
+    1415,
+    1457
+   ],
+   "id": "C24"
+  },
+  {
+   "text": "DRAM과 선단 공정 투자가 이어지는 동안 장비 수요는 견조할 것으로 예상된다.",
+   "quote": "DRAM과 선단 공정 투자가 이어지는 동안 장비 수요는 견조할 것으로 예상한다",
+   "type": "전망",
+   "importance": "medium",
+   "span": [
+    1459,
+    1502
+   ],
+   "id": "C25"
+  }
+ ],
+ "notes": [
+  "누락 점검에서 주장 1건을 추가했습니다 (덮이지 않은 문장 13개 재확인)."
+ ],
+ "usage": {
+  "calls": 2,
+  "seconds": 10.3,
+  "usd": 0.0146
+ }
+}

@@ -280,9 +280,11 @@ def feed_html(events: list[dict], limit: int = 60) -> str:
     return '<div class="feed">' + "".join(rows) + "</div>"
 
 
-def progress_block(events: list[dict], live: bool, limits: config.Limits | None = None):
+def progress_block(events: list[dict], live: bool, limits: config.Limits | None = None, usage: dict | None = None):
     lim = limits or config.Limits()
     b = budget_of(events, live)
+    if usage and usage.get("seconds"):      # 저장된 실행: 기록 간격에는 사람의 승인을 기다린 시간이 섞이므로, 실행이 잰 값을 씁니다
+        b["seconds"] = usage["seconds"]
     st.html(steps_html(events))
     c1, c2, c3, c4 = st.columns(4)
     c1.progress(min(1.0, b["calls"] / lim.max_llm_calls), text=f"LLM 호출 {b['calls']} / {lim.max_llm_calls}회")
@@ -380,7 +382,7 @@ def page_run():
         st.html(f"<span class='chip line'>{esc(state['ticker'])}</span> <span class='chip line'>기준일 {esc(state['as_of'])}</span> "
                 f"<span class='chip line'>{esc(STATUS_KO.get(state.get('status', ''), state.get('status', '')))}</span>" + verdict_bar(c))
         st.caption("저장된 실행의 진행 기록입니다 (재현 모드: 모델을 다시 호출하지 않습니다).")
-        progress_block(load_events(ss.run_id), live=False)
+        progress_block(load_events(ss.run_id), live=False, usage=state.get("usage"))
         return
 
     st.subheader("투자 메모를 올리고 기준일을 정하면, Agent가 주장마다 공시 근거를 찾아 판정합니다")

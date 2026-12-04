@@ -223,11 +223,16 @@ def run(rt: Runtime, role: str, batch: dict) -> dict:
     findings: dict[str, dict] = {}
     omissions: list[dict] = []
     offsets = batch.get("offsets", {})
+    failed: dict[str, str] = {}
     if data is not None:
         for raw in data.get("findings" if role == "verifier" else "counters", []):
             cid = raw.get("claim_id", "")
             if cid in ids and cid not in findings and not memo_level:
-                findings[cid] = _finding(rt, role, raw, cid, round_no, offsets.get(cid, 0))
+                try:
+                    findings[cid] = _finding(rt, role, raw, cid, round_no, offsets.get(cid, 0))
+                except Exception as e:     # 근거 검사 중 오류: 이 주장만 미완으로 두고 나머지는 계속합니다.
+                    failed[cid] = f"{type(e).__name__}: {e}"[:160]
+                    rt.emit({"type": "note", "agent": role, "text": f"{label} {cid}: 근거 검사 중 오류 ({failed[cid]})"})
         for k, raw in enumerate(data.get("omissions", []) if role == "challenger" and memo_level else [], 1):
             ok, bad = evidence.validate(rt.ctx, raw, agent=role)
             if not ok:
@@ -240,7 +245,7 @@ def run(rt: Runtime, role: str, batch: dict) -> dict:
     if not memo_level:
         why = stats["stopped"] or "제출에서 빠짐"
         for cid in ids:
-            findings.setdefault(cid, _empty(role, cid, round_no, f"확인하지 못했습니다 ({why})."))
+            findings.setdefault(cid, _empty(role, cid, round_no, f"확인하지 못했습니다 ({failed.get(cid) or why})."))
     n_bad = sum(len(f["discarded"]) for f in findings.values()) + sum(len(o["discarded"]) for o in omissions)
     rt.stage(role, "done", batch=name, claims=[] if memo_level else ids, turns=stats["turns"], tool_calls=stats["tool_calls"],
              discarded=n_bad, stopped=stats["stopped"],

@@ -10,6 +10,8 @@ def to_date(s: str | date) -> date:
 
 def fye_date(year: int, mmdd: str) -> date:
     m, d = int(mmdd[:2]), int(mmdd[2:])
+    if m == 1 and d <= 14:      # 52/53주 회계로 1월 첫 주에 끝나는 기업은 12월 결산으로 봅니다 (2025-12-28 종료 = FY2025)
+        m, d = 12, 31
     while True:
         try:
             return date(year, m, d)

@@ -30,6 +30,7 @@ class Point:
     filed: str = ""
     restated_from: dict | None = None
     derived_from: list[str] | None = None
+    note: str = ""
 
     @property
     def label(self) -> str:
@@ -58,14 +59,44 @@ def resolve_tags(ctx: ToolContext, cik: int, metric: str) -> list[str]:
                     f"비슷한 태그: {hint}. search 인수로 태그를 찾아보세요.")
 
 
+FORMS = ("10-K", "10-Q", "10-K/A", "10-Q/A", "8-K")     # 위임장(DEF 14A)의 보수 공시 표는 같은 태그를 다른 정의로 써서 제외
+NON_ADDITIVE = ("shares", "pure")                         # 주당 값·주식 수는 누적값의 차이로 분기 값을 만들 수 없음
+
+
+def _rounding_only(a: float, b: float) -> bool:
+    """같은 값을 자릿수만 바꿔 다시 보고한 경우(예: 45,042.7M → 45,043M)는 정정이 아닙니다."""
+    return abs(a - b) <= max(abs(b) * 1e-3, 1e-9) or (abs(a - b) <= 5e5 and (a % 1e6 == 0 or b % 1e6 == 0))
+
+
 def load_points(ctx: ToolContext, ticker: str, metric: str) -> list[Point]:
-    """기준일 시점에 알려진 (기간별) 값 전체. 태그 우선순위 → 최신 접수 순으로 하나를 고릅니다."""
+    """기준일 시점에 알려진 (기간별) 값 전체. 태그가 없는 기간은 매핑표의 계산식(DERIVED)으로 채웁니다."""
     co = ctx.company(ticker)
+    out = _tagged_points(ctx, co, metric)
+    rule = xbrl_map.DERIVED.get(metric)
+    if rule:
+        have = {(p.start, p.end) for p in out}
+        a = {(p.start, p.end): p for p in _tagged_points(ctx, co, rule[0])}
+        b = {(p.start, p.end): p for p in _tagged_points(ctx, co, rule[1])}
+        for key in sorted(a.keys() & b.keys() - have, key=lambda k: k[1]):
+            x, y = a[key], b[key]
+            if x.unit != y.unit:
+                continue
+            did, _ = ctx.new_id("D", ctx.derived, key=("D", x.id, y.id))
+            p = Point(did, x.value - y.value, x.unit, x.kind, x.start, x.end, x.fy, x.q, f"{x.tag} − {y.tag}",
+                      filed=max(x.filed, y.filed), derived_from=[x.id, y.id], note=rule[2])
+            ctx.derived[did] = Val(p.value, p.unit, p.kind, p.start, p.end, f"{co['ticker']} {metric} {p.label} ({rule[2]})",
+                                   did, co["ticker"], {"derived_from": p.derived_from, "filed": p.filed, "tag": p.tag})
+            out.append(p)
+    return out
+
+
+def _tagged_points(ctx: ToolContext, co, metric: str) -> list[Point]:
+    """보고된 태그 값. 기간마다 태그 하나를 고릅니다: 가장 최근 기간까지 보고된 태그 → 매핑표 순서 → 최신 접수."""
     tags = resolve_tags(ctx, co["cik"], metric)
-    q = ",".join("?" * len(tags))
+    q, f = ",".join("?" * len(tags)), ",".join("?" * len(FORMS))
     rows = ctx.con.execute(
-        f"SELECT * FROM facts WHERE cik=? AND concept IN ({q}) AND filed_date<=? ORDER BY filed_date, fact_id",
-        (co["cik"], *tags, ctx.as_of)).fetchall()
+        f"SELECT * FROM facts WHERE cik=? AND concept IN ({q}) AND filed_date<=? AND form IN ({f}) ORDER BY filed_date, fact_id",
+        (co["cik"], *tags, ctx.as_of, *FORMS)).fetchall()
     if not rows:
         return []
     units: dict[str, int] = {}
@@ -77,18 +108,24 @@ def load_points(ctx: ToolContext, ticker: str, metric: str) -> list[Point]:
         if r["unit"] != unit:
             continue
         groups.setdefault((r["start_date"], r["end_date"]), {}).setdefault(r["concept"], []).append(r)
+    # 기업이 태그를 바꾼 경우(예: LLY 연구개발비) 새 태그로 일관된 계열을 만들기 위해, 더 최근까지 보고된 태그를 먼저 봅니다.
+    last_end: dict[str, str] = {}
+    for by_tag in groups.values():
+        for t, hist in by_tag.items():
+            last_end[t] = max(last_end.get(t, ""), hist[-1]["end_date"])
+    order = sorted(last_end, key=lambda t: (last_end[t], -tags.index(t)), reverse=True)
     acc2key = {r["accession"]: r["filing_key"] for r in ctx.con.execute(
         "SELECT accession, filing_key FROM filings WHERE cik=?", (co["cik"],))}
     out: list[Point] = []
     for (start, end), by_tag in groups.items():
-        tag = next(t for t in tags if t in by_tag)
+        tag = next(t for t in order if t in by_tag)
         hist = by_tag[tag]
         first, last = hist[0], hist[-1]
         kind = fiscal.duration_kind(start, end)
         p = Point(f"F{last['fact_id']}", last["val"], unit, kind, start, end, fiscal.fiscal_year(end, co["fye"]),
                   fiscal.fiscal_quarter(end, co["fye"]), tag, last["form"] or "",
                   acc2key.get(last["accession"], last["accession"] or ""), last["filed_date"] or "")
-        if abs(first["val"] - last["val"]) > 1e-9 * max(1.0, abs(last["val"])):
+        if not _rounding_only(first["val"], last["val"]):
             p.restated_from = {"value": first["val"], "filed": first["filed_date"], "id": f"F{first['fact_id']}"}
         out.append(p)
     return out
@@ -97,6 +134,8 @@ def load_points(ctx: ToolContext, ticker: str, metric: str) -> list[Point]:
 def _derive_quarters(ctx: ToolContext, pts: list[Point], ticker: str, metric: str) -> list[Point]:
     """분기 단독 값이 없을 때 누적값의 차이로 계산: Q2 = 6M − Q1, Q3 = 9M − 6M, Q4 = FY − 9M."""
     direct = {(p.fy, p.q): p for p in pts if p.kind == "Q"}
+    if any(p.unit.endswith("/shares") or p.unit in NON_ADDITIVE for p in pts):
+        return list(direct.values())            # 예: 4분기 EPS 는 연간 EPS − 9개월 EPS 가 아님 (주식 수가 달라짐)
     ytd = {(p.fy, p.kind): p for p in pts if p.kind in ("6M", "9M", "FY")}
     out = dict(direct)
     for fy in sorted({p.fy for p in pts}):
@@ -107,7 +146,7 @@ def _derive_quarters(ctx: ToolContext, pts: list[Point], ticker: str, metric: st
                 continue
             did, _ = ctx.new_id("D", ctx.derived, key=("D", hi.id, lo.id))   # 같은 값은 같은 ID
             p = Point(did, hi.value - lo.value, hi.unit, "Q", None, hi.end, fy, qn, hi.tag, filed=max(hi.filed, lo.filed),
-                      derived_from=[hi.id, lo.id])
+                      derived_from=[hi.id, lo.id], note="분기 단독 값이 보고되지 않아 누적값의 차이로 계산")
             ctx.derived[did] = Val(p.value, p.unit, "Q", None, p.end, f"{ticker} {metric} {p.label} (누적 차이로 계산)", did,
                                    ticker, {"derived_from": p.derived_from, "filed": p.filed, "tag": p.tag})
             out[(fy, qn)] = p
@@ -150,7 +189,9 @@ def _row(p: Point) -> dict:
                          "설명": "이 기간의 값이 이후 공시에서 수정됨. 위 value 는 기준일 시점의 최신 값"}
     if p.derived_from:
         d["derived_from"] = p.derived_from
-        d["note"] = "분기 단독 값이 보고되지 않아 누적값의 차이로 계산"
+        d["note"] = p.note or "보고된 값들로 계산"
+    if p.tag in xbrl_map.TAG_NOTES:
+        d["tag_note"] = xbrl_map.TAG_NOTES[p.tag]
     return {k: v for k, v in d.items() if v not in (None, "")}
 
 
@@ -182,6 +223,27 @@ def value_matches(ctx: ToolContext, ticker: str, metric: str, target: float, tol
     return [r for *_, r in out[:limit]]
 
 
+REFERENCE = {"FY": "revenue", "Q": "revenue", "YTD": "revenue", "instant": "total_assets"}
+
+
+def _stale_note(ctx: ToolContext, ticker: str, metric: str, period_type: str, pts: list[Point]) -> str:
+    """이 지표의 최신 값이 회사의 최신 재무제표보다 오래됐으면 알려 줍니다 (태그 변경·항목 통합으로 보고가 끊긴 경우)."""
+    ref_metric = REFERENCE.get(period_type)
+    if not pts or not ref_metric or metric == ref_metric:
+        return ""
+    try:
+        ref = select(ctx, ticker, ref_metric, period_type)
+    except ToolError:
+        return ""
+    if not ref:
+        return ""
+    gap = (fiscal.to_date(ref[0].end) - fiscal.to_date(pts[0].end)).days
+    if gap <= 45:
+        return ""
+    return (f"이 지표의 가장 최근 값은 {pts[0].label} ({pts[0].end}) 입니다. 회사는 {ref[0].label} ({ref[0].end}) 까지 보고했지만 "
+            "그 기간에는 이 지표가 보고되지 않았습니다. 오래된 값을 현재 값처럼 쓰지 말고, 최근 값은 filing_search 로 재무제표 표에서 확인하세요.")
+
+
 # ── 도구: xbrl_facts ─────────────────────────────────────────────────────────
 def xbrl_facts(ctx: ToolContext, company: str, metric: str, period_type: str, n_periods: int, search: str,
                find_value: float = 0) -> dict:
@@ -193,15 +255,26 @@ def xbrl_facts(ctx: ToolContext, company: str, metric: str, period_type: str, n_
         return {"company": co["ticker"], "search": search, "concepts": hits,
                 "note": "concept 값을 metric 인수에 그대로 넣어 조회할 수 있습니다. 세그먼트·고객별 수치처럼 차원이 붙은 값은 "
                         "이 API에 없으므로 filing_search 로 주석·표를 찾으세요."}
-    pts = select(ctx, co["ticker"], metric, period_type)[:max(1, min(int(n_periods), 12))]
-    if not pts:
+    n = max(1, min(int(n_periods), 12))
+    pts, used = select(ctx, co["ticker"], metric, period_type)[:n], period_type
+    if not pts:                                  # 잔액 지표를 FY 로 물은 경우 등: 값이 있는 기간 종류로 바꿔 돌려줍니다
+        for alt in ("instant", "FY", "Q"):
+            if alt != period_type and (pts := select(ctx, co["ticker"], metric, alt)[:n]):
+                used = alt
+                break
+    hits = value_matches(ctx, co["ticker"], metric, float(find_value)) if find_value else []
+    if not pts and not hits:
         return {"company": co["ticker"], "metric": metric, "rows": [],
-                "note": f"기준일 {ctx.as_of} 이전에 접수된 '{metric}' ({period_type}) 값이 없습니다. search 로 다른 태그를 찾거나, "
+                "note": f"기준일 {ctx.as_of} 이전에 접수된 '{metric}' 값이 없습니다. search 로 다른 태그를 찾거나, "
                         "없으면 '검증 불가'로 처리하세요."}
-    out = {"company": co["ticker"], "metric": metric, "fiscal_year_end": co["fye"], "as_of": ctx.as_of,
+    out = {"company": co["ticker"], "metric": metric, "period_type": used, "fiscal_year_end": co["fye"], "as_of": ctx.as_of,
            "rows": [_row(p) for p in pts]}
+    if used != period_type:
+        out["note"] = f"'{metric}' 는 {period_type} 값이 없어 {used} 값을 돌려줍니다."
+    stale = _stale_note(ctx, co["ticker"], metric, used, pts)
+    if stale:
+        out["stale_warning"] = stale
     if find_value:
-        hits = value_matches(ctx, co["ticker"], metric, float(find_value))
         out["value_matches"] = hits
         out["value_matches_note"] = ("find_value 와 같은 값을 가진 기간 (연간·분기·누적·시점 전체에서 탐색). 메모가 말한 기간과 다르면 "
                                      "기간 혼동이나 낡은 정보일 수 있습니다.") if hits else "find_value 와 일치하는 기간이 없습니다."
@@ -221,7 +294,7 @@ def _metric_value(ctx: ToolContext, ticker: str, metric: str, period_type: str, 
         return {"value": p.value, "unit": p.unit, "period": p.label, "end": p.end, "ids": [p.id]}
     if mode == "yoy_growth":
         prev = next((x for x in pts if x.fy == p.fy - 1 and x.q == p.q and x.kind == p.kind), None)
-        if prev is None or prev.value == 0:
+        if prev is None or prev.value <= 0:     # 적자·0 에서 출발한 증가율은 의미가 없어 계산하지 않습니다
             return None
         return {"value": (p.value - prev.value) / abs(prev.value) * 100, "unit": "percent", "period": p.label,
                 "end": p.end, "ids": [p.id, prev.id]}
@@ -255,9 +328,12 @@ def peer_frames(ctx: ToolContext, company: str, metric: str, period_type: str, m
                 v = _metric_value(ctx, t, metric, period_type, mode, lag)
             except ToolError:
                 v = None
+            limit = (500 + 366 * lag) if period_type == "FY" else (230 + 92 * lag)
+            if v and (fiscal.to_date(ctx.as_of) - fiscal.to_date(v["end"])).days > limit:
+                v = {"value": None, "note": f"최근 기간 값이 없음 (가장 최근 값이 {v['period']}, {v['end']} 종료)"}
             rows.append({"company": t, "role": "대상" if t == co["ticker"] else "peer",
                          "peer_basis": basis.get(t, "사용자 지정" if t != co["ticker"] else ""),
-                         **(v or {"value": None, "note": "기준일 이전 값 없음"})})
+                         **(v or {"value": None, "note": "값 없음 (기준일 이전에 보고되지 않았거나 계산할 수 없음)"})})
         vals = [(r["company"], r["value"]) for r in rows if r.get("value") is not None]
         peer_vals = [v for t, v in vals if t != co["ticker"]]
         target = next((v for t, v in vals if t == co["ticker"]), None)

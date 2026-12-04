@@ -10,7 +10,7 @@ import json
 import os
 import sys
 import time
-from datetime import date, datetime
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 import streamlit as st
@@ -153,6 +153,17 @@ def gate(where: str) -> bool:
 
 
 # ── 작은 그리기 도구 ─────────────────────────────────────────────────────────
+KST = timezone(timedelta(hours=9))
+
+
+def kst(ts: str, fmt: str = "%H:%M:%S") -> str:
+    """저장은 UTC, 화면은 한국 시간."""
+    try:
+        return datetime.fromisoformat(ts.replace("Z", "+00:00")).astimezone(KST).strftime(fmt)
+    except (ValueError, AttributeError):
+        return str(ts or "")
+
+
 def esc(s) -> str:
     return html.escape(str(s))
 
@@ -253,7 +264,7 @@ def steps_html(events: list[dict]) -> str:
 def feed_html(events: list[dict], limit: int = 60) -> str:
     rows = []
     for e in events[-limit:][::-1]:
-        t = e["ts"][11:19]
+        t = kst(e["ts"])
         a = AGENT_KO.get(e.get("agent", ""), e.get("agent", ""))
         k = e.get("type")
         if k == "stage":
@@ -326,7 +337,7 @@ with st.sidebar:
     st.html('<div class="brand"><i></i>REDLINE</div><div class="tag">투자 메모를 반박하는 레드팀 AI Agent</div>')
     st.divider()
     options = [None] + [r["run_id"] for r in runs]
-    labels = {None: "＋ 새 검토"} | {r["run_id"]: f"{r['ticker']} · {r['as_of']} · {STATUS_KO.get(r['status'], r['status'])} · {r['started_at'][5:16].replace('T', ' ')}" for r in runs}
+    labels = {None: "＋ 새 검토"} | {r["run_id"]: f"{r['ticker']} · {r['as_of']} · {STATUS_KO.get(r['status'], r['status'])} · {kst(r['started_at'], '%m-%d %H:%M')}" for r in runs}
     if ss.run_id not in options:
         options.insert(1, ss.run_id)
         labels[ss.run_id] = f"{ss.run_id} (진행 중)"
@@ -555,7 +566,7 @@ def page_approval():
     st.markdown("#### ④ 레드라인 <span class='small'>투자 논리가 깨졌다고 볼 측정 가능한 조건. Agent는 제안만 하고, 확정은 사람이 합니다.</span>",
                 unsafe_allow_html=True)
     if led.get("version_id"):
-        st.success(f"승인 완료 · 원장 버전 {led['version_id']} · {led['approved_at']} · 레드라인 {len(led['redline_ids'])}건 감시 중")
+        st.success(f"승인 완료 · 원장 버전 {led['version_id']} · {kst(led['approved_at'], '%Y-%m-%d %H:%M')} (KST) · 레드라인 {len(led['redline_ids'])}건 감시 중")
     elif status == "rejected":
         st.warning("반려된 실행입니다. 원장에 기록되지 않았고 감시도 시작되지 않았습니다.")
     if not lines:
@@ -687,14 +698,14 @@ def page_log():
     for e in events:
         k = e.get("type")
         if k == "tool":
-            table.append({"시각": e["ts"][11:19], "담당": AGENT_KO.get(e.get("agent", ""), e.get("agent", "")), "종류": "도구", "이름": e["name"],
+            table.append({"시각": kst(e["ts"]), "담당": AGENT_KO.get(e.get("agent", ""), e.get("agent", "")), "종류": "도구", "이름": e["name"],
                           "내용": e.get("summary", ""), "인수": json.dumps(e.get("args", {}), ensure_ascii=False)[:300], "ms": e.get("ms")})
         elif k == "llm":
-            table.append({"시각": e["ts"][11:19], "담당": AGENT_KO.get(e.get("agent", ""), e.get("agent", "")), "종류": "모델", "이름": e.get("model", ""),
+            table.append({"시각": kst(e["ts"]), "담당": AGENT_KO.get(e.get("agent", ""), e.get("agent", "")), "종류": "모델", "이름": e.get("model", ""),
                           "내용": (f"{e.get('label', '')} · 입력 {e.get('in', 0) + e.get('cache_read', 0) + e.get('cache_write', 0):,} · 출력 {e.get('out', 0):,} · ${e.get('usd', 0):.3f}"
                                    if e.get("ok") else f"오류: {e.get('error', '')[:120]}"), "인수": "", "ms": e.get("ms")})
         elif k in ("stage", "note"):
-            table.append({"시각": e["ts"][11:19], "담당": AGENT_KO.get(e.get("agent", ""), e.get("agent", "")), "종류": "단계", "이름": e.get("status", ""),
+            table.append({"시각": kst(e["ts"]), "담당": AGENT_KO.get(e.get("agent", ""), e.get("agent", "")), "종류": "단계", "이름": e.get("status", ""),
                           "내용": e.get("text", ""), "인수": "", "ms": None})
     st.dataframe(table, hide_index=True, use_container_width=True, height=520)
     if state and state.get("notes"):

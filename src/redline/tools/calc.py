@@ -140,6 +140,9 @@ class _Eval:
             _same(a[0], a[1], "증감률")
             if a[1].value == 0:
                 raise ToolError("기준값이 0 이라 증감률을 계산할 수 없습니다.")
+            if a[1].value < 0:
+                raise ToolError("기준값이 음수(손실)라 증감률이 의미를 갖지 않습니다. 손실 규모의 변화는 pct_change(abs(a), abs(b)) 로, "
+                                "금액 변화는 diff 로 계산하세요. 부호가 바뀐 경우(흑자 전환 등)는 증감률 대신 두 값을 그대로 제시하세요.")
             if a[0].end and a[0].end == a[1].end and a[0].ref != a[1].ref and a[0].company == a[1].company:
                 raise ToolError("기간 불일치로 계산 중단 (증감률): 두 값의 기간 종료일이 같습니다. 서로 다른 기간을 비교하세요.")
             return Val((a[0].value - a[1].value) / abs(a[1].value) * 100, "percent", None, end=a[0].end)

@@ -59,14 +59,19 @@ class Searcher:
             return ci
 
     def latest_scope(self, ticker: str, as_of: str) -> list[str]:
-        """기준일 시점의 '현재 상태': 가장 최근 10-K 와 그 이후에 접수된 10-Q·8-K."""
-        k = self.con.execute("SELECT filing_key, filed_date FROM filings WHERE ticker=? AND form='10-K' AND filed_date<=?"
-                             " ORDER BY filed_date DESC LIMIT 1", (ticker, as_of)).fetchone()
+        """기준일 시점의 '현재 상태': 가장 최근 10-K 와, 그 10-K 가 다루는 회계연도 종료일 이후에 접수된 10-Q·8-K.
+
+        실적 발표 8-K 는 10-K 보다 며칠~몇 주 먼저 나옵니다. 접수일이 아니라 회계연도 종료일을 기준으로 잘라야
+        그 8-K(다음 해 가이던스가 실리는 문서)가 빠지지 않습니다.
+        """
+        k = self.con.execute("SELECT filing_key, filed_date, report_date FROM filings WHERE ticker=? AND form='10-K'"
+                             " AND filed_date<=? ORDER BY filed_date DESC LIMIT 1", (ticker, as_of)).fetchone()
         if not k:
             return [r["filing_key"] for r in self.con.execute(
                 "SELECT filing_key FROM filings WHERE ticker=? AND filed_date<=?", (ticker, as_of))]
-        later = self.con.execute("SELECT filing_key FROM filings WHERE ticker=? AND filed_date>? AND filed_date<=?",
-                                 (ticker, k["filed_date"], as_of)).fetchall()
+        since = min(k["report_date"] or k["filed_date"], k["filed_date"])
+        later = self.con.execute("SELECT filing_key FROM filings WHERE ticker=? AND filed_date>? AND filed_date<=?"
+                                 " AND filing_key!=? AND form!='10-K'", (ticker, since, as_of, k["filing_key"])).fetchall()
         return [k["filing_key"]] + [r["filing_key"] for r in later]
 
     def search(self, ticker: str, query: str, as_of: str, *, forms: list[str] | None = None,

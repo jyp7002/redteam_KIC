@@ -35,7 +35,7 @@ TOOLS: dict[str, dict[str, Any]] = {
             "topics": {"type": "array", "items": {"type": "string", "enum": list(text.TOPICS)},
                        "description": "구간 제한. 빈 배열이면 전부"},
             "scope": {"type": "string", "enum": ["latest", "all"],
-                      "description": "latest = 기준일 시점 최근 10-K 와 그 이후 공시(기본). all = 수집된 과거 공시 전체"},
+                      "description": "latest = 기준일 시점 최근 10-K 와, 그 회계연도 종료일 이후에 접수된 10-Q·8-K (기본. 10-K 직전의 실적 발표 8-K 포함). all = 수집된 과거 공시 전체"},
             "filing_key": {"type": "string", "description": "특정 공시 하나만 검색할 때 (예: NVDA-10K-FY2026). 아니면 빈 문자열"},
             "top_k": {"type": "integer", "description": "돌려받을 문단 수 (1–10, 보통 5)"},
         }),
@@ -46,7 +46,8 @@ TOOLS: dict[str, dict[str, Any]] = {
             "기업이 SEC에 보고한 표준 재무수치(XBRL)를 기간별로 조회합니다. 수치가 들어간 주장은 반드시 이 값으로 확인하세요. "
             f"metric 은 표준 지표 이름 [{_METRIC_DOC}] 또는 XBRL 태그 이름입니다. 결과의 id(F…/D…)를 calc 의 피연산자로 넘깁니다. "
             "기간 라벨은 회사의 회계연도 기준입니다(예: NVDA 의 FY2026 은 2026년 1월에 끝남). "
-            "restated 가 있으면 그 기간의 값이 나중에 수정된 것입니다. search 에 키워드를 넣으면 값 대신 태그 목록을 돌려줍니다. "
+            "restated 가 있으면 그 기간의 값이 나중에 수정된 것입니다. stale_warning 이 있으면 그 지표의 보고가 끊긴 것이니 최근 값으로 쓰지 마세요. "
+            "tag_note 는 그 태그의 정의입니다(예: 유동성 장기부채 포함 여부). search 에 키워드를 넣으면 값 대신 태그 목록을 돌려줍니다. "
             "find_value 에 메모의 숫자를 넣으면 그 숫자와 같은 값을 가진 다른 기간을 찾아 줍니다 (기간 혼동·낡은 정보·단위 오류 진단)."),
         "input_schema": _schema({
             "company": {"type": "string", "description": "티커 (대상 기업 또는 peer)"},

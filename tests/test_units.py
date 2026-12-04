@@ -7,7 +7,7 @@ from redline import fiscal, store
 from redline.index.bm25 import BM25, tokenize
 from redline.index.hybrid import Searcher
 from redline.sec import parse
-from redline.tools import ToolContext, ToolError
+from redline.tools import ToolContext, ToolError, facts
 from redline.tools.calc import calc
 from redline.tools.text import match_quote
 
@@ -23,6 +23,9 @@ from redline.tools.text import match_quote
     ("2024-10-27", "1026", 2024, 4),
     ("2025-03-31", "1231", 2025, 1),
     ("2026-01-03", "1231", 2025, 4),   # 12월 결산이지만 1월 초에 끝나는 53주 회계
+    ("2025-12-28", "0103", 2025, 4),   # J&J: 등록된 결산일이 1월 초여도 12월 말에 끝난 해는 그 해의 회계연도
+    ("2027-01-03", "0103", 2026, 4),
+    ("2025-09-28", "0103", 2025, 3),
 ])
 def test_fiscal_year_and_quarter(end, fye, fy, q):
     assert fiscal.fiscal_year(end, fye) == fy
@@ -187,3 +190,107 @@ def test_bm25_ranks_exact_terms():
     assert int(bm.scores("customer accounted 38% revenue").argmax()) == 1
     assert int(bm.scores("export controls China").argmax()) == 2
     assert tokenize("Customers' 1,220.5 revenues") == ["customer", "1220.5", "revenue"]
+
+
+# ── 재무수치 계열 만들기 ────────────────────────────────────────────────
+@pytest.fixture()
+def series(tmp_path):
+    """BETA: 태그 변경, 태그 없는 매출총이익, 위임장 수치, 반올림 재보고, 주당 값, 적자에서 출발한 증가율."""
+    con = store.connect(tmp_path / "s.db")
+    con.execute("INSERT INTO companies VALUES (1,'BETA','Beta Pharma','2834','Pharma','1231','target')")
+    con.execute("INSERT INTO companies VALUES (2,'OLDP','Old Peer','2834','Pharma','1231','peer')")
+    con.execute("INSERT INTO peers VALUES (1,2,1,1,'SIC 2834 일치')")
+    Y = lambda y: (f"{y}-01-01", f"{y}-12-31")
+    rows = [  # cik, concept, unit, start, end, val, form, filed
+        (1, "Revenues", "USD", *Y(2024), 1000e6, "10-K", "2025-02-10"),
+        (1, "Revenues", "USD", *Y(2025), 1200e6, "10-K", "2026-02-10"),
+        (1, "CostOfGoodsAndServicesSold", "USD", *Y(2025), 240e6, "10-K", "2026-02-10"),
+        (1, "NetIncomeLoss", "USD", *Y(2023), -50e6, "10-K", "2024-02-10"),
+        (1, "NetIncomeLoss", "USD", *Y(2024), 300.4e6, "10-K", "2025-02-10"),
+        (1, "NetIncomeLoss", "USD", *Y(2024), 300e6, "10-K", "2026-02-10"),          # 백만 단위로 다시 보고: 정정 아님
+        (1, "NetIncomeLoss", "USD", *Y(2025), 400e6, "10-K", "2026-02-10"),
+        (1, "NetIncomeLoss", "USD", *Y(2025), 415e6, "DEF 14A", "2026-04-01"),       # 위임장의 보수 공시 표: 쓰지 않음
+        (1, "ResearchAndDevelopmentExpense", "USD", *Y(2023), 90e6, "10-K", "2024-02-10"),
+        (1, "ResearchAndDevelopmentExpenseExcludingAcquiredInProcessCost", "USD", *Y(2023), 80e6, "10-K", "2025-02-10"),
+        (1, "ResearchAndDevelopmentExpenseExcludingAcquiredInProcessCost", "USD", *Y(2024), 100e6, "10-K", "2025-02-10"),
+        (1, "ResearchAndDevelopmentExpenseExcludingAcquiredInProcessCost", "USD", *Y(2025), 120e6, "10-K", "2026-02-10"),
+        (1, "EarningsPerShareDiluted", "USD/shares", *Y(2025), 4.0, "10-K", "2026-02-10"),
+        (1, "EarningsPerShareDiluted", "USD/shares", "2025-01-01", "2025-09-30", 2.9, "10-Q", "2025-11-01"),
+        (1, "OperatingIncomeLoss", "USD", *Y(2025), 500e6, "10-K", "2026-02-10"),
+        (1, "OperatingIncomeLoss", "USD", "2025-01-01", "2025-09-30", 360e6, "10-Q", "2025-11-01"),
+        (1, "Assets", "USD", None, "2025-12-31", 5000e6, "10-K", "2026-02-10"),
+        (1, "CashAndCashEquivalentsAtCarryingValue", "USD", None, "2025-12-31", 700e6, "10-K", "2026-02-10"),
+        (1, "ShortTermInvestments", "USD", None, "2025-06-30", 150e6, "10-Q", "2025-08-01"),   # 이후 보고가 끊긴 항목
+        (1, "LongTermDebt", "USD", None, "2025-12-31", 900e6, "10-K", "2026-02-10"),
+        (2, "Revenues", "USD", *Y(2021), 500e6, "10-K", "2022-02-10"),               # 4년 전 값뿐인 peer
+        (2, "NetIncomeLoss", "USD", *Y(2021), 200e6, "10-K", "2022-02-10"),
+    ]
+    for i, (cik, concept, unit, s_, e, v, form, filed) in enumerate(rows, 1):
+        con.execute("INSERT INTO facts VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+                    (i, cik, "us-gaap", concept, unit, s_, e, v, f"acc{i}", 2025, "FY", form, filed, None))
+    con.commit()
+    return ToolContext(con, Searcher(con, use_embeddings=False), "BETA", "2026-06-30")
+
+
+def test_series_uses_the_tag_reported_most_recently(series):
+    rd = {p.label: (p.value, p.tag) for p in facts.select(series, "BETA", "rd_expense", "FY")}
+    assert rd["FY2023"] == (80e6, "ResearchAndDevelopmentExpenseExcludingAcquiredInProcessCost")   # 옛 태그의 90 이 아님
+    assert facts._metric_value(series, "BETA", "rd_expense", "FY", "yoy_growth", 0)["value"] == pytest.approx(20.0)
+
+
+def test_proxy_statement_values_and_rounding_are_not_restatements(series):
+    ni = {p.label: p for p in facts.select(series, "BETA", "net_income", "FY")}
+    assert ni["FY2025"].value == 400e6 and ni["FY2025"].restated_from is None       # DEF 14A 의 415 는 무시
+    assert ni["FY2024"].value == 300e6 and ni["FY2024"].restated_from is None       # 300.4 → 300 은 자릿수 차이
+
+
+def test_gross_profit_is_derived_only_when_untagged(series):
+    gp = facts.select(series, "BETA", "gross_profit", "FY")
+    assert [(p.label, p.value) for p in gp] == [("FY2025", 960e6)] and gp[0].id.startswith("D")
+    row = facts.xbrl_facts(series, "BETA", "gross_profit", "FY", 4, "")["rows"][0]
+    assert "매출 − 매출원가" in row["note"] and len(row["derived_from"]) == 2
+    out = calc(series, "매출총이익률", "pct_of(gp, rev)", [
+        {"name": "gp", "ref": gp[0].id, "value": 0, "unit": "-", "note": ""}, ref("rev", 2)])
+    assert out["result"] == pytest.approx(80.0)
+
+
+def test_per_share_values_are_not_derived_by_subtraction(series):
+    assert [p.label for p in facts.select(series, "BETA", "eps_diluted", "Q")] == []          # 4.0 − 2.9 는 4분기 EPS 가 아님
+    q4 = [p for p in facts.select(series, "BETA", "operating_income", "Q") if p.label == "FY2025 Q4"]
+    assert q4 and q4[0].value == 140e6                                                         # 금액은 누적 차이로 계산
+
+
+def test_growth_from_a_loss_is_not_computed(series):
+    assert facts._metric_value(series, "BETA", "net_income", "FY", "yoy_growth", 1) is None   # FY2024: −50 → 300
+    with pytest.raises(ToolError, match="음수"):
+        calc(series, "순이익 증가율", "pct_change(a, b)", [ref("a", 6), ref("b", 4)])
+
+
+def test_balance_metric_falls_back_and_warns_when_stale(series):
+    out = facts.xbrl_facts(series, "BETA", "cash", "FY", 4, "", find_value=700e6)             # 잔액을 FY 로 물어도
+    assert out["period_type"] == "instant" and out["rows"][0]["value"] == 700e6 and out["value_matches"]
+    stale = facts.xbrl_facts(series, "BETA", "marketable_securities", "instant", 4, "")
+    assert "보고되지 않았습니다" in stale["stale_warning"] and "stale_warning" not in out
+    assert "유동성 장기부채" in facts.xbrl_facts(series, "BETA", "long_term_debt", "instant", 1, "")["rows"][0]["tag_note"]
+
+
+def test_peer_comparison_skips_values_from_old_periods(series):
+    r = facts.peer_frames(series, "BETA", "net_income", "FY", "pct_of_revenue", 1, [])["periods"][0]
+    old = next(x for x in r["rows"] if x["company"] == "OLDP")
+    assert old["value"] is None and "FY2021" in old["note"] and r["stats"]["n_peers_with_data"] == 0
+
+
+def test_latest_scope_keeps_the_earnings_release_before_the_10k(tmp_path):
+    con = store.connect(tmp_path / "f.db")
+    con.execute("INSERT INTO companies VALUES (1,'ACME','Acme','3674','Semis','1231','target')")
+    filings = [("ACME-10K-FY2024", "10-K", "2025-02-10", "2024-12-31"), ("ACME-8K-20251030", "8-K", "2025-10-30", "2025-10-30"),
+               ("ACME-8K-20260128", "8-K", "2026-01-28", "2026-01-28"), ("ACME-10K-FY2025", "10-K", "2026-02-10", "2025-12-31"),
+               ("ACME-10Q-FY2026Q1", "10-Q", "2026-05-05", "2026-03-31")]
+    for i, (key, form, filed, rep) in enumerate(filings):
+        con.execute("INSERT INTO filings VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+                    (key, f"a{i}", 1, "ACME", form, filed, filed, rep, key, "", "d.htm", "https://example.test", "sha", filed, 0))
+    con.commit()
+    s = Searcher(con, use_embeddings=False)
+    assert s.latest_scope("ACME", "2026-03-01") == ["ACME-10K-FY2025", "ACME-8K-20260128"]   # 10-K 12일 전의 실적 발표 포함
+    assert s.latest_scope("ACME", "2026-06-01") == ["ACME-10K-FY2025", "ACME-8K-20260128", "ACME-10Q-FY2026Q1"]
+    assert s.latest_scope("ACME", "2026-02-01") == ["ACME-10K-FY2024", "ACME-8K-20251030", "ACME-8K-20260128"]

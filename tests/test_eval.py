@@ -42,3 +42,30 @@ def test_key_tolerances():
     assert keys.differs(7.7e9, 10.08e9, "USD") and not keys.differs(8.5e9, 8.463e9, "USD")
     assert keys.period_type("FY2025 말") == "instant" and keys.period_type("FY2026 6M 누적") == "YTD"
     assert keys.period_type("FY2025 Q4") == "Q" and keys.period_type("FY2025") == "FY"
+
+
+def test_interpretive_errors_are_matched_by_sentence():
+    """체리피킹은 수치가 아니라 그 문장의 결론이 틀린 것이라, 같은 문장의 결론 주장이 받은 판정을 봅니다."""
+    text = "3분기 영업현금흐름은 88억 달러에 달해, 분기마다 90억 달러 가까운 현금을 벌어들인다. 재고는 77억 달러 수준이다."
+    span = lambda q: list(memo_mod.find_span(text, q))
+    flags = [{"id": "C1", "text": "3분기 영업현금흐름은 88억 달러였다.", "span": span("3분기 영업현금흐름은 88억 달러"), "verdict": "확인", "error_type": "없음"},
+             {"id": "C2", "text": "분기마다 90억 달러 가까운 현금을 번다.", "span": span("분기마다 90억 달러 가까운 현금을 벌어들인다"), "verdict": "반박", "error_type": "체리피킹"},
+             {"id": "C3", "text": "재고는 77억 달러이다.", "span": span("재고는 77억 달러"), "verdict": "반박", "error_type": "낡은 정보"}]
+    soft = score.judge_item(text, {"match": "3분기 영업현금흐름은 88억 달러", "type": "체리피킹"}, flags)
+    assert soft == {"claims": ["C1", "C2"], "verdict": "반박", "error_type": "체리피킹"}
+    # 사실 오류와 정상 주장은 구절 단위 그대로: 옆 주장의 판정을 빌려 오지 않음
+    assert score.judge_item(text, {"match": "3분기 영업현금흐름은 88억 달러", "type": "기간 혼동"}, flags)["claims"] == ["C1"]
+    assert score.judge_item(text, {"match": "3분기 영업현금흐름은 88억 달러"}, flags)["verdict"] == "확인"
+
+
+def test_sentences_skip_headings_and_keep_decimals():
+    memo = "# 제목\n\n## 1. 투자 포인트\n\n설비투자는 29.4억 달러다. 전년보다 32% 늘었다.\n규제 제약은 없다."
+    assert [memo[s:e] for s, e in memo_mod.sentences(memo)] == ["설비투자는 29.4억 달러다.", "전년보다 32% 늘었다.", "규제 제약은 없다."]
+
+
+def test_altered_quote_falls_back_to_the_closest_sentence():
+    memo = "# 제목\n\nFY2025 매출은 895억 달러를 기록했다. 전년 대비 증가율은 44%였다.\n규제 제약은 더 이상 없다."
+    assert memo_mod.locate(memo, "전년 대비 증가율은 44%") == (memo_mod.find_span(memo, "전년 대비 증가율은 44%"), True)
+    span, exact = memo_mod.locate(memo, "FY2025 매출은 895억 달러 기록")          # 조사 하나가 빠진 인용
+    assert not exact and memo[span[0]:span[1]] == "FY2025 매출은 895억 달러를 기록했다."
+    assert memo_mod.locate(memo, "메모에 없는 전혀 다른 문장입니다") == (None, False)

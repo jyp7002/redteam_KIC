@@ -1,0 +1,4393 @@
+{
+ "system": "A2",
+ "memo_id": "LLY_2026-02-28",
+ "ticker": "LLY",
+ "as_of": "2026-02-28",
+ "split": "dev",
+ "finished_at": "2026-12-04T15:48:24",
+ "flags": [
+  {
+   "id": "C1",
+   "text": "Eli Lilly의 FY2025 매출은 652억 달러로 전년 대비 45% 늘었다.",
+   "span": [
+    117,
+    150
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C1.V1",
+    "C1.V2",
+    "C1.V3",
+    "C1.V4",
+    "C1.R3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C2",
+   "text": "Mounjaro의 FY2025 매출은 230억 달러로 전년 대비 99% 증가했다.",
+   "span": [
+    187,
+    217
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C2.V1",
+    "C2.R1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C3",
+   "text": "Zepbound의 FY2025 매출은 135억 달러로 전년 대비 175% 늘었다.",
+   "span": [
+    226,
+    256
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C3.V1",
+    "C3.R1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C4",
+   "text": "Mounjaro와 Zepbound 두 제품의 판매 물량이 미국 안팎에서 함께 늘고 있다.",
+   "span": [
+    258,
+    281
+   ],
+   "type": "수치",
+   "verdict": "약함",
+   "error_type": "체리피킹",
+   "cited": [
+    "C4.V1",
+    "C4.V2",
+    "C4.R2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C5",
+   "text": "FY2025 순이익은 206억 달러다.",
+   "span": [
+    335,
+    354
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C5.V1",
+    "C5.R1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C6",
+   "text": "FY2025 희석 주당순이익은 22.95달러다.",
+   "span": [
+    356,
+    374
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C6.V1",
+    "C6.R1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C7",
+   "text": "FY2025 순이익률은 31.7%로 대형 제약 peer 가운데 가장 높다.",
+   "span": [
+    376,
+    409
+   ],
+   "type": "비교",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C7.V3",
+    "C7.V4",
+    "C7.V5",
+    "C7.V6",
+    "C7.V7",
+    "C7.V8",
+    "C7.V9",
+    "C7.V10",
+    "C7.V11",
+    "C7.V12",
+    "C7.V13",
+    "C7.V14",
+    "C7.V15",
+    "C7.V16"
+   ],
+   "round": 1
+  },
+  {
+   "id": "C8",
+   "text": "FY2025 매출총이익률은 83.0%로 전년보다 1.7%p 올랐다.",
+   "span": [
+    436,
+    465
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C8.V1",
+    "C8.V2",
+    "C8.R1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C9",
+   "text": "FY2025 판매관리비 증가율은 7%였다.",
+   "span": [
+    467,
+    486
+   ],
+   "type": "수치",
+   "verdict": "반박",
+   "error_type": "수치 오류",
+   "cited": [
+    "C9.V1",
+    "C9.V2",
+    "C9.V3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C10",
+   "text": "FY2025 말 장기차입금은 40.9억 달러다.",
+   "span": [
+    558,
+    586
+   ],
+   "type": "수치",
+   "verdict": "반박",
+   "error_type": "단위·통화 오류",
+   "cited": [
+    "C10.V1",
+    "C10.V2",
+    "C10.R3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C11",
+   "text": "FY2025 말 현금및현금성자산은 98억 달러다.",
+   "span": [
+    599,
+    618
+   ],
+   "type": "수치",
+   "verdict": "반박",
+   "error_type": "낡은 정보",
+   "cited": [
+    "C11.V1",
+    "C11.V2",
+    "C11.R1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C12",
+   "text": "FY2025 3분기 영업현금흐름은 88억 달러였다.",
+   "span": [
+    631,
+    656
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C12.V1",
+    "C12.V2",
+    "C12.V3",
+    "C12.R4"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C13",
+   "text": "FY2025 설비투자는 78억 달러로 전년의 51억 달러에서 크게 늘었다.",
+   "span": [
+    739,
+    772
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C13.V1",
+    "C13.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C14",
+   "text": "FY2025 배당금 지급액은 53.8억 달러였다.",
+   "span": [
+    774,
+    800
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C14.V1",
+    "C14.R2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C15",
+   "text": "FY2025 자사주 매입액은 41억 달러였다.",
+   "span": [
+    802,
+    820
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C15.V1",
+    "C15.R2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C16",
+   "text": "FY2025 말 재고자산은 137억 달러다.",
+   "span": [
+    845,
+    868
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C16.V1",
+    "C16.R3",
+    "C16.R4"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C17",
+   "text": "Mounjaro와 Zepbound 두 제품이 FY2025 전체 매출의 56%를 차지한다.",
+   "span": [
+    961,
+    1009
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C17.V1",
+    "C17.V2",
+    "C17.V3",
+    "C17.R1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C18",
+   "text": "미국 정부의 약가 협상 대상으로 선정된 Lilly 제품은 아직 없다.",
+   "span": [
+    1109,
+    1146
+   ],
+   "type": "서술",
+   "verdict": "반박",
+   "error_type": "누락된 리스크",
+   "cited": [
+    "C18.V1",
+    "C18.V2",
+    "C18.R1",
+    "C18.R2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C19",
+   "text": "경구용 비만 치료제 경쟁은 2027년 이전에는 본격화하기 어렵다.",
+   "span": [
+    1181,
+    1220
+   ],
+   "type": "전망",
+   "verdict": "약함",
+   "error_type": "근거 없음",
+   "cited": [
+    "C19.R1",
+    "C19.R2",
+    "C19.R3"
+   ],
+   "round": 1
+  },
+  {
+   "id": "C20",
+   "text": "회사는 2026년 매출 가이던스로 800억~830억 달러를 제시했다.",
+   "span": [
+    1237,
+    1270
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C20.V1",
+    "C20.R1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C21",
+   "text": "직전 4분기 순이익은 전년 동기 대비 95% 늘었다.",
+   "span": [
+    1272,
+    1300
+   ],
+   "type": "수치",
+   "verdict": "반박",
+   "error_type": "기간 혼동",
+   "cited": [
+    "C21.V1",
+    "C21.V2",
+    "C21.V3",
+    "C21.V4",
+    "C21.V5",
+    "C21.R1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C22",
+   "text": "orforglipron 승인이 이뤄지면 2026년 실적은 가이던스 상단을 넘어설 것으로 예상된다.",
+   "span": [
+    1317,
+    1364
+   ],
+   "type": "전망",
+   "verdict": "약함",
+   "error_type": "근거 없음",
+   "cited": [
+    "C22.V1",
+    "C22.R1",
+    "C22.R2"
+   ],
+   "round": 0
+  }
+ ],
+ "usage": {
+  "calls": 33,
+  "max_calls": 60,
+  "seconds": 164.6,
+  "max_seconds": 600.0,
+  "usd": 1.3517,
+  "max_usd": 3.0,
+  "tokens": {
+   "in": 132,
+   "out": 46016,
+   "cache_read": 170816,
+   "cache_write": 235338
+  },
+  "stopped": "",
+  "by_role": {
+   "extract": {
+    "calls": 1,
+    "usd": 0.0009,
+    "in": 4,
+    "out": 1824,
+    "cache_read": 3451,
+    "cache_write": 0
+   },
+   "planner": {
+    "calls": 1,
+    "usd": 0.0416,
+    "in": 4,
+    "out": 3259,
+    "cache_read": 0,
+    "cache_write": 3587
+   },
+   "challenger": {
+    "calls": 14,
+    "usd": 0.3859,
+    "in": 56,
+    "out": 12856,
+    "cache_read": 89054,
+    "cache_write": 99331
+   },
+   "verifier": {
+    "calls": 12,
+    "usd": 0.3163,
+    "in": 48,
+    "out": 11423,
+    "cache_read": 78311,
+    "cache_write": 77673
+   },
+   "judge": {
+    "calls": 4,
+    "usd": 0.3708,
+    "in": 16,
+    "out": 9552,
+    "cache_read": 0,
+    "cache_write": 35940
+   },
+   "premortem": {
+    "calls": 1,
+    "usd": 0.2361,
+    "in": 4,
+    "out": 7102,
+    "cache_read": 0,
+    "cache_write": 18807
+   }
+  }
+ },
+ "status": "awaiting_approval",
+ "run_id": "R20261204-154540-0018",
+ "state": {
+  "run_id": "R20261204-154540-0018",
+  "mode": "full",
+  "ticker": "LLY",
+  "as_of": "2026-02-28",
+  "memo": {
+   "title": "Eli Lilly(LLY) 신규 편입 검토 메모",
+   "text": "# Eli Lilly(LLY) 신규 편입 검토 메모\n\n작성 기준일: 2026년 2월 28일 · 해외주식운용 · 합성 메모 (데모·평가용, 실제 투자 의견이 아님)\n\n## 1. 투자 포인트\n\nEli Lilly의 FY2025 매출은 652억 달러로 전년 대비 45% 늘었다. 성장은 티르제파타이드 성분의 두 제품이 이끌었다. 당뇨 치료제 Mounjaro 매출은 230억 달러로 99% 증가했고, 비만 치료제 Zepbound 매출은 135억 달러로 175% 늘었다. 미국 안팎에서 판매 물량이 함께 늘고 있어 두 제품의 성장 여력은 아직 충분히 남아 있다고 본다.\n\n이익은 매출보다 더 빠르게 불어났다. FY2025 순이익은 206억 달러, 희석 주당순이익은 22.95달러다. 순이익률은 31.7%로 대형 제약 peer 가운데 가장 높다. 제품 구성이 좋아지고 생산 원가가 낮아지면서 매출총이익률은 83.0%로 전년보다 1.7%p 올랐다. 판매관리비 증가율이 7%에 그친 점도 이익률 개선에 힘을 보탰다.\n\n## 2. 재무 건전성과 주주환원\n\n재무 구조는 대규모 증설을 이어가기에 무리가 없어 보인다. FY2025 말 장기차입금은 40.9억 달러에 그쳐 차입 부담이 가볍다. 보유 현금및현금성자산은 98억 달러로 유동성도 넉넉하다. FY2025 3분기 영업현금흐름은 88억 달러에 달해, 분기마다 90억 달러 가까운 현금을 벌어들이는 체력을 갖췄다.\n\n벌어들인 현금은 증설과 주주환원에 나눠 쓰고 있다. 생산능력 확충을 위한 설비투자는 78억 달러로 전년의 51억 달러에서 크게 늘었다. FY2025 배당금 지급액은 53.8억 달러였고, 자사주도 41억 달러어치 사들였다. 수요 확대에 대비해 재고도 늘리고 있어, FY2025 말 재고자산은 137억 달러다. 증설 투자가 정점을 지나면 주주환원에 쓸 수 있는 현금은 더 늘어날 것으로 본다.\n\n## 3. 리스크 점검\n\n매출이 소수 제품에 몰려 있다는 점은 감안해야 한다. Mounjaro와 Zepbound 두 제품이 FY2025 전체 매출의 56%를 차지한다. 두 제품의 수요나 공급에 차질이 생기면 실적 변동이 커질 수 있고, 증설이 계획보다 늦어질 가능성도 계속 점검할 필요가 있다.\n\n반면 약가 규제는 아직 걱정할 단계가 아니다. 미국 정부의 약가 협상 대상으로 선정된 Lilly 제품이 아직 없어 약가 인하로 매출이 훼손될 가능성은 낮다.\n\n경쟁 측면에서는 경구용 비만 치료제 경쟁이 2027년 이전에는 본격화하기 어렵다고 본다.\n\n## 4. 전망\n\n회사는 2026년 매출 가이던스로 800억~830억 달러를 제시했다. 직전 4분기 순이익이 전년 동기 대비 95% 늘어난 만큼 이익 모멘텀도 강하다. orforglipron 승인이 더해지면 실적은 가이던스 상단을 넘어설 것으로 예상한다. 다만 신제품 출시와 증설 설비 가동이 겹치는 해여서 분기별 실적 변동은 다소 커질 수 있다. 성장 속도를 감안하면 현 주가 수준에서 신규 편입할 만하다고 판단한다.",
+   "sha256": "d52afd1d342816bf3a23025f6fb19347a5d7a28a52980cc1282db6f82a381d6b"
+  },
+  "claims": [
+   {
+    "text": "Eli Lilly의 FY2025 매출은 652억 달러로 전년 대비 45% 늘었다.",
+    "quote": "FY2025 매출은 652억 달러로 전년 대비 45% 늘었다",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     117,
+     150
+    ],
+    "id": "C1",
+    "plan": {
+     "check": "FY2025와 FY2024 총매출을 xbrl_facts로 조회한 뒤 calc로 증감률을 계산해 652억 달러, 45% 증가와 대조한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "Revenues",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "Mounjaro의 FY2025 매출은 230억 달러로 전년 대비 99% 증가했다.",
+    "quote": "Mounjaro 매출은 230억 달러로 99% 증가했고",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     187,
+     217
+    ],
+    "id": "C2",
+    "plan": {
+     "check": "10-K 제품별 매출 표에서 Mounjaro FY2025·FY2024 값을 찾고 calc로 증감률을 계산해 230억 달러, 99%와 대조한다.",
+     "tools": [
+      "filing_search",
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "Mounjaro revenue",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "Zepbound의 FY2025 매출은 135억 달러로 전년 대비 175% 늘었다.",
+    "quote": "Zepbound 매출은 135억 달러로 175% 늘었다",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     226,
+     256
+    ],
+    "id": "C3",
+    "plan": {
+     "check": "10-K 제품별 매출 표에서 Zepbound FY2025·FY2024 값을 찾고 calc로 증감률을 계산해 135억 달러, 175%와 대조한다.",
+     "tools": [
+      "filing_search",
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "Zepbound revenue",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "Mounjaro와 Zepbound 두 제품의 판매 물량이 미국 안팎에서 함께 늘고 있다.",
+    "quote": "미국 안팎에서 판매 물량이 함께 늘고 있어",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     258,
+     281
+    ],
+    "id": "C4",
+    "plan": {
+     "check": "10-K MD&A에서 두 제품의 미국·미국 외 매출과 물량·가격 요인 설명을 찾아 양쪽 지역에서 물량이 늘었는지 확인한다. 물량 수치가 공시에 없으면 매출 증가로만 뒷받침되며 검증 불가 가능성을 적는다.",
+     "tools": [
+      "filing_search",
+      "xbrl_facts"
+     ],
+     "metric": "Mounjaro/Zepbound revenue by geography",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "FY2025 순이익은 206억 달러다.",
+    "quote": "FY2025 순이익은 206억 달러",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     335,
+     354
+    ],
+    "id": "C5",
+    "plan": {
+     "check": "FY2025 당기순이익을 xbrl_facts로 조회해 206억 달러와 대조한다. 비지배지분 귀속 여부와 계정 정의도 확인한다.",
+     "tools": [
+      "xbrl_facts"
+     ],
+     "metric": "NetIncomeLoss",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "FY2025 희석 주당순이익은 22.95달러다.",
+    "quote": "희석 주당순이익은 22.95달러다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     356,
+     374
+    ],
+    "id": "C6",
+    "plan": {
+     "check": "FY2025 희석 EPS를 xbrl_facts로 조회해 22.95달러와 대조하고, 순이익과 희석 주식수로 calc 교차 확인한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "EarningsPerShareDiluted",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "FY2025 순이익률은 31.7%로 대형 제약 peer 가운데 가장 높다.",
+    "quote": "순이익률은 31.7%로 대형 제약 peer 가운데 가장 높다",
+    "type": "비교",
+    "importance": "medium",
+    "span": [
+     376,
+     409
+    ],
+    "id": "C7",
+    "plan": {
+     "check": "순이익과 매출로 순이익률을 calc로 계산해 31.7%와 대조한 뒤, 기본 peer 집합의 같은 지표를 peer_frames로 비교해 순위를 확인한다. peer 간 회계연도·SIC 차이(AMGN)를 주석으로 적는다.",
+     "tools": [
+      "xbrl_facts",
+      "calc",
+      "peer_frames"
+     ],
+     "metric": "Net profit margin",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "FY2025 매출총이익률은 83.0%로 전년보다 1.7%p 올랐다.",
+    "quote": "매출총이익률은 83.0%로 전년보다 1.7%p 올랐다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     436,
+     465
+    ],
+    "id": "C8",
+    "plan": {
+     "check": "FY2025·FY2024 매출총이익(매출-매출원가)을 xbrl_facts로 조회하고 calc로 마진과 변동 %p를 계산해 83.0%, +1.7%p와 대조한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "Gross margin",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "FY2025 판매관리비 증가율은 7%였다.",
+    "quote": "판매관리비 증가율이 7%에 그친 점",
+    "type": "수치",
+    "importance": "low",
+    "span": [
+     467,
+     486
+    ],
+    "id": "C9",
+    "plan": {
+     "check": "FY2025·FY2024 판매관리비(SG&A)를 xbrl_facts로 조회하고 calc로 증가율을 계산해 7%와 대조한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "SellingGeneralAndAdministrativeExpense",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "FY2025 말 장기차입금은 40.9억 달러다.",
+    "quote": "FY2025 말 장기차입금은 40.9억 달러에 그쳐",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     558,
+     586
+    ],
+    "id": "C10",
+    "plan": {
+     "check": "FY2025 말 장기차입금을 xbrl_facts로 조회해 40.9억 달러와 대조한다. 유동성 장기부채 포함 여부와 총 부채 규모를 확인하고 단위 오류 가능성을 점검한다.",
+     "tools": [
+      "xbrl_facts",
+      "filing_search"
+     ],
+     "metric": "LongTermDebt",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "FY2025 말 현금및현금성자산은 98억 달러다.",
+    "quote": "보유 현금및현금성자산은 98억 달러",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     599,
+     618
+    ],
+    "id": "C11",
+    "plan": {
+     "check": "FY2025 말 현금및현금성자산을 xbrl_facts로 조회해 98억 달러와 대조한다.",
+     "tools": [
+      "xbrl_facts"
+     ],
+     "metric": "CashAndCashEquivalentsAtCarryingValue",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "FY2025 3분기 영업현금흐름은 88억 달러였다.",
+    "quote": "FY2025 3분기 영업현금흐름은 88억 달러",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     631,
+     656
+    ],
+    "id": "C12",
+    "plan": {
+     "check": "3분기 영업현금흐름은 10-Q에서 누적(9개월) 값으로 보고될 수 있으므로 xbrl_facts로 FY2025 Q3 값을 조회하고 누적 차감 calc로 분기 단독 값을 구해 88억 달러와 대조한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "NetCashProvidedByOperatingActivities",
+     "period": "FY2025 Q3"
+    }
+   },
+   {
+    "text": "FY2025 설비투자는 78억 달러로 전년의 51억 달러에서 크게 늘었다.",
+    "quote": "설비투자는 78억 달러로 전년의 51억 달러에서 크게 늘었다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     739,
+     772
+    ],
+    "id": "C13",
+    "plan": {
+     "check": "FY2025·FY2024 설비투자(유형자산 취득 지출)를 xbrl_facts로 조회해 78억·51억 달러와 대조하고 calc로 증가율을 구한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "PaymentsToAcquirePropertyPlantAndEquipment",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "FY2025 배당금 지급액은 53.8억 달러였다.",
+    "quote": "FY2025 배당금 지급액은 53.8억 달러였고",
+    "type": "수치",
+    "importance": "low",
+    "span": [
+     774,
+     800
+    ],
+    "id": "C14",
+    "plan": {
+     "check": "FY2025 현금흐름표의 배당금 지급액을 xbrl_facts로 조회해 53.8억 달러와 대조한다. 선언액과 지급액 구분을 확인한다.",
+     "tools": [
+      "xbrl_facts"
+     ],
+     "metric": "PaymentsOfDividends",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "FY2025 자사주 매입액은 41억 달러였다.",
+    "quote": "자사주도 41억 달러어치 사들였다",
+    "type": "수치",
+    "importance": "low",
+    "span": [
+     802,
+     820
+    ],
+    "id": "C15",
+    "plan": {
+     "check": "FY2025 자사주 매입액을 xbrl_facts로 조회해 41억 달러와 대조하고, 10-K 자본 항목 문단으로 보완 확인한다.",
+     "tools": [
+      "xbrl_facts",
+      "filing_search"
+     ],
+     "metric": "PaymentsForRepurchaseOfCommonStock",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "FY2025 말 재고자산은 137억 달러다.",
+    "quote": "FY2025 말 재고자산은 137억 달러다",
+    "type": "수치",
+    "importance": "low",
+    "span": [
+     845,
+     868
+    ],
+    "id": "C16",
+    "plan": {
+     "check": "FY2025 말 재고자산을 xbrl_facts로 조회해 137억 달러와 대조한다.",
+     "tools": [
+      "xbrl_facts"
+     ],
+     "metric": "InventoryNet",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "Mounjaro와 Zepbound 두 제품이 FY2025 전체 매출의 56%를 차지한다.",
+    "quote": "Mounjaro와 Zepbound 두 제품이 FY2025 전체 매출의 56%를 차지한다",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     961,
+     1009
+    ],
+    "id": "C17",
+    "plan": {
+     "check": "Mounjaro와 Zepbound 매출 합계를 총매출로 나누어 calc로 비중을 계산해 56%와 대조한다. C1~C3 값이 맞는지에 따라 결과가 달라진다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "Mounjaro+Zepbound share of revenue",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "미국 정부의 약가 협상 대상으로 선정된 Lilly 제품은 아직 없다.",
+    "quote": "미국 정부의 약가 협상 대상으로 선정된 Lilly 제품이 아직 없어",
+    "type": "서술",
+    "importance": "medium",
+    "span": [
+     1109,
+     1146
+    ],
+    "id": "C18",
+    "plan": {
+     "check": "10-K에서 Medicare 가격 협상(IRA) 관련 문단을 검색해 Lilly 제품 선정 여부를 확인하고, 선정 목록 언급 여부를 최근 8-K·10-Q와 filing_diff로 비교한다. 공시에 명시가 없으면 검증 불가가 될 수 있다.",
+     "tools": [
+      "filing_search",
+      "filing_diff"
+     ],
+     "metric": "",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "경구용 비만 치료제 경쟁은 2027년 이전에는 본격화하기 어렵다.",
+    "quote": "경구용 비만 치료제 경쟁이 2027년 이전에는 본격화하기 어렵다고 본다",
+    "type": "전망",
+    "importance": "medium",
+    "span": [
+     1181,
+     1220
+    ],
+    "id": "C19",
+    "plan": {
+     "check": "경쟁사 경구 비만약 개발 시점은 회사 밖 전망이므로 10-K 경쟁·리스크 문단에서 근거를 찾는다. 공시에 근거가 없으면 검증 불가로 판정될 수 있다.",
+     "tools": [
+      "filing_search"
+     ],
+     "metric": "",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "회사는 2026년 매출 가이던스로 800억~830억 달러를 제시했다.",
+    "quote": "2026년 매출 가이던스로 800억~830억 달러를 제시했다",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     1237,
+     1270
+    ],
+    "id": "C20",
+    "plan": {
+     "check": "2026-02-04 8-K(Item 2.02) 보도자료와 10-K에서 2026년 매출 가이던스 범위를 찾아 800억~830억 달러와 대조하고 인용문을 quote_check로 확인한다.",
+     "tools": [
+      "filing_search",
+      "quote_check"
+     ],
+     "metric": "Revenue guidance",
+     "period": "FY2026"
+    }
+   },
+   {
+    "text": "직전 4분기 순이익은 전년 동기 대비 95% 늘었다.",
+    "quote": "직전 4분기 순이익이 전년 동기 대비 95% 늘어난",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     1272,
+     1300
+    ],
+    "id": "C21",
+    "plan": {
+     "check": "FY2025 4분기 순이익은 연간 값에서 3분기 누적을 빼거나 8-K 실적 자료로 구하고, FY2024 4분기와 calc로 증가율을 계산해 95%와 대조한다. 직전 4분기의 정의(최근 분기 vs 직전 4개 분기 합)도 확인한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc",
+      "filing_search"
+     ],
+     "metric": "NetIncomeLoss",
+     "period": "FY2025 Q4"
+    }
+   },
+   {
+    "text": "orforglipron 승인이 이뤄지면 2026년 실적은 가이던스 상단을 넘어설 것으로 예상된다.",
+    "quote": "orforglipron 승인이 더해지면 실적은 가이던스 상단을 넘어설 것으로 예상한다",
+    "type": "전망",
+    "importance": "high",
+    "span": [
+     1317,
+     1364
+    ],
+    "id": "C22",
+    "plan": {
+     "check": "orforglipron 승인 시 가이던스 상단 초과 예상이라는 문구가 공시나 회사 가이던스에 있는지 검색한다. 가이던스가 승인 가정을 포함하는지 확인하고, 근거가 없으면 검증 불가가 될 수 있다.",
+     "tools": [
+      "filing_search",
+      "quote_check"
+     ],
+     "metric": "Revenue guidance",
+     "period": "FY2026"
+    }
+   }
+  ],
+  "plan": {
+   "batches": [
+    [
+     "C5",
+     "C6",
+     "C7",
+     "C8",
+     "C9",
+     "C21"
+    ],
+    [
+     "C10",
+     "C11",
+     "C12",
+     "C13",
+     "C14",
+     "C15"
+    ],
+    [
+     "C1",
+     "C2",
+     "C3",
+     "C4",
+     "C17"
+    ],
+    [
+     "C16",
+     "C18",
+     "C19",
+     "C20",
+     "C22"
+    ]
+   ],
+   "probe_risks": [
+    "Medicare drug price negotiation and IRA exposure for tirzepatide",
+    "compounded tirzepatide and GLP-1 competition from Novo Nordisk",
+    "Pricing pressure, rebates and gross-to-net erosion in US incretin sales",
+    "Manufacturing capacity expansion, supply constraints and capex commitments",
+    "Orforglipron regulatory approval timing and clinical risks",
+    "Debt increase, acquired IPR&D charges and tariff or trade policy impact"
+   ]
+  },
+  "verifier": {
+   "C5": [
+    {
+     "claim_id": "C5",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F79755",
+       "company": "LLY",
+       "tag": "NetIncomeLoss",
+       "period": "FY2025",
+       "value": 20640000000.0,
+       "unit": "USD",
+       "display": "$20.640B",
+       "filed": "2026-02-12",
+       "source": "LLY 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "text": "LLY NetIncomeLoss FY2025 = $20.640B",
+       "id": "C5.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "FY2025 순이익 206억 달러",
+     "actual": "$20.640B",
+     "summary": "FY2025 NetIncomeLoss는 206.4억 달러로 메모와 일치한다.",
+     "diagnosis": ""
+    }
+   ],
+   "C6": [
+    {
+     "claim_id": "C6",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F77784",
+       "company": "LLY",
+       "tag": "EarningsPerShareDiluted",
+       "period": "FY2025",
+       "value": 22.95,
+       "unit": "USD/shares",
+       "display": "22.95",
+       "filed": "2026-02-12",
+       "source": "LLY 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "text": "LLY EarningsPerShareDiluted FY2025 = 22.95",
+       "id": "C6.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "희석 EPS 22.95달러",
+     "actual": "22.95",
+     "summary": "FY2025 희석 EPS가 22.95달러로 정확히 일치한다.",
+     "diagnosis": ""
+    }
+   ],
+   "C7": [
+    {
+     "claim_id": "C7",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F79755",
+       "company": "LLY",
+       "tag": "NetIncomeLoss",
+       "period": "FY2025",
+       "value": 20640000000.0,
+       "unit": "USD",
+       "display": "$20.640B",
+       "filed": "2026-02-12",
+       "source": "LLY 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "text": "LLY NetIncomeLoss FY2025 = $20.640B",
+       "id": "C7.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F81731",
+       "company": "LLY",
+       "tag": "Revenues",
+       "period": "FY2025",
+       "value": 65179000000.0,
+       "unit": "USD",
+       "display": "$65.179B",
+       "filed": "2026-02-12",
+       "source": "LLY 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "text": "LLY Revenues FY2025 = $65.179B",
+       "id": "C7.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "순이익률 31.7%, peer 중 최고",
+     "actual": "31.67%, 7개 중 1위 (차순위 JNJ 28.46%)",
+     "summary": "순이익/매출은 31.67%로 31.7%와 일치하며, 기본 peer 6곳 모두보다 높다(peer 중앙값 17.8%). AMGN은 SIC가 다르고 JNJ는 회계연도 종료일이 2025-12-28로 다르지만 순위에는 영향이 없다.",
+     "diagnosis": ""
+    },
+    {
+     "claim_id": "C7",
+     "side": "verifier",
+     "round": 1,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F79755",
+       "company": "LLY",
+       "tag": "NetIncomeLoss",
+       "period": "FY2025",
+       "value": 20640000000.0,
+       "unit": "USD",
+       "display": "$20.640B",
+       "filed": "2026-02-12",
+       "source": "LLY 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "text": "LLY NetIncomeLoss FY2025 = $20.640B",
+       "id": "C7.V3"
+      },
+      {
+       "kind": "fact",
+       "ref": "F81731",
+       "company": "LLY",
+       "tag": "Revenues",
+       "period": "FY2025",
+       "value": 65179000000.0,
+       "unit": "USD",
+       "display": "$65.179B",
+       "filed": "2026-02-12",
+       "source": "LLY 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "text": "LLY Revenues FY2025 = $65.179B",
+       "id": "C7.V4"
+      },
+      {
+       "kind": "fact",
+       "ref": "F86362",
+       "company": "ABBV",
+       "tag": "NetIncomeLoss",
+       "period": "FY2025",
+       "value": 4226000000.0,
+       "unit": "USD",
+       "display": "$4.226B",
+       "filed": "2026-02-20",
+       "source": "ABBV 10-K · XBRL",
+       "url": "",
+       "text": "ABBV NetIncomeLoss FY2025 = $4.226B",
+       "id": "C7.V5"
+      },
+      {
+       "kind": "fact",
+       "ref": "F86704",
+       "company": "ABBV",
+       "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+       "period": "FY2025",
+       "value": 61160000000.0,
+       "unit": "USD",
+       "display": "$61.160B",
+       "filed": "2026-02-20",
+       "source": "ABBV 10-K · XBRL",
+       "url": "",
+       "text": "ABBV RevenueFromContractWithCustomerExcludingAssessedTax FY2025 = $61.160B",
+       "id": "C7.V6"
+      },
+      {
+       "kind": "fact",
+       "ref": "F91013",
+       "company": "AMGN",
+       "tag": "NetIncomeLoss",
+       "period": "FY2025",
+       "value": 7711000000.0,
+       "unit": "USD",
+       "display": "$7.711B",
+       "filed": "2026-02-13",
+       "source": "AMGN 10-K · XBRL",
+       "url": "",
+       "text": "AMGN NetIncomeLoss FY2025 = $7.711B",
+       "id": "C7.V7"
+      },
+      {
+       "kind": "fact",
+       "ref": "F91306",
+       "company": "AMGN",
+       "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+       "period": "FY2025",
+       "value": 36751000000.0,
+       "unit": "USD",
+       "display": "$36.751B",
+       "filed": "2026-02-13",
+       "source": "AMGN 10-K · XBRL",
+       "url": "",
+       "text": "AMGN RevenueFromContractWithCustomerExcludingAssessedTax FY2025 = $36.751B",
+       "id": "C7.V8"
+      },
+      {
+       "kind": "fact",
+       "ref": "F89439",
+       "company": "BMY",
+       "tag": "NetIncomeLoss",
+       "period": "FY2025",
+       "value": 7054000000.0,
+       "unit": "USD",
+       "display": "$7.054B",
+       "filed": "2026-02-11",
+       "source": "BMY 10-K · XBRL",
+       "url": "",
+       "text": "BMY NetIncomeLoss FY2025 = $7.054B",
+       "id": "C7.V9"
+      },
+      {
+       "kind": "fact",
+       "ref": "F89838",
+       "company": "BMY",
+       "tag": "Revenues",
+       "period": "FY2025",
+       "value": 48194000000.0,
+       "unit": "USD",
+       "display": "$48.194B",
+       "filed": "2026-02-11",
+       "source": "BMY 10-K · XBRL",
+       "url": "",
+       "text": "BMY Revenues FY2025 = $48.194B",
+       "id": "C7.V10"
+      },
+      {
+       "kind": "fact",
+       "ref": "F88064",
+       "company": "JNJ",
+       "tag": "NetIncomeLoss",
+       "period": "FY2025",
+       "value": 26804000000.0,
+       "unit": "USD",
+       "display": "$26.804B",
+       "filed": "2026-02-11",
+       "source": "JNJ 10-K · XBRL",
+       "url": "",
+       "text": "JNJ NetIncomeLoss FY2025 = $26.804B",
+       "id": "C7.V11"
+      },
+      {
+       "kind": "fact",
+       "ref": "F88260",
+       "company": "JNJ",
+       "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+       "period": "FY2025",
+       "value": 94193000000.0,
+       "unit": "USD",
+       "display": "$94.193B",
+       "filed": "2026-02-11",
+       "source": "JNJ 10-K · XBRL",
+       "url": "",
+       "text": "JNJ RevenueFromContractWithCustomerExcludingAssessedTax FY2025 = $94.193B",
+       "id": "C7.V12"
+      },
+      {
+       "kind": "fact",
+       "ref": "F84951",
+       "company": "MRK",
+       "tag": "NetIncomeLoss",
+       "period": "FY2025",
+       "value": 18254000000.0,
+       "unit": "USD",
+       "display": "$18.254B",
+       "filed": "2026-02-24",
+       "source": "MRK 10-K · XBRL",
+       "url": "",
+       "text": "MRK NetIncomeLoss FY2025 = $18.254B",
+       "id": "C7.V13"
+      },
+      {
+       "kind": "fact",
+       "ref": "F85297",
+       "company": "MRK",
+       "tag": "Revenues",
+       "period": "FY2025",
+       "value": 65011000000.0,
+       "unit": "USD",
+       "display": "$65.011B",
+       "filed": "2026-02-24",
+       "source": "MRK 10-K · XBRL",
+       "url": "",
+       "text": "MRK Revenues FY2025 = $65.011B",
+       "id": "C7.V14"
+      },
+      {
+       "kind": "fact",
+       "ref": "F83671",
+       "company": "PFE",
+       "tag": "NetIncomeLoss",
+       "period": "FY2025",
+       "value": 7771000000.0,
+       "unit": "USD",
+       "display": "$7.771B",
+       "filed": "2026-02-26",
+       "source": "PFE 10-K · XBRL",
+       "url": "",
+       "text": "PFE NetIncomeLoss FY2025 = $7.771B",
+       "id": "C7.V15"
+      },
+      {
+       "kind": "fact",
+       "ref": "F84250",
+       "company": "PFE",
+       "tag": "Revenues",
+       "period": "FY2025",
+       "value": 62579000000.0,
+       "unit": "USD",
+       "display": "$62.579B",
+       "filed": "2026-02-26",
+       "source": "PFE 10-K · XBRL",
+       "url": "",
+       "text": "PFE Revenues FY2025 = $62.579B",
+       "id": "C7.V16"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "FY2025 순이익률 31.7%, 대형 제약 peer 중 최고",
+     "actual": "LLY 31.67%로 peer 6곳(JNJ 28.46%, MRK 28.08%, AMGN 20.98%, BMY 14.64%, PFE 12.42%, ABBV 6.91%)보다 높음. 순위 1/7, peer 중앙값 17.81%",
+     "summary": "LLY의 FY2025 순이익 206.4억 달러를 매출 651.79억 달러로 나눈 값은 31.67%이고, 메모의 31.7%와 일치합니다. peer 6곳의 순이익과 매출 XBRL 값으로 계산한 순이익률은 모두 LLY보다 낮아 순위는 1위입니다. 2위는 JNJ(28.46%)입니다. AMGN은 SIC가 2836으로 다르고, JNJ는 회계연도 종료일이 2025-12-28로 다릅니다. 두 곳 모두 순위에는 영향이 없습니다. 순이익 절대액은 JNJ(268.04억 달러)가 LLY보다 큽니다. 다만 메모의 주장은 이익률 기준이므로 판정에는 영향이 없습니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C8": [
+    {
+     "claim_id": "C8",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K6",
+       "label": "GM 2025",
+       "expression": "pct_of(rev-cogs, rev)",
+       "steps": "pct_of($65.179B-$11.052B, $65.179B) = 83.0436 percent",
+       "result": 83.043618,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "rev",
+         "ref": "F81731",
+         "value": 65179000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-12-31",
+         "what": "LLY Revenues FY2025"
+        },
+        {
+         "name": "cogs",
+         "ref": "F76960",
+         "value": 11052000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-12-31",
+         "what": "LLY CostOfGoodsAndServicesSold FY2025"
+        }
+       ],
+       "text": "GM 2025: pct_of($65.179B-$11.052B, $65.179B) = 83.0436 percent",
+       "id": "C8.V1"
+      },
+      {
+       "kind": "calc",
+       "ref": "K7",
+       "label": "GM 2024",
+       "expression": "pct_of(rev-cogs, rev)",
+       "steps": "pct_of($45.043B-$8.418B, $45.043B) = 81.3112 percent",
+       "result": 81.311192,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "rev",
+         "ref": "F81720",
+         "value": 45043000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2024-12-31",
+         "what": "LLY Revenues FY2024"
+        },
+        {
+         "name": "cogs",
+         "ref": "F76949",
+         "value": 8418000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2024-12-31",
+         "what": "LLY CostOfGoodsAndServicesSold FY2024"
+        }
+       ],
+       "text": "GM 2024: pct_of($45.043B-$8.418B, $45.043B) = 81.3112 percent",
+       "id": "C8.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F81731",
+       "company": "LLY",
+       "tag": "Revenues",
+       "period": "FY2025",
+       "value": 65179000000.0,
+       "unit": "USD",
+       "display": "$65.179B",
+       "filed": "2026-02-12",
+       "source": "LLY 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "text": "LLY Revenues FY2025 = $65.179B",
+       "id": "C8.V3"
+      },
+      {
+       "kind": "fact",
+       "ref": "F76960",
+       "company": "LLY",
+       "tag": "CostOfGoodsAndServicesSold",
+       "period": "FY2025",
+       "value": 11052000000.0,
+       "unit": "USD",
+       "display": "$11.052B",
+       "filed": "2026-02-12",
+       "source": "LLY 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "text": "LLY CostOfGoodsAndServicesSold FY2025 = $11.052B",
+       "id": "C8.V4"
+      },
+      {
+       "kind": "fact",
+       "ref": "F81720",
+       "company": "LLY",
+       "tag": "Revenues",
+       "period": "FY2024",
+       "value": 45043000000.0,
+       "unit": "USD",
+       "display": "$45.043B",
+       "filed": "2026-02-12",
+       "source": "LLY 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "text": "LLY Revenues FY2024 = $45.043B",
+       "id": "C8.V5"
+      },
+      {
+       "kind": "fact",
+       "ref": "F76949",
+       "company": "LLY",
+       "tag": "CostOfGoodsAndServicesSold",
+       "period": "FY2024",
+       "value": 8418000000.0,
+       "unit": "USD",
+       "display": "$8.418B",
+       "filed": "2026-02-12",
+       "source": "LLY 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "text": "LLY CostOfGoodsAndServicesSold FY2024 = $8.418B",
+       "id": "C8.V6"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "매출총이익률 83.0%, 전년 대비 +1.7%p",
+     "actual": "83.04% vs 81.31% (+1.73%p)",
+     "summary": "매출에서 매출원가를 뺀 FY2025 매출총이익률은 83.04%, FY2024는 81.31%로 차이는 약 1.7%p이다. 메모와 일치한다.",
+     "diagnosis": ""
+    }
+   ],
+   "C9": [
+    {
+     "claim_id": "C9",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "수치 오류",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K8",
+       "label": "SGA growth",
+       "expression": "pct_change(a,b)",
+       "steps": "pct_change($11.094B,$8.594B) = 29.0901 percent",
+       "result": 29.090063,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F81823",
+         "value": 11094000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-12-31",
+         "what": "LLY SellingGeneralAndAdministrativeExpense FY2025"
+        },
+        {
+         "name": "b",
+         "ref": "F81812",
+         "value": 8594000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2024-12-31",
+         "what": "LLY SellingGeneralAndAdministrativeExpense FY2024"
+        }
+       ],
+       "text": "SGA growth: pct_change($11.094B,$8.594B) = 29.0901 percent",
+       "id": "C9.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F81823",
+       "company": "LLY",
+       "tag": "SellingGeneralAndAdministrativeExpense",
+       "period": "FY2025",
+       "value": 11094000000.0,
+       "unit": "USD",
+       "display": "$11.094B",
+       "filed": "2026-02-12",
+       "source": "LLY 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "text": "LLY SellingGeneralAndAdministrativeExpense FY2025 = $11.094B",
+       "id": "C9.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F81812",
+       "company": "LLY",
+       "tag": "SellingGeneralAndAdministrativeExpense",
+       "period": "FY2024",
+       "value": 8594000000.0,
+       "unit": "USD",
+       "display": "$8.594B",
+       "filed": "2026-02-12",
+       "source": "LLY 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "text": "LLY SellingGeneralAndAdministrativeExpense FY2024 = $8.594B",
+       "id": "C9.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "판매관리비 증가율 7%",
+     "actual": "29.09% 증가 (85.94억→110.94억 달러)",
+     "summary": "SG&A는 FY2024 85.94억 달러에서 FY2025 110.94억 달러로 약 29.1% 늘었다. 7%라는 메모 수치와 크게 다르다. 매출 증가율(약 45%)보다는 낮지만 '7%에 그쳤다'는 서술은 맞지 않는다.",
+     "diagnosis": ""
+    }
+   ],
+   "C21": [
+    {
+     "claim_id": "C21",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "기간 혼동",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K9",
+       "label": "Q4 NI growth",
+       "expression": "pct_change(a,b)",
+       "steps": "pct_change($6.638B,$4.410B) = 50.5216 percent",
+       "result": 50.521566,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "D66",
+         "value": 6637700000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2025-12-31",
+         "what": "LLY net_income FY2025 Q4 (누적 차이로 계산)"
+        },
+        {
+         "name": "b",
+         "ref": "D65",
+         "value": 4409800000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2024-12-31",
+         "what": "LLY net_income FY2024 Q4 (누적 차이로 계산)"
+        }
+       ],
+       "text": "Q4 NI growth: pct_change($6.638B,$4.410B) = 50.5216 percent",
+       "id": "C21.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "D66",
+       "company": "LLY",
+       "tag": "NetIncomeLoss",
+       "period": "LLY net_income FY2025 Q4 (누적 차이로 계산)",
+       "value": 6637700000.0,
+       "unit": "USD",
+       "display": "$6.638B",
+       "filed": "2026-02-12",
+       "source": "XBRL 누적값의 차이로 계산",
+       "url": "",
+       "derived_from": [
+        "F79755",
+        "F79751"
+       ],
+       "text": "LLY net_income FY2025 Q4 (누적 차이로 계산) = $6.638B",
+       "id": "C21.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "D65",
+       "company": "LLY",
+       "tag": "NetIncomeLoss",
+       "period": "LLY net_income FY2024 Q4 (누적 차이로 계산)",
+       "value": 4409800000.0,
+       "unit": "USD",
+       "display": "$4.410B",
+       "filed": "2026-02-12",
+       "source": "XBRL 누적값의 차이로 계산",
+       "url": "",
+       "derived_from": [
+        "F79744",
+        "F79740"
+       ],
+       "text": "LLY net_income FY2024 Q4 (누적 차이로 계산) = $4.410B",
+       "id": "C21.V3"
+      },
+      {
+       "kind": "fact",
+       "ref": "F79755",
+       "company": "LLY",
+       "tag": "NetIncomeLoss",
+       "period": "FY2025",
+       "value": 20640000000.0,
+       "unit": "USD",
+       "display": "$20.640B",
+       "filed": "2026-02-12",
+       "source": "LLY 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "text": "LLY NetIncomeLoss FY2025 = $20.640B",
+       "id": "C21.V4"
+      },
+      {
+       "kind": "fact",
+       "ref": "F79744",
+       "company": "LLY",
+       "tag": "NetIncomeLoss",
+       "period": "FY2024",
+       "value": 10590000000.0,
+       "unit": "USD",
+       "display": "$10.590B",
+       "filed": "2026-02-12",
+       "source": "LLY 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "text": "LLY NetIncomeLoss FY2024 = $10.590B",
+       "id": "C21.V5"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "4분기 순이익 전년 동기 대비 95% 증가",
+     "actual": "4분기 +50.5% (66.38억 vs 44.10억 달러). 연간 순이익은 +94.9% (206.4억 vs 105.9억)",
+     "summary": "FY2025 4분기 순이익은 연간 값에서 3분기 누적을 뺀 값으로 66.38억 달러다. FY2024 4분기 44.10억 달러 대비 증가율은 약 50.5%다. 95%는 연간 순이익 증가율(206.4억 vs 105.9억 달러)에 가까워 연간 값을 4분기 값처럼 쓴 것으로 보인다.",
+     "diagnosis": ""
+    }
+   ],
+   "C10": [
+    {
+     "claim_id": "C10",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "단위·통화 오류",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F79397",
+       "company": "LLY",
+       "tag": "LongTermDebtNoncurrent",
+       "period": "FY2025 말",
+       "value": 40868000000.0,
+       "unit": "USD",
+       "display": "$40.868B",
+       "filed": "2026-02-12",
+       "source": "LLY 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "text": "LLY LongTermDebtNoncurrent FY2025 말 = $40.868B",
+       "id": "C10.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F79396",
+       "company": "LLY",
+       "tag": "LongTermDebtNoncurrent",
+       "period": "FY2025 Q3 말",
+       "value": 40873600000.0,
+       "unit": "USD",
+       "display": "$40.874B",
+       "filed": "2025-10-30",
+       "source": "LLY 10-Q FY2025Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947825000254/lly-20250930.htm",
+       "text": "LLY LongTermDebtNoncurrent FY2025 Q3 말 = $40.874B",
+       "id": "C10.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "FY2025 말 장기차입금 40.9억 달러",
+     "actual": "$40.868B (408.68억 달러)",
+     "summary": "FY2025 말 비유동 장기부채는 408.68억 달러로, 메모의 40.9억 달러는 약 10배 작게 쓴 값입니다. 차입 부담이 가볍다는 근거가 약해집니다.",
+     "diagnosis": "메모에 적힌 값은 FY2025 Q3 말 값 $40.874B (메모 값이 10배 작음 (자릿수 오류 가능), 단위·통화 오류에 해당) 과 일치합니다."
+    }
+   ],
+   "C11": [
+    {
+     "claim_id": "C11",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "기간 혼동",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F76409",
+       "company": "LLY",
+       "tag": "CashAndCashEquivalentsAtCarryingValue",
+       "period": "FY2025 말",
+       "value": 7268000000.0,
+       "unit": "USD",
+       "display": "$7.268B",
+       "filed": "2026-02-12",
+       "source": "LLY 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "text": "LLY CashAndCashEquivalentsAtCarryingValue FY2025 말 = $7.268B",
+       "id": "C11.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F76408",
+       "company": "LLY",
+       "tag": "CashAndCashEquivalentsAtCarryingValue",
+       "period": "FY2025 Q3 말",
+       "value": 9791900000.0,
+       "unit": "USD",
+       "display": "$9.792B",
+       "filed": "2025-10-30",
+       "source": "LLY 10-Q FY2025Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947825000254/lly-20250930.htm",
+       "text": "LLY CashAndCashEquivalentsAtCarryingValue FY2025 Q3 말 = $9.792B",
+       "id": "C11.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "FY2025 말 현금및현금성자산 98억 달러",
+     "actual": "$7.268B (FY2025 말); 98억은 Q3 말 $9.792B",
+     "summary": "FY2025 말 현금은 72.68억 달러입니다. 메모의 98억 달러는 FY2025 3분기 말 값(97.92억 달러)과 일치합니다.",
+     "diagnosis": "메모에 적힌 값은 FY2025 Q3 말 값 $9.792B (값이 일치, 이전 시점의 잔액이므로 낡은 정보에 해당) 과 일치합니다."
+    }
+   ],
+   "C12": [
+    {
+     "claim_id": "C12",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "D17",
+       "company": "LLY",
+       "tag": "NetCashProvidedByUsedInOperatingActivities",
+       "period": "LLY operating_cash_flow FY2025 Q3 (누적 차이로 계산)",
+       "value": 8835900000.0,
+       "unit": "USD",
+       "display": "$8.836B",
+       "filed": "2025-10-30",
+       "source": "XBRL 누적값의 차이로 계산",
+       "url": "",
+       "derived_from": [
+        "F79675",
+        "F79673"
+       ],
+       "text": "LLY operating_cash_flow FY2025 Q3 (누적 차이로 계산) = $8.836B",
+       "id": "C12.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "D16",
+       "company": "LLY",
+       "tag": "NetCashProvidedByUsedInOperatingActivities",
+       "period": "LLY operating_cash_flow FY2025 Q2 (누적 차이로 계산)",
+       "value": 3086900000.0,
+       "unit": "USD",
+       "display": "$3.087B",
+       "filed": "2025-08-07",
+       "source": "XBRL 누적값의 차이로 계산",
+       "url": "",
+       "derived_from": [
+        "F79673",
+        "F79671"
+       ],
+       "text": "LLY operating_cash_flow FY2025 Q2 (누적 차이로 계산) = $3.087B",
+       "id": "C12.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "D18",
+       "company": "LLY",
+       "tag": "NetCashProvidedByUsedInOperatingActivities",
+       "period": "LLY operating_cash_flow FY2025 Q4 (누적 차이로 계산)",
+       "value": 3224600000.0,
+       "unit": "USD",
+       "display": "$3.225B",
+       "filed": "2026-02-12",
+       "source": "XBRL 누적값의 차이로 계산",
+       "url": "",
+       "derived_from": [
+        "F79677",
+        "F79675"
+       ],
+       "text": "LLY operating_cash_flow FY2025 Q4 (누적 차이로 계산) = $3.225B",
+       "id": "C12.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "FY2025 Q3 영업현금흐름 88억 달러",
+     "actual": "$8.836B (누적 차감 분기 단독값)",
+     "summary": "Q3 단독 영업현금흐름은 누적 차감으로 88.36억 달러로 메모와 일치합니다. 다만 Q2는 30.87억, Q4는 32.25억 달러여서 '분기마다 90억 달러'라는 해석은 맞지 않습니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C13": [
+    {
+     "claim_id": "C13",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F80893",
+       "company": "LLY",
+       "tag": "PaymentsToAcquireOtherPropertyPlantAndEquipment",
+       "period": "FY2025",
+       "value": 7841000000.0,
+       "unit": "USD",
+       "display": "$7.841B",
+       "filed": "2026-02-12",
+       "source": "LLY 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "text": "LLY PaymentsToAcquireOtherPropertyPlantAndEquipment FY2025 = $7.841B",
+       "id": "C13.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F80886",
+       "company": "LLY",
+       "tag": "PaymentsToAcquireOtherPropertyPlantAndEquipment",
+       "period": "FY2024",
+       "value": 5058000000.0,
+       "unit": "USD",
+       "display": "$5.058B",
+       "filed": "2026-02-12",
+       "source": "LLY 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "text": "LLY PaymentsToAcquireOtherPropertyPlantAndEquipment FY2024 = $5.058B",
+       "id": "C13.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "설비투자 78억 달러, 전년 51억 달러",
+     "actual": "FY2025 $7.841B, FY2024 $5.058B",
+     "summary": "FY2025 설비투자는 78.41억 달러, FY2024는 50.58억 달러로 반올림 기준 메모와 일치합니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C14": [
+    {
+     "claim_id": "C14",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F80735",
+       "company": "LLY",
+       "tag": "PaymentsOfDividends",
+       "period": "FY2025",
+       "value": 5384000000.0,
+       "unit": "USD",
+       "display": "$5.384B",
+       "filed": "2026-02-12",
+       "source": "LLY 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "text": "LLY PaymentsOfDividends FY2025 = $5.384B",
+       "id": "C14.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "FY2025 배당금 지급 53.8억 달러",
+     "actual": "$5.384B",
+     "summary": "FY2025 배당금 지급액(PaymentsOfDividends)은 53.84억 달러로 일치합니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C15": [
+    {
+     "claim_id": "C15",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F80681",
+       "company": "LLY",
+       "tag": "PaymentsForRepurchaseOfCommonStock",
+       "period": "FY2025",
+       "value": 4108000000.0,
+       "unit": "USD",
+       "display": "$4.108B",
+       "filed": "2026-02-12",
+       "source": "LLY 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "text": "LLY PaymentsForRepurchaseOfCommonStock FY2025 = $4.108B",
+       "id": "C15.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "FY2025 자사주 매입 41억 달러",
+     "actual": "$4.108B",
+     "summary": "FY2025 자사주 매입 지출은 41.08억 달러로 일치합니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C1": [
+    {
+     "claim_id": "C1",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K4",
+       "label": "매출 증감률",
+       "expression": "pct_change(a,b)",
+       "steps": "pct_change($65.179B,$45.043B) = 44.7039 percent",
+       "result": 44.70395,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F81731",
+         "value": 65179000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-12-31",
+         "what": "LLY Revenues FY2025"
+        },
+        {
+         "name": "b",
+         "ref": "F81720",
+         "value": 45043000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2024-12-31",
+         "what": "LLY Revenues FY2024"
+        }
+       ],
+       "text": "매출 증감률: pct_change($65.179B,$45.043B) = 44.7039 percent",
+       "id": "C1.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F81731",
+       "company": "LLY",
+       "tag": "Revenues",
+       "period": "FY2025",
+       "value": 65179000000.0,
+       "unit": "USD",
+       "display": "$65.179B",
+       "filed": "2026-02-12",
+       "source": "LLY 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "text": "LLY Revenues FY2025 = $65.179B",
+       "id": "C1.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F81720",
+       "company": "LLY",
+       "tag": "Revenues",
+       "period": "FY2024",
+       "value": 45043000000.0,
+       "unit": "USD",
+       "display": "$45.043B",
+       "filed": "2026-02-12",
+       "source": "LLY 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "text": "LLY Revenues FY2024 = $45.043B",
+       "id": "C1.V3"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "LLY-10K-FY2025#225",
+       "quote": "Revenue | $43,481 | $21,698 | $65,179 | $45,043 | 45",
+       "match": "exact",
+       "source": "LLY 10-K FY2025 (접수 2026-02-12)",
+       "location": "Item 7 MD&A › Operating Results—2025 · 문단 399–400",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "filed": "2026-02-12",
+       "text": "LLY 10-K FY2025 · Item 7 MD&A › Operating Results—2025 · 문단 399–400: \"Revenue | $43,481 | $21,698 | $65,179 | $45,043 | 45\"",
+       "id": "C1.V4"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "FY2025 매출 652억 달러, 전년 대비 45% 증가",
+     "actual": "$65.179B vs $45.043B, +44.7%",
+     "summary": "XBRL 기준 FY2025 매출은 651.79억 달러, FY2024는 450.43억 달러입니다. 증가율은 44.7%로 반올림하면 45%라서 메모와 일치합니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C2": [
+    {
+     "claim_id": "C2",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "LLY-10K-FY2025#225",
+       "quote": "Mounjaro | $13,651 | $9,315 | $22,965 | $11,540 | 99",
+       "match": "exact",
+       "source": "LLY 10-K FY2025 (접수 2026-02-12)",
+       "location": "Item 7 MD&A › Operating Results—2025 · 문단 399–400",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "filed": "2026-02-12",
+       "text": "LLY 10-K FY2025 · Item 7 MD&A › Operating Results—2025 · 문단 399–400: \"Mounjaro | $13,651 | $9,315 | $22,965 | $11,540 | 99\"",
+       "id": "C2.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "Mounjaro 230억 달러, 99% 증가",
+     "actual": "$22,965M vs $11,540M, +99%",
+     "summary": "10-K 제품별 매출 표에서 Mounjaro의 FY2025 매출은 229.65억 달러이고 FY2024는 115.40억 달러입니다. 증가율은 99%로 메모와 일치합니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C3": [
+    {
+     "claim_id": "C3",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "LLY-10K-FY2025#225",
+       "quote": "Zepbound(1) | 13,484 | 58 | 13,542 | 4,926 | 175",
+       "match": "exact",
+       "source": "LLY 10-K FY2025 (접수 2026-02-12)",
+       "location": "Item 7 MD&A › Operating Results—2025 · 문단 399–400",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "filed": "2026-02-12",
+       "text": "LLY 10-K FY2025 · Item 7 MD&A › Operating Results—2025 · 문단 399–400: \"Zepbound(1) | 13,484 | 58 | 13,542 | 4,926 | 175\"",
+       "id": "C3.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "Zepbound 135억 달러, 175% 증가",
+     "actual": "$13,542M vs $4,926M, +175%",
+     "summary": "10-K 제품별 매출 표에서 Zepbound의 FY2025 매출은 135.42억 달러이고 FY2024는 49.26억 달러입니다. 증가율은 175%로 메모와 일치합니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C4": [
+    {
+     "claim_id": "C4",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "체리피킹",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "LLY-10K-FY2025#224",
+       "quote": "Outside the U.S., the volume increase in 2025 was primarily driven by Mounjaro.",
+       "match": "exact",
+       "source": "LLY 10-K FY2025 (접수 2026-02-12)",
+       "location": "Item 7 MD&A › Operating Results—2025 · 문단 397–398",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "filed": "2026-02-12",
+       "text": "LLY 10-K FY2025 · Item 7 MD&A › Operating Results—2025 · 문단 397–398: \"Outside the U.S., the volume increase in 2025 was primarily driven by Mounjaro.\"",
+       "id": "C4.V1"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "LLY-10K-FY2025#224",
+       "quote": "In the U.S., the volume increase and the lower realized prices in 2025 were primarily driven by Mounjaro and Zepbound.",
+       "match": "exact",
+       "source": "LLY 10-K FY2025 (접수 2026-02-12)",
+       "location": "Item 7 MD&A › Operating Results—2025 · 문단 397–398",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "filed": "2026-02-12",
+       "text": "LLY 10-K FY2025 · Item 7 MD&A › Operating Results—2025 · 문단 397–398: \"In the U.S., the volume increase and the lower realized prices in 2025 were primarily driven by Mounjaro and Zepbound.\"",
+       "id": "C4.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "partially_supported",
+     "claimed": "두 제품 물량이 미국 안팎에서 함께 증가",
+     "actual": "미국에서는 두 제품, 미국 외에서는 주로 Mounjaro가 물량 증가를 이끎. Zepbound의 미국 외 매출은 $58M에 불과",
+     "summary": "공시는 미국에서 Mounjaro와 Zepbound가 물량 증가를 이끌었다고 설명합니다. 미국 외 물량 증가는 주로 Mounjaro가 이끌었다고 설명합니다. Zepbound의 미국 외 매출은 58백만 달러로 미미하고 이 지역 물량 증가에 대한 언급도 없어서, 두 제품이 미국 안팎에서 함께 늘고 있다는 말은 과장입니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C17": [
+    {
+     "claim_id": "C17",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K5",
+       "label": "두 제품 비중",
+       "expression": "pct_of(m+z,r)",
+       "steps": "pct_of($22.965B+$13.542B,$65.179B) = 56.0104 percent",
+       "result": 56.010371,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "m",
+         "ref": "literal",
+         "value": 22965000000.0,
+         "unit": "USD",
+         "period": "",
+         "end": "",
+         "what": "표"
+        },
+        {
+         "name": "z",
+         "ref": "literal",
+         "value": 13542000000.0,
+         "unit": "USD",
+         "period": "",
+         "end": "",
+         "what": "표"
+        },
+        {
+         "name": "r",
+         "ref": "literal",
+         "value": 65179000000.0,
+         "unit": "USD",
+         "period": "",
+         "end": "",
+         "what": "표"
+        }
+       ],
+       "text": "두 제품 비중: pct_of($22.965B+$13.542B,$65.179B) = 56.0104 percent",
+       "id": "C17.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F81731",
+       "company": "LLY",
+       "tag": "Revenues",
+       "period": "FY2025",
+       "value": 65179000000.0,
+       "unit": "USD",
+       "display": "$65.179B",
+       "filed": "2026-02-12",
+       "source": "LLY 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "text": "LLY Revenues FY2025 = $65.179B",
+       "id": "C17.V2"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "LLY-10K-FY2025#215",
+       "quote": "Mounjaro and Zepbound accounted for 56 percent of our total revenues in 2025",
+       "match": "exact",
+       "source": "LLY 10-K FY2025 (접수 2026-02-12)",
+       "location": "Item 7 MD&A › Other Matters · 문단 376",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "filed": "2026-02-12",
+       "text": "LLY 10-K FY2025 · Item 7 MD&A › Other Matters · 문단 376: \"Mounjaro and Zepbound accounted for 56 percent of our total revenues in 2025\"",
+       "id": "C17.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "두 제품이 FY2025 매출의 56%",
+     "actual": "56.0% (10-K 명시)",
+     "summary": "두 제품 매출 합계 365.07억 달러를 총매출 651.79억 달러로 나누면 56.0%입니다. 10-K도 56%라고 명시합니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C16": [
+    {
+     "claim_id": "C16",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F78963",
+       "company": "LLY",
+       "tag": "InventoryNet",
+       "period": "FY2025 말",
+       "value": 13744000000.0,
+       "unit": "USD",
+       "display": "$13.744B",
+       "filed": "2026-02-12",
+       "source": "LLY 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "text": "LLY InventoryNet FY2025 말 = $13.744B",
+       "id": "C16.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "FY2025 말 재고자산 137억 달러",
+     "actual": "$13.744B",
+     "summary": "XBRL 기준 FY2025 말 재고자산은 137.44억 달러로 메모의 137억 달러와 일치한다.",
+     "diagnosis": ""
+    }
+   ],
+   "C18": [
+    {
+     "claim_id": "C18",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "수치 오류",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "LLY-10K-FY2025#74",
+       "quote": "In January 2026, HHS selected Trulicity and Verzenio as additional medicines subject to government-set prices to be effective in 2028.",
+       "match": "exact",
+       "source": "LLY 10-K FY2025 (접수 2026-02-12)",
+       "location": "Item 1 Business › Regulations and Private Payer Actions Affecting Pharmaceutical Pricing, Reimburs · 문단 156–157",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "filed": "2026-02-12",
+       "text": "LLY 10-K FY2025 · Item 1 Business › Regulations and Private Payer Actions Affecting Pharmaceutical Pricing, Reimburs · 문단 156–157: \"In January 2026, HHS selected Trulicity and Verzenio as additional medicines subject to government-set prices to be effective in 2028.\"",
+       "id": "C18.V1"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "LLY-10K-FY2025#74",
+       "quote": "In August 2023, HHS selected Jardiance, which is part of our collaboration with Boehringer Ingelheim, as one of the first ten medicines subject to government-set prices effective in 2026.",
+       "match": "exact",
+       "source": "LLY 10-K FY2025 (접수 2026-02-12)",
+       "location": "Item 1 Business › Regulations and Private Payer Actions Affecting Pharmaceutical Pricing, Reimburs · 문단 156–157",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "filed": "2026-02-12",
+       "text": "LLY 10-K FY2025 · Item 1 Business › Regulations and Private Payer Actions Affecting Pharmaceutical Pricing, Reimburs · 문단 156–157: \"In August 2023, HHS selected Jardiance, which is part of our collaboration with Boehringer Ingelheim, as one of the first ten medicines subject to government-set prices effective in 2026.\"",
+       "id": "C18.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "약가 협상 대상으로 선정된 Lilly 제품 아직 없음",
+     "actual": "Jardiance(2026 적용), Trulicity·Verzenio(2028 적용)가 HHS에 의해 선정됨",
+     "summary": "10-K에 따르면 2023년 8월 Jardiance가 최초 10개 약물로 선정됐고, 2026년 1월 Trulicity와 Verzenio가 추가 선정됐다. 따라서 선정 제품이 없다는 주장은 공시와 어긋난다. 회사는 향후 다른 주요 제품도 선정될 것으로 예상한다고 적었다.",
+     "diagnosis": ""
+    }
+   ],
+   "C19": [
+    {
+     "claim_id": "C19",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "근거 없음",
+     "evidence": [],
+     "discarded": [],
+     "status": "not_verifiable",
+     "claimed": "경구용 비만약 경쟁은 2027년 이전 본격화 어려움",
+     "actual": "10-K 경쟁 문단에 경구 비만약 경쟁 시점에 대한 언급 없음",
+     "summary": "10-K 경쟁·리스크 문단은 일반적인 경쟁 요인만 서술하고, 경쟁사 경구 비만약의 시점은 다루지 않는다. 2027년 이전이라는 전망은 공시로 확인할 수 없다.",
+     "diagnosis": ""
+    }
+   ],
+   "C20": [
+    {
+     "claim_id": "C20",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "LLY-8K-20260204#18",
+       "quote": "2026 guidance issued with revenue in the range of $80 billion to $83 billion",
+       "match": "exact",
+       "source": "LLY 8-K 20260204 (접수 2026-02-04)",
+       "location": "Exhibit 99 Press release (Exhibit 99) › Lilly reports fourth-quarter 2025 financial results and provides 2026 guidance · 문단 41–48",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000008/lly-20260204.htm",
+       "filed": "2026-02-04",
+       "text": "LLY 8-K 20260204 · Exhibit 99 Press release (Exhibit 99) › Lilly reports fourth-quarter 2025 financial results and provides 2026 guidance · 문단 41–48: \"2026 guidance issued with revenue in the range of $80 billion to $83 billion\"",
+       "id": "C20.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "2026 매출 가이던스 800억~830억 달러",
+     "actual": "Revenue $80 to $83 billion",
+     "summary": "2026-02-04 8-K 보도자료가 2026년 매출 가이던스를 800억~830억 달러로 제시했다.",
+     "diagnosis": ""
+    }
+   ],
+   "C22": [
+    {
+     "claim_id": "C22",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "근거 없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "LLY-10K-FY2025#216",
+       "quote": "the timing of potential regulatory approvals for orforglipron",
+       "match": "exact",
+       "source": "LLY 10-K FY2025 (접수 2026-02-12)",
+       "location": "Item 7 MD&A › Other Matters · 문단 377–379",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "filed": "2026-02-12",
+       "text": "LLY 10-K FY2025 · Item 7 MD&A › Other Matters · 문단 377–379: \"the timing of potential regulatory approvals for orforglipron\"",
+       "id": "C22.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "not_verifiable",
+     "claimed": "orforglipron 승인 시 가이던스 상단 초과 예상",
+     "actual": "공시에 가이던스 상단 초과 예상 문구 없음. 승인 시기가 단기 실적에 영향을 줄 요인이라고만 언급",
+     "summary": "공시는 orforglipron 승인 시기가 단기 실적에 영향을 줄 요인이라고만 밝힌다. 승인 시 가이던스 상단을 넘을 것이라는 회사의 언급은 찾지 못했다. 이는 메모 작성자의 추정이다.",
+     "diagnosis": ""
+    }
+   ]
+  },
+  "challenger": {
+   "C5": [
+    {
+     "claim_id": "C5",
+     "side": "challenger",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F79755",
+       "company": "LLY",
+       "tag": "NetIncomeLoss",
+       "period": "FY2025",
+       "value": 20640000000.0,
+       "unit": "USD",
+       "display": "$20.640B",
+       "filed": "2026-02-12",
+       "source": "LLY 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "text": "LLY NetIncomeLoss FY2025 = $20.640B",
+       "id": "C5.R1"
+      }
+     ],
+     "discarded": [],
+     "strength": "none",
+     "summary": "FY2025 순이익은 XBRL상 206.4억 달러로 메모와 일치한다. 반증을 찾지 못했다."
+    }
+   ],
+   "C6": [
+    {
+     "claim_id": "C6",
+     "side": "challenger",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F77784",
+       "company": "LLY",
+       "tag": "EarningsPerShareDiluted",
+       "period": "FY2025",
+       "value": 22.95,
+       "unit": "USD/shares",
+       "display": "22.95",
+       "filed": "2026-02-12",
+       "source": "LLY 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "text": "LLY EarningsPerShareDiluted FY2025 = 22.95",
+       "id": "C6.R1"
+      }
+     ],
+     "discarded": [],
+     "strength": "none",
+     "summary": "FY2025 희석 EPS는 22.95달러로 메모와 일치한다. 반증을 찾지 못했다."
+    }
+   ],
+   "C7": [
+    {
+     "claim_id": "C7",
+     "side": "challenger",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F79755",
+       "company": "LLY",
+       "tag": "NetIncomeLoss",
+       "period": "FY2025",
+       "value": 20640000000.0,
+       "unit": "USD",
+       "display": "$20.640B",
+       "filed": "2026-02-12",
+       "source": "LLY 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "text": "LLY NetIncomeLoss FY2025 = $20.640B",
+       "id": "C7.R1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F81731",
+       "company": "LLY",
+       "tag": "Revenues",
+       "period": "FY2025",
+       "value": 65179000000.0,
+       "unit": "USD",
+       "display": "$65.179B",
+       "filed": "2026-02-12",
+       "source": "LLY 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "text": "LLY Revenues FY2025 = $65.179B",
+       "id": "C7.R2"
+      }
+     ],
+     "discarded": [],
+     "strength": "weak",
+     "summary": "LLY의 순이익률은 31.67%로 기본 peer 6곳 중 1위다. peer 최고치는 JNJ의 28.46%다. 주장은 대체로 맞다. 다만 이 비교는 기업별 비경상 항목을 따로 조정하지 않은 GAAP 기준이다."
+    }
+   ],
+   "C8": [
+    {
+     "claim_id": "C8",
+     "side": "challenger",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K1",
+       "label": "GM 2025 vs 2024 pp",
+       "expression": "pp_diff(pct_of(gp25, r25), pct_of(gp24, r24))",
+       "steps": "pp_diff(pct_of($54.127B, $65.179B), pct_of($36.625B, $45.043B)) = 1.7324 pp",
+       "result": 1.732427,
+       "unit": "pp",
+       "operands": [
+        {
+         "name": "gp25",
+         "ref": "D60",
+         "value": 54127000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-12-31",
+         "what": "LLY gross_profit FY2025 (매출총이익 태그가 없어 매출 − 매출원가로 계산)"
+        },
+        {
+         "name": "r25",
+         "ref": "F81731",
+         "value": 65179000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-12-31",
+         "what": "LLY Revenues FY2025"
+        },
+        {
+         "name": "gp24",
+         "ref": "D54",
+         "value": 36625000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2024-12-31",
+         "what": "LLY gross_profit FY2024 (매출총이익 태그가 없어 매출 − 매출원가로 계산)"
+        },
+        {
+         "name": "r24",
+         "ref": "F81720",
+         "value": 45043000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2024-12-31",
+         "what": "LLY Revenues FY2024"
+        }
+       ],
+       "text": "GM 2025 vs 2024 pp: pp_diff(pct_of($54.127B, $65.179B), pct_of($36.625B, $45.043B)) = 1.7324 pp",
+       "id": "C8.R1"
+      },
+      {
+       "kind": "fact",
+       "ref": "D60",
+       "company": "LLY",
+       "tag": "Revenues − CostOfGoodsAndServicesSold",
+       "period": "LLY gross_profit FY2025 (매출총이익 태그가 없어 매출 − 매출원가로 계산)",
+       "value": 54127000000.0,
+       "unit": "USD",
+       "display": "$54.127B",
+       "filed": "2026-02-12",
+       "source": "XBRL 누적값의 차이로 계산",
+       "url": "",
+       "derived_from": [
+        "F81731",
+        "F76960"
+       ],
+       "text": "LLY gross_profit FY2025 (매출총이익 태그가 없어 매출 − 매출원가로 계산) = $54.127B",
+       "id": "C8.R2"
+      },
+      {
+       "kind": "fact",
+       "ref": "D54",
+       "company": "LLY",
+       "tag": "Revenues − CostOfGoodsAndServicesSold",
+       "period": "LLY gross_profit FY2024 (매출총이익 태그가 없어 매출 − 매출원가로 계산)",
+       "value": 36625000000.0,
+       "unit": "USD",
+       "display": "$36.625B",
+       "filed": "2026-02-12",
+       "source": "XBRL 누적값의 차이로 계산",
+       "url": "",
+       "derived_from": [
+        "F81720",
+        "F76949"
+       ],
+       "text": "LLY gross_profit FY2024 (매출총이익 태그가 없어 매출 − 매출원가로 계산) = $36.625B",
+       "id": "C8.R3"
+      },
+      {
+       "kind": "fact",
+       "ref": "F81731",
+       "company": "LLY",
+       "tag": "Revenues",
+       "period": "FY2025",
+       "value": 65179000000.0,
+       "unit": "USD",
+       "display": "$65.179B",
+       "filed": "2026-02-12",
+       "source": "LLY 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "text": "LLY Revenues FY2025 = $65.179B",
+       "id": "C8.R4"
+      },
+      {
+       "kind": "fact",
+       "ref": "F81720",
+       "company": "LLY",
+       "tag": "Revenues",
+       "period": "FY2024",
+       "value": 45043000000.0,
+       "unit": "USD",
+       "display": "$45.043B",
+       "filed": "2026-02-12",
+       "source": "LLY 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "text": "LLY Revenues FY2024 = $45.043B",
+       "id": "C8.R5"
+      }
+     ],
+     "discarded": [],
+     "strength": "none",
+     "summary": "매출총이익률은 54.127/65.179로 약 83.0%이고, 전년 대비 +1.73%p(K1)로 메모와 일치한다. 반증을 찾지 못했다."
+    }
+   ],
+   "C9": [
+    {
+     "claim_id": "C9",
+     "side": "challenger",
+     "round": 0,
+     "error_type": "수치 오류",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K2",
+       "label": "SGA growth",
+       "expression": "pct_change(F81823, F81812)",
+       "steps": "pct_change($11.094B, $8.594B) = 29.0901 percent",
+       "result": 29.090063,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "F81823",
+         "ref": "F81823",
+         "value": 11094000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-12-31",
+         "what": "LLY SellingGeneralAndAdministrativeExpense FY2025"
+        },
+        {
+         "name": "F81812",
+         "ref": "F81812",
+         "value": 8594000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2024-12-31",
+         "what": "LLY SellingGeneralAndAdministrativeExpense FY2024"
+        }
+       ],
+       "text": "SGA growth: pct_change($11.094B, $8.594B) = 29.0901 percent",
+       "id": "C9.R1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F81823",
+       "company": "LLY",
+       "tag": "SellingGeneralAndAdministrativeExpense",
+       "period": "FY2025",
+       "value": 11094000000.0,
+       "unit": "USD",
+       "display": "$11.094B",
+       "filed": "2026-02-12",
+       "source": "LLY 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "text": "LLY SellingGeneralAndAdministrativeExpense FY2025 = $11.094B",
+       "id": "C9.R2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F81812",
+       "company": "LLY",
+       "tag": "SellingGeneralAndAdministrativeExpense",
+       "period": "FY2024",
+       "value": 8594000000.0,
+       "unit": "USD",
+       "display": "$8.594B",
+       "filed": "2026-02-12",
+       "source": "LLY 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "text": "LLY SellingGeneralAndAdministrativeExpense FY2024 = $8.594B",
+       "id": "C9.R3"
+      }
+     ],
+     "discarded": [],
+     "strength": "strong",
+     "summary": "판매관리비는 FY2024 85.94억 달러에서 FY2025 110.94억 달러로 늘어 증가율이 29.1%(K2)다. 메모의 7%와 크게 다르다. 같은 기간 매출 증가율은 약 45%였으므로, 매출 대비로는 판관비 비중이 낮아졌다. 그러나 '증가율 7%'라는 수치 자체는 틀렸다."
+    }
+   ],
+   "C21": [
+    {
+     "claim_id": "C21",
+     "side": "challenger",
+     "round": 0,
+     "error_type": "기간 혼동",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K3",
+       "label": "Q4 NI growth",
+       "expression": "pct_change(D66, D65)",
+       "steps": "pct_change($6.638B, $4.410B) = 50.5216 percent",
+       "result": 50.521566,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "D66",
+         "ref": "D66",
+         "value": 6637700000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2025-12-31",
+         "what": "LLY net_income FY2025 Q4 (누적 차이로 계산)"
+        },
+        {
+         "name": "D65",
+         "ref": "D65",
+         "value": 4409800000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2024-12-31",
+         "what": "LLY net_income FY2024 Q4 (누적 차이로 계산)"
+        }
+       ],
+       "text": "Q4 NI growth: pct_change($6.638B, $4.410B) = 50.5216 percent",
+       "id": "C21.R1"
+      },
+      {
+       "kind": "fact",
+       "ref": "D66",
+       "company": "LLY",
+       "tag": "NetIncomeLoss",
+       "period": "LLY net_income FY2025 Q4 (누적 차이로 계산)",
+       "value": 6637700000.0,
+       "unit": "USD",
+       "display": "$6.638B",
+       "filed": "2026-02-12",
+       "source": "XBRL 누적값의 차이로 계산",
+       "url": "",
+       "derived_from": [
+        "F79755",
+        "F79751"
+       ],
+       "text": "LLY net_income FY2025 Q4 (누적 차이로 계산) = $6.638B",
+       "id": "C21.R2"
+      },
+      {
+       "kind": "fact",
+       "ref": "D65",
+       "company": "LLY",
+       "tag": "NetIncomeLoss",
+       "period": "LLY net_income FY2024 Q4 (누적 차이로 계산)",
+       "value": 4409800000.0,
+       "unit": "USD",
+       "display": "$4.410B",
+       "filed": "2026-02-12",
+       "source": "XBRL 누적값의 차이로 계산",
+       "url": "",
+       "derived_from": [
+        "F79744",
+        "F79740"
+       ],
+       "text": "LLY net_income FY2024 Q4 (누적 차이로 계산) = $4.410B",
+       "id": "C21.R3"
+      },
+      {
+       "kind": "fact",
+       "ref": "F79755",
+       "company": "LLY",
+       "tag": "NetIncomeLoss",
+       "period": "FY2025",
+       "value": 20640000000.0,
+       "unit": "USD",
+       "display": "$20.640B",
+       "filed": "2026-02-12",
+       "source": "LLY 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "text": "LLY NetIncomeLoss FY2025 = $20.640B",
+       "id": "C21.R4"
+      },
+      {
+       "kind": "fact",
+       "ref": "F79744",
+       "company": "LLY",
+       "tag": "NetIncomeLoss",
+       "period": "FY2024",
+       "value": 10590000000.0,
+       "unit": "USD",
+       "display": "$10.590B",
+       "filed": "2026-02-12",
+       "source": "LLY 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "text": "LLY NetIncomeLoss FY2024 = $10.590B",
+       "id": "C21.R5"
+      }
+     ],
+     "discarded": [],
+     "strength": "strong",
+     "summary": "4분기 순이익은 FY2024 Q4 44.10억 달러에서 FY2025 Q4 66.38억 달러로 늘어 증가율이 50.5%(K3)다. 메모의 95%와 다르다. 연간 순이익 증가율 약 95%(10.59억→20.64억 달러 기준)를 분기 증가율로 혼동했을 가능성이 있다."
+    }
+   ],
+   "C10": [
+    {
+     "claim_id": "C10",
+     "side": "challenger",
+     "round": 0,
+     "error_type": "단위·통화 오류",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F79397",
+       "company": "LLY",
+       "tag": "LongTermDebtNoncurrent",
+       "period": "FY2025 말",
+       "value": 40868000000.0,
+       "unit": "USD",
+       "display": "$40.868B",
+       "filed": "2026-02-12",
+       "source": "LLY 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "text": "LLY LongTermDebtNoncurrent FY2025 말 = $40.868B",
+       "id": "C10.R1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F79396",
+       "company": "LLY",
+       "tag": "LongTermDebtNoncurrent",
+       "period": "FY2025 Q3 말",
+       "value": 40873600000.0,
+       "unit": "USD",
+       "display": "$40.874B",
+       "filed": "2025-10-30",
+       "source": "LLY 10-Q FY2025Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947825000254/lly-20250930.htm",
+       "text": "LLY LongTermDebtNoncurrent FY2025 Q3 말 = $40.874B",
+       "id": "C10.R2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F79394",
+       "company": "LLY",
+       "tag": "LongTermDebtNoncurrent",
+       "period": "FY2025 Q1 말",
+       "value": 34499500000.0,
+       "unit": "USD",
+       "display": "$34.499B",
+       "filed": "2025-05-01",
+       "source": "LLY 10-Q FY2025Q1 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947825000132/lly-20250331.htm",
+       "text": "LLY LongTermDebtNoncurrent FY2025 Q1 말 = $34.499B",
+       "id": "C10.R3"
+      }
+     ],
+     "discarded": [],
+     "strength": "strong",
+     "summary": "FY2025 말 장기차입금(비유동)은 408.68억 달러입니다. 메모의 40.9억 달러는 10배 낮게 쓴 단위 오류입니다. 장기차입금은 FY2025 Q1 말 약 345억 달러에서 Q3 말 408.7억 달러로 늘었습니다. 따라서 '차입 부담이 가볍다'는 해석도 뒷받침되지 않습니다."
+    }
+   ],
+   "C11": [
+    {
+     "claim_id": "C11",
+     "side": "challenger",
+     "round": 0,
+     "error_type": "기간 혼동",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F76409",
+       "company": "LLY",
+       "tag": "CashAndCashEquivalentsAtCarryingValue",
+       "period": "FY2025 말",
+       "value": 7268000000.0,
+       "unit": "USD",
+       "display": "$7.268B",
+       "filed": "2026-02-12",
+       "source": "LLY 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "text": "LLY CashAndCashEquivalentsAtCarryingValue FY2025 말 = $7.268B",
+       "id": "C11.R1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F76408",
+       "company": "LLY",
+       "tag": "CashAndCashEquivalentsAtCarryingValue",
+       "period": "FY2025 Q3 말",
+       "value": 9791900000.0,
+       "unit": "USD",
+       "display": "$9.792B",
+       "filed": "2025-10-30",
+       "source": "LLY 10-Q FY2025Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947825000254/lly-20250930.htm",
+       "text": "LLY CashAndCashEquivalentsAtCarryingValue FY2025 Q3 말 = $9.792B",
+       "id": "C11.R2"
+      }
+     ],
+     "discarded": [],
+     "strength": "strong",
+     "summary": "FY2025 말 현금및현금성자산은 72.68억 달러이고 98억 달러가 아닙니다. 98억 달러에 가까운 값(97.92억 달러)은 Q3 말 값으로, 기간을 혼동한 것으로 보입니다. 연말에는 Q3 말보다 줄었습니다."
+    }
+   ],
+   "C12": [
+    {
+     "claim_id": "C12",
+     "side": "challenger",
+     "round": 0,
+     "error_type": "체리피킹",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "D17",
+       "company": "LLY",
+       "tag": "NetCashProvidedByUsedInOperatingActivities",
+       "period": "LLY operating_cash_flow FY2025 Q3 (누적 차이로 계산)",
+       "value": 8835900000.0,
+       "unit": "USD",
+       "display": "$8.836B",
+       "filed": "2025-10-30",
+       "source": "XBRL 누적값의 차이로 계산",
+       "url": "",
+       "derived_from": [
+        "F79675",
+        "F79673"
+       ],
+       "text": "LLY operating_cash_flow FY2025 Q3 (누적 차이로 계산) = $8.836B",
+       "id": "C12.R1"
+      },
+      {
+       "kind": "fact",
+       "ref": "D18",
+       "company": "LLY",
+       "tag": "NetCashProvidedByUsedInOperatingActivities",
+       "period": "LLY operating_cash_flow FY2025 Q4 (누적 차이로 계산)",
+       "value": 3224600000.0,
+       "unit": "USD",
+       "display": "$3.225B",
+       "filed": "2026-02-12",
+       "source": "XBRL 누적값의 차이로 계산",
+       "url": "",
+       "derived_from": [
+        "F79677",
+        "F79675"
+       ],
+       "text": "LLY operating_cash_flow FY2025 Q4 (누적 차이로 계산) = $3.225B",
+       "id": "C12.R2"
+      },
+      {
+       "kind": "fact",
+       "ref": "D16",
+       "company": "LLY",
+       "tag": "NetCashProvidedByUsedInOperatingActivities",
+       "period": "LLY operating_cash_flow FY2025 Q2 (누적 차이로 계산)",
+       "value": 3086900000.0,
+       "unit": "USD",
+       "display": "$3.087B",
+       "filed": "2025-08-07",
+       "source": "XBRL 누적값의 차이로 계산",
+       "url": "",
+       "derived_from": [
+        "F79673",
+        "F79671"
+       ],
+       "text": "LLY operating_cash_flow FY2025 Q2 (누적 차이로 계산) = $3.087B",
+       "id": "C12.R3"
+      },
+      {
+       "kind": "fact",
+       "ref": "F79671",
+       "company": "LLY",
+       "tag": "NetCashProvidedByUsedInOperatingActivities",
+       "period": "FY2025 Q1",
+       "value": 1665600000.0,
+       "unit": "USD",
+       "display": "$1.666B",
+       "filed": "2025-05-01",
+       "source": "LLY 10-Q FY2025Q1 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947825000132/lly-20250331.htm",
+       "text": "LLY NetCashProvidedByUsedInOperatingActivities FY2025 Q1 = $1.666B",
+       "id": "C12.R4"
+      }
+     ],
+     "discarded": [],
+     "strength": "moderate",
+     "summary": "Q3 단독 영업현금흐름 88.4억 달러는 맞습니다. 그러나 이 값은 Q1 16.7억, Q2 30.9억, Q4 32.2억 달러와 비교해 두드러지게 높은 분기입니다. 따라서 '분기마다 90억 달러 가까이 번다'는 일반화는 틀립니다. 최근 분기인 Q4는 32.2억 달러로 크게 낮아졌습니다."
+    }
+   ],
+   "C13": [
+    {
+     "claim_id": "C13",
+     "side": "challenger",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F80893",
+       "company": "LLY",
+       "tag": "PaymentsToAcquireOtherPropertyPlantAndEquipment",
+       "period": "FY2025",
+       "value": 7841000000.0,
+       "unit": "USD",
+       "display": "$7.841B",
+       "filed": "2026-02-12",
+       "source": "LLY 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "text": "LLY PaymentsToAcquireOtherPropertyPlantAndEquipment FY2025 = $7.841B",
+       "id": "C13.R1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F80886",
+       "company": "LLY",
+       "tag": "PaymentsToAcquireOtherPropertyPlantAndEquipment",
+       "period": "FY2024",
+       "value": 5058000000.0,
+       "unit": "USD",
+       "display": "$5.058B",
+       "filed": "2026-02-12",
+       "source": "LLY 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "text": "LLY PaymentsToAcquireOtherPropertyPlantAndEquipment FY2024 = $5.058B",
+       "id": "C13.R2"
+      }
+     ],
+     "discarded": [],
+     "strength": "none",
+     "summary": "FY2025 설비투자 78.41억 달러, FY2024 50.58억 달러로 메모 수치와 일치합니다. 증가 방향도 같습니다. 반증은 찾지 못했습니다."
+    }
+   ],
+   "C14": [
+    {
+     "claim_id": "C14",
+     "side": "challenger",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F80735",
+       "company": "LLY",
+       "tag": "PaymentsOfDividends",
+       "period": "FY2025",
+       "value": 5384000000.0,
+       "unit": "USD",
+       "display": "$5.384B",
+       "filed": "2026-02-12",
+       "source": "LLY 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "text": "LLY PaymentsOfDividends FY2025 = $5.384B",
+       "id": "C14.R1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F80728",
+       "company": "LLY",
+       "tag": "PaymentsOfDividends",
+       "period": "FY2024",
+       "value": 4680000000.0,
+       "unit": "USD",
+       "display": "$4.680B",
+       "filed": "2026-02-12",
+       "source": "LLY 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "text": "LLY PaymentsOfDividends FY2024 = $4.680B",
+       "id": "C14.R2"
+      }
+     ],
+     "discarded": [],
+     "strength": "none",
+     "summary": "FY2025 배당금 지급액은 53.84억 달러로 메모와 일치합니다. FY2024 46.8억 달러에서 늘었습니다. 반증은 찾지 못했습니다."
+    }
+   ],
+   "C15": [
+    {
+     "claim_id": "C15",
+     "side": "challenger",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F80681",
+       "company": "LLY",
+       "tag": "PaymentsForRepurchaseOfCommonStock",
+       "period": "FY2025",
+       "value": 4108000000.0,
+       "unit": "USD",
+       "display": "$4.108B",
+       "filed": "2026-02-12",
+       "source": "LLY 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "text": "LLY PaymentsForRepurchaseOfCommonStock FY2025 = $4.108B",
+       "id": "C15.R1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F80674",
+       "company": "LLY",
+       "tag": "PaymentsForRepurchaseOfCommonStock",
+       "period": "FY2024",
+       "value": 2500000000.0,
+       "unit": "USD",
+       "display": "$2.500B",
+       "filed": "2026-02-12",
+       "source": "LLY 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "text": "LLY PaymentsForRepurchaseOfCommonStock FY2024 = $2.500B",
+       "id": "C15.R2"
+      }
+     ],
+     "discarded": [],
+     "strength": "none",
+     "summary": "FY2025 자사주 매입액은 41.08억 달러로 메모와 일치합니다. FY2024 25억 달러에서 늘었습니다. 반증은 찾지 못했습니다."
+    }
+   ],
+   "C1": [
+    {
+     "claim_id": "C1",
+     "side": "challenger",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F81731",
+       "company": "LLY",
+       "tag": "Revenues",
+       "period": "FY2025",
+       "value": 65179000000.0,
+       "unit": "USD",
+       "display": "$65.179B",
+       "filed": "2026-02-12",
+       "source": "LLY 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "text": "LLY Revenues FY2025 = $65.179B",
+       "id": "C1.R1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F81720",
+       "company": "LLY",
+       "tag": "Revenues",
+       "period": "FY2024",
+       "value": 45043000000.0,
+       "unit": "USD",
+       "display": "$45.043B",
+       "filed": "2026-02-12",
+       "source": "LLY 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "text": "LLY Revenues FY2024 = $45.043B",
+       "id": "C1.R2"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "LLY-10K-FY2025#223",
+       "quote": "Price | (10)% | —% | (6)%",
+       "match": "exact",
+       "source": "LLY 10-K FY2025 (접수 2026-02-12)",
+       "location": "Item 7 MD&A › Operating Results—2025 · 문단 395–396",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "filed": "2026-02-12",
+       "text": "LLY 10-K FY2025 · Item 7 MD&A › Operating Results—2025 · 문단 395–396: \"Price | (10)% | —% | (6)%\"",
+       "id": "C1.R3"
+      }
+     ],
+     "discarded": [],
+     "strength": "none",
+     "summary": "FY2025 매출 651.79억 달러, FY2024 450.43억 달러로 증가율 45%가 10-K 표와 일치합니다. 다만 증감 요인은 물량 +50%, 가격 -6%, 환율 +1%여서 미국 가격은 -10%였습니다. 숫자 자체에 대한 반증은 찾지 못했습니다."
+    }
+   ],
+   "C2": [
+    {
+     "claim_id": "C2",
+     "side": "challenger",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "LLY-10K-FY2025#225",
+       "quote": "Mounjaro | $13,651 | $9,315 | $22,965 | $11,540 | 99",
+       "match": "exact",
+       "source": "LLY 10-K FY2025 (접수 2026-02-12)",
+       "location": "Item 7 MD&A › Operating Results—2025 · 문단 399–400",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "filed": "2026-02-12",
+       "text": "LLY 10-K FY2025 · Item 7 MD&A › Operating Results—2025 · 문단 399–400: \"Mounjaro | $13,651 | $9,315 | $22,965 | $11,540 | 99\"",
+       "id": "C2.R1"
+      }
+     ],
+     "discarded": [],
+     "strength": "none",
+     "summary": "Mounjaro 매출은 229.65억 달러로 전년 115.40억 달러 대비 99% 증가했으며 주장과 일치합니다. 다만 미국 증가율은 53%였고 해외 매출이 26억 달러에서 93억 달러로 늘어난 것이 증가폭의 큰 부분입니다. 미국에서는 실현가격이 낮아졌습니다."
+    }
+   ],
+   "C3": [
+    {
+     "claim_id": "C3",
+     "side": "challenger",
+     "round": 0,
+     "error_type": "체리피킹",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "LLY-10K-FY2025#225",
+       "quote": "Zepbound(1) | 13,484 | 58 | 13,542 | 4,926 | 175",
+       "match": "exact",
+       "source": "LLY 10-K FY2025 (접수 2026-02-12)",
+       "location": "Item 7 MD&A › Operating Results—2025 · 문단 399–400",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "filed": "2026-02-12",
+       "text": "LLY 10-K FY2025 · Item 7 MD&A › Operating Results—2025 · 문단 399–400: \"Zepbound(1) | 13,484 | 58 | 13,542 | 4,926 | 175\"",
+       "id": "C3.R1"
+      }
+     ],
+     "discarded": [],
+     "strength": "weak",
+     "summary": "Zepbound 매출은 135.42억 달러로 175% 증가해 주장과 일치합니다. 다만 거의 전부 미국 매출(134.84억 달러)이고 해외는 0.58억 달러에 불과합니다. 미국 증가분은 실현가격 하락으로 일부 상쇄되었습니다."
+    }
+   ],
+   "C4": [
+    {
+     "claim_id": "C4",
+     "side": "challenger",
+     "round": 0,
+     "error_type": "체리피킹",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "LLY-10K-FY2025#224",
+       "quote": "Outside the U.S., the volume increase in 2025 was primarily driven by Mounjaro.",
+       "match": "exact",
+       "source": "LLY 10-K FY2025 (접수 2026-02-12)",
+       "location": "Item 7 MD&A › Operating Results—2025 · 문단 397–398",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "filed": "2026-02-12",
+       "text": "LLY 10-K FY2025 · Item 7 MD&A › Operating Results—2025 · 문단 397–398: \"Outside the U.S., the volume increase in 2025 was primarily driven by Mounjaro.\"",
+       "id": "C4.R1"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "LLY-10K-FY2025#224",
+       "quote": "In the U.S., the volume increase and the lower realized prices in 2025 were primarily driven by Mounjaro and Zepbound.",
+       "match": "exact",
+       "source": "LLY 10-K FY2025 (접수 2026-02-12)",
+       "location": "Item 7 MD&A › Operating Results—2025 · 문단 397–398",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "filed": "2026-02-12",
+       "text": "LLY 10-K FY2025 · Item 7 MD&A › Operating Results—2025 · 문단 397–398: \"In the U.S., the volume increase and the lower realized prices in 2025 were primarily driven by Mounjaro and Zepbound.\"",
+       "id": "C4.R2"
+      }
+     ],
+     "discarded": [],
+     "strength": "moderate",
+     "summary": "공시상 두 제품의 물량이 미국 안팎에서 함께 늘었다는 서술은 부정확합니다. 해외 물량 증가는 주로 Mounjaro가 이끌었고, Zepbound 해외 매출은 0.58억 달러로 사실상 없습니다. 또한 미국에서는 물량 증가와 함께 실현가격이 낮아졌고, 미국 가격 효과는 -10%입니다. 2025년 11월 미국 정부와의 예비 약가 합의로 추가 가격 양보 가능성도 있습니다."
+    }
+   ],
+   "C17": [
+    {
+     "claim_id": "C17",
+     "side": "challenger",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "LLY-10K-FY2025#215",
+       "quote": "Mounjaro and Zepbound accounted for 56 percent of our total revenues in 2025",
+       "match": "exact",
+       "source": "LLY 10-K FY2025 (접수 2026-02-12)",
+       "location": "Item 7 MD&A › Other Matters · 문단 376",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "filed": "2026-02-12",
+       "text": "LLY 10-K FY2025 · Item 7 MD&A › Other Matters · 문단 376: \"Mounjaro and Zepbound accounted for 56 percent of our total revenues in 2025\"",
+       "id": "C17.R1"
+      }
+     ],
+     "discarded": [],
+     "strength": "none",
+     "summary": "10-K가 두 제품이 총매출의 56%라고 직접 밝혀 주장과 일치합니다. 제품표 합계(229.65억+135.42억 달러)를 651.79억 달러로 나눠도 약 56%입니다. 반증은 없습니다."
+    }
+   ],
+   "C16": [
+    {
+     "claim_id": "C16",
+     "side": "challenger",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F78963",
+       "company": "LLY",
+       "tag": "InventoryNet",
+       "period": "FY2025 말",
+       "value": 13744000000.0,
+       "unit": "USD",
+       "display": "$13.744B",
+       "filed": "2026-02-12",
+       "source": "LLY 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "text": "LLY InventoryNet FY2025 말 = $13.744B",
+       "id": "C16.R1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F78962",
+       "company": "LLY",
+       "tag": "InventoryNet",
+       "period": "FY2025 Q3 말",
+       "value": 12180400000.0,
+       "unit": "USD",
+       "display": "$12.180B",
+       "filed": "2025-10-30",
+       "source": "LLY 10-Q FY2025Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947825000254/lly-20250930.htm",
+       "text": "LLY InventoryNet FY2025 Q3 말 = $12.180B",
+       "id": "C16.R2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F78960",
+       "company": "LLY",
+       "tag": "InventoryNet",
+       "period": "FY2025 Q1 말",
+       "value": 9311000000.0,
+       "unit": "USD",
+       "display": "$9.311B",
+       "filed": "2025-05-01",
+       "source": "LLY 10-Q FY2025Q1 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947825000132/lly-20250331.htm",
+       "text": "LLY InventoryNet FY2025 Q1 말 = $9.311B",
+       "id": "C16.R3"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "LLY-10K-FY2025#324",
+       "quote": "Pre-launch inventories capitalized as of December 31, 2025 were $1.5 billion, primarily related to orforglipron.",
+       "match": "exact",
+       "source": "LLY 10-K FY2025 (접수 2026-02-12)",
+       "location": "Item 8 Financial Statements › Note 6 - Inventories · 문단 618–619",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "filed": "2026-02-12",
+       "text": "LLY 10-K FY2025 · Item 8 Financial Statements › Note 6 - Inventories · 문단 618–619: \"Pre-launch inventories capitalized as of December 31, 2025 were $1.5 billion, primarily related to orforglipron.\"",
+       "id": "C16.R4"
+      }
+     ],
+     "discarded": [],
+     "strength": "weak",
+     "summary": "재고자산 137억 달러(13.744B)는 맞다. 다만 이 중 15억 달러는 orforglipron 관련 출시 전 재고로, 승인 전에 자본화된 것이다. 승인이 지연되면 재고 부담이 될 수 있다. 재고는 분기마다 늘어 Q1 말 93억 달러에서 Q3 말 122억 달러로 증가했다."
+    }
+   ],
+   "C18": [
+    {
+     "claim_id": "C18",
+     "side": "challenger",
+     "round": 0,
+     "error_type": "수치 오류",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "LLY-10K-FY2025#74",
+       "quote": "In January 2026, HHS selected Trulicity and Verzenio as additional medicines subject to government-set prices to be effective in 2028.",
+       "match": "exact",
+       "source": "LLY 10-K FY2025 (접수 2026-02-12)",
+       "location": "Item 1 Business › Regulations and Private Payer Actions Affecting Pharmaceutical Pricing, Reimburs · 문단 156–157",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "filed": "2026-02-12",
+       "text": "LLY 10-K FY2025 · Item 1 Business › Regulations and Private Payer Actions Affecting Pharmaceutical Pricing, Reimburs · 문단 156–157: \"In January 2026, HHS selected Trulicity and Verzenio as additional medicines subject to government-set prices to be effective in 2028.\"",
+       "id": "C18.R1"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "LLY-10K-FY2025#74",
+       "quote": "In August 2023, HHS selected Jardiance, which is part of our collaboration with Boehringer Ingelheim, as one of the first ten medicines subject to government-set prices effective in 2026.",
+       "match": "exact",
+       "source": "LLY 10-K FY2025 (접수 2026-02-12)",
+       "location": "Item 1 Business › Regulations and Private Payer Actions Affecting Pharmaceutical Pricing, Reimburs · 문단 156–157",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "filed": "2026-02-12",
+       "text": "LLY 10-K FY2025 · Item 1 Business › Regulations and Private Payer Actions Affecting Pharmaceutical Pricing, Reimburs · 문단 156–157: \"In August 2023, HHS selected Jardiance, which is part of our collaboration with Boehringer Ingelheim, as one of the first ten medicines subject to government-set prices effective in 2026.\"",
+       "id": "C18.R2"
+      }
+     ],
+     "discarded": [],
+     "strength": "strong",
+     "summary": "10-K에 따르면 Lilly 제품이 이미 선정되어 있다. HHS는 2023년 8월 Jardiance(Boehringer Ingelheim과의 협업 제품)를 선정했고, 2026년부터 정부 지정 가격이 적용된다. 2026년 1월에는 Trulicity와 Verzenio도 추가 선정되어 2028년부터 적용된다. 회사는 앞으로 다른 주요 제품도 선정될 것으로 예상한다고 밝혔다. 따라서 '선정된 제품이 아직 없다'는 주장은 사실과 다르다."
+    }
+   ],
+   "C19": [
+    {
+     "claim_id": "C19",
+     "side": "challenger",
+     "round": 0,
+     "error_type": "근거 없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "LLY-10K-FY2025#54",
+       "quote": "Orforglipron was granted a Commissioner’s National Priority Voucher from the FDA, which could accelerate potential U.S. approval timing.",
+       "match": "exact",
+       "source": "LLY 10-K FY2025 (접수 2026-02-12)",
+       "location": "Item 1 Business › Our Intellectual Property Portfolio · 문단 122–126",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "filed": "2026-02-12",
+       "text": "LLY 10-K FY2025 · Item 1 Business › Our Intellectual Property Portfolio · 문단 122–126: \"Orforglipron was granted a Commissioner’s National Priority Voucher from the FDA, which could accelerate potential U.S. approval timing.\"",
+       "id": "C19.R1"
+      }
+     ],
+     "discarded": [],
+     "strength": "moderate",
+     "summary": "orforglipron은 이미 미국·EU·일본에 비만 적응증으로 제출되었고, FDA 우선심사 바우처(Commissioner's National Priority Voucher)를 받아 미국 승인 시점이 앞당겨질 수 있다. 메모 자신도 orforglipron 승인을 2026년 상반기 시나리오로 가정하므로 '2027년 이전 경쟁 불가'는 자기모순적이다. 이 주장의 근거는 공시에서 찾지 못했다. 다만 경쟁사의 경구제 출시 상황은 이번 검색에서 확인하지 못했다."
+    },
+    {
+     "claim_id": "C19",
+     "side": "challenger",
+     "round": 1,
+     "error_type": "근거 없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "LLY-10K-FY2025#54",
+       "quote": "Orforglipron was granted a Commissioner’s National Priority Voucher from the FDA, which could accelerate potential U.S. approval timing.",
+       "match": "exact",
+       "source": "LLY 10-K FY2025 (접수 2026-02-12)",
+       "location": "Item 1 Business › Our Intellectual Property Portfolio · 문단 122–126",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "filed": "2026-02-12",
+       "text": "LLY 10-K FY2025 · Item 1 Business › Our Intellectual Property Portfolio · 문단 122–126: \"Orforglipron was granted a Commissioner’s National Priority Voucher from the FDA, which could accelerate potential U.S. approval timing.\"",
+       "id": "C19.R2"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "LLY-10K-FY2025#35",
+       "quote": "Our anti-obesity medicines comprise a significant portion of our revenues",
+       "match": "exact",
+       "source": "LLY 10-K FY2025 (접수 2026-02-12)",
+       "location": "Item 1 Business › Competition · 문단 90–92",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "filed": "2026-02-12",
+       "text": "LLY 10-K FY2025 · Item 1 Business › Competition · 문단 90–92: \"Our anti-obesity medicines comprise a significant portion of our revenues\"",
+       "id": "C19.R3"
+      }
+     ],
+     "discarded": [],
+     "strength": "moderate",
+     "summary": "10-K FY2025와 2026-02-04 8-K에서 경쟁사 경구 비만 치료제의 승인·출시 시점을 언급한 문장은 찾지 못했다. 그래서 '2027년 이전에는 본격화하기 어렵다'는 주장은 공시 근거가 없다. 공시에 나온 사실은 Lilly 자사 orforglipron이 미국·EU·일본에 제출되었고 FDA 우선심사 바우처로 미국 승인이 앞당겨질 수 있다는 점이다. 이는 경구제 시장이 2027년 이전에 열릴 수 있음을 시사하며, 2026년 승인을 가정하는 메모 내용과도 모순된다. 10-K 위험요인은 경쟁이 심해지고 있다고 적었고, 비만 치료제가 매출에서 차지하는 비중이 크다고 밝혔다. 경쟁사 경구제의 구체적 일정은 이번 검색에서 확인하지 못했다."
+    }
+   ],
+   "C20": [
+    {
+     "claim_id": "C20",
+     "side": "challenger",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "LLY-8K-20260204#29",
+       "quote": "Revenue $80 to $83 billion",
+       "match": "exact",
+       "source": "LLY 8-K 20260204 (접수 2026-02-04)",
+       "location": "Exhibit 99 Press release (Exhibit 99) › Lilly reports fourth-quarter 2025 financial results and provides 2026 guidance · 문단 100–110",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000008/lly-20260204.htm",
+       "filed": "2026-02-04",
+       "text": "LLY 8-K 20260204 · Exhibit 99 Press release (Exhibit 99) › Lilly reports fourth-quarter 2025 financial results and provides 2026 guidance · 문단 100–110: \"Revenue $80 to $83 billion\"",
+       "id": "C20.R1"
+      }
+     ],
+     "discarded": [],
+     "strength": "none",
+     "summary": "2026년 매출 가이던스 800억~830억 달러는 2026-02-04 8-K 보도자료와 일치한다. 반증을 찾지 못했다. 참고로 같은 보도자료에서 4분기 실현가격은 5% 하락했다(미국은 7% 하락)."
+    }
+   ],
+   "C22": [
+    {
+     "claim_id": "C22",
+     "side": "challenger",
+     "round": 0,
+     "error_type": "누락된 리스크",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "LLY-10K-FY2025#72",
+       "quote": "we expect Medicare beneficiaries will have access to discounted Lilly obesity medicines by July 1, 2026",
+       "match": "exact",
+       "source": "LLY 10-K FY2025 (접수 2026-02-12)",
+       "location": "Item 1 Business › Regulations and Private Payer Actions Affecting Pharmaceutical Pricing, Reimburs · 문단 154",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+       "filed": "2026-02-12",
+       "text": "LLY 10-K FY2025 · Item 1 Business › Regulations and Private Payer Actions Affecting Pharmaceutical Pricing, Reimburs · 문단 154: \"we expect Medicare beneficiaries will have access to discounted Lilly obesity medicines by July 1, 2026\"",
+       "id": "C22.R1"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "LLY-8K-20260204#21",
+       "quote": "partially offset by a 5% decrease due to lower realized prices",
+       "match": "exact",
+       "source": "LLY 8-K 20260204 (접수 2026-02-04)",
+       "location": "Exhibit 99 Press release (Exhibit 99) › Lilly reports fourth-quarter 2025 financial results and provides 2026 guidance · 문단 53–58",
+       "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000008/lly-20260204.htm",
+       "filed": "2026-02-04",
+       "text": "LLY 8-K 20260204 · Exhibit 99 Press release (Exhibit 99) › Lilly reports fourth-quarter 2025 financial results and provides 2026 guidance · 문단 53–58: \"partially offset by a 5% decrease due to lower realized prices\"",
+       "id": "C22.R2"
+      }
+     ],
+     "discarded": [],
+     "strength": "moderate",
+     "summary": "가이던스에는 orforglipron 출시가 이미 반영되었는지 공시에 명시되어 있지 않아, 승인되면 상단을 넘어선다는 메모의 가정은 근거가 없다. 한편 11월에 발표한 미국 정부와의 예비 합의에 따라 2026년 7월 1일까지 Medicare 가입자에게 할인된 비만약을 제공하기로 했다. 4분기 실현가격은 이미 5% 하락했고, Jardiance는 2026년부터 정부 지정 가격이 적용된다. 이런 가격 하방 요인이 있어 상단 초과를 단정하기 어렵다."
+    }
+   ]
+  },
+  "omissions": [
+   {
+    "id": "O1",
+    "title": "미국 정부와의 가격 양보 합의 및 실현가격 하락",
+    "detail": "2025년 11월 Lilly는 미국 정부와 예비 자발 합의를 발표했다. 메디케이드 등 약가를 낮추고, 메디케어 가입자가 7월 1일까지 할인된 비만 치료제를 이용하게 하며, 정부의 직접판매 플랫폼에 참여하는 내용이다. 확정 계약은 협상 중이고, 10-K는 확대된 접근에서 나오는 매출이 가격 양보를 상쇄하지 못할 수 있다고 경고한다. MD&A는 Mounjaro와 Zepbound 미국 매출이 낮아진 실현가격으로 일부 상쇄됐다고 적는다. 메모는 물량 성장만 강조하고 가격 압력과 마진 위험은 다루지 않았다.",
+    "related_claims": [
+     "C4",
+     "C20",
+     "C8"
+    ],
+    "evidence": [
+     {
+      "kind": "quote",
+      "chunk_id": "LLY-10K-FY2025#121",
+      "quote": "we may fail to adequately capitalize on the additional U.S. access to our obesity medicines resulting from these agreements",
+      "match": "exact",
+      "source": "LLY 10-K FY2025 (접수 2026-02-12)",
+      "location": "Item 1A Risk Factors › Risks Related to Our Business and Industry · 문단 238",
+      "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+      "filed": "2026-02-12",
+      "text": "LLY 10-K FY2025 · Item 1A Risk Factors › Risks Related to Our Business and Industry · 문단 238: \"we may fail to adequately capitalize on the additional U.S. access to our obesity medicines resulting from these agreements\"",
+      "id": "O1.R1"
+     },
+     {
+      "kind": "quote",
+      "chunk_id": "LLY-10K-FY2025#226",
+      "quote": "Revenue of Zepbound increased 174 percent in the U.S., driven by increased demand, partially offset by lower realized prices.",
+      "match": "exact",
+      "source": "LLY 10-K FY2025 (접수 2026-02-12)",
+      "location": "Item 7 MD&A › Operating Results—2025 · 문단 401–405",
+      "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+      "filed": "2026-02-12",
+      "text": "LLY 10-K FY2025 · Item 7 MD&A › Operating Results—2025 · 문단 401–405: \"Revenue of Zepbound increased 174 percent in the U.S., driven by increased demand, partially offset by lower realized prices.\"",
+      "id": "O1.R2"
+     }
+    ],
+    "discarded": []
+   },
+   {
+    "id": "O2",
+    "title": "IRA 가격 협상 확대: Trulicity·Verzenio 선정, Jardiance 66% 인하",
+    "detail": "HHS는 2026년 1월 Trulicity와 Verzenio를 2028년부터 적용되는 정부 설정 가격 대상으로 추가 선정했다. Jardiance는 2026년부터 66% 할인된 가격이 적용된다. 회사는 앞으로 주요 제품이 더 선정될 것으로 예상하며, 이는 독점권 만료 전에 매출 잠식을 앞당긴다고 적었다. 메모는 선정 제품이 없다고 보고 약가 규제를 걱정할 단계가 아니라고 결론지었는데, 이 결론이 약해진다.",
+    "related_claims": [
+     "C18"
+    ],
+    "evidence": [
+     {
+      "kind": "quote",
+      "chunk_id": "LLY-10K-FY2025#74",
+      "quote": "In January 2026, HHS selected Trulicity and Verzenio as additional medicines subject to government-set prices to be effective in 2028.",
+      "match": "exact",
+      "source": "LLY 10-K FY2025 (접수 2026-02-12)",
+      "location": "Item 1 Business › Regulations and Private Payer Actions Affecting Pharmaceutical Pricing, Reimburs · 문단 156–157",
+      "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+      "filed": "2026-02-12",
+      "text": "LLY 10-K FY2025 · Item 1 Business › Regulations and Private Payer Actions Affecting Pharmaceutical Pricing, Reimburs · 문단 156–157: \"In January 2026, HHS selected Trulicity and Verzenio as additional medicines subject to government-set prices to be effective in 2028.\"",
+      "id": "O2.R1"
+     }
+    ],
+    "discarded": []
+   },
+   {
+    "id": "O3",
+    "title": "메디케어 접근·orforglipron 승인 시점 의존 및 증설 투자 약속 연계 관세 유예",
+    "detail": "10-K는 단기 실적이 orforglipron 승인 시점, 미국 메디케어의 Zepbound 접근, 새 incretin 채널의 수요와 도입 속도에 좌우된다고 밝힌다. 또 incretin 물량이 채널 동향이나 수요에 따라 변하면 특정 분기 실적에 과도한 영향을 줄 수 있다고 한다. 관세 3년 유예는 미국 제조 투자 약속을 지킨다는 조건이 붙는다. 메모는 승인 시 가이던스 상단 초과를 단정하고 이 조건들을 다루지 않았다.",
+    "related_claims": [
+     "C22",
+     "C20",
+     "C13"
+    ],
+    "evidence": [
+     {
+      "kind": "quote",
+      "chunk_id": "LLY-10K-FY2025#216",
+      "quote": "incretin volume fluctuations due to channel dynamics or demand can have a disproportionate impact on our results of operations in any given period",
+      "match": "exact",
+      "source": "LLY 10-K FY2025 (접수 2026-02-12)",
+      "location": "Item 7 MD&A › Other Matters · 문단 377–379",
+      "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+      "filed": "2026-02-12",
+      "text": "LLY 10-K FY2025 · Item 7 MD&A › Other Matters · 문단 377–379: \"incretin volume fluctuations due to channel dynamics or demand can have a disproportionate impact on our results of operations in any given period\"",
+      "id": "O3.R1"
+     },
+     {
+      "kind": "quote",
+      "chunk_id": "LLY-10K-FY2025#72",
+      "quote": "provided that we meet U.S. manufacturing investment commitments",
+      "match": "exact",
+      "source": "LLY 10-K FY2025 (접수 2026-02-12)",
+      "location": "Item 1 Business › Regulations and Private Payer Actions Affecting Pharmaceutical Pricing, Reimburs · 문단 154",
+      "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+      "filed": "2026-02-12",
+      "text": "LLY 10-K FY2025 · Item 1 Business › Regulations and Private Payer Actions Affecting Pharmaceutical Pricing, Reimburs · 문단 154: \"provided that we meet U.S. manufacturing investment commitments\"",
+      "id": "O3.R2"
+     }
+    ],
+    "discarded": []
+   },
+   {
+    "id": "O4",
+    "title": "판매관리비 급증과 반복되는 취득 IPR&D 비용, 조제 복제품 문제",
+    "detail": "MD&A는 마케팅·판매·관리비가 2025년에 29% 증가했다고 밝힌다. 메모는 이 증가율을 7%로 서술하지만 그 오류는 다른 작업에서 다룬다. 취득 IPR&D 비용은 2025년 29억 달러, 2024년 33억 달러, 2023년 38억 달러로 매년 발생하며 대부분 세금 공제가 되지 않는다. 회사는 위조·대량 조제 incretin이 계속 보인다고 하며, 규제 준수를 보장할 수 없다고 적었다. 메모는 이 부분을 다루지 않았다.",
+    "related_claims": [
+     "C9",
+     "C5"
+    ],
+    "evidence": [
+     {
+      "kind": "quote",
+      "chunk_id": "LLY-10K-FY2025#318",
+      "quote": "We recognized acquired IPR&D charges of $2.9 billion, $3.3 billion, and $3.8 billion",
+      "match": "exact",
+      "source": "LLY 10-K FY2025 (접수 2026-02-12)",
+      "location": "Item 8 Financial Statements › Asset Acquisitions · 문단 605–606",
+      "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+      "filed": "2026-02-12",
+      "text": "LLY 10-K FY2025 · Item 8 Financial Statements › Asset Acquisitions · 문단 605–606: \"We recognized acquired IPR&D charges of $2.9 billion, $3.3 billion, and $3.8 billion\"",
+      "id": "O4.R1"
+     },
+     {
+      "kind": "quote",
+      "chunk_id": "LLY-10K-FY2025#216",
+      "quote": "mass-compounded incretins",
+      "match": "exact",
+      "source": "LLY 10-K FY2025 (접수 2026-02-12)",
+      "location": "Item 7 MD&A › Other Matters · 문단 377–379",
+      "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+      "filed": "2026-02-12",
+      "text": "LLY 10-K FY2025 · Item 7 MD&A › Other Matters · 문단 377–379: \"mass-compounded incretins\"",
+      "id": "O4.R2"
+     }
+    ],
+    "discarded": []
+   }
+  ],
+  "verdicts": {
+   "C1": {
+    "claim_id": "C1",
+    "verdict": "확인",
+    "reason": "10-K 표와 XBRL 기준 FY2025 매출은 $65,179M, FY2024는 $45,043M입니다. 증가율 44.7%는 반올림하면 45%로, 메모와 일치합니다.",
+    "strongest_counter": "매출 증가는 물량 효과가 이끌었고 가격 효과는 마이너스였습니다. 특히 미국 가격 효과는 -10%여서 성장의 질에 대한 단서가 필요합니다.",
+    "error_type": "없음",
+    "cited": [
+     "C1.V1",
+     "C1.V2",
+     "C1.V3",
+     "C1.V4",
+     "C1.R3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C2": {
+    "claim_id": "C2",
+    "verdict": "확인",
+    "reason": "10-K 제품별 표에서 Mounjaro의 FY2025 매출은 $22,965M, FY2024는 $11,540M이고 증가율은 99%입니다. 메모의 230억 달러, 99%와 일치합니다.",
+    "strongest_counter": "FY2025 매출 중 미국은 $13,651M, 미국 외는 $9,315M으로, 증가분의 상당 부분이 해외 확대에서 나왔습니다.",
+    "error_type": "없음",
+    "cited": [
+     "C2.V1",
+     "C2.R1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C3": {
+    "claim_id": "C3",
+    "verdict": "확인",
+    "reason": "10-K 제품별 표에서 Zepbound의 FY2025 매출은 $13,542M, FY2024는 $4,926M이고 증가율은 175%입니다. 메모와 일치합니다.",
+    "strongest_counter": "매출 $13,542M 중 미국이 $13,484M이고 미국 외는 $58M에 불과합니다. 사실상 미국 단일 시장 매출입니다.",
+    "error_type": "없음",
+    "cited": [
+     "C3.V1",
+     "C3.R1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C4": {
+    "claim_id": "C4",
+    "verdict": "약함",
+    "reason": "공시는 미국에서는 Mounjaro와 Zepbound가 물량 증가를 이끌었지만, 미국 외에서는 주로 Mounjaro가 이끌었다고 설명합니다. Zepbound의 미국 외 매출은 $58M에 그쳐, 두 제품이 미국 안팎에서 함께 늘고 있다는 서술은 과장입니다.",
+    "strongest_counter": "미국에서는 같은 두 제품이 실현가격 하락도 함께 이끌었습니다. 물량 증가만 부각하면 가격 압력이 가려집니다.",
+    "error_type": "체리피킹",
+    "cited": [
+     "C4.V1",
+     "C4.V2",
+     "C4.R2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C5": {
+    "claim_id": "C5",
+    "verdict": "확인",
+    "reason": "XBRL상 FY2025 NetIncomeLoss는 $20.640B로, 메모의 206억 달러와 반올림 기준 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C5.V1",
+     "C5.R1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C6": {
+    "claim_id": "C6",
+    "verdict": "확인",
+    "reason": "XBRL상 FY2025 희석 EPS는 22.95달러로 메모와 정확히 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C6.V1",
+     "C6.R1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C7": {
+    "claim_id": "C7",
+    "verdict": "확인",
+    "reason": "LLY의 FY2025 순이익 $20.640B를 매출 $65.179B로 나누면 31.67%로, 메모의 31.7%와 일치합니다. 같은 방식으로 계산한 peer 6곳의 순이익률(JNJ, MRK, AMGN, BMY, PFE, ABBV)은 모두 LLY보다 낮습니다. 따라서 'peer 가운데 가장 높다'는 표현도 근거와 맞습니다.",
+    "strongest_counter": "이 비교는 기업별 비경상 항목을 조정하지 않은 GAAP 기준입니다. JNJ는 회계연도 종료일이 다르고, AMGN은 SIC 코드가 다릅니다. 순이익 절대액은 JNJ가 LLY보다 큽니다.",
+    "error_type": "없음",
+    "cited": [
+     "C7.V3",
+     "C7.V4",
+     "C7.V5",
+     "C7.V6",
+     "C7.V7",
+     "C7.V8",
+     "C7.V9",
+     "C7.V10",
+     "C7.V11",
+     "C7.V12",
+     "C7.V13",
+     "C7.V14",
+     "C7.V15",
+     "C7.V16"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 1
+   },
+   "C8": {
+    "claim_id": "C8",
+    "verdict": "확인",
+    "reason": "매출과 매출원가로 계산한 매출총이익률은 FY2025 83.04%, FY2024 81.31%입니다. 차이는 1.73%p로 메모와 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C8.V1",
+     "C8.V2",
+     "C8.R1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C9": {
+    "claim_id": "C9",
+    "verdict": "반박",
+    "reason": "FY2025 판매관리비는 110.94억 달러로, FY2024의 85.94억 달러에서 약 29.1% 늘었습니다. 메모의 7%는 어느 기간 비교로도 설명되지 않는 틀린 값입니다.",
+    "strongest_counter": "",
+    "error_type": "수치 오류",
+    "cited": [
+     "C9.V1",
+     "C9.V2",
+     "C9.V3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C10": {
+    "claim_id": "C10",
+    "verdict": "반박",
+    "reason": "FY2025 말 비유동 장기차입금은 408.68억 달러입니다. 메모의 40.9억 달러는 자릿수를 10배 작게 쓴 값입니다. Q1 말 344.99억 달러에서 늘어난 추세여서 '차입이 적다'는 해석도 뒷받침되지 않습니다.",
+    "strongest_counter": "",
+    "error_type": "단위·통화 오류",
+    "cited": [
+     "C10.V1",
+     "C10.V2",
+     "C10.R3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C11": {
+    "claim_id": "C11",
+    "verdict": "반박",
+    "reason": "FY2025 말 현금및현금성자산은 72.68억 달러입니다. 메모의 98억 달러는 FY2025 3분기 말 잔액(97.92억 달러)과 일치하므로, 이전 시점의 잔액을 연말 값처럼 쓴 것입니다.",
+    "strongest_counter": "",
+    "error_type": "낡은 정보",
+    "cited": [
+     "C11.V1",
+     "C11.V2",
+     "C11.R1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C12": {
+    "claim_id": "C12",
+    "verdict": "확인",
+    "reason": "누적 차감으로 계산한 FY2025 3분기 단독 영업현금흐름은 88.36억 달러로, 메모의 88억 달러와 일치합니다. 주장 자체는 3분기 수치만 말하고 있습니다.",
+    "strongest_counter": "3분기는 이례적으로 높은 분기입니다. Q1은 16.66억, Q2는 30.87억, Q4는 32.25억 달러에 그쳤습니다. 따라서 이 수치를 분기 평균이나 연간 추세로 일반화하면 체리피킹이 됩니다.",
+    "error_type": "없음",
+    "cited": [
+     "C12.V1",
+     "C12.V2",
+     "C12.V3",
+     "C12.R4"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C13": {
+    "claim_id": "C13",
+    "verdict": "확인",
+    "reason": "FY2025 설비투자는 78.41억 달러, FY2024는 50.58억 달러입니다. 반올림 기준으로 메모 수치와 일치하고 증가 방향도 같습니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C13.V1",
+     "C13.V2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C14": {
+    "claim_id": "C14",
+    "verdict": "확인",
+    "reason": "FY2025 배당금 지급액은 53.84억 달러로, 메모의 53.8억 달러와 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C14.V1",
+     "C14.R2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C15": {
+    "claim_id": "C15",
+    "verdict": "확인",
+    "reason": "FY2025 자사주 매입 지출은 41.08억 달러로, 메모의 41억 달러와 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C15.V1",
+     "C15.R2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C16": {
+    "claim_id": "C16",
+    "verdict": "확인",
+    "reason": "FY2025 말 재고자산은 137.44억 달러로, 메모의 137억 달러와 일치합니다.",
+    "strongest_counter": "재고에는 orforglipron 관련 출시 전 재고 15억 달러가 자본화되어 있어, 승인이 지연되면 부담이 될 수 있습니다. 재고는 Q1 말 93.11억 달러에서 연말까지 계속 늘었습니다.",
+    "error_type": "없음",
+    "cited": [
+     "C16.V1",
+     "C16.R3",
+     "C16.R4"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C17": {
+    "claim_id": "C17",
+    "verdict": "확인",
+    "reason": "10-K는 Mounjaro와 Zepbound가 2025년 총매출의 56%를 차지했다고 명시합니다. 코드 계산으로도 두 제품 합계를 FY2025 매출 651.79억 달러로 나누면 56.0%입니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C17.V1",
+     "C17.V2",
+     "C17.V3",
+     "C17.R1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C18": {
+    "claim_id": "C18",
+    "verdict": "반박",
+    "reason": "10-K에 따르면 HHS는 2023년 8월 Jardiance를 최초 10개 약물 중 하나로 선정했고, 이 약물에는 2026년부터 정부 지정 가격이 적용됩니다. 2026년 1월에는 Trulicity와 Verzenio가 추가로 선정됐습니다(2028년 적용). 공시가 '선정 제품이 없다'는 주장과 반대되는 사실을 명시하고 있으며, 메모는 공시된 약가 협상 리스크를 지운 셈입니다.",
+    "strongest_counter": "Jardiance는 Boehringer Ingelheim과의 협업 제품이라 순수 Lilly 단독 제품이 아니라고 볼 여지는 있습니다. 그러나 Trulicity와 Verzenio가 추가 선정됐으므로 주장은 여전히 성립하지 않습니다.",
+    "error_type": "누락된 리스크",
+    "cited": [
+     "C18.V1",
+     "C18.V2",
+     "C18.R1",
+     "C18.R2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C19": {
+    "claim_id": "C19",
+    "verdict": "약함",
+    "reason": "10-K와 8-K에는 경쟁사 경구 비만 치료제의 승인·출시 시점을 다룬 서술이 없어, '2027년 이전 본격화 어려움'이라는 전망을 직접 뒷받침할 근거가 없습니다. 오히려 공시는 자사 orforglipron이 FDA 우선심사 바우처를 받아 미국 승인 시점이 앞당겨질 수 있다고 밝힙니다. 이는 경구제 시장이 2027년 이전에 열릴 가능성을 시사합니다. 다만 경쟁사 일정과 직접 어긋나는 구체적 공시 사실은 없어 반박까지는 아닙니다.",
+    "strongest_counter": "공시에 따르면 orforglipron의 미국 승인 시점이 앞당겨질 수 있고, 비만 치료제가 매출에서 큰 비중을 차지합니다. 따라서 경구제 경쟁 구도가 2027년 이전에 형성될 수 있으며, 이 전망은 공시 근거 없이 경쟁 리스크를 낮춰 잡은 것입니다.",
+    "error_type": "근거 없음",
+    "cited": [
+     "C19.R1",
+     "C19.R2",
+     "C19.R3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 1
+   },
+   "C20": {
+    "claim_id": "C20",
+    "verdict": "확인",
+    "reason": "2026-02-04 8-K 보도자료는 2026년 매출 가이던스를 800억~830억 달러로 제시하며, 메모 수치와 일치합니다.",
+    "strongest_counter": "같은 보도자료에서 4분기 실현가격이 5% 하락했다고 밝혀 가격 하방 압력이 있지만, 가이던스 수치 자체에 대한 반증은 아닙니다.",
+    "error_type": "없음",
+    "cited": [
+     "C20.V1",
+     "C20.R1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C21": {
+    "claim_id": "C21",
+    "verdict": "반박",
+    "reason": "FY2025 4분기 순이익은 66.38억 달러로 FY2024 4분기 44.10억 달러 대비 50.5% 증가했습니다. 95%는 연간 순이익 증가율(206.40억 달러 vs 105.90억 달러)에 해당하므로, 연간 값을 4분기 값처럼 쓴 것으로 판단됩니다.",
+    "strongest_counter": "",
+    "error_type": "기간 혼동",
+    "cited": [
+     "C21.V1",
+     "C21.V2",
+     "C21.V3",
+     "C21.V4",
+     "C21.V5",
+     "C21.R1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C22": {
+    "claim_id": "C22",
+    "verdict": "약함",
+    "reason": "공시는 orforglipron 승인 시기를 단기 실적에 영향을 줄 요인으로만 언급할 뿐, 승인 시 가이던스 상단을 넘는다는 근거는 제시하지 않습니다. 오히려 4분기 실현가격 5% 하락과 2026년 7월까지 Medicare 가입자에게 할인된 비만약을 제공한다는 예상 등 가격 하방 요인이 공시돼 있어, 상단 초과 전망을 그대로 받아들이기 어렵습니다.",
+    "strongest_counter": "가이던스에 orforglipron 출시가 이미 반영됐는지 공시에 명시되지 않았으므로, 승인이 추가 상방 요인이라는 메모의 전제 자체가 성립하지 않을 수 있습니다. 또한 Medicare 할인 제공과 실현가격 하락이 매출을 끌어내릴 수 있습니다.",
+    "error_type": "근거 없음",
+    "cited": [
+     "C22.V1",
+     "C22.R1",
+     "C22.R2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   }
+  },
+  "omission_verdicts": {
+   "O1": {
+    "material": true,
+    "reason": "MD&A는 Zepbound 등 미국 매출이 낮아진 실현가격으로 일부 상쇄됐다고 밝힙니다. 리스크 요인도 정부 합의에 따른 확대 접근이 가격 양보를 상쇄하지 못할 수 있다고 경고합니다. 물량 중심 성장 논리의 핵심 반대 요인입니다.",
+    "cited": [
+     "O1.R1",
+     "O1.R2"
+    ]
+   },
+   "O2": {
+    "material": true,
+    "reason": "2026년 1월 HHS가 Trulicity와 Verzenio를 정부 설정 가격 대상에 추가 선정했습니다. 약가 규제가 아직 우려 단계가 아니라는 메모의 결론을 직접 약화합니다.",
+    "cited": [
+     "O2.R1"
+    ]
+   },
+   "O3": {
+    "material": true,
+    "reason": "10-K는 incretin 물량 변동이 특정 기간 실적에 과도한 영향을 줄 수 있다고 밝힙니다. 관세 유예도 미국 제조 투자 약속 이행이 조건이어서, 가이던스 초과를 단정한 메모 논리에 중요한 조건이 빠졌습니다.",
+    "cited": [
+     "O3.R1",
+     "O3.R2"
+    ]
+   },
+   "O4": {
+    "material": true,
+    "reason": "취득 IPR&D 비용이 2023~2025년 매년 수십억 달러 규모로 반복 발생해 순이익의 질에 영향을 줍니다. 대량 조제 incretin 문제도 공시된 경쟁 리스크여서 순이익 관련 서술에 필요한 맥락입니다.",
+    "cited": [
+     "O4.R1",
+     "O4.R2"
+    ]
+   }
+  },
+  "rounds": {
+   "C7": 1,
+   "C19": 1
+  },
+  "requests": [],
+  "premortem": {
+   "thesis": "메모는 티르제파타이드 기반의 Mounjaro와 Zepbound가 FY2025 매출을 45% 늘렸고, 매출총이익률 개선으로 이익이 매출보다 빠르게 늘었다고 봅니다. 또 차입 부담이 가볍고 현금 창출력이 커서 대규모 증설과 주주환원을 함께 감당할 수 있다고 주장합니다. 2026년 가이던스 800억~830억 달러에 orforglipron 승인이 더해지면 상단을 넘을 수 있고, 약가 규제와 경구제 경쟁은 아직 우려 단계가 아니라는 것이 메모의 논리입니다.",
+   "failure_scenarios": [
+    {
+     "title": "물량 성장이 가격 양보와 정부 약가 규제에 잠식됨",
+     "story": "FY2025에 이미 미국 가격 효과는 -10%였고, 4분기에는 실현가격 하락이 매출을 5% 깎았습니다. 정부 합의에 따른 Medicare 할인 공급, 그리고 Jardiance(2026년 적용)·Trulicity·Verzenio(2028년 적용)의 정부 설정 가격이 겹치면서 물량 증가가 가격 하락을 상쇄하지 못했습니다. 10-K가 경고한 대로 확대된 접근에서 나오는 매출이 가격 양보를 메우지 못해 성장률과 마진이 함께 꺾였다는 경위입니다.",
+     "early_signals": [
+      "10-Q·10-K MD&A 매출 증감 분해표에서 미국 가격 효과가 -10%보다 더 크게 악화",
+      "분기 실적 보도자료에서 실현가격 하락에 따른 매출 감소폭이 4분기의 5%를 넘어섬",
+      "Medicare 비만약 할인 공급 개시 이후 분기 매출총이익률 하락",
+      "HHS의 추가 약가 협상 대상에 Lilly 주요 제품이 선정되었다는 공시"
+     ],
+     "linked_claims": [
+      "C1",
+      "C4",
+      "C18",
+      "C22"
+     ],
+     "cited": [
+      "C1.R3",
+      "C4.V2",
+      "C22.R2",
+      "C22.R1",
+      "O1.R1",
+      "O1.R2",
+      "C18.V2",
+      "O2.R1"
+     ]
+    },
+    {
+     "title": "두 제품 집중 상태에서 orforglipron 승인 지연과 incretin 물량 변동",
+     "story": "Mounjaro와 Zepbound가 매출의 56%를 차지하고, Zepbound는 미국 외 매출이 5,800만 달러에 불과해 사실상 미국 단일 시장 제품입니다. 이 상황에서 orforglipron 승인이 지연되어 출시 전 재고 15억 달러가 부담으로 남았습니다. 동시에 incretin 채널 동향에 따른 물량 변동이 특정 분기 실적을 크게 흔들어 가이던스 상단 초과 기대가 무너졌다는 경위입니다.",
+     "early_signals": [
+      "10-K·10-Q의 orforglipron 규제 승인 일정 서술에서 지연 또는 추가 자료 요구 언급",
+      "재고 주석의 출시 전 재고(pre-launch inventories) 잔액 증가 또는 상각 언급",
+      "MD&A에서 incretin 채널 재고 조정이나 수요 둔화로 분기 물량이 감소했다는 서술",
+      "두 제품의 매출 비중 확대와 미국 Zepbound 성장률 둔화가 동시에 나타남"
+     ],
+     "linked_claims": [
+      "C3",
+      "C16",
+      "C17",
+      "C19",
+      "C22"
+     ],
+     "cited": [
+      "C17.V3",
+      "C3.V1",
+      "C16.R4",
+      "C16.R3",
+      "O3.R1",
+      "C22.V1",
+      "C19.R1",
+      "C19.R3"
+     ]
+    },
+    {
+     "title": "재무 여력 과대평가로 증설·주주환원 동시 집행이 차입 확대로 이어짐",
+     "story": "메모는 장기차입금을 40.9억 달러로 적었지만 실제는 408.68억 달러이고, 연말 현금은 98억 달러가 아니라 72.68억 달러였습니다. 영업현금흐름도 3분기의 88억 달러를 제외하면 분기 16.66억~32.25억 달러 수준이었습니다. 이런 현금흐름으로 설비투자 78억 달러, 배당 53.8억 달러, 자사주 41억 달러를 함께 감당하려다 차입이 계속 늘었습니다. 관세 유예가 미국 제조 투자 약속 이행에 묶여 있어 증설을 줄일 수도 없었고, 판매관리비가 29% 늘어난 비용 구조까지 겹쳐 재무 유연성이 약해졌다는 경위입니다.",
+     "early_signals": [
+      "분기 재무상태표의 비유동 장기차입금이 Q1 말 344.99억 달러에서 연말 408.68억 달러로 늘어난 추세가 계속됨",
+      "분기 영업현금흐름이 설비투자·배당·자사주 매입 합계에 못 미치는 상태가 반복됨",
+      "현금및현금성자산이 연말 72.68억 달러보다 더 줄어듦",
+      "판매관리비 증가율이 매출 증가율에 근접하거나 이를 넘어섬"
+     ],
+     "linked_claims": [
+      "C9",
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C14",
+      "C15"
+     ],
+     "cited": [
+      "C10.V1",
+      "C10.R3",
+      "C11.V1",
+      "C11.V2",
+      "C12.V2",
+      "C12.V3",
+      "C12.R4",
+      "C13.V1",
+      "C14.V1",
+      "C15.V1",
+      "O3.R2",
+      "C9.V1"
+     ]
+    }
+   ],
+   "top_counters": [
+    {
+     "title": "성장은 물량에만 기대고 있으며 가격은 이미 하락 중",
+     "argument": "FY2025 매출 증가는 물량이 이끌었고 미국 가격 효과는 -10%였습니다. 미국에서 물량 증가와 실현가격 하락을 함께 이끈 제품이 바로 Mounjaro와 Zepbound입니다. 4분기에도 실현가격 하락으로 매출이 5% 줄었고, 10-K는 정부 합의에 따른 확대 접근이 가격 양보를 상쇄하지 못할 수 있다고 경고합니다. 따라서 '성장 여력이 충분하다'는 메모의 결론은 가격 압력을 빼고 내린 것입니다.",
+     "linked_claims": [
+      "C1",
+      "C4",
+      "C22"
+     ],
+     "cited": [
+      "C1.R3",
+      "C4.V2",
+      "C22.R2",
+      "O1.R1",
+      "O1.R2"
+     ]
+    },
+    {
+     "title": "약가 규제는 이미 현실화된 리스크",
+     "argument": "메모는 약가 협상 대상으로 선정된 Lilly 제품이 없다고 했습니다. 그러나 10-K에 따르면 Jardiance는 2026년부터 정부 설정 가격이 적용되고, 2026년 1월에는 Trulicity와 Verzenio가 2028년 적용 대상으로 추가 선정됐습니다. 여기에 Medicare 가입자 대상 비만약 할인도 2026년 7월까지 예정돼 있어, 약가 규제는 '걱정할 단계가 아니다'가 아니라 이미 진행 중인 리스크입니다.",
+     "linked_claims": [
+      "C18",
+      "C22"
+     ],
+     "cited": [
+      "C18.V1",
+      "C18.V2",
+      "O2.R1",
+      "C22.R1"
+     ]
+    },
+    {
+     "title": "재무 건전성 서술의 핵심 수치가 틀렸거나 선별됨",
+     "argument": "장기차입금은 40.9억 달러가 아니라 408.68억 달러로 10배 차이가 나고, 연말 현금은 3분기 말 잔액 98억 달러가 아니라 72.68억 달러입니다. 분기 영업현금흐름 88억 달러도 이례적인 3분기 값이며, 다른 분기는 16.66억~32.25억 달러였습니다. 판매관리비 증가율 역시 7%가 아니라 29.1%였습니다. 증설과 주주환원을 무리 없이 병행할 수 있다는 결론의 전제가 무너집니다.",
+     "linked_claims": [
+      "C9",
+      "C10",
+      "C11",
+      "C12"
+     ],
+     "cited": [
+      "C10.V1",
+      "C10.R3",
+      "C11.V1",
+      "C11.V2",
+      "C12.V2",
+      "C12.V3",
+      "C12.R4",
+      "C9.V1"
+     ]
+    }
+   ],
+   "ic_questions": [
+    {
+     "question": "미국 가격 효과 -10%와 4분기 실현가격 하락에 따른 5% 매출 감소를 2026년 이후 성장 전망에 어떻게 반영했습니까?",
+     "why": "메모는 물량 증가만으로 성장 여력을 판단했지만, 공시는 같은 두 제품이 미국 가격 하락도 이끌었다고 밝히고 있습니다.",
+     "linked_claims": [
+      "C1",
+      "C4",
+      "C22"
+     ]
+    },
+    {
+     "question": "800억~830억 달러 가이던스에 orforglipron 출시가 이미 포함됐는지 어떻게 확인했고, 승인 시 상단을 넘는다는 판단의 근거는 무엇입니까?",
+     "why": "가이던스에 orforglipron이 반영됐는지 공시에 명시돼 있지 않아, 승인이 추가 상방 요인이라는 전제가 검증되지 않습니다.",
+     "linked_claims": [
+      "C22"
+     ]
+    },
+    {
+     "question": "장기차입금 408.68억 달러와 연말 현금 72.68억 달러를 기준으로 하면, 증설과 주주환원을 동시에 집행할 여력에 대한 평가는 어떻게 바뀝니까?",
+     "why": "메모의 재무 건전성 결론은 10배 작게 적은 차입금과 이전 시점의 현금 잔액에 기대고 있습니다.",
+     "linked_claims": [
+      "C10",
+      "C11",
+      "C13",
+      "C14",
+      "C15"
+     ]
+    },
+    {
+     "question": "분기 영업현금흐름이 16.66억~88.36억 달러로 크게 오르내리는데, 정상 분기 현금 창출력을 어느 수준으로 가정하고 있습니까?",
+     "why": "메모는 이례적인 3분기 값을 분기마다 반복되는 체력처럼 일반화했습니다.",
+     "linked_claims": [
+      "C12"
+     ]
+    },
+    {
+     "question": "Jardiance, Trulicity, Verzenio의 정부 설정 가격 적용과 Medicare 비만약 할인은 어느 제품의 매출을 언제부터 얼마나 훼손한다고 봅니까?",
+     "why": "메모는 선정 제품이 없다고 보고 약가 리스크를 배제했지만, 공시는 세 제품의 선정 사실을 명시합니다.",
+     "linked_claims": [
+      "C18"
+     ]
+    },
+    {
+     "question": "경구용 비만 치료제 경쟁이 2027년 이전에 본격화하기 어렵다는 판단은 어떤 경쟁사 일정 자료에 근거한 것입니까?",
+     "why": "공시에는 이 전망을 뒷받침할 근거가 없고, 오히려 orforglipron의 승인 시점이 앞당겨질 수 있다는 서술만 있습니다.",
+     "linked_claims": [
+      "C19"
+     ]
+    },
+    {
+     "question": "판매관리비가 7%가 아니라 29.1% 늘었고 취득 IPR&D 비용이 매년 29억~38억 달러씩 반복된다면, 이익률 개선 논리와 순이익의 질은 어떻게 다시 평가됩니까?",
+     "why": "메모는 판매관리비 통제를 이익률 개선 요인으로 들었지만, 그 수치는 틀렸고 반복 비용도 빠져 있습니다.",
+     "linked_claims": [
+      "C9",
+      "C7"
+     ]
+    },
+    {
+     "question": "Zepbound의 미국 외 매출이 5,800만 달러에 그치는 상황에서, 두 제품이 미국 안팎에서 함께 성장한다는 가정은 어떤 해외 출시 계획에 근거합니까?",
+     "why": "공시는 미국 외 물량 증가를 주로 Mounjaro가 이끌었다고 밝혀, 메모의 서술이 과장으로 판정됐습니다.",
+     "linked_claims": [
+      "C3",
+      "C4"
+     ]
+    }
+   ],
+   "redlines": [
+    {
+     "id": "RL1",
+     "title": "분기 매출총이익률 80% 미만 시 투자 논리 재검토",
+     "rationale": "FY2025 매출총이익률 83.0%는 제품 구성 개선을 근거로 한 핵심 이익 논리입니다. 실현가격 하락과 Medicare 할인이 마진을 의미 있게 잠식하면 '이익이 매출보다 빨리 는다'는 전제가 깨집니다.",
+     "linked_claims": [
+      "C8",
+      "C4",
+      "C22"
+     ],
+     "spec": {
+      "kind": "metric",
+      "metric": "gross_profit",
+      "mode": "pct_of_revenue",
+      "period_type": "Q",
+      "operator": "<",
+      "threshold": 80,
+      "unit": "percent",
+      "search_query": "",
+      "watch_for": ""
+     },
+     "current": {
+      "evaluable": true,
+      "value": 82.52280738129795,
+      "display": "82.5%",
+      "period": "FY2025 Q4",
+      "end": "2025-12-31",
+      "ids": [
+       "D72",
+       "D24"
+      ],
+      "breached": false,
+      "as_of": "2026-02-28"
+     }
+    },
+    {
+     "id": "RL2",
+     "title": "분기 매출 전년 동기 대비 증가율 15% 미만 시 성장 논리 재검토",
+     "rationale": "FY2025 매출 증가율 45%를 이끈 물량 성장이 가격 하락에 상쇄되기 시작했다는 신호입니다. 고성장을 전제로 한 편입 논리가 유지되기 어렵습니다.",
+     "linked_claims": [
+      "C1",
+      "C2",
+      "C3",
+      "C20"
+     ],
+     "spec": {
+      "kind": "metric",
+      "metric": "revenue",
+      "mode": "yoy_growth",
+      "period_type": "Q",
+      "operator": "<",
+      "threshold": 15,
+      "unit": "percent",
+      "search_query": "",
+      "watch_for": ""
+     },
+     "current": {
+      "evaluable": true,
+      "value": 42.55418196865463,
+      "display": "42.6%",
+      "period": "FY2025 Q4",
+      "end": "2025-12-31",
+      "ids": [
+       "D24",
+       "D23"
+      ],
+      "breached": false,
+      "as_of": "2026-02-28"
+     }
+    },
+    {
+     "id": "RL3",
+     "title": "장기차입금 500억 달러 초과 시 재무 여력 판단 재검토",
+     "rationale": "장기차입금은 Q1 말 344.99억 달러에서 FY2025 말 408.68억 달러로 늘었습니다. 증설과 주주환원을 차입으로 메우는 추세가 이어진다는 뜻이어서, 재무 건전성 논리가 무너지는 신호입니다.",
+     "linked_claims": [
+      "C10",
+      "C13",
+      "C14",
+      "C15"
+     ],
+     "spec": {
+      "kind": "metric",
+      "metric": "long_term_debt",
+      "mode": "value",
+      "period_type": "instant",
+      "operator": ">",
+      "threshold": 50,
+      "unit": "USD_billions",
+      "search_query": "",
+      "watch_for": ""
+     },
+     "current": {
+      "evaluable": true,
+      "value": 40868000000.0,
+      "display": "$40.868B",
+      "period": "FY2025 말",
+      "end": "2025-12-31",
+      "ids": [
+       "F79397"
+      ],
+      "breached": false,
+      "as_of": "2026-02-28"
+     }
+    },
+    {
+     "id": "RL4",
+     "title": "Mounjaro·Zepbound 매출 비중 65% 초과 시 집중 리스크 재평가",
+     "rationale": "현재 두 제품 비중은 56%입니다. 이 비중이 더 높아지면 가격 규제나 공급 차질 한 번이 전사 실적을 좌우하게 되어, 메모가 감안 가능하다고 본 집중 리스크의 크기가 달라집니다.",
+     "linked_claims": [
+      "C17"
+     ],
+     "spec": {
+      "kind": "disclosure",
+      "metric": "",
+      "mode": "-",
+      "period_type": "FY",
+      "operator": ">",
+      "threshold": 65,
+      "unit": "percent",
+      "search_query": "Mounjaro and Zepbound accounted for percent of our total revenues",
+      "watch_for": "10-K나 10-Q에서 두 제품 합산 매출 비중이 65%를 넘는 것으로 공시되면 도달로 봅니다."
+     }
+    },
+    {
+     "id": "RL5",
+     "title": "orforglipron 승인 지연 또는 출시 전 재고 상각 공시 시 가이던스 상단 초과 논리 폐기",
+     "rationale": "메모의 상방 논리는 orforglipron 승인에 기대고 있습니다. 출시 전 재고 15억 달러가 이미 자본화돼 있어, 승인이 지연되면 실적 상방이 사라지는 동시에 재고 부담이 생깁니다.",
+     "linked_claims": [
+      "C22",
+      "C16",
+      "C19"
+     ],
+     "spec": {
+      "kind": "disclosure",
+      "metric": "",
+      "mode": "-",
+      "period_type": "-",
+      "operator": "-",
+      "threshold": 0,
+      "unit": "-",
+      "search_query": "orforglipron regulatory approval delay complete response pre-launch inventory write-off",
+      "watch_for": "공시에서 orforglipron의 승인 지연, FDA의 보완 요구, 또는 출시 전 재고 상각·충당 설정이 언급되면 도달로 봅니다."
+     }
+    }
+   ]
+  },
+  "notes": [],
+  "usage": {
+   "calls": 33,
+   "max_calls": 60,
+   "seconds": 164.6,
+   "max_seconds": 600.0,
+   "usd": 1.3517,
+   "max_usd": 3.0,
+   "tokens": {
+    "in": 132,
+    "out": 46016,
+    "cache_read": 170816,
+    "cache_write": 235338
+   },
+   "stopped": "",
+   "by_role": {
+    "extract": {
+     "calls": 1,
+     "usd": 0.0009,
+     "in": 4,
+     "out": 1824,
+     "cache_read": 3451,
+     "cache_write": 0
+    },
+    "planner": {
+     "calls": 1,
+     "usd": 0.0416,
+     "in": 4,
+     "out": 3259,
+     "cache_read": 0,
+     "cache_write": 3587
+    },
+    "challenger": {
+     "calls": 14,
+     "usd": 0.3859,
+     "in": 56,
+     "out": 12856,
+     "cache_read": 89054,
+     "cache_write": 99331
+    },
+    "verifier": {
+     "calls": 12,
+     "usd": 0.3163,
+     "in": 48,
+     "out": 11423,
+     "cache_read": 78311,
+     "cache_write": 77673
+    },
+    "judge": {
+     "calls": 4,
+     "usd": 0.3708,
+     "in": 16,
+     "out": 9552,
+     "cache_read": 0,
+     "cache_write": 35940
+    },
+    "premortem": {
+     "calls": 1,
+     "usd": 0.2361,
+     "in": 4,
+     "out": 7102,
+     "cache_read": 0,
+     "cache_write": 18807
+    }
+   }
+  },
+  "__interrupt__": [
+   "Interrupt(value={'type': 'approval', 'run_id': 'R20261204-154540-0018', 'redlines': [{'id': 'RL1', 'title': '분기 매출총이익률 80% 미만 시 투자 논리 재검토', 'rationale': \"FY2025 매출총이익률 83.0%는 제품 구성 개선을 근거로 한 핵심 이익 논리입니다. 실현가격 하락과 Medicare 할인이 마진을 의미 있게 잠식하면 '이익이 매출보다 빨리 는다'는 전제가 깨집니다.\", 'linked_claims': ['C8', 'C4', 'C22'], 'spec': {'kind': 'metric', 'metric': 'gross_profit', 'mode': 'pct_of_revenue', 'period_type': 'Q', 'operator': '<', 'threshold': 80, 'unit': 'percent', 'search_query': '', 'watch_for': ''}, 'current': {'evaluable': True, 'value': 82.52280738129795, 'display': '82.5%', 'period': 'FY2025 Q4', 'end': '2025-12-31', 'ids': ['D72', 'D24'], 'breached': False, 'as_of': '2026-02-28'}}, {'id': 'RL2', 'title': '분기 매출 전년 동기 대비 증가율 15% 미만 시 성장 논리 재검토', 'rationale': 'FY2025 매출 증가율 45%를 이끈 물량 성장이 가격 하락에 상쇄되기 시작했다는 신호입니다. 고성장을 전제로 한 편입 논리가 유지되기 어렵습니다.', 'linked_claims': ['C1', 'C2', 'C3', 'C20'], 'spec': {'kind': 'metric', 'metric': 'revenue', 'mode': 'yoy_growth', 'period_type': 'Q', 'operator': '<', 'threshold': 15, 'unit': 'percent', 'search_query': '', 'watch_for': ''}, 'current': {'evaluable': True, 'value': 42.55418196865463, 'display': '42.6%', 'period': 'FY2025 Q4', 'end': '2025-12-31', 'ids': ['D24', 'D23'], 'breached': False, 'as_of': '2026-02-28'}}, {'id': 'RL3', 'title': '장기차입금 500억 달러 초과 시 재무 여력 판단 재검토', 'rationale': '장기차입금은 Q1 말 344.99억 달러에서 FY2025 말 408.68억 달러로 늘었습니다. 증설과 주주환원을 차입으로 메우는 추세가 이어진다는 뜻이어서, 재무 건전성 논리가 무너지는 신호입니다.', 'linked_claims': ['C10', 'C13', 'C14', 'C15'], 'spec': {'kind': 'metric', 'metric': 'long_term_debt', 'mode': 'value', 'period_type': 'instant', 'operator': '>', 'threshold': 50, 'unit': 'USD_billions', 'search_query': '', 'watch_for': ''}, 'current': {'evaluable': True, 'value': 40868000000.0, 'display': '$40.868B', 'period': 'FY2025 말', 'end': '2025-12-31', 'ids': ['F79397'], 'breached': False, 'as_of': '2026-02-28'}}, {'id': 'RL4', 'title': 'Mounjaro·Zepbound 매출 비중 65% 초과 시 집중 리스크 재평가', 'rationale': '현재 두 제품 비중은 56%입니다. 이 비중이 더 높아지면 가격 규제나 공급 차질 한 번이 전사 실적을 좌우하게 되어, 메모가 감안 가능하다고 본 집중 리스크의 크기가 달라집니다.', 'linked_claims': ['C17'], 'spec': {'kind': 'disclosure', 'metric': '', 'mode': '-', 'period_type': 'FY', 'operator': '>', 'threshold': 65, 'unit': 'percent', 'search_query': 'Mounjaro and Zepbound accounted for percent of our total revenues', 'watch_for': '10-K나 10-Q에서 두 제품 합산 매출 비중이 65%를 넘는 것으로 공시되면 도달로 봅니다.'}}, {'id': 'RL5', 'title': 'orforglipron 승인 지연 또는 출시 전 재고 상각 공시 시 가이던스 상단 초과 논리 폐기', 'rationale': '메모의 상방 논리는 orforglipron 승인에 기대고 있습니다. 출시 전 재고 15억 달러가 이미 자본화돼 있어, 승인이 지연되면 실적 상방이 사라지는 동시에 재고 부담이 생깁니다.', 'linked_claims': ['C22', 'C16', 'C19'], 'spec': {'kind': 'disclosure', 'metric': '', 'mode': '-', 'period_type': '-', 'operator': '-', 'threshold': 0, 'unit': '-', 'search_query': 'orforglipron regulatory approval delay complete response pre-launch inventory write-off', 'watch_for': '공시에서 orforglipron의 승인 지연, FDA의 보완 요구, 또는 출시 전 재고 상각·충당 설정이 언급되면 도달로 봅니다.'}}]}, id='24e4aadaf816cef9a495b1fe7428d576', response_schema=None)"
+  ],
+  "status": "awaiting_approval"
+ }
+}

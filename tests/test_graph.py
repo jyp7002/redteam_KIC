@@ -261,3 +261,38 @@ def test_corpus_connection_is_safe_across_threads(env):
     [t.start() for t in threads]
     [t.join() for t in threads]
     assert not bad
+
+
+def test_extraction_gap_check_adds_missed_conclusions(env):
+    """첫 분해가 빠뜨린 결론·리스크 단언을, 코드가 덮이지 않은 문장으로 찾아 한 번 더 뽑게 합니다."""
+    from redline.agents import planner
+    memo = ("3분기 영업현금흐름은 88억 달러에 달해, 분기마다 90억 달러 가까운 현금을 벌어들이는 체력을 갖췄다.\n"
+            "세무 측면에서는 과세당국과 다투는 대규모 현안이 없어 우발 부담은 제한적이다.\n비중 확대가 타당하다.")
+    asked = []
+
+    def h(kw):
+        if "누락 점검" in kw["system"]:
+            asked.append(kw["messages"][0]["content"])
+            return text_msg({"claims": [
+                {"text": "분기마다 90억 달러 가까운 영업현금흐름을 낸다", "quote": "분기마다 90억 달러 가까운 현금을 벌어들이는 체력을 갖췄다", "type": "서술", "importance": "medium"},
+                {"text": "과세당국과 다투는 대규모 현안이 없다", "quote": "과세당국과 다투는 대규모 현안이 없어", "type": "서술", "importance": "medium"},
+                {"text": "3분기 영업현금흐름은 88억 달러 (다시 씀)", "quote": "3분기 영업현금흐름은 88억 달러", "type": "수치", "importance": "low"},
+                {"text": "메모에 없는 구절", "quote": "원문에 없는 구절입니다", "type": "서술", "importance": "low"}]})
+        return text_msg({"claims": [{"text": "3분기 영업현금흐름은 88억 달러였다", "quote": "3분기 영업현금흐름은 88억 달러",
+                                     "type": "수치", "importance": "high"}]})
+
+    rt = runtime.create("ACME", "2026-03-31", llm=LLM(Budget(), client=FakeClient(h)), persist=False)
+    claims, notes = planner.extract_claims(rt, memo)
+    assert [c["quote"][:6] for c in claims] == ["3분기 영업", "분기마다 9", "과세당국과 "]        # 겹치는 것·위치 없는 것은 버림, 메모 순서
+    assert "이미 뽑힌 구절: 3분기 영업현금흐름은 88억 달러" in asked[0] and "과세당국" in asked[0]
+    assert any("누락 점검" in n for n in notes) and [c["id"] for c in claims] == ["C1", "C2", "C3"]
+
+
+def test_preset_claims_skip_extraction(env):
+    """평가에서는 메모마다 한 번 만든 주장 분해 결과를 세 시스템이 같이 씁니다."""
+    first = graph.start_run(MEMO, "ACME", "2026-03-31", limits=LIM(), llm=env["llm"](), graph=env["graph"], mode="verify_only")
+    n_before = sum(1 for kw in env["client"].calls if role_of(kw) == "extract")
+    again = graph.start_run(MEMO, "ACME", "2026-03-31", limits=LIM(), llm=env["llm"](), graph=env["graph"], mode="verify_only",
+                            claims=first["claims"])
+    assert sum(1 for kw in env["client"].calls if role_of(kw) == "extract") == n_before
+    assert [c["id"] for c in again["claims"]] == [c["id"] for c in first["claims"]] and again["verdicts"].keys() == first["verdicts"].keys()

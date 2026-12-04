@@ -3,6 +3,9 @@
   python -m redline.eval.run --split dev --system A2            # 이미 있는 결과는 건너뜀 (--force 로 다시 실행)
   python -m redline.eval.run --split eval --system A0 A1 A2
 
+  주장 분해는 메모마다 한 번만 하고(eval/results/claims/<메모>.json) 세 시스템이 같은 결과를 씁니다.
+  분해에 든 호출·시간·비용은 각 시스템의 사용량에 더해 보고합니다.
+
   A0  단일 프롬프트 (도구·공시 없음)
   A1  검색·도구 + 검증만 (반증 탐색·사전 부검 없음)   = mode verify_only
   A2  REDLINE 전체
@@ -14,7 +17,8 @@ import json
 import sys
 import time
 
-from .. import config, graph
+from .. import config, graph, runtime
+from ..agents import planner
 from . import baseline, keys
 
 RESULT_DIR = config.ROOT / "eval" / "results"
@@ -25,16 +29,40 @@ def result_path(system: str, memo_id: str):
     return RESULT_DIR / system / f"{memo_id}.json"
 
 
+def claims_path(memo_id: str):
+    return RESULT_DIR / "claims" / f"{memo_id}.json"
+
+
+def shared_claims(key: dict, force: bool = False) -> dict:
+    """메모의 주장 분해 결과. 없으면 한 번 만들어 저장합니다. {claims, notes, usage}"""
+    path = claims_path(key["memo_id"])
+    if path.exists() and not force:
+        return json.loads(path.read_text(encoding="utf-8"))
+    rt = runtime.create(key["ticker"], key["as_of"], persist=False)
+    claims, notes = planner.extract_claims(rt, key["text"])
+    u = rt.budget.snapshot()
+    out = {"memo_id": key["memo_id"], "claims": claims, "notes": notes,
+           "usage": {"calls": u["calls"], "seconds": u["seconds"], "usd": u["usd"]}}
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+    return out
+
+
 def run_one(system: str, key: dict, echo=None) -> dict:
+    shared = shared_claims(key)
+    claims = shared["claims"]
     if system == "A0":
-        out = baseline.run(key["text"], key["ticker"], key["as_of"])
+        out = baseline.run(key["text"], key["ticker"], key["as_of"], claims=claims)
     else:
         state = graph.start_run(key["text"], key["ticker"], key["as_of"], mode="full" if system == "A2" else "verify_only",
-                                echo=echo)
+                                echo=echo, claims=claims)
         flags = [{"id": c["id"], "text": c["text"], "span": c.get("span"), "type": c["type"],
                   **{k: state["verdicts"].get(c["id"], {}).get(k) for k in ("verdict", "error_type", "cited", "round")}}
                  for c in state.get("claims", [])]
         out = {"flags": flags, "usage": state["usage"], "status": state["status"], "run_id": state["run_id"], "state": state}
+    for k in ("calls", "seconds", "usd"):           # 공유한 주장 분해의 몫을 더해 메모 1건의 전체 사용량으로 보고
+        out["usage"][k] = round(out["usage"][k] + shared["usage"][k], 4)
+    out["usage"]["shared_extract"] = shared["usage"]
     return {"system": system, "memo_id": key["memo_id"], "ticker": key["ticker"], "as_of": key["as_of"], "split": key["split"],
             "finished_at": time.strftime("%Y-%m-%dT%H:%M:%S"), **out}
 

@@ -24,7 +24,7 @@ st.set_page_config(page_title="REDLINE · 투자 메모 레드팀 Agent", page_i
 
 VERDICT_CLASS = {"확인": "ok", "약함": "weak", "반박": "no", "검증 불가": "na"}
 VERDICT_COLOR = {"확인": "#3aa37a", "약함": "#e0a23a", "반박": "#d7263d", "검증 불가": "#aab2bf"}
-AGENT_KO = {"planner": "① Planner", "extract": "① Planner", "verifier": "② Verifier", "challenger": "③ Challenger",
+AGENT_KO = {"planner": "① Planner", "extract": "① Planner", "extract_check": "① Planner", "verifier": "② Verifier", "challenger": "③ Challenger",
             "judge": "④ Judge", "premortem": "⑤ Pre-mortem", "approval": "사람 · 승인", "ledger": "원장", "monitor": "⑥ Monitor",
             "run": "실행"}
 STATUS_KO = {"running": "실행 중", "awaiting_approval": "승인 대기", "done": "승인 완료", "rejected": "반려", "error": "오류"}

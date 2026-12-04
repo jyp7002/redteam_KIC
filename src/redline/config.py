@@ -72,6 +72,7 @@ def _spec(env: str, default_model: str, effort: str) -> ModelSpec:
 def model_roles() -> dict[str, ModelSpec]:
     return {
         "extract": _spec("REDLINE_MODEL_EXTRACT", "claude-haiku-5-5", "low"),     # 주장 추출·분류
+        "extract_check": _spec("REDLINE_MODEL_EXTRACT_CHECK", "claude-sonnet-5-5", "low"),   # 분해에서 빠진 문장 재확인
         "planner": _spec("REDLINE_MODEL_PLANNER", "claude-sonnet-5-5", "medium"),    # 검증 계획
         "verifier": _spec("REDLINE_MODEL_VERIFIER", "claude-sonnet-5-5", "medium"),  # 도구 호출 루프
         "challenger": _spec("REDLINE_MODEL_CHALLENGER", "claude-sonnet-5-5", "medium"),
@@ -91,11 +92,11 @@ class Limits:
     max_research_rounds: int = 2   # 주장당 재탐색 횟수
     max_tool_turns: int = 6        # 도구 루프 1회의 최대 턴
     # 조사 단계가 판정·사전 부검 몫으로 남겨 두는 여유
-    reserve_calls: int = 5
+    reserve_calls: int = 7
     reserve_seconds: float = 150.0
     reserve_usd: float = 0.7
-    batch_size: int = 6            # 도구 루프 1회가 맡는 주장 수
-    max_claims: int = 24           # 메모 1건에서 다루는 주장 수 상한 (중요도 순)
+    batch_size: int = 8            # 도구 루프 1회가 맡는 주장 수
+    max_claims: int = 36           # 메모 1건에서 다루는 주장 수 상한 (중요도 순, 같은 중요도면 수치·비교 주장 먼저)
 
 
 @dataclass

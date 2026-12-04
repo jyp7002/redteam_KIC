@@ -1,0 +1,4169 @@
+{
+ "system": "A2",
+ "memo_id": "BA_2026-02-15",
+ "ticker": "BA",
+ "as_of": "2026-02-15",
+ "split": "dev",
+ "finished_at": "2026-12-04T15:45:40",
+ "flags": [
+  {
+   "id": "C1",
+   "text": "보잉의 FY2025(2025년 12월 종료) 매출은 895억 달러였다.",
+   "span": [
+    157,
+    195
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C1.V1",
+    "C1.R1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C2",
+   "text": "보잉의 FY2025 매출 전년 대비 증가율은 44%였다.",
+   "span": [
+    197,
+    211
+   ],
+   "type": "수치",
+   "verdict": "반박",
+   "error_type": "수치 오류",
+   "cited": [
+    "C2.V1",
+    "C2.V2",
+    "C2.V3",
+    "C2.R4"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C3",
+   "text": "보잉의 FY2025 연간 영업이익은 42.8억 달러로 흑자 전환했다.",
+   "span": [
+    233,
+    260
+   ],
+   "type": "수치",
+   "verdict": "약함",
+   "error_type": "체리피킹",
+   "cited": [
+    "C3.V1",
+    "C3.V2",
+    "C3.R5",
+    "C3.R2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C4",
+   "text": "2025년 보잉의 민항기 인도는 600대였다.",
+   "span": [
+    321,
+    339
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C4.V1",
+    "C4.R1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C5",
+   "text": "2025년 보잉의 민항기 인도는 전년 348대에서 크게 늘었다.",
+   "span": [
+    341,
+    357
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C5.V1",
+    "C5.R1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C6",
+   "text": "2025년 말 보잉의 총 수주잔고는 6,822억 달러로 사상 최대다.",
+   "span": [
+    389,
+    418
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C6.V1",
+    "C6.V2",
+    "C6.R1",
+    "C6.R2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C7",
+   "text": "737 생산은 2025년 4분기에 월 42대까지 올라왔다.",
+   "span": [
+    446,
+    471
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C7.V1",
+    "C7.V2",
+    "C7.R1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C8",
+   "text": "보잉은 2026년에 737 생산을 월 47대로 높일 계획이다.",
+   "span": [
+    473,
+    499
+   ],
+   "type": "전망",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C8.V1",
+    "C8.R1",
+    "C8.R2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C9",
+   "text": "737 증산 시점은 회사가 자체적으로 정할 수 있어 규제상 제약이 더 이상 없다.",
+   "span": [
+    501,
+    544
+   ],
+   "type": "서술",
+   "verdict": "반박",
+   "error_type": "누락된 리스크",
+   "cited": [
+    "C9.V1",
+    "C9.V2",
+    "C9.R1",
+    "C9.R2",
+    "C9.R3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C10",
+   "text": "FY2025 말 현금과 단기투자 합계는 294억 달러다.",
+   "span": [
+    609,
+    639
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C10.V1",
+    "C10.V2",
+    "C10.V3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C11",
+   "text": "FY2025 말 총차입금은 541억 달러다.",
+   "span": [
+    641,
+    654
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C11.V3",
+    "C11.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C12",
+   "text": "FY2025 말 보잉의 자기자본은 -82.5억 달러로 자본잠식 상태다.",
+   "span": [
+    672,
+    705
+   ],
+   "type": "수치",
+   "verdict": "반박",
+   "error_type": "낡은 정보",
+   "cited": [
+    "C12.V1",
+    "C12.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C13",
+   "text": "FY2025 영업현금흐름은 107억 달러로 플러스 전환했다.",
+   "span": [
+    761,
+    794
+   ],
+   "type": "수치",
+   "verdict": "반박",
+   "error_type": "단위·통화 오류",
+   "cited": [
+    "C13.V1",
+    "C13.V2",
+    "C13.R3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C14",
+   "text": "FY2025 설비투자는 29.4억 달러로 전년보다 32% 늘었다.",
+   "span": [
+    796,
+    824
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C14.V1",
+    "C14.V2",
+    "C14.V3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C15",
+   "text": "2025년 보잉은 의무전환우선주 배당으로 3.3억 달러를 지급했다.",
+   "span": [
+    848,
+    882
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C15.V2",
+    "C15.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C16",
+   "text": "매출 대비 연구개발비 비중은 4.0%로 항공·방산 peer 가운데 가장 높다.",
+   "span": [
+    948,
+    990
+   ],
+   "type": "비교",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C16.V3",
+    "C16.V4",
+    "C16.V5",
+    "C16.V6",
+    "C16.V7",
+    "C16.V8",
+    "C16.V9",
+    "C16.V10",
+    "C16.V11",
+    "C16.V12"
+   ],
+   "round": 1
+  },
+  {
+   "id": "C17",
+   "text": "2025년 4분기 보잉의 영업이익률은 36.7%였다.",
+   "span": [
+    1063,
+    1084
+   ],
+   "type": "수치",
+   "verdict": "약함",
+   "error_type": "체리피킹",
+   "cited": [
+    "C17.V1",
+    "C17.R3",
+    "C17.R4",
+    "C17.V4",
+    "C17.V5",
+    "C17.V6"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C18",
+   "text": "777X는 2025년에 49억 달러의 추가 손실을 인식했다.",
+   "span": [
+    1166,
+    1198
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C18.V1",
+    "C18.R1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C19",
+   "text": "777X의 첫 인도 시점은 2027년으로 잡혀 있다.",
+   "span": [
+    1199,
+    1221
+   ],
+   "type": "전망",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C19.V1",
+    "C19.R1",
+    "C19.R2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C20",
+   "text": "KC-46A 급유기 프로그램에서 2025년에 7.14억 달러의 손실이 추가로 발생했다.",
+   "span": [
+    1268,
+    1307
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C20.V1",
+    "C20.R1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C21",
+   "text": "FY2025 순이익은 82.2억 달러였다.",
+   "span": [
+    1354,
+    1378
+   ],
+   "type": "수치",
+   "verdict": "반박",
+   "error_type": "기간 혼동",
+   "cited": [
+    "C21.V1",
+    "C21.V3",
+    "C21.R2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C22",
+   "text": "인도 증가가 이어지면 2026년 현금흐름은 한층 더 좋아질 것으로 예상된다.",
+   "span": [
+    1408,
+    1449
+   ],
+   "type": "전망",
+   "verdict": "약함",
+   "error_type": "근거 없음",
+   "cited": [
+    "C22.R1",
+    "C22.R2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C23",
+   "text": "증산이 계획대로 진행되면 고정비 부담이 줄어 이익률도 오를 여지가 있다.",
+   "span": [
+    1451,
+    1493
+   ],
+   "type": "전망",
+   "verdict": "약함",
+   "error_type": "누락된 리스크",
+   "cited": [
+    "C23.V1",
+    "C23.R1",
+    "C23.R2"
+   ],
+   "round": 0
+  }
+ ],
+ "usage": {
+  "calls": 33,
+  "max_calls": 60,
+  "seconds": 175.0,
+  "max_seconds": 600.0,
+  "usd": 1.365,
+  "max_usd": 3.0,
+  "tokens": {
+   "in": 132,
+   "out": 46797,
+   "cache_read": 189540,
+   "cache_write": 241836
+  },
+  "stopped": "",
+  "by_role": {
+   "extract": {
+    "calls": 1,
+    "usd": 0.0014,
+    "in": 4,
+    "out": 1950,
+    "cache_read": 0,
+    "cache_write": 3626
+   },
+   "planner": {
+    "calls": 1,
+    "usd": 0.0425,
+    "in": 4,
+    "out": 3312,
+    "cache_read": 0,
+    "cache_write": 3756
+   },
+   "challenger": {
+    "calls": 13,
+    "usd": 0.3661,
+    "in": 52,
+    "out": 13150,
+    "cache_read": 94771,
+    "cache_write": 90021
+   },
+   "verifier": {
+    "calls": 13,
+    "usd": 0.3542,
+    "in": 52,
+    "out": 12170,
+    "cache_read": 94769,
+    "cache_write": 89178
+   },
+   "judge": {
+    "calls": 4,
+    "usd": 0.3637,
+    "in": 16,
+    "out": 9265,
+    "cache_read": 0,
+    "cache_write": 35674
+   },
+   "premortem": {
+    "calls": 1,
+    "usd": 0.2369,
+    "in": 4,
+    "out": 6950,
+    "cache_read": 0,
+    "cache_write": 19581
+   }
+  }
+ },
+ "status": "awaiting_approval",
+ "run_id": "R20261204-154245-c644",
+ "state": {
+  "run_id": "R20261204-154245-c644",
+  "mode": "full",
+  "ticker": "BA",
+  "as_of": "2026-02-15",
+  "memo": {
+   "title": "보잉(BA) 비중 확대 검토 메모",
+   "text": "# 보잉(BA) 비중 확대 검토 메모\n\n작성 기준일: 2026년 2월 15일 · 해외주식운용 · 합성 메모 (데모·평가용, 실제 투자 의견이 아님)\n\n## 1. 투자 포인트\n\n보잉은 2024년의 품질 사고와 파업 충격에서 벗어나 생산을 다시 끌어올리고 있다. 민항기 인도가 늘면서 FY2025(2025년 12월 종료) 매출은 895억 달러를 기록했다. 전년 대비 증가율은 44%로 회복 속도가 시장 예상보다 빨랐다. 연간 영업이익은 42.8억 달러로 흑자로 돌아섰다. 실적의 방향이 바뀐 만큼 이제는 회복이 얼마나 이어질지를 따질 시점이다.\n\n물량 지표도 뚜렷이 좋아졌다. 2025년 민항기 인도는 600대로 전년 348대에서 크게 늘었다. 인도 회복은 현금흐름 개선으로 이어질 가능성이 높다. 연말 총 수주잔고는 6,822억 달러로 사상 최대이며, 여러 해에 걸친 일감을 이미 확보한 셈이다.\n\n737 생산은 4분기에 월 42대까지 올라왔고, 회사는 2026년에 이를 47대로 높일 계획이다. 증산 시점은 회사가 자체적으로 정할 수 있어 규제 측면의 제약은 더 이상 없다. 생산 속도가 인도와 매출을 좌우하는 만큼 이 일정이 올해 실적의 핵심이다.\n\n## 2. 재무 건전성과 주주환원\n\nFY2025 말 현금과 단기투자 합계는 294억 달러다. 총차입금은 541억 달러로 여전히 순차입 상태다. 다만 자기자본은 -82.5억 달러로 자본잠식 상태가 이어지고 있다. 재무 구조를 정상으로 돌리려면 몇 년에 걸친 이익 누적이 필요하다.\n\n현금흐름은 바닥을 지났다. FY2025 영업현금흐름은 107억 달러로 플러스로 돌아섰다. 설비투자는 29.4억 달러로 전년보다 32% 늘었다. 주주환원은 우선주 배당 정도에 그친다. 2025년에는 의무전환우선주 배당으로 3.3억 달러를 지급했다. 보통주 배당이나 자사주 매입을 기대하기에는 이른 단계이며, 당분간 현금은 차입금 상환에 먼저 쓰일 것으로 본다.\n\n매출 대비 연구개발비 비중은 4.0%로 항공·방산 peer 가운데 가장 높다. 신기종 인증과 개발에 쓰는 비용이 그만큼 크다는 뜻이다.\n\n## 3. 리스크 점검\n\n수익성에 대한 우려는 과도하다고 판단한다. 4분기 영업이익률이 36.7%까지 올라 이익 체력이 이미 정상 수준을 회복했기 때문이다. 분기별 변동은 있겠지만 방향은 개선 쪽이라고 본다.\n\n개발 프로그램의 비용 부담은 남아 있다. 777X는 2025년에 49억 달러의 추가 손실을 인식했고 첫 인도 시점은 2027년으로 잡혀 있다. 인증 일정이 다시 밀리면 고객 보상과 추가 비용이 뒤따를 수 있다. 방산 부문의 KC-46A 급유기에서도 2025년에 7.14억 달러의 손실이 더해졌다. 고정가 개발 계약의 추가 손실 가능성은 계속 지켜볼 변수다.\n\n## 4. 전망\n\nFY2025 순이익이 82.2억 달러였던 점을 감안하면 현재 주가는 이익 대비 부담스럽지 않다. 인도 증가가 이어지면 2026년 현금흐름은 한층 더 좋아질 것으로 예상한다. 증산이 계획대로 진행되면 고정비 부담이 줄어 이익률도 함께 오를 여지가 있다. 수주잔고가 매출로 바뀌는 속도를 고려해 비중 확대 의견을 제시한다. 다만 분기별 인도 대수와 737 생산 속도를 확인하면서 목표 비중을 두세 차례에 나누어 채우는 방식이 적절하다.",
+   "sha256": "a3b532e195c3d646c96001e0a1165443241f32da331e8df2f273b3024c95483f"
+  },
+  "claims": [
+   {
+    "text": "보잉의 FY2025(2025년 12월 종료) 매출은 895억 달러였다.",
+    "quote": "FY2025(2025년 12월 종료) 매출은 895억 달러를 기록했다",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     157,
+     195
+    ],
+    "id": "C1",
+    "plan": {
+     "check": "FY2025 10-K의 XBRL 연간 매출(Revenues)을 조회해 895억 달러와 대조하고, 8-K 2026-01-27 실적 발표 수치와도 일치하는지 본다.",
+     "tools": [
+      "xbrl_facts",
+      "filing_search"
+     ],
+     "metric": "Revenues",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "보잉의 FY2025 매출 전년 대비 증가율은 44%였다.",
+    "quote": "전년 대비 증가율은 44%",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     197,
+     211
+    ],
+    "id": "C2",
+    "plan": {
+     "check": "FY2025와 FY2024 매출을 xbrl_facts로 가져와 calc로 증가율을 계산하고 44%와 비교한다. 두 기간의 단위와 정의가 같은지 먼저 확인한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "Revenues",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "보잉의 FY2025 연간 영업이익은 42.8억 달러로 흑자 전환했다.",
+    "quote": "연간 영업이익은 42.8억 달러로 흑자로 돌아섰다",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     233,
+     260
+    ],
+    "id": "C3",
+    "plan": {
+     "check": "FY2025 영업이익(OperatingIncomeLoss)을 조회해 42.8억 달러 여부와 부호를 확인한다. FY2024 영업손실과 비교해 흑자 전환이 맞는지 본다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "OperatingIncomeLoss",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "2025년 보잉의 민항기 인도는 600대였다.",
+    "quote": "2025년 민항기 인도는 600대",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     321,
+     339
+    ],
+    "id": "C4",
+    "plan": {
+     "check": "10-K MD&A와 8-K 실적 자료에서 2025년 민항기 인도 대수를 검색해 600대와 대조한다. 인도 대수는 XBRL 표준 항목이 아닐 수 있다.",
+     "tools": [
+      "filing_search"
+     ],
+     "metric": "",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "2025년 보잉의 민항기 인도는 전년 348대에서 크게 늘었다.",
+    "quote": "전년 348대에서 크게 늘었다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     341,
+     357
+    ],
+    "id": "C5",
+    "plan": {
+     "check": "FY2025 10-K와 FY2024 10-K에서 연간 인도 대수를 각각 찾아 전년 348대가 맞는지 확인한다. calc로 증가 폭을 계산해 '크게 늘었다'가 타당한지 본다.",
+     "tools": [
+      "filing_search",
+      "calc"
+     ],
+     "metric": "",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "2025년 말 보잉의 총 수주잔고는 6,822억 달러로 사상 최대다.",
+    "quote": "연말 총 수주잔고는 6,822억 달러로 사상 최대이며",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     389,
+     418
+    ],
+    "id": "C6",
+    "plan": {
+     "check": "10-K에서 총 수주잔고(backlog) 금액을 검색해 6,822억 달러와 대조한다. '사상 최대'라는 표현은 과거 기간 공시와 비교하며, 근거가 없으면 검증 불가가 될 수 있다.",
+     "tools": [
+      "filing_search",
+      "xbrl_facts",
+      "filing_diff"
+     ],
+     "metric": "Backlog",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "737 생산은 2025년 4분기에 월 42대까지 올라왔다.",
+    "quote": "737 생산은 4분기에 월 42대까지 올라왔고",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     446,
+     471
+    ],
+    "id": "C7",
+    "plan": {
+     "check": "4분기 8-K와 10-K에서 737 생산율 서술을 검색해 월 42대 도달 여부를 확인한다. 도달 시점과 표현(목표인지 실적인지)을 구분한다.",
+     "tools": [
+      "filing_search"
+     ],
+     "metric": "",
+     "period": "FY2025 Q4"
+    }
+   },
+   {
+    "text": "보잉은 2026년에 737 생산을 월 47대로 높일 계획이다.",
+    "quote": "회사는 2026년에 이를 47대로 높일 계획이다",
+    "type": "전망",
+    "importance": "high",
+    "span": [
+     473,
+     499
+    ],
+    "id": "C8",
+    "plan": {
+     "check": "10-K와 8-K에서 2026년 737 생산율 계획(월 47대)을 검색해 회사가 그렇게 밝혔는지 확인한다. 규제 승인 조건이 붙는지도 본다. 공시에 없으면 검증 불가가 될 수 있다.",
+     "tools": [
+      "filing_search"
+     ],
+     "metric": "",
+     "period": "FY2026"
+    }
+   },
+   {
+    "text": "737 증산 시점은 회사가 자체적으로 정할 수 있어 규제상 제약이 더 이상 없다.",
+    "quote": "증산 시점은 회사가 자체적으로 정할 수 있어 규제 측면의 제약은 더 이상 없다",
+    "type": "서술",
+    "importance": "medium",
+    "span": [
+     501,
+     544
+    ],
+    "id": "C9",
+    "plan": {
+     "check": "10-K 리스크 요인과 MD&A에서 FAA 생산 상한과 증산 승인 요건 문단을 검색한다. FY2024 10-K와 filing_diff로 비교해 규제 제약이 해소됐는지, 아니면 여전히 남았는지 본다.",
+     "tools": [
+      "filing_search",
+      "filing_diff"
+     ],
+     "metric": "",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "FY2025 말 현금과 단기투자 합계는 294억 달러다.",
+    "quote": "FY2025 말 현금과 단기투자 합계는 294억 달러다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     609,
+     639
+    ],
+    "id": "C10",
+    "plan": {
+     "check": "FY2025 말 현금및현금성자산과 단기투자(Short-term investments)를 xbrl_facts로 조회해 합산하고 294억 달러와 비교한다. 합산 정의가 맞는지 확인한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "CashAndShortTermInvestments",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "FY2025 말 총차입금은 541억 달러다.",
+    "quote": "총차입금은 541억 달러",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     641,
+     654
+    ],
+    "id": "C11",
+    "plan": {
+     "check": "FY2025 말 단기·장기 부채를 조회해 합산하고 541억 달러와 비교한다. 리스 부채나 금융 자회사 부채 포함 여부를 주석에서 확인한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc",
+      "filing_search"
+     ],
+     "metric": "DebtInstrumentCarryingAmount",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "FY2025 말 보잉의 자기자본은 -82.5억 달러로 자본잠식 상태다.",
+    "quote": "자기자본은 -82.5억 달러로 자본잠식 상태가 이어지고 있다",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     672,
+     705
+    ],
+    "id": "C12",
+    "plan": {
+     "check": "FY2025 말 총 자본(StockholdersEquity)을 조회해 -82.5억 달러와 대조한다. 비지배지분 포함 여부와 부호를 확인한다.",
+     "tools": [
+      "xbrl_facts"
+     ],
+     "metric": "StockholdersEquity",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "FY2025 영업현금흐름은 107억 달러로 플러스 전환했다.",
+    "quote": "FY2025 영업현금흐름은 107억 달러로 플러스로 돌아섰다",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     761,
+     794
+    ],
+    "id": "C13",
+    "plan": {
+     "check": "FY2025 영업활동현금흐름을 조회해 107억 달러와 대조하고, FY2024 값과 비교해 부호 전환 여부를 확인한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "NetCashProvidedByOperatingActivities",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "FY2025 설비투자는 29.4억 달러로 전년보다 32% 늘었다.",
+    "quote": "설비투자는 29.4억 달러로 전년보다 32% 늘었다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     796,
+     824
+    ],
+    "id": "C14",
+    "plan": {
+     "check": "FY2025와 FY2024 설비투자(유형자산 취득)를 조회해 29.4억 달러를 확인하고, calc로 증가율을 계산해 32%와 비교한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "PaymentsToAcquirePropertyPlantAndEquipment",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "2025년 보잉은 의무전환우선주 배당으로 3.3억 달러를 지급했다.",
+    "quote": "2025년에는 의무전환우선주 배당으로 3.3억 달러를 지급했다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     848,
+     882
+    ],
+    "id": "C15",
+    "plan": {
+     "check": "현금흐름표와 자본 주석에서 우선주 배당 지급액을 찾아 3.3억 달러와 대조한다. 의무전환우선주가 실제로 존재하는지도 확인한다. 해당 항목이 없으면 검증 불가가 될 수 있다.",
+     "tools": [
+      "xbrl_facts",
+      "filing_search"
+     ],
+     "metric": "PaymentsOfDividendsPreferredStock",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "매출 대비 연구개발비 비중은 4.0%로 항공·방산 peer 가운데 가장 높다.",
+    "quote": "매출 대비 연구개발비 비중은 4.0%로 항공·방산 peer 가운데 가장 높다",
+    "type": "비교",
+    "importance": "low",
+    "span": [
+     948,
+     990
+    ],
+    "id": "C16",
+    "plan": {
+     "check": "보잉과 peer의 연구개발비와 매출을 각각 조회해 비중을 계산하고, 보잉 4.0%와 peer 간 순위를 비교한다. 연구개발비 정의가 회사마다 다르고 일부 peer는 값이 없을 수 있다.",
+     "tools": [
+      "xbrl_facts",
+      "calc",
+      "peer_frames"
+     ],
+     "metric": "ResearchAndDevelopmentExpense",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "2025년 4분기 보잉의 영업이익률은 36.7%였다.",
+    "quote": "4분기 영업이익률이 36.7%까지 올라",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     1063,
+     1084
+    ],
+    "id": "C17",
+    "plan": {
+     "check": "FY2025 4분기의 영업이익과 매출을 구한다. 4분기 값이 없으면 연간에서 3분기 누적을 빼서 계산해 마진을 구하고 36.7%와 비교한다. 수치가 이례적으로 높아 일회성 항목이나 단위 오류 가능성을 의심한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc",
+      "filing_search"
+     ],
+     "metric": "OperatingIncomeLoss",
+     "period": "FY2025 Q4"
+    }
+   },
+   {
+    "text": "777X는 2025년에 49억 달러의 추가 손실을 인식했다.",
+    "quote": "777X는 2025년에 49억 달러의 추가 손실을 인식했고",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     1166,
+     1198
+    ],
+    "id": "C18",
+    "plan": {
+     "check": "10-K에서 777X 프로그램 추가 손실(forward loss, 매출원가 반영액) 문단을 검색해 49억 달러와 대조한다. 인식 시점과 금액 정의를 확인한다.",
+     "tools": [
+      "filing_search",
+      "filing_diff"
+     ],
+     "metric": "",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "777X의 첫 인도 시점은 2027년으로 잡혀 있다.",
+    "quote": "첫 인도 시점은 2027년으로 잡혀 있다",
+    "type": "전망",
+    "importance": "medium",
+    "span": [
+     1199,
+     1221
+    ],
+    "id": "C19",
+    "plan": {
+     "check": "10-K에서 777X 첫 인도 시점 서술을 검색해 2027년과 대조하고, 전기 10-K와 비교해 일정 변경 여부를 확인한다.",
+     "tools": [
+      "filing_search",
+      "filing_diff"
+     ],
+     "metric": "",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "KC-46A 급유기 프로그램에서 2025년에 7.14억 달러의 손실이 추가로 발생했다.",
+    "quote": "KC-46A 급유기에서도 2025년에 7.14억 달러의 손실이 더해졌다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     1268,
+     1307
+    ],
+    "id": "C20",
+    "plan": {
+     "check": "10-K 주석에서 KC-46A 프로그램 손실(reach-forward loss) 금액을 검색해 7.14억 달러와 대조한다. 분기별 합산인지 연간 총액인지 확인한다.",
+     "tools": [
+      "filing_search"
+     ],
+     "metric": "",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "FY2025 순이익은 82.2억 달러였다.",
+    "quote": "FY2025 순이익이 82.2억 달러였던 점",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     1354,
+     1378
+    ],
+    "id": "C21",
+    "plan": {
+     "check": "FY2025 당기순이익(NetIncomeLoss)을 조회해 82.2억 달러와 대조한다. 보통주 귀속분과 비지배지분 포함분을 구분하고, 영업이익과의 차이가 설명되는지 본다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "NetIncomeLoss",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "인도 증가가 이어지면 2026년 현금흐름은 한층 더 좋아질 것으로 예상된다.",
+    "quote": "인도 증가가 이어지면 2026년 현금흐름은 한층 더 좋아질 것으로 예상한다",
+    "type": "전망",
+    "importance": "high",
+    "span": [
+     1408,
+     1449
+    ],
+    "id": "C22",
+    "plan": {
+     "check": "10-K와 8-K에서 2026년 현금흐름 가이던스와 인도 전망 문구를 검색한다. 회사 전망이 없으면 '검증 불가'로 분류될 수 있음을 적는다.",
+     "tools": [
+      "filing_search"
+     ],
+     "metric": "",
+     "period": "FY2026"
+    }
+   },
+   {
+    "text": "증산이 계획대로 진행되면 고정비 부담이 줄어 이익률도 오를 여지가 있다.",
+    "quote": "증산이 계획대로 진행되면 고정비 부담이 줄어 이익률도 함께 오를 여지가 있다",
+    "type": "전망",
+    "importance": "medium",
+    "span": [
+     1451,
+     1493
+    ],
+    "id": "C23",
+    "plan": {
+     "check": "증산과 이익률 개선에 관한 회사의 공식 전망이나 고정비 관련 서술이 공시에 있는지 검색한다. 없으면 일반 추론이라 '검증 불가'가 될 수 있다.",
+     "tools": [
+      "filing_search"
+     ],
+     "metric": "",
+     "period": "FY2026"
+    }
+   }
+  ],
+  "plan": {
+   "batches": [
+    [
+     "C4",
+     "C5",
+     "C6",
+     "C7",
+     "C8",
+     "C9"
+    ],
+    [
+     "C10",
+     "C11",
+     "C12",
+     "C13",
+     "C14",
+     "C15"
+    ],
+    [
+     "C16",
+     "C18",
+     "C19",
+     "C20",
+     "C22",
+     "C23"
+    ],
+    [
+     "C1",
+     "C2",
+     "C3",
+     "C17",
+     "C21"
+    ]
+   ],
+   "probe_risks": [
+    "FAA production cap on 737 and regulatory oversight",
+    "777X certification delays and forward loss charges",
+    "one-time gains such as divestiture proceeds in net income",
+    "supplier and Spirit AeroSystems acquisition disruptions",
+    "debt maturities and credit rating pressure",
+    "labor strikes and union contract disputes"
+   ]
+  },
+  "verifier": {
+   "C4": [
+    {
+     "claim_id": "C4",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "BA-8K-20260127#59",
+       "quote": "Total | 600 | 348 | 160 | 57",
+       "match": "exact",
+       "source": "BA 8-K 20260127 (접수 2026-01-27)",
+       "location": "Exhibit 99 Press release (Exhibit 99) › Operating and Financial Data · 문단 106–107",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026003518/ba-20260127.htm",
+       "filed": "2026-01-27",
+       "text": "BA 8-K 20260127 · Exhibit 99 Press release (Exhibit 99) › Operating and Financial Data · 문단 106–107: \"Total | 600 | 348 | 160 | 57\"",
+       "id": "C4.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "2025 민항기 인도 600대",
+     "actual": "600대 (737 447, 767 30, 777 35, 787 88)",
+     "summary": "4Q25 8-K 인도 표에서 2025년 상업용 항공기 인도 합계가 600대로 확인됩니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C5": [
+    {
+     "claim_id": "C5",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "BA-8K-20260127#28",
+       "quote": "Deliveries | 160 | 57 | 181% | 600 | 348 | 72%",
+       "match": "exact",
+       "source": "BA 8-K 20260127 (접수 2026-01-27)",
+       "location": "Exhibit 99 Press release (Exhibit 99) › Commercial Airplanes · 문단 58–59",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026003518/ba-20260127.htm",
+       "filed": "2026-01-27",
+       "text": "BA 8-K 20260127 · Exhibit 99 Press release (Exhibit 99) › Commercial Airplanes · 문단 58–59: \"Deliveries | 160 | 57 | 181% | 600 | 348 | 72%\"",
+       "id": "C5.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "전년 348대에서 크게 늘었다",
+     "actual": "2024년 348대 → 2025년 600대, +72%",
+     "summary": "8-K 표에서 2024년 인도는 348대이고 2025년은 600대로 72% 증가(8-K 표기)했습니다. '크게 늘었다'는 타당합니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C6": [
+    {
+     "claim_id": "C6",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "BA-10K-FY2025#146",
+       "quote": "Total Backlog | $682,207 | $521,336",
+       "match": "exact",
+       "source": "BA 10-K FY2025 (접수 2026-01-30)",
+       "location": "Item 7 MD&A › Backlog · 문단 296–297",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "filed": "2026-01-30",
+       "text": "BA 10-K FY2025 · Item 7 MD&A › Backlog · 문단 296–297: \"Total Backlog | $682,207 | $521,336\"",
+       "id": "C6.V1"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "BA-8K-20260127#21",
+       "quote": "Total company backlog grew to a record $682 billion",
+       "match": "exact",
+       "source": "BA 8-K 20260127 (접수 2026-01-27)",
+       "location": "Exhibit 99 Press release (Exhibit 99) › Full Year 2025 · 문단 46–47",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026003518/ba-20260127.htm",
+       "filed": "2026-01-27",
+       "text": "BA 8-K 20260127 · Exhibit 99 Press release (Exhibit 99) › Full Year 2025 · 문단 46–47: \"Total company backlog grew to a record $682 billion\"",
+       "id": "C6.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "총 수주잔고 6,822억 달러, 사상 최대",
+     "actual": "총 수주잔고 $682,207백만, 회사는 record라고 표현",
+     "summary": "10-K에 총 수주잔고가 $682,207백만(전년 $521,336백만)으로 나옵니다. 8-K는 'record $682 billion'이라고 밝혀 사상 최대 표현도 뒷받침됩니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C7": [
+    {
+     "claim_id": "C7",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "BA-10K-FY2025#167",
+       "quote": "to 42 per month during the fourth quarter",
+       "match": "exact",
+       "source": "BA 10-K FY2025 (접수 2026-01-30)",
+       "location": "Item 7 MD&A › Program Highlights · 문단 339–341",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "filed": "2026-01-30",
+       "text": "BA 10-K FY2025 · Item 7 MD&A › Program Highlights · 문단 339–341: \"to 42 per month during the fourth quarter\"",
+       "id": "C7.V1"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "BA-8K-20260127#29",
+       "quote": "the 737 program increased the production rate to 42 per month",
+       "match": "exact",
+       "source": "BA 8-K 20260127 (접수 2026-01-27)",
+       "location": "Exhibit 99 Press release (Exhibit 99) › Commercial Airplanes · 문단 60–62",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026003518/ba-20260127.htm",
+       "filed": "2026-01-27",
+       "text": "BA 8-K 20260127 · Exhibit 99 Press release (Exhibit 99) › Commercial Airplanes · 문단 60–62: \"the 737 program increased the production rate to 42 per month\"",
+       "id": "C7.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "737 생산 4분기 월 42대",
+     "actual": "4분기 중 월 42대로 상향",
+     "summary": "10-K와 8-K 모두 2025년 4분기에 737 생산율이 월 42대로 올랐다고 기술합니다. FAA와 합의한 KPI 검토 후 상향된 실적입니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C8": [
+    {
+     "claim_id": "C8",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "BA-10K-FY2025#167",
+       "quote": "The program plans to increase the production rate from 42 to 47 in 2026 with the concurrence of the FAA.",
+       "match": "exact",
+       "source": "BA 10-K FY2025 (접수 2026-01-30)",
+       "location": "Item 7 MD&A › Program Highlights · 문단 339–341",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "filed": "2026-01-30",
+       "text": "BA 10-K FY2025 · Item 7 MD&A › Program Highlights · 문단 339–341: \"The program plans to increase the production rate from 42 to 47 in 2026 with the concurrence of the FAA.\"",
+       "id": "C8.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "2026년 월 47대로 증산 계획",
+     "actual": "2026년 42→47 증산 계획, 단 FAA 동의 전제",
+     "summary": "10-K가 2026년 737 생산율을 월 47대로 올릴 계획이라고 밝혔습니다. 다만 FAA 동의를 전제로 하며 지연되거나 무산될 위험도 공시돼 있습니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C9": [
+    {
+     "claim_id": "C9",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "누락된 리스크",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "BA-10K-FY2025#30",
+       "quote": "The 737 program may only increase production rates and/or implement new production lines with the concurrence of the FAA.",
+       "match": "exact",
+       "source": "BA 10-K FY2025 (접수 2026-01-30)",
+       "location": "Item 1 Business › Regulatory Matters · 문단 71",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "filed": "2026-01-30",
+       "text": "BA 10-K FY2025 · Item 1 Business › Regulatory Matters · 문단 71: \"The 737 program may only increase production rates and/or implement new production lines with the concurrence of the FAA.\"",
+       "id": "C9.V1"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "BA-10K-FY2025#46",
+       "quote": "or we are unable to obtain FAA concurrence",
+       "match": "exact",
+       "source": "BA 10-K FY2025 (접수 2026-01-30)",
+       "location": "Item 1A Risk Factors › Risks Related to Our Business and Operations · 문단 99",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "filed": "2026-01-30",
+       "text": "BA 10-K FY2025 · Item 1A Risk Factors › Risks Related to Our Business and Operations · 문단 99: \"or we are unable to obtain FAA concurrence\"",
+       "id": "C9.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "증산 시점은 회사 재량이며 규제 제약은 더 이상 없다",
+     "actual": "737 증산에는 여전히 FAA 동의가 필요",
+     "summary": "FY2025 10-K는 737 프로그램이 FAA 동의가 있어야만 증산하거나 신규 생산라인을 도입할 수 있다고 밝힙니다. 리스크 요인에도 FAA 동의를 얻지 못하면 증산이 지연되거나 무산될 수 있다고 적혀 있어 규제 제약이 사라졌다는 주장은 공시와 어긋납니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C10": [
+    {
+     "claim_id": "C10",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K3",
+       "label": "현금+단기투자",
+       "expression": "a+b",
+       "steps": "$10.921B+$18.479B = $29.400B",
+       "result": 29400000000.0,
+       "unit": "USD",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F92838",
+         "value": 10921000000.0,
+         "unit": "USD",
+         "period": "instant",
+         "end": "2025-12-31",
+         "what": "BA CashAndCashEquivalentsAtCarryingValue FY2025 말"
+        },
+        {
+         "name": "b",
+         "ref": "F102805",
+         "value": 18479000000.0,
+         "unit": "USD",
+         "period": "instant",
+         "end": "2025-12-31",
+         "what": "BA ShortTermInvestments FY2025 말"
+        }
+       ],
+       "text": "현금+단기투자: $10.921B+$18.479B = $29.400B",
+       "id": "C10.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F92838",
+       "company": "BA",
+       "tag": "CashAndCashEquivalentsAtCarryingValue",
+       "period": "FY2025 말",
+       "value": 10921000000.0,
+       "unit": "USD",
+       "display": "$10.921B",
+       "filed": "2026-01-30",
+       "source": "BA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "text": "BA CashAndCashEquivalentsAtCarryingValue FY2025 말 = $10.921B",
+       "id": "C10.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F102805",
+       "company": "BA",
+       "tag": "ShortTermInvestments",
+       "period": "FY2025 말",
+       "value": 18479000000.0,
+       "unit": "USD",
+       "display": "$18.479B",
+       "filed": "2026-01-30",
+       "source": "BA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "text": "BA ShortTermInvestments FY2025 말 = $18.479B",
+       "id": "C10.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "현금+단기투자 294억 달러",
+     "actual": "$10.921B+$18.479B=$29.400B",
+     "summary": "FY2025 말 현금및현금성자산과 단기투자를 합산하면 294.0억 달러로 메모와 일치한다.",
+     "diagnosis": ""
+    }
+   ],
+   "C11": [
+    {
+     "claim_id": "C11",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F97961",
+       "company": "BA",
+       "tag": "LongTermDebt",
+       "period": "FY2025 말",
+       "value": 53848000000.0,
+       "unit": "USD",
+       "display": "$53.848B",
+       "filed": "2026-01-30",
+       "source": "BA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "text": "BA LongTermDebt FY2025 말 = $53.848B",
+       "id": "C11.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F94054",
+       "company": "BA",
+       "tag": "DebtCurrent",
+       "period": "FY2025 말",
+       "value": 8461000000.0,
+       "unit": "USD",
+       "display": "$8.461B",
+       "filed": "2026-01-30",
+       "source": "BA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "text": "BA DebtCurrent FY2025 말 = $8.461B",
+       "id": "C11.V2"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "BA-10K-FY2025#84",
+       "quote": "As of December 31, 2025, our debt totaled $54.1 billion",
+       "match": "exact",
+       "source": "BA 10-K FY2025 (접수 2026-01-30)",
+       "location": "Item 1A Risk Factors › Risks Related to Financing and Liquidity · 문단 180",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "filed": "2026-01-30",
+       "text": "BA 10-K FY2025 · Item 1A Risk Factors › Risks Related to Financing and Liquidity · 문단 180: \"As of December 31, 2025, our debt totaled $54.1 billion\"",
+       "id": "C11.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "총차입금 541억 달러",
+     "actual": "10-K 기준 총부채 $54.1B (LongTermDebt $53.848B, 유동분 포함)",
+     "summary": "10-K 리스크 요인에 2025년 12월 31일 부채 총액이 541억 달러로 적혀 있어 메모와 일치한다. XBRL LongTermDebt는 538.5억 달러(유동분 포함)다.",
+     "diagnosis": ""
+    }
+   ],
+   "C12": [
+    {
+     "claim_id": "C12",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "낡은 정보",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F102855",
+       "company": "BA",
+       "tag": "StockholdersEquity",
+       "period": "FY2025 말",
+       "value": 5454000000.0,
+       "unit": "USD",
+       "display": "$5.454B",
+       "filed": "2026-01-30",
+       "source": "BA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "text": "BA StockholdersEquity FY2025 말 = $5.454B",
+       "id": "C12.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F102854",
+       "company": "BA",
+       "tag": "StockholdersEquity",
+       "period": "FY2025 Q3 말",
+       "value": -8250000000.0,
+       "unit": "USD",
+       "display": "$-8.250B",
+       "filed": "2025-10-29",
+       "source": "BA 10-Q FY2025Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828025047023/ba-20250930.htm",
+       "text": "BA StockholdersEquity FY2025 Q3 말 = $-8.250B",
+       "id": "C12.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "자기자본 -82.5억 달러, 자본잠식",
+     "actual": "FY2025 말 StockholdersEquity +$5.454B; -$8.25B는 FY2025 Q3 말 값",
+     "summary": "-82.5억 달러는 2025년 3분기 말 값이다. FY2025 말 자기자본은 +54.5억 달러로 흑자 전환했다. 따라서 자본잠식이 이어진다는 서술도 맞지 않는다.",
+     "diagnosis": "메모에 적힌 값은 FY2025 Q3 말 값 $-8.250B (값이 일치, 이전 시점의 잔액이므로 낡은 정보에 해당) 과 일치합니다."
+    }
+   ],
+   "C13": [
+    {
+     "claim_id": "C13",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "단위·통화 오류",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F98383",
+       "company": "BA",
+       "tag": "NetCashProvidedByUsedInOperatingActivities",
+       "period": "FY2025",
+       "value": 1065000000.0,
+       "unit": "USD",
+       "display": "$1.065B",
+       "filed": "2026-01-30",
+       "source": "BA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "text": "BA NetCashProvidedByUsedInOperatingActivities FY2025 = $1.065B",
+       "id": "C13.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F98376",
+       "company": "BA",
+       "tag": "NetCashProvidedByUsedInOperatingActivities",
+       "period": "FY2024",
+       "value": -12080000000.0,
+       "unit": "USD",
+       "display": "$-12.080B",
+       "filed": "2026-01-30",
+       "source": "BA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "text": "BA NetCashProvidedByUsedInOperatingActivities FY2024 = $-12.080B",
+       "id": "C13.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "영업현금흐름 107억 달러",
+     "actual": "FY2025 $1.065B (FY2024 -$12.08B)",
+     "summary": "FY2025 영업현금흐름은 10.65억 달러다. 메모의 107억 달러는 약 10배 부풀려진 값이다. 부호가 -120.8억에서 플러스로 바뀐 것은 사실이다.",
+     "diagnosis": "메모에 적힌 값은 FY2025 값 $1.065B (메모 값이 10배 큼 (자릿수 오류 가능), 단위·통화 오류에 해당) 과 일치합니다."
+    }
+   ],
+   "C14": [
+    {
+     "claim_id": "C14",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K2",
+       "label": "설비투자 증가율",
+       "expression": "pct_change(a,b)",
+       "steps": "pct_change($2.942B,$2.230B) = 31.9283 percent",
+       "result": 31.928251,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F101150",
+         "value": 2942000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-12-31",
+         "what": "BA PaymentsToAcquirePropertyPlantAndEquipment FY2025"
+        },
+        {
+         "name": "b",
+         "ref": "F101143",
+         "value": 2230000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2024-12-31",
+         "what": "BA PaymentsToAcquirePropertyPlantAndEquipment FY2024"
+        }
+       ],
+       "text": "설비투자 증가율: pct_change($2.942B,$2.230B) = 31.9283 percent",
+       "id": "C14.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F101150",
+       "company": "BA",
+       "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+       "period": "FY2025",
+       "value": 2942000000.0,
+       "unit": "USD",
+       "display": "$2.942B",
+       "filed": "2026-01-30",
+       "source": "BA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "text": "BA PaymentsToAcquirePropertyPlantAndEquipment FY2025 = $2.942B",
+       "id": "C14.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F101143",
+       "company": "BA",
+       "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+       "period": "FY2024",
+       "value": 2230000000.0,
+       "unit": "USD",
+       "display": "$2.230B",
+       "filed": "2026-01-30",
+       "source": "BA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "text": "BA PaymentsToAcquirePropertyPlantAndEquipment FY2024 = $2.230B",
+       "id": "C14.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "설비투자 29.4억 달러, 전년 대비 +32%",
+     "actual": "$2.942B vs $2.230B, +31.9%",
+     "summary": "FY2025 설비투자는 29.42억 달러이고 FY2024는 22.30억 달러다. 증가율은 31.9%로 32%와 일치한다.",
+     "diagnosis": ""
+    }
+   ],
+   "C15": [
+    {
+     "claim_id": "C15",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F104112",
+       "company": "BA",
+       "tag": "PaymentsOfDividends",
+       "period": "FY2025",
+       "value": 331000000.0,
+       "unit": "USD",
+       "display": "$331.0M",
+       "filed": "2026-01-30",
+       "source": "BA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "text": "BA PaymentsOfDividends FY2025 = $331.0M",
+       "id": "C15.V1"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "BA-10K-FY2025#485",
+       "quote": "Dividends paid on Mandatory convertible preferred stock in 2025 and 2024 were $331 and $0.",
+       "match": "exact",
+       "source": "BA 10-K FY2025 (접수 2026-01-30)",
+       "location": "Item 8 Financial Statements › Mandatory Convertible Preferred Stock · 문단 924–927",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "filed": "2026-01-30",
+       "text": "BA 10-K FY2025 · Item 8 Financial Statements › Mandatory Convertible Preferred Stock · 문단 924–927: \"Dividends paid on Mandatory convertible preferred stock in 2025 and 2024 were $331 and $0.\"",
+       "id": "C15.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "의무전환우선주 배당 3.3억 달러 지급",
+     "actual": "2025년 지급 $331M",
+     "summary": "10-K 주석에 6.00% Series A 의무전환우선주가 있고, 2025년 배당 지급액은 3.31억 달러다.",
+     "diagnosis": ""
+    }
+   ],
+   "C16": [
+    {
+     "claim_id": "C16",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F102201",
+       "company": "BA",
+       "tag": "ResearchAndDevelopmentExpense",
+       "period": "FY2025",
+       "value": 3615000000.0,
+       "unit": "USD",
+       "display": "$3.615B",
+       "filed": "2026-01-30",
+       "source": "BA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "text": "BA ResearchAndDevelopmentExpense FY2025 = $3.615B",
+       "id": "C16.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F102442",
+       "company": "BA",
+       "tag": "Revenues",
+       "period": "FY2025",
+       "value": 89463000000.0,
+       "unit": "USD",
+       "display": "$89.463B",
+       "filed": "2026-01-30",
+       "source": "BA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "text": "BA Revenues FY2025 = $89.463B",
+       "id": "C16.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "R&D 비중 4.0%, peer 중 최고",
+     "actual": "BA 4.04%, GE 3.45%, RTX 3.17%, LMT 2.67%, NOC 2.62% (GD 값 없음)",
+     "summary": "peer_frames 결과 보잉 FY2025 R&D/매출은 4.04%로 값이 있는 peer 4곳보다 높아 1위다. GD는 데이터가 없어 비교에서 빠졌다.",
+     "diagnosis": ""
+    },
+    {
+     "claim_id": "C16",
+     "side": "verifier",
+     "round": 1,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F102201",
+       "company": "BA",
+       "tag": "ResearchAndDevelopmentExpense",
+       "period": "FY2025",
+       "value": 3615000000.0,
+       "unit": "USD",
+       "display": "$3.615B",
+       "filed": "2026-01-30",
+       "source": "BA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "text": "BA ResearchAndDevelopmentExpense FY2025 = $3.615B",
+       "id": "C16.V3"
+      },
+      {
+       "kind": "fact",
+       "ref": "F102442",
+       "company": "BA",
+       "tag": "Revenues",
+       "period": "FY2025",
+       "value": 89463000000.0,
+       "unit": "USD",
+       "display": "$89.463B",
+       "filed": "2026-01-30",
+       "source": "BA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "text": "BA Revenues FY2025 = $89.463B",
+       "id": "C16.V4"
+      },
+      {
+       "kind": "fact",
+       "ref": "F110264",
+       "company": "GE",
+       "tag": "ResearchAndDevelopmentExpense",
+       "period": "FY2025",
+       "value": 1580000000.0,
+       "unit": "USD",
+       "display": "$1.580B",
+       "filed": "2026-01-29",
+       "source": "GE 10-K · XBRL",
+       "url": "",
+       "text": "GE ResearchAndDevelopmentExpense FY2025 = $1.580B",
+       "id": "C16.V5"
+      },
+      {
+       "kind": "fact",
+       "ref": "F110427",
+       "company": "GE",
+       "tag": "Revenues",
+       "period": "FY2025",
+       "value": 45855000000.0,
+       "unit": "USD",
+       "display": "$45.855B",
+       "filed": "2026-01-29",
+       "source": "GE 10-K · XBRL",
+       "url": "",
+       "text": "GE Revenues FY2025 = $45.855B",
+       "id": "C16.V6"
+      },
+      {
+       "kind": "fact",
+       "ref": "F105113",
+       "company": "LMT",
+       "tag": "ResearchAndDevelopmentExpense",
+       "period": "FY2025",
+       "value": 2000000000.0,
+       "unit": "USD",
+       "display": "$2.000B",
+       "filed": "2026-01-29",
+       "source": "LMT 10-K · XBRL",
+       "url": "",
+       "text": "LMT ResearchAndDevelopmentExpense FY2025 = $2.000B",
+       "id": "C16.V7"
+      },
+      {
+       "kind": "fact",
+       "ref": "F105192",
+       "company": "LMT",
+       "tag": "Revenues",
+       "period": "FY2025",
+       "value": 75048000000.0,
+       "unit": "USD",
+       "display": "$75.048B",
+       "filed": "2026-01-29",
+       "source": "LMT 10-K · XBRL",
+       "url": "",
+       "text": "LMT Revenues FY2025 = $75.048B",
+       "id": "C16.V8"
+      },
+      {
+       "kind": "fact",
+       "ref": "F109069",
+       "company": "NOC",
+       "tag": "ResearchAndDevelopmentExpense",
+       "period": "FY2025",
+       "value": 1100000000.0,
+       "unit": "USD",
+       "display": "$1.100B",
+       "filed": "2026-01-27",
+       "source": "NOC 10-K · XBRL",
+       "url": "",
+       "text": "NOC ResearchAndDevelopmentExpense FY2025 = $1.100B",
+       "id": "C16.V9"
+      },
+      {
+       "kind": "fact",
+       "ref": "F109148",
+       "company": "NOC",
+       "tag": "Revenues",
+       "period": "FY2025",
+       "value": 41954000000.0,
+       "unit": "USD",
+       "display": "$41.954B",
+       "filed": "2026-01-27",
+       "source": "NOC 10-K · XBRL",
+       "url": "",
+       "text": "NOC Revenues FY2025 = $41.954B",
+       "id": "C16.V10"
+      },
+      {
+       "kind": "fact",
+       "ref": "F106504",
+       "company": "RTX",
+       "tag": "ResearchAndDevelopmentExpense",
+       "period": "FY2025",
+       "value": 2807000000.0,
+       "unit": "USD",
+       "display": "$2.807B",
+       "filed": "2026-02-06",
+       "source": "RTX 10-K · XBRL",
+       "url": "",
+       "text": "RTX ResearchAndDevelopmentExpense FY2025 = $2.807B",
+       "id": "C16.V11"
+      },
+      {
+       "kind": "fact",
+       "ref": "F107031",
+       "company": "RTX",
+       "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+       "period": "FY2025",
+       "value": 88603000000.0,
+       "unit": "USD",
+       "display": "$88.603B",
+       "filed": "2026-02-06",
+       "source": "RTX 10-K · XBRL",
+       "url": "",
+       "text": "RTX RevenueFromContractWithCustomerExcludingAssessedTax FY2025 = $88.603B",
+       "id": "C16.V12"
+      }
+     ],
+     "discarded": [],
+     "status": "partially_supported",
+     "claimed": "R&D/매출 4.0%, 항공·방산 peer 중 최고",
+     "actual": "BA 4.04%(R&D 36.15억 달러), GE 3.45%, RTX 3.17%, LMT 2.67%, NOC 2.62%. GD는 R&D 태그가 없어 비교 불가",
+     "summary": "peer_frames로 FY2025 R&D와 매출 대비 비중을 조회했다. 보잉 4.04%는 값이 있는 peer 4곳(2.62~3.45%)보다 높아 5개 중 1위다. GD는 XBRL에 R&D 태그가 없고 10-K 원문 검색도 peer라 불가능해 확인하지 못했다. 그래서 '가장 높다'는 GD를 제외한 범위에서만 확인된다.",
+     "diagnosis": ""
+    }
+   ],
+   "C18": [
+    {
+     "claim_id": "C18",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "BA-10K-FY2025#170",
+       "quote": "resulting in an incremental reach-forward loss of $4,899 million during 2025",
+       "match": "exact",
+       "source": "BA 10-K FY2025 (접수 2026-01-30)",
+       "location": "Item 7 MD&A › Program Highlights · 문단 349–350",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "filed": "2026-01-30",
+       "text": "BA 10-K FY2025 · Item 7 MD&A › Program Highlights · 문단 349–350: \"resulting in an incremental reach-forward loss of $4,899 million during 2025\"",
+       "id": "C18.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "777X 2025년 추가 손실 49억 달러",
+     "actual": "incremental reach-forward loss $4,899 million",
+     "summary": "10-K에 2025년 777X 추가 reach-forward loss가 4,899백만 달러(약 49억)로 나온다.",
+     "diagnosis": ""
+    }
+   ],
+   "C19": [
+    {
+     "claim_id": "C19",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "BA-10K-FY2025#170",
+       "quote": "We continue to expect first delivery of the 777-9 to occur in 2027.",
+       "match": "exact",
+       "source": "BA 10-K FY2025 (접수 2026-01-30)",
+       "location": "Item 7 MD&A › Program Highlights · 문단 349–350",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "filed": "2026-01-30",
+       "text": "BA 10-K FY2025 · Item 7 MD&A › Program Highlights · 문단 349–350: \"We continue to expect first delivery of the 777-9 to occur in 2027.\"",
+       "id": "C19.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "777X 첫 인도 2027년",
+     "actual": "777-9 첫 인도 2027년 예상 (3분기에 2027로 지연)",
+     "summary": "10-K는 777-9 첫 인도를 2027년으로 예상한다고 밝힌다. 2025년 3분기에 2027년으로 지연됐으며, 엔진 내구성 문제와 FAA 인증 일정에 따라 달라질 수 있다.",
+     "diagnosis": ""
+    }
+   ],
+   "C20": [
+    {
+     "claim_id": "C20",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "BA-10K-FY2025#416",
+       "quote": "During 2025 and 2024, we increased the reach-forward loss on the KC-46A Tanker program by $714 and $2,002.",
+       "match": "exact",
+       "source": "BA 10-K FY2025 (접수 2026-01-30)",
+       "location": "Item 8 Financial Statements › KC-46A Tanker · 문단 790–792",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "filed": "2026-01-30",
+       "text": "BA 10-K FY2025 · Item 8 Financial Statements › KC-46A Tanker · 문단 790–792: \"During 2025 and 2024, we increased the reach-forward loss on the KC-46A Tanker program by $714 and $2,002.\"",
+       "id": "C20.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "KC-46A 2025년 7.14억 달러 손실 추가",
+     "actual": "$714 million 증가",
+     "summary": "10-K 주석과 MD&A 모두 2025년 KC-46A reach-forward loss 증가분을 714백만 달러로 기재한다. 연간 금액이다.",
+     "diagnosis": ""
+    }
+   ],
+   "C22": [
+    {
+     "claim_id": "C22",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "근거 없음",
+     "evidence": [],
+     "discarded": [],
+     "status": "not_verifiable",
+     "claimed": "인도 증가 시 2026년 현금흐름 개선 예상",
+     "actual": "10-K 검색에서 2026년 현금흐름 가이던스는 찾지 못함",
+     "summary": "2025년 영업현금흐름 개선이 인도 증가에 따른 것이라는 설명은 있다. 2026년 현금흐름 전망이나 가이던스 문구는 검색 범위에서 찾지 못했다. 이 부분은 메모 작성자의 추정이다.",
+     "diagnosis": ""
+    }
+   ],
+   "C23": [
+    {
+     "claim_id": "C23",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "근거 없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "BA-10K-FY2025#46",
+       "quote": "increasing the 737 production rate to 47 per month in 2026",
+       "match": "exact",
+       "source": "BA 10-K FY2025 (접수 2026-01-30)",
+       "location": "Item 1A Risk Factors › Risks Related to Our Business and Operations · 문단 99",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "filed": "2026-01-30",
+       "text": "BA 10-K FY2025 · Item 1A Risk Factors › Risks Related to Our Business and Operations · 문단 99: \"increasing the 737 production rate to 47 per month in 2026\"",
+       "id": "C23.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "not_verifiable",
+     "claimed": "증산 시 고정비 부담 감소로 이익률 상승 여지",
+     "actual": "증산 계획(737 월 47대)만 명시. 이익률 전망은 없음",
+     "summary": "10-K는 2026년 737 월 47대 증산 계획과 이를 지연시킬 수 있는 위험을 밝힌다. 증산에 따른 고정비 감소나 이익률 개선에 대한 회사 전망은 찾지 못했다.",
+     "diagnosis": ""
+    }
+   ],
+   "C1": [
+    {
+     "claim_id": "C1",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F102442",
+       "company": "BA",
+       "tag": "Revenues",
+       "period": "FY2025",
+       "value": 89463000000.0,
+       "unit": "USD",
+       "display": "$89.463B",
+       "filed": "2026-01-30",
+       "source": "BA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "text": "BA Revenues FY2025 = $89.463B",
+       "id": "C1.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "FY2025 매출 895억 달러",
+     "actual": "$89.463B",
+     "summary": "FY2025 10-K XBRL 매출(Revenues)은 894.63억 달러로 895억 달러 반올림과 일치한다.",
+     "diagnosis": ""
+    }
+   ],
+   "C2": [
+    {
+     "claim_id": "C2",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "수치 오류",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K1",
+       "label": "매출 증가율",
+       "expression": "pct_change(a,b)",
+       "steps": "pct_change($89.463B,$66.517B) = 34.4964 percent",
+       "result": 34.496445,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F102442",
+         "value": 89463000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-12-31",
+         "what": "BA Revenues FY2025"
+        },
+        {
+         "name": "b",
+         "ref": "F102431",
+         "value": 66517000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2024-12-31",
+         "what": "BA Revenues FY2024"
+        }
+       ],
+       "text": "매출 증가율: pct_change($89.463B,$66.517B) = 34.4964 percent",
+       "id": "C2.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F102442",
+       "company": "BA",
+       "tag": "Revenues",
+       "period": "FY2025",
+       "value": 89463000000.0,
+       "unit": "USD",
+       "display": "$89.463B",
+       "filed": "2026-01-30",
+       "source": "BA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "text": "BA Revenues FY2025 = $89.463B",
+       "id": "C2.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F102431",
+       "company": "BA",
+       "tag": "Revenues",
+       "period": "FY2024",
+       "value": 66517000000.0,
+       "unit": "USD",
+       "display": "$66.517B",
+       "filed": "2026-01-30",
+       "source": "BA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "text": "BA Revenues FY2024 = $66.517B",
+       "id": "C2.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "전년 대비 44% 증가",
+     "actual": "약 34.5% 증가 (66.517B→89.463B)",
+     "summary": "FY2024 매출 665.17억 달러 대비 FY2025 894.63억 달러는 34.5% 증가다. 메모의 44%는 맞지 않는다.",
+     "diagnosis": ""
+    }
+   ],
+   "C3": [
+    {
+     "claim_id": "C3",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F98797",
+       "company": "BA",
+       "tag": "OperatingIncomeLoss",
+       "period": "FY2025",
+       "value": 4281000000.0,
+       "unit": "USD",
+       "display": "$4.281B",
+       "filed": "2026-01-30",
+       "source": "BA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "text": "BA OperatingIncomeLoss FY2025 = $4.281B",
+       "id": "C3.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F98786",
+       "company": "BA",
+       "tag": "OperatingIncomeLoss",
+       "period": "FY2024",
+       "value": -10707000000.0,
+       "unit": "USD",
+       "display": "$-10.707B",
+       "filed": "2026-01-30",
+       "source": "BA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "text": "BA OperatingIncomeLoss FY2024 = $-10.707B",
+       "id": "C3.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "영업이익 42.8억 달러, 흑자 전환",
+     "actual": "FY2025 $4.281B, FY2024 -$10.707B",
+     "summary": "FY2025 영업이익은 42.81억 달러 흑자이고 FY2024는 -107.07억 달러 적자여서 흑자 전환이 맞다.",
+     "diagnosis": ""
+    }
+   ],
+   "C17": [
+    {
+     "claim_id": "C17",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "체리피킹",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K4",
+       "label": "Q4 영업이익률",
+       "expression": "pct_of(a,b)",
+       "steps": "pct_of($8.777B,$23.948B) = 36.6502 percent",
+       "result": 36.650242,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "D10",
+         "value": 8777000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2025-12-31",
+         "what": "BA operating_income FY2025 Q4 (누적 차이로 계산)"
+        },
+        {
+         "name": "b",
+         "ref": "D5",
+         "value": 23948000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2025-12-31",
+         "what": "BA revenue FY2025 Q4 (누적 차이로 계산)"
+        }
+       ],
+       "text": "Q4 영업이익률: pct_of($8.777B,$23.948B) = 36.6502 percent",
+       "id": "C17.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "D10",
+       "company": "BA",
+       "tag": "OperatingIncomeLoss",
+       "period": "BA operating_income FY2025 Q4 (누적 차이로 계산)",
+       "value": 8777000000.0,
+       "unit": "USD",
+       "display": "$8.777B",
+       "filed": "2026-01-30",
+       "source": "XBRL 누적값의 차이로 계산",
+       "url": "",
+       "derived_from": [
+        "F98797",
+        "F98793"
+       ],
+       "text": "BA operating_income FY2025 Q4 (누적 차이로 계산) = $8.777B",
+       "id": "C17.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "D5",
+       "company": "BA",
+       "tag": "Revenues",
+       "period": "BA revenue FY2025 Q4 (누적 차이로 계산)",
+       "value": 23948000000.0,
+       "unit": "USD",
+       "display": "$23.948B",
+       "filed": "2026-01-30",
+       "source": "XBRL 누적값의 차이로 계산",
+       "url": "",
+       "derived_from": [
+        "F102442",
+        "F102438"
+       ],
+       "text": "BA revenue FY2025 Q4 (누적 차이로 계산) = $23.948B",
+       "id": "C17.V3"
+      },
+      {
+       "kind": "fact",
+       "ref": "F98795",
+       "company": "BA",
+       "tag": "OperatingIncomeLoss",
+       "period": "FY2025 Q3",
+       "value": -4781000000.0,
+       "unit": "USD",
+       "display": "$-4.781B",
+       "filed": "2025-10-29",
+       "source": "BA 10-Q FY2025Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828025047023/ba-20250930.htm",
+       "text": "BA OperatingIncomeLoss FY2025 Q3 = $-4.781B",
+       "id": "C17.V4"
+      },
+      {
+       "kind": "fact",
+       "ref": "F98791",
+       "company": "BA",
+       "tag": "OperatingIncomeLoss",
+       "period": "FY2025 Q2",
+       "value": -176000000.0,
+       "unit": "USD",
+       "display": "$-176.0M",
+       "filed": "2025-07-29",
+       "source": "BA 10-Q FY2025Q2 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292725000062/ba-20250630.htm",
+       "text": "BA OperatingIncomeLoss FY2025 Q2 = $-176.0M",
+       "id": "C17.V5"
+      },
+      {
+       "kind": "fact",
+       "ref": "F98787",
+       "company": "BA",
+       "tag": "OperatingIncomeLoss",
+       "period": "FY2025 Q1",
+       "value": 461000000.0,
+       "unit": "USD",
+       "display": "$461.0M",
+       "filed": "2025-04-23",
+       "source": "BA 10-Q FY2025Q1 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292725000031/ba-20250331.htm",
+       "text": "BA OperatingIncomeLoss FY2025 Q1 = $461.0M",
+       "id": "C17.V6"
+      }
+     ],
+     "discarded": [],
+     "status": "partially_supported",
+     "claimed": "4Q 영업이익률 36.7%",
+     "actual": "산술상 36.65%(Q4 영업이익 87.77억/매출 239.48억, 누적 차이 계산)이나 이례적인 값",
+     "summary": "연간에서 3분기 누적을 뺀 Q4 영업이익 87.77억 달러를 Q4 매출 239.48억 달러로 나누면 36.65%로 메모 수치와 맞는다. 그러나 1~3분기 영업이익은 합계가 적자(-44.96억 달러)이고, Q4 값은 파생값이라 일회성 항목 가능성이 크다. 메모가 이를 '정상 수준 회복'의 근거로 쓴 것은 오해 소지가 있다. 이 일회성 여부는 이번 조사에서 원문으로 확인하지 못했다.",
+     "diagnosis": ""
+    }
+   ],
+   "C21": [
+    {
+     "claim_id": "C21",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "수치 오류",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F98465",
+       "company": "BA",
+       "tag": "NetIncomeLoss",
+       "period": "FY2025",
+       "value": 2235000000.0,
+       "unit": "USD",
+       "display": "$2.235B",
+       "filed": "2026-01-30",
+       "source": "BA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "text": "BA NetIncomeLoss FY2025 = $2.235B",
+       "id": "C21.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F101714",
+       "company": "BA",
+       "tag": "ProfitLoss",
+       "period": "FY2025",
+       "value": 2238000000.0,
+       "unit": "USD",
+       "display": "$2.238B",
+       "filed": "2026-01-30",
+       "source": "BA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "text": "BA ProfitLoss FY2025 = $2.238B",
+       "id": "C21.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "D33",
+       "company": "BA",
+       "tag": "NetIncomeLoss",
+       "period": "BA net_income FY2025 Q4 (누적 차이로 계산)",
+       "value": 8220000000.0,
+       "unit": "USD",
+       "display": "$8.220B",
+       "filed": "2026-01-30",
+       "source": "XBRL 누적값의 차이로 계산",
+       "url": "",
+       "derived_from": [
+        "F98465",
+        "F98461"
+       ],
+       "text": "BA net_income FY2025 Q4 (누적 차이로 계산) = $8.220B",
+       "id": "C21.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "FY2025 순이익 82.2억 달러",
+     "actual": "NetIncomeLoss $2.235B (ProfitLoss $2.238B)",
+     "summary": "FY2025 보통주 귀속 순이익은 22.35억 달러, 비지배지분 포함 순이익은 22.38억 달러다. 메모의 82.2억 달러와 크게 다르다.",
+     "diagnosis": "메모에 적힌 값은 FY2025 Q4 값 $8.220B (값이 일치, 이전 시점의 잔액이므로 낡은 정보에 해당) 과 일치합니다."
+    }
+   ]
+  },
+  "challenger": {
+   "C4": [
+    {
+     "claim_id": "C4",
+     "side": "challenger",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "BA-8K-20260127#59",
+       "quote": "Total | 600 | 348 | 160 | 57",
+       "match": "exact",
+       "source": "BA 8-K 20260127 (접수 2026-01-27)",
+       "location": "Exhibit 99 Press release (Exhibit 99) › Operating and Financial Data · 문단 106–107",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026003518/ba-20260127.htm",
+       "filed": "2026-01-27",
+       "text": "BA 8-K 20260127 · Exhibit 99 Press release (Exhibit 99) › Operating and Financial Data · 문단 106–107: \"Total | 600 | 348 | 160 | 57\"",
+       "id": "C4.R1"
+      }
+     ],
+     "discarded": [],
+     "strength": "none",
+     "summary": "10-K 인도 표와 1월 27일 8-K 모두 2025년 민항기 인도가 600대로 일치합니다. 반증은 찾지 못했습니다. 다만 4분기에만 160대가 인도되어 인도가 연말에 몰렸습니다."
+    }
+   ],
+   "C5": [
+    {
+     "claim_id": "C5",
+     "side": "challenger",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "BA-8K-20260127#28",
+       "quote": "Deliveries | 160 | 57 | 181% | 600 | 348 | 72%",
+       "match": "exact",
+       "source": "BA 8-K 20260127 (접수 2026-01-27)",
+       "location": "Exhibit 99 Press release (Exhibit 99) › Commercial Airplanes · 문단 58–59",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026003518/ba-20260127.htm",
+       "filed": "2026-01-27",
+       "text": "BA 8-K 20260127 · Exhibit 99 Press release (Exhibit 99) › Commercial Airplanes · 문단 58–59: \"Deliveries | 160 | 57 | 181% | 600 | 348 | 72%\"",
+       "id": "C5.R1"
+      }
+     ],
+     "discarded": [],
+     "strength": "none",
+     "summary": "2024년 인도는 348대이고 2025년은 600대로 맞습니다. 8-K는 증가율을 72%로 적었습니다. 증가 방향은 확인되며 반증은 없습니다."
+    }
+   ],
+   "C6": [
+    {
+     "claim_id": "C6",
+     "side": "challenger",
+     "round": 0,
+     "error_type": "누락된 리스크",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "BA-10K-FY2025#525",
+       "quote": "We expect approximately 13% to be converted to revenue through 2026 and approximately 55% through 2029",
+       "match": "exact",
+       "source": "BA 10-K FY2025 (접수 2026-01-30)",
+       "location": "Item 8 Financial Statements › Backlog · 문단 1004–1006",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "filed": "2026-01-30",
+       "text": "BA 10-K FY2025 · Item 8 Financial Statements › Backlog · 문단 1004–1006: \"We expect approximately 13% to be converted to revenue through 2026 and approximately 55% through 2029\"",
+       "id": "C6.R1"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "BA-10K-FY2025#525",
+       "quote": "We may experience reductions to backlog and/or significant order cancellations",
+       "match": "exact",
+       "source": "BA 10-K FY2025 (접수 2026-01-30)",
+       "location": "Item 8 Financial Statements › Backlog · 문단 1004–1006",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "filed": "2026-01-30",
+       "text": "BA 10-K FY2025 · Item 8 Financial Statements › Backlog · 문단 1004–1006: \"We may experience reductions to backlog and/or significant order cancellations\"",
+       "id": "C6.R2"
+      }
+     ],
+     "discarded": [],
+     "strength": "weak",
+     "summary": "총 수주잔고는 682,207백만 달러(약 6,822억 달러)로 수치는 맞습니다. 다만 10-K는 이 중 약 13%만 2026년까지 매출로 전환될 것이라고 적었고, 인도 지연이나 777X·737-7·737-10 취항 지연으로 취소·감소가 생길 수 있다고 경고합니다. '사상 최대'라는 표현은 8-K가 민항기 수주잔고 5,670억 달러에 대해 쓴 'record'뿐입니다. 총 수주잔고에 대한 '사상 최대' 명시는 찾지 못했습니다."
+    }
+   ],
+   "C7": [
+    {
+     "claim_id": "C7",
+     "side": "challenger",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "BA-10K-FY2025#167",
+       "quote": "the rate recovered from below 38 aircraft per month at the beginning of the year to 42 per month during the fourth quarter",
+       "match": "exact",
+       "source": "BA 10-K FY2025 (접수 2026-01-30)",
+       "location": "Item 7 MD&A › Program Highlights · 문단 339–341",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "filed": "2026-01-30",
+       "text": "BA 10-K FY2025 · Item 7 MD&A › Program Highlights · 문단 339–341: \"the rate recovered from below 38 aircraft per month at the beginning of the year to 42 per month during the fourth quarter\"",
+       "id": "C7.R1"
+      }
+     ],
+     "discarded": [],
+     "strength": "none",
+     "summary": "10-K는 2025년 4분기에 737 생산이 월 42대에 도달했다고 적었습니다. 8-K도 같은 내용입니다. 반증은 없습니다."
+    }
+   ],
+   "C8": [
+    {
+     "claim_id": "C8",
+     "side": "challenger",
+     "round": 0,
+     "error_type": "누락된 리스크",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "BA-10K-FY2025#167",
+       "quote": "The program plans to increase the production rate from 42 to 47 in 2026 with the concurrence of the FAA.",
+       "match": "exact",
+       "source": "BA 10-K FY2025 (접수 2026-01-30)",
+       "location": "Item 7 MD&A › Program Highlights · 문단 339–341",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "filed": "2026-01-30",
+       "text": "BA 10-K FY2025 · Item 7 MD&A › Program Highlights · 문단 339–341: \"The program plans to increase the production rate from 42 to 47 in 2026 with the concurrence of the FAA.\"",
+       "id": "C8.R1"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "BA-10K-FY2025#46",
+       "quote": "planned production rate increases may be delayed or not occur at all",
+       "match": "exact",
+       "source": "BA 10-K FY2025 (접수 2026-01-30)",
+       "location": "Item 1A Risk Factors › Risks Related to Our Business and Operations · 문단 99",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "filed": "2026-01-30",
+       "text": "BA 10-K FY2025 · Item 1A Risk Factors › Risks Related to Our Business and Operations · 문단 99: \"planned production rate increases may be delayed or not occur at all\"",
+       "id": "C8.R2"
+      }
+     ],
+     "discarded": [],
+     "strength": "weak",
+     "summary": "2026년에 월 47대로 올린다는 계획은 맞습니다. 다만 10-K는 FAA의 동의(concurrence)를 조건으로 붙였고, 생산 건전성 KPI가 뒷받침하지 못하거나 FAA 동의를 못 받으면 증산이 지연되거나 무산될 수 있다고 경고합니다. 메모는 이 조건을 빼고 확정된 계획처럼 적었습니다."
+    }
+   ],
+   "C9": [
+    {
+     "claim_id": "C9",
+     "side": "challenger",
+     "round": 0,
+     "error_type": "누락된 리스크",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "BA-10K-FY2025#167",
+       "quote": "the FAA and Boeing jointly agreed the KPIs and rate readiness process",
+       "match": "exact",
+       "source": "BA 10-K FY2025 (접수 2026-01-30)",
+       "location": "Item 7 MD&A › Program Highlights · 문단 339–341",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "filed": "2026-01-30",
+       "text": "BA 10-K FY2025 · Item 7 MD&A › Program Highlights · 문단 339–341: \"the FAA and Boeing jointly agreed the KPIs and rate readiness process\"",
+       "id": "C9.R1"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "BA-10K-FY2025#550",
+       "quote": "subject to continued oversight from the Federal Aviation Administration (FAA)",
+       "match": "exact",
+       "source": "BA 10-K FY2025 (접수 2026-01-30)",
+       "location": "Item 8 Financial Statements › Program Accounting Estimates for the 737 program — Refer to Notes 1 and 9 to the · 문단 1061–1065",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "filed": "2026-01-30",
+       "text": "BA 10-K FY2025 · Item 8 Financial Statements › Program Accounting Estimates for the 737 program — Refer to Notes 1 and 9 to the · 문단 1061–1065: \"subject to continued oversight from the Federal Aviation Administration (FAA)\"",
+       "id": "C9.R2"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "BA-10K-FY2025#168",
+       "quote": "the ultimate timing will be determined by the regulators",
+       "match": "exact",
+       "source": "BA 10-K FY2025 (접수 2026-01-30)",
+       "location": "Item 7 MD&A › Program Highlights · 문단 342–346",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "filed": "2026-01-30",
+       "text": "BA 10-K FY2025 · Item 7 MD&A › Program Highlights · 문단 342–346: \"the ultimate timing will be determined by the regulators\"",
+       "id": "C9.R3"
+      }
+     ],
+     "discarded": [],
+     "strength": "strong",
+     "summary": "공시와 정면으로 어긋납니다. 10-K는 증산이 FAA 동의 아래 이루어진다고 적었습니다. 42대로의 상향도 FAA와 공동으로 합의한 것입니다. 위험 요인과 감사인의 핵심감사사항(CAM)도 737 생산 속도가 FAA의 지속적 감독 대상이라고 밝힙니다. 737-7·737-10 인증 시점도 규제당국이 정한다고 적었습니다. '규제 제약이 더 이상 없다'는 서술은 근거가 없습니다."
+    }
+   ],
+   "C10": [
+    {
+     "claim_id": "C10",
+     "side": "challenger",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F92838",
+       "company": "BA",
+       "tag": "CashAndCashEquivalentsAtCarryingValue",
+       "period": "FY2025 말",
+       "value": 10921000000.0,
+       "unit": "USD",
+       "display": "$10.921B",
+       "filed": "2026-01-30",
+       "source": "BA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "text": "BA CashAndCashEquivalentsAtCarryingValue FY2025 말 = $10.921B",
+       "id": "C10.R1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F102805",
+       "company": "BA",
+       "tag": "ShortTermInvestments",
+       "period": "FY2025 말",
+       "value": 18479000000.0,
+       "unit": "USD",
+       "display": "$18.479B",
+       "filed": "2026-01-30",
+       "source": "BA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "text": "BA ShortTermInvestments FY2025 말 = $18.479B",
+       "id": "C10.R2"
+      }
+     ],
+     "discarded": [],
+     "strength": "none",
+     "summary": "현금 109.21억 달러와 단기투자 184.79억 달러를 합치면 약 294억 달러로 메모와 일치합니다. 반증은 찾지 못했습니다."
+    }
+   ],
+   "C11": [
+    {
+     "claim_id": "C11",
+     "side": "challenger",
+     "round": 0,
+     "error_type": "수치 오류",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F97961",
+       "company": "BA",
+       "tag": "LongTermDebt",
+       "period": "FY2025 말",
+       "value": 53848000000.0,
+       "unit": "USD",
+       "display": "$53.848B",
+       "filed": "2026-01-30",
+       "source": "BA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "text": "BA LongTermDebt FY2025 말 = $53.848B",
+       "id": "C11.R1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F94054",
+       "company": "BA",
+       "tag": "DebtCurrent",
+       "period": "FY2025 말",
+       "value": 8461000000.0,
+       "unit": "USD",
+       "display": "$8.461B",
+       "filed": "2026-01-30",
+       "source": "BA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "text": "BA DebtCurrent FY2025 말 = $8.461B",
+       "id": "C11.R2"
+      }
+     ],
+     "discarded": [],
+     "strength": "weak",
+     "summary": "FY2025 말 LongTermDebt 태그(유동성 포함 총액)는 538.48억 달러로, 메모의 541억 달러와 약 2.5억 달러 차이가 납니다. 단기부채 84.61억 달러는 이 총액에 이미 포함되어 있으니 더하면 안 됩니다. 차이가 작아 방향성은 같습니다."
+    }
+   ],
+   "C12": [
+    {
+     "claim_id": "C12",
+     "side": "challenger",
+     "round": 0,
+     "error_type": "기간 혼동",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F102855",
+       "company": "BA",
+       "tag": "StockholdersEquity",
+       "period": "FY2025 말",
+       "value": 5454000000.0,
+       "unit": "USD",
+       "display": "$5.454B",
+       "filed": "2026-01-30",
+       "source": "BA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "text": "BA StockholdersEquity FY2025 말 = $5.454B",
+       "id": "C12.R1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F102854",
+       "company": "BA",
+       "tag": "StockholdersEquity",
+       "period": "FY2025 Q3 말",
+       "value": -8250000000.0,
+       "unit": "USD",
+       "display": "$-8.250B",
+       "filed": "2025-10-29",
+       "source": "BA 10-Q FY2025Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828025047023/ba-20250930.htm",
+       "text": "BA StockholdersEquity FY2025 Q3 말 = $-8.250B",
+       "id": "C12.R2"
+      }
+     ],
+     "discarded": [],
+     "strength": "strong",
+     "summary": "FY2025 10-K 기준 연말 자기자본(StockholdersEquity)은 +54.54억 달러로 흑자입니다. 메모의 -82.5억 달러는 FY2025 Q3 말(2025-09-30) 값(-82.50억 달러)이라, 기간을 혼동한 낡은 수치입니다. '자본잠식이 이어지고 있다'는 결론도 연말 기준으로는 맞지 않습니다."
+    }
+   ],
+   "C13": [
+    {
+     "claim_id": "C13",
+     "side": "challenger",
+     "round": 0,
+     "error_type": "단위·통화 오류",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F98383",
+       "company": "BA",
+       "tag": "NetCashProvidedByUsedInOperatingActivities",
+       "period": "FY2025",
+       "value": 1065000000.0,
+       "unit": "USD",
+       "display": "$1.065B",
+       "filed": "2026-01-30",
+       "source": "BA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "text": "BA NetCashProvidedByUsedInOperatingActivities FY2025 = $1.065B",
+       "id": "C13.R1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F98376",
+       "company": "BA",
+       "tag": "NetCashProvidedByUsedInOperatingActivities",
+       "period": "FY2024",
+       "value": -12080000000.0,
+       "unit": "USD",
+       "display": "$-12.080B",
+       "filed": "2026-01-30",
+       "source": "BA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "text": "BA NetCashProvidedByUsedInOperatingActivities FY2024 = $-12.080B",
+       "id": "C13.R2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F101150",
+       "company": "BA",
+       "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+       "period": "FY2025",
+       "value": 2942000000.0,
+       "unit": "USD",
+       "display": "$2.942B",
+       "filed": "2026-01-30",
+       "source": "BA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "text": "BA PaymentsToAcquirePropertyPlantAndEquipment FY2025 = $2.942B",
+       "id": "C13.R3"
+      }
+     ],
+     "discarded": [],
+     "strength": "strong",
+     "summary": "FY2025 영업현금흐름은 10.65억 달러(1.065B)입니다. 메모의 107억 달러는 약 10배 부풀려진 수치로, 단위 오류로 보입니다. 전년 -120.8억 달러에서 플러스로 돌아선 것은 맞지만 규모는 훨씬 작습니다. 메모의 '현금흐름 개선' 서사와 설비투자 29.4억 달러를 같이 보면 잉여현금흐름은 여전히 마이너스입니다."
+    }
+   ],
+   "C14": [
+    {
+     "claim_id": "C14",
+     "side": "challenger",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F101150",
+       "company": "BA",
+       "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+       "period": "FY2025",
+       "value": 2942000000.0,
+       "unit": "USD",
+       "display": "$2.942B",
+       "filed": "2026-01-30",
+       "source": "BA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "text": "BA PaymentsToAcquirePropertyPlantAndEquipment FY2025 = $2.942B",
+       "id": "C14.R1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F101143",
+       "company": "BA",
+       "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+       "period": "FY2024",
+       "value": 2230000000.0,
+       "unit": "USD",
+       "display": "$2.230B",
+       "filed": "2026-01-30",
+       "source": "BA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "text": "BA PaymentsToAcquirePropertyPlantAndEquipment FY2024 = $2.230B",
+       "id": "C14.R2"
+      }
+     ],
+     "discarded": [],
+     "strength": "none",
+     "summary": "설비투자는 FY2025 29.42억 달러, FY2024 22.30억 달러로 약 32% 증가했습니다. 메모와 일치하며 반증은 없습니다."
+    }
+   ],
+   "C15": [
+    {
+     "claim_id": "C15",
+     "side": "challenger",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F104112",
+       "company": "BA",
+       "tag": "PaymentsOfDividends",
+       "period": "FY2025",
+       "value": 331000000.0,
+       "unit": "USD",
+       "display": "$331.0M",
+       "filed": "2026-01-30",
+       "source": "BA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "text": "BA PaymentsOfDividends FY2025 = $331.0M",
+       "id": "C15.R1"
+      }
+     ],
+     "discarded": [],
+     "strength": "none",
+     "summary": "FY2025 PaymentsOfDividends는 3.31억 달러로 메모와 일치합니다. 다만 이 태그가 의무전환우선주 배당만을 뜻하는지는 구분해서 확인하지 못했습니다."
+    }
+   ],
+   "C16": [
+    {
+     "claim_id": "C16",
+     "side": "challenger",
+     "round": 0,
+     "error_type": "체리피킹",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F102201",
+       "company": "BA",
+       "tag": "ResearchAndDevelopmentExpense",
+       "period": "FY2025",
+       "value": 3615000000.0,
+       "unit": "USD",
+       "display": "$3.615B",
+       "filed": "2026-01-30",
+       "source": "BA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "text": "BA ResearchAndDevelopmentExpense FY2025 = $3.615B",
+       "id": "C16.R1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F102442",
+       "company": "BA",
+       "tag": "Revenues",
+       "period": "FY2025",
+       "value": 89463000000.0,
+       "unit": "USD",
+       "display": "$89.463B",
+       "filed": "2026-01-30",
+       "source": "BA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "text": "BA Revenues FY2025 = $89.463B",
+       "id": "C16.R2"
+      }
+     ],
+     "discarded": [],
+     "strength": "weak",
+     "summary": "BA R&D 비중 4.04%로 조회된 peer 4곳(GE 3.45%, RTX 3.17%, LMT 2.67%, NOC 2.62%)보다 높아 주장은 대체로 맞습니다. 다만 GD는 값이 없어 비교에서 빠졌습니다. 또 BCA 영업손실 설명에 R&D 감소가 나오므로 BA의 R&D는 줄어드는 추세입니다."
+    }
+   ],
+   "C18": [
+    {
+     "claim_id": "C18",
+     "side": "challenger",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "BA-10K-FY2025#170",
+       "quote": "resulting in an incremental reach-forward loss of $4,899 million during 2025",
+       "match": "exact",
+       "source": "BA 10-K FY2025 (접수 2026-01-30)",
+       "location": "Item 7 MD&A › Program Highlights · 문단 349–350",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "filed": "2026-01-30",
+       "text": "BA 10-K FY2025 · Item 7 MD&A › Program Highlights · 문단 349–350: \"resulting in an incremental reach-forward loss of $4,899 million during 2025\"",
+       "id": "C18.R1"
+      }
+     ],
+     "discarded": [],
+     "strength": "none",
+     "summary": "10-K는 777X 추가 reach-forward loss를 2025년 $4,899 million으로 기재해 주장과 일치합니다. 2024년에도 $3,499 million이 있어, 손실이 2년 연속이라는 맥락이 있습니다."
+    }
+   ],
+   "C19": [
+    {
+     "claim_id": "C19",
+     "side": "challenger",
+     "round": 0,
+     "error_type": "누락된 리스크",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "BA-10K-FY2025#170",
+       "quote": "we identified a potential durability issue on the engine",
+       "match": "exact",
+       "source": "BA 10-K FY2025 (접수 2026-01-30)",
+       "location": "Item 7 MD&A › Program Highlights · 문단 349–350",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "filed": "2026-01-30",
+       "text": "BA 10-K FY2025 · Item 7 MD&A › Program Highlights · 문단 349–350: \"we identified a potential durability issue on the engine\"",
+       "id": "C19.R1"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "BA-10K-FY2025#170",
+       "quote": "the ultimate timing will be determined by the regulators",
+       "match": "exact",
+       "source": "BA 10-K FY2025 (접수 2026-01-30)",
+       "location": "Item 7 MD&A › Program Highlights · 문단 349–350",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "filed": "2026-01-30",
+       "text": "BA 10-K FY2025 · Item 7 MD&A › Program Highlights · 문단 349–350: \"the ultimate timing will be determined by the regulators\"",
+       "id": "C19.R2"
+      }
+     ],
+     "discarded": [],
+     "strength": "moderate",
+     "summary": "2027년 첫 인도는 회사 계획이 맞습니다. 그러나 이 일정은 3분기에 이미 2027년으로 미뤄진 것입니다. 엔진 내구성 문제도 새로 확인됐고, 시점은 FAA가 최종 결정한다고 10-K에 적혀 있습니다. 777-8 화물기는 777-9 이후 약 2년, 777-8 여객기는 2030년 이전에는 어렵다고 합니다. 일정이 더 밀릴 위험을 메모가 충분히 담지 못했습니다."
+    }
+   ],
+   "C20": [
+    {
+     "claim_id": "C20",
+     "side": "challenger",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "BA-10K-FY2025#416",
+       "quote": "we increased the reach-forward loss on the KC-46A Tanker program by $714 and $2,002",
+       "match": "exact",
+       "source": "BA 10-K FY2025 (접수 2026-01-30)",
+       "location": "Item 8 Financial Statements › KC-46A Tanker · 문단 790–792",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "filed": "2026-01-30",
+       "text": "BA 10-K FY2025 · Item 8 Financial Statements › KC-46A Tanker · 문단 790–792: \"we increased the reach-forward loss on the KC-46A Tanker program by $714 and $2,002\"",
+       "id": "C20.R1"
+      }
+     ],
+     "discarded": [],
+     "strength": "weak",
+     "summary": "KC-46A 2025년 추가 손실 $714 million은 원문과 일치합니다. 다만 2024년 $2,002 million에서는 줄었습니다. 10-K는 향후 추가 손실이 날 수 있다고 하며, 고정가 개발 프로그램 전반에서 누적 catch-up 조정이 2025년 영업이익을 $1,377 million 줄였다고 합니다."
+    }
+   ],
+   "C22": [
+    {
+     "claim_id": "C22",
+     "side": "challenger",
+     "round": 0,
+     "error_type": "누락된 리스크",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "BA-10K-FY2025#197",
+       "quote": "partially offset by unfavorable changes in Advances and progress billings ($4.8 billion)",
+       "match": "exact",
+       "source": "BA 10-K FY2025 (접수 2026-01-30)",
+       "location": "Item 7 MD&A › Cash Flow Summary · 문단 403–404",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "filed": "2026-01-30",
+       "text": "BA 10-K FY2025 · Item 7 MD&A › Cash Flow Summary · 문단 403–404: \"partially offset by unfavorable changes in Advances and progress billings ($4.8 billion)\"",
+       "id": "C22.R1"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "BA-10K-FY2025#168",
+       "quote": "we had approximately 35 737-7 and 737-10 aircraft in inventory",
+       "match": "exact",
+       "source": "BA 10-K FY2025 (접수 2026-01-30)",
+       "location": "Item 7 MD&A › Program Highlights · 문단 342–346",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "filed": "2026-01-30",
+       "text": "BA 10-K FY2025 · Item 7 MD&A › Program Highlights · 문단 342–346: \"we had approximately 35 737-7 and 737-10 aircraft in inventory\"",
+       "id": "C22.R2"
+      }
+     ],
+     "discarded": [],
+     "strength": "moderate",
+     "summary": "2025년 현금흐름 개선의 큰 부분은 재고 변동($10.9B 우호)이었고, 이는 인도 증가에 따른 일회성 성격이 섞여 있습니다. 선수금·진행청구는 $4.8B 불리하게 움직였습니다. 777X 재고는 WIP $4,313 million으로 늘었고, 777X·737-7/-10 인증이 지연되면 인도와 현금이 제약됩니다. 737-7/-10 재고 약 35대가 인증을 기다리고 있습니다. 2026년 현금흐름이 더 좋아진다는 근거는 공시에 없습니다."
+    }
+   ],
+   "C23": [
+    {
+     "claim_id": "C23",
+     "side": "challenger",
+     "round": 0,
+     "error_type": "누락된 리스크",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "BA-10K-FY2025#46",
+       "quote": "planned production rate increases may be delayed or not occur at all",
+       "match": "exact",
+       "source": "BA 10-K FY2025 (접수 2026-01-30)",
+       "location": "Item 1A Risk Factors › Risks Related to Our Business and Operations · 문단 99",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "filed": "2026-01-30",
+       "text": "BA 10-K FY2025 · Item 1A Risk Factors › Risks Related to Our Business and Operations · 문단 99: \"planned production rate increases may be delayed or not occur at all\"",
+       "id": "C23.R1"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "BA-10K-FY2025#230",
+       "quote": "the 737 program may only increase production rates and/or implement new production lines with the concurrence of the FAA",
+       "match": "exact",
+       "source": "BA 10-K FY2025 (접수 2026-01-30)",
+       "location": "Item 7 MD&A › Program Accounting · 문단 460",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "filed": "2026-01-30",
+       "text": "BA 10-K FY2025 · Item 7 MD&A › Program Accounting · 문단 460: \"the 737 program may only increase production rates and/or implement new production lines with the concurrence of the FAA\"",
+       "id": "C23.R2"
+      }
+     ],
+     "discarded": [],
+     "strength": "moderate",
+     "summary": "증산 계획은 FAA 동의 조건부입니다. 10-K는 증산이 지연되거나 아예 이뤄지지 않을 수 있다고 경고하고, 공급업체 비용과 노사 불안정 등도 마진 변수로 듭니다. 증산이 777X 같은 개발 프로그램의 손실 확대와 겹칠 수 있어, 고정비 희석이 곧바로 이익률 상승으로 이어진다고 보기 어렵습니다."
+    }
+   ],
+   "C1": [
+    {
+     "claim_id": "C1",
+     "side": "challenger",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F102442",
+       "company": "BA",
+       "tag": "Revenues",
+       "period": "FY2025",
+       "value": 89463000000.0,
+       "unit": "USD",
+       "display": "$89.463B",
+       "filed": "2026-01-30",
+       "source": "BA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "text": "BA Revenues FY2025 = $89.463B",
+       "id": "C1.R1"
+      }
+     ],
+     "discarded": [],
+     "strength": "none",
+     "summary": "FY2025 매출은 공시상 894.63억 달러로 메모의 895억 달러와 일치한다. 이 수치를 약화하는 사실은 찾지 못했다."
+    }
+   ],
+   "C2": [
+    {
+     "claim_id": "C2",
+     "side": "challenger",
+     "round": 0,
+     "error_type": "수치 오류",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K5",
+       "label": "FY2025 매출 증가율",
+       "expression": "pct_change(a,b)",
+       "steps": "pct_change($89.463B,$66.517B) = 34.4964 percent",
+       "result": 34.496445,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F102442",
+         "value": 89463000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-12-31",
+         "what": "BA Revenues FY2025"
+        },
+        {
+         "name": "b",
+         "ref": "F102431",
+         "value": 66517000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2024-12-31",
+         "what": "BA Revenues FY2024"
+        }
+       ],
+       "text": "FY2025 매출 증가율: pct_change($89.463B,$66.517B) = 34.4964 percent",
+       "id": "C2.R1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F102442",
+       "company": "BA",
+       "tag": "Revenues",
+       "period": "FY2025",
+       "value": 89463000000.0,
+       "unit": "USD",
+       "display": "$89.463B",
+       "filed": "2026-01-30",
+       "source": "BA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "text": "BA Revenues FY2025 = $89.463B",
+       "id": "C2.R2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F102431",
+       "company": "BA",
+       "tag": "Revenues",
+       "period": "FY2024",
+       "value": 66517000000.0,
+       "unit": "USD",
+       "display": "$66.517B",
+       "filed": "2026-01-30",
+       "source": "BA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "text": "BA Revenues FY2024 = $66.517B",
+       "id": "C2.R3"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "BA-8K-20260127#21",
+       "quote": "Revenues | $23,948 | $15,242 | 57% | $89,463 | $66,517 | 34%",
+       "match": "exact",
+       "source": "BA 8-K 20260127 (접수 2026-01-27)",
+       "location": "Exhibit 99 Press release (Exhibit 99) › Full Year 2025 · 문단 46–47",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026003518/ba-20260127.htm",
+       "filed": "2026-01-27",
+       "text": "BA 8-K 20260127 · Exhibit 99 Press release (Exhibit 99) › Full Year 2025 · 문단 46–47: \"Revenues | $23,948 | $15,242 | 57% | $89,463 | $66,517 | 34%\"",
+       "id": "C2.R4"
+      }
+     ],
+     "discarded": [],
+     "strength": "strong",
+     "summary": "FY2025 매출은 894.63억 달러, FY2024는 665.17억 달러여서 증가율은 약 34.5%다. 회사 보도자료도 34%로 적었다. 메모의 44%는 틀렸고, 회복 속도가 시장 예상보다 빨랐다는 서술도 과장됐다."
+    }
+   ],
+   "C3": [
+    {
+     "claim_id": "C3",
+     "side": "challenger",
+     "round": 0,
+     "error_type": "체리피킹",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F98797",
+       "company": "BA",
+       "tag": "OperatingIncomeLoss",
+       "period": "FY2025",
+       "value": 4281000000.0,
+       "unit": "USD",
+       "display": "$4.281B",
+       "filed": "2026-01-30",
+       "source": "BA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "text": "BA OperatingIncomeLoss FY2025 = $4.281B",
+       "id": "C3.R1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F98795",
+       "company": "BA",
+       "tag": "OperatingIncomeLoss",
+       "period": "FY2025 Q3",
+       "value": -4781000000.0,
+       "unit": "USD",
+       "display": "$-4.781B",
+       "filed": "2025-10-29",
+       "source": "BA 10-Q FY2025Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828025047023/ba-20250930.htm",
+       "text": "BA OperatingIncomeLoss FY2025 Q3 = $-4.781B",
+       "id": "C3.R2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F98791",
+       "company": "BA",
+       "tag": "OperatingIncomeLoss",
+       "period": "FY2025 Q2",
+       "value": -176000000.0,
+       "unit": "USD",
+       "display": "$-176.0M",
+       "filed": "2025-07-29",
+       "source": "BA 10-Q FY2025Q2 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292725000062/ba-20250630.htm",
+       "text": "BA OperatingIncomeLoss FY2025 Q2 = $-176.0M",
+       "id": "C3.R3"
+      },
+      {
+       "kind": "fact",
+       "ref": "F98787",
+       "company": "BA",
+       "tag": "OperatingIncomeLoss",
+       "period": "FY2025 Q1",
+       "value": 461000000.0,
+       "unit": "USD",
+       "display": "$461.0M",
+       "filed": "2025-04-23",
+       "source": "BA 10-Q FY2025Q1 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292725000031/ba-20250331.htm",
+       "text": "BA OperatingIncomeLoss FY2025 Q1 = $461.0M",
+       "id": "C3.R4"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "BA-10K-FY2025#326",
+       "quote": "resulted in a gain of $9,566 recorded in Gain on dispositions, net in the Consolidated Statements of Operations.",
+       "match": "exact",
+       "source": "BA 10-K FY2025 (접수 2026-01-30)",
+       "location": "Item 8 Financial Statements › Note 3 - Digital Aviation Solutions Divestiture · 문단 627–628",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "filed": "2026-01-30",
+       "text": "BA 10-K FY2025 · Item 8 Financial Statements › Note 3 - Digital Aviation Solutions Divestiture · 문단 627–628: \"resulted in a gain of $9,566 recorded in Gain on dispositions, net in the Consolidated Statements of Operations.\"",
+       "id": "C3.R5"
+      }
+     ],
+     "discarded": [],
+     "strength": "moderate",
+     "summary": "연간 영업이익 42.8억 달러는 맞다. 그러나 이 이익은 디지털 항공 솔루션(Jeppesen 등) 매각 이익 95.66억 달러가 영업이익에 포함된 결과다. 이 매각 이익을 빼면 영업손실이다. 1~3분기 영업이익은 각각 +4.61억, -1.76억, -47.81억 달러였다. 흑자 전환은 일회성 이익 덕분이며, 사업 자체의 회복을 보여주는 지표로는 약하다."
+    }
+   ],
+   "C17": [
+    {
+     "claim_id": "C17",
+     "side": "challenger",
+     "round": 0,
+     "error_type": "체리피킹",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "D10",
+       "company": "BA",
+       "tag": "OperatingIncomeLoss",
+       "period": "BA operating_income FY2025 Q4 (누적 차이로 계산)",
+       "value": 8777000000.0,
+       "unit": "USD",
+       "display": "$8.777B",
+       "filed": "2026-01-30",
+       "source": "XBRL 누적값의 차이로 계산",
+       "url": "",
+       "derived_from": [
+        "F98797",
+        "F98793"
+       ],
+       "text": "BA operating_income FY2025 Q4 (누적 차이로 계산) = $8.777B",
+       "id": "C17.R1"
+      },
+      {
+       "kind": "fact",
+       "ref": "D5",
+       "company": "BA",
+       "tag": "Revenues",
+       "period": "BA revenue FY2025 Q4 (누적 차이로 계산)",
+       "value": 23948000000.0,
+       "unit": "USD",
+       "display": "$23.948B",
+       "filed": "2026-01-30",
+       "source": "XBRL 누적값의 차이로 계산",
+       "url": "",
+       "derived_from": [
+        "F102442",
+        "F102438"
+       ],
+       "text": "BA revenue FY2025 Q4 (누적 차이로 계산) = $23.948B",
+       "id": "C17.R2"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "BA-8K-20260127#19",
+       "quote": "Earnings reflects $9.6 billion gain on sale associated with closing the Digital Aviation Solutions transaction",
+       "match": "exact",
+       "source": "BA 8-K 20260127 (접수 2026-01-27)",
+       "location": "Exhibit 99 Press release (Exhibit 99) › Fourth Quarter 2025 · 문단 39–43",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026003518/ba-20260127.htm",
+       "filed": "2026-01-27",
+       "text": "BA 8-K 20260127 · Exhibit 99 Press release (Exhibit 99) › Fourth Quarter 2025 · 문단 39–43: \"Earnings reflects $9.6 billion gain on sale associated with closing the Digital Aviation Solutions transaction\"",
+       "id": "C17.R3"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "BA-8K-20260127#21",
+       "quote": "Operating margins | 36.7% | (24.7)% | NM | 4.8% | (16.1)% | NM",
+       "match": "exact",
+       "source": "BA 8-K 20260127 (접수 2026-01-27)",
+       "location": "Exhibit 99 Press release (Exhibit 99) › Full Year 2025 · 문단 46–47",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026003518/ba-20260127.htm",
+       "filed": "2026-01-27",
+       "text": "BA 8-K 20260127 · Exhibit 99 Press release (Exhibit 99) › Full Year 2025 · 문단 46–47: \"Operating margins | 36.7% | (24.7)% | NM | 4.8% | (16.1)% | NM\"",
+       "id": "C17.R4"
+      }
+     ],
+     "discarded": [],
+     "strength": "strong",
+     "summary": "4분기 영업이익률 36.7%는 공시 수치와 맞다. 그러나 이는 약 96억 달러의 매각 이익이 포함된 값이다. 회사도 4분기 이익에 이 매각 이익이 반영됐다고 밝혔다. 연간 영업이익률은 4.8%에 그치고, 방산 부문은 4분기에도 적자였다. 메모가 말한 '이익 체력의 정상 회복'의 근거로는 부적절하다."
+    }
+   ],
+   "C21": [
+    {
+     "claim_id": "C21",
+     "side": "challenger",
+     "round": 0,
+     "error_type": "기간 혼동",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F98465",
+       "company": "BA",
+       "tag": "NetIncomeLoss",
+       "period": "FY2025",
+       "value": 2235000000.0,
+       "unit": "USD",
+       "display": "$2.235B",
+       "filed": "2026-01-30",
+       "source": "BA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+       "text": "BA NetIncomeLoss FY2025 = $2.235B",
+       "id": "C21.R1"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "BA-8K-20260127#21",
+       "quote": "Net earnings/(loss) | $8,220 | ($3,861) | NM | $2,238 | ($11,829) | NM",
+       "match": "exact",
+       "source": "BA 8-K 20260127 (접수 2026-01-27)",
+       "location": "Exhibit 99 Press release (Exhibit 99) › Full Year 2025 · 문단 46–47",
+       "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026003518/ba-20260127.htm",
+       "filed": "2026-01-27",
+       "text": "BA 8-K 20260127 · Exhibit 99 Press release (Exhibit 99) › Full Year 2025 · 문단 46–47: \"Net earnings/(loss) | $8,220 | ($3,861) | NM | $2,238 | ($11,829) | NM\"",
+       "id": "C21.R2"
+      }
+     ],
+     "discarded": [],
+     "strength": "strong",
+     "summary": "4분기 순이익은 82.2억 달러다. 메모는 이를 FY2025 연간 순이익으로 적어 기간을 혼동했다. 연간 순이익은 약 22.4억 달러(XBRL 22.35억 달러)다. 이마저도 매각 이익을 포함한 값이며, 이 오류가 '주가 부담이 크지 않다'는 결론의 근거가 되고 있다."
+    }
+   ]
+  },
+  "omissions": [
+   {
+    "id": "O1",
+    "title": "디지털항공솔루션 매각이익 95.7억 달러가 영업이익·순이익에 포함",
+    "detail": "2025년 10월 Jeppesen 등 매각으로 매각대금 105.5억 달러, 매각이익 95.66억 달러가 영업손익 항목인 Gain on dispositions에 반영됐다. 메모가 근거로 쓴 흑자 영업이익(42.8억 달러), 4분기 영업이익(87.8억 달러), 순이익 82.2억 달러에는 이 일회성 이익이 들어 있다. 이를 빼면 영업손익은 적자권이고, 3분기 영업손실은 47.8억 달러였다. 메모가 '이익 체력 정상 회복'이라고 본 판단과 반복 가능한 이익 수준에 대한 가정이 약해진다. 매각으로 현금 유입도 있었으므로 영업현금흐름과 현금 잔고에 미친 영향도 구분해야 한다.",
+    "related_claims": [
+     "C3",
+     "C13",
+     "C17",
+     "C21"
+    ],
+    "evidence": [
+     {
+      "kind": "fact",
+      "ref": "D10",
+      "company": "BA",
+      "tag": "OperatingIncomeLoss",
+      "period": "BA operating_income FY2025 Q4 (누적 차이로 계산)",
+      "value": 8777000000.0,
+      "unit": "USD",
+      "display": "$8.777B",
+      "filed": "2026-01-30",
+      "source": "XBRL 누적값의 차이로 계산",
+      "url": "",
+      "derived_from": [
+       "F98797",
+       "F98793"
+      ],
+      "text": "BA operating_income FY2025 Q4 (누적 차이로 계산) = $8.777B",
+      "id": "O1.R1"
+     },
+     {
+      "kind": "fact",
+      "ref": "F98795",
+      "company": "BA",
+      "tag": "OperatingIncomeLoss",
+      "period": "FY2025 Q3",
+      "value": -4781000000.0,
+      "unit": "USD",
+      "display": "$-4.781B",
+      "filed": "2025-10-29",
+      "source": "BA 10-Q FY2025Q3 · XBRL",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828025047023/ba-20250930.htm",
+      "text": "BA OperatingIncomeLoss FY2025 Q3 = $-4.781B",
+      "id": "O1.R2"
+     },
+     {
+      "kind": "quote",
+      "chunk_id": "BA-10K-FY2025#326",
+      "quote": "resulted in a gain of $9,566 recorded in Gain on dispositions, net in the Consolidated Statements of Operations",
+      "match": "exact",
+      "source": "BA 10-K FY2025 (접수 2026-01-30)",
+      "location": "Item 8 Financial Statements › Note 3 - Digital Aviation Solutions Divestiture · 문단 627–628",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+      "filed": "2026-01-30",
+      "text": "BA 10-K FY2025 · Item 8 Financial Statements › Note 3 - Digital Aviation Solutions Divestiture · 문단 627–628: \"resulted in a gain of $9,566 recorded in Gain on dispositions, net in the Consolidated Statements of Operations\"",
+      "id": "O1.R3"
+     }
+    ],
+    "discarded": []
+   },
+   {
+    "id": "O2",
+    "title": "Spirit AeroSystems 인수 통합 부담과 내부통제 미평가",
+    "detail": "2025년 12월 8일 인수가 완료됐고 총 대가는 83.71억 달러다. 보잉은 Spirit 부채 일부를 상환하고 나머지를 인수했다. Spirit은 총자산의 약 9%를 차지하는데, 내부통제 평가에서는 제외됐고 1년 안에 평가하기로 했다. 과거 손익 자료가 없어 pro forma 공개도 불가능하다고 밝혔다. 메모는 차입금과 자본잠식을 다루면서도 이 인수가 부채, 통합 비용, 공급망에 미치는 영향은 언급하지 않았다.",
+    "related_claims": [
+     "C11",
+     "C12",
+     "C23"
+    ],
+    "evidence": [
+     {
+      "kind": "quote",
+      "chunk_id": "BA-10K-FY2025#561",
+      "quote": "did not include an assessment of the effectiveness of internal control over financial reporting of Spirit AeroSystems Holdings, Inc.",
+      "match": "exact",
+      "source": "BA 10-K FY2025 (접수 2026-01-30)",
+      "location": "Item 9A Controls and Procedures › Item 9A. Controls and Procedures · 문단 1101–1104",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+      "filed": "2026-01-30",
+      "text": "BA 10-K FY2025 · Item 9A Controls and Procedures › Item 9A. Controls and Procedures · 문단 1101–1104: \"did not include an assessment of the effectiveness of internal control over financial reporting of Spirit AeroSystems Holdings, Inc.\"",
+      "id": "O2.R1"
+     },
+     {
+      "kind": "quote",
+      "chunk_id": "BA-10K-FY2025#319",
+      "quote": "Total consideration for the Spirit Acquisition was $8,371",
+      "match": "exact",
+      "source": "BA 10-K FY2025 (접수 2026-01-30)",
+      "location": "Item 8 Financial Statements › Note 2 - Spirit Acquisition · 문단 616–617",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+      "filed": "2026-01-30",
+      "text": "BA 10-K FY2025 · Item 8 Financial Statements › Note 2 - Spirit Acquisition · 문단 616–617: \"Total consideration for the Spirit Acquisition was $8,371\"",
+      "id": "O2.R2"
+     }
+    ],
+    "discarded": []
+   },
+   {
+    "id": "O3",
+    "title": "노조 리스크: 2025년 St. Louis 101일 파업과 2026년 10월 SPEEA 계약 만료",
+    "detail": "IAM 837(약 3,200명)이 2025년 8월부터 101일간 파업해 F/A-18, F-15, T-7A, MQ-25 등 방산 프로그램에 차질이 생겼다. 약 16,000명이 속한 SPEEA 계약은 2026년 10월 만료 예정이다. 회사는 이것이 재무에 중대한 영향을 줄 수 있다고 밝혔다. 메모는 2026년 증산과 이익률 개선 전망에 이 노사 리스크를 반영하지 않았다.",
+    "related_claims": [
+     "C8",
+     "C22",
+     "C23"
+    ],
+    "evidence": [
+     {
+      "kind": "quote",
+      "chunk_id": "BA-10K-FY2025#116",
+      "quote": "are scheduled to expire in October 2026, and could also have a material impact on our financial position",
+      "match": "exact",
+      "source": "BA 10-K FY2025 (접수 2026-01-30)",
+      "location": "Item 7 MD&A › Overview · 문단 236–238",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+      "filed": "2026-01-30",
+      "text": "BA 10-K FY2025 · Item 7 MD&A › Overview · 문단 236–238: \"are scheduled to expire in October 2026, and could also have a material impact on our financial position\"",
+      "id": "O3.R1"
+     }
+    ],
+    "discarded": []
+   },
+   {
+    "id": "O4",
+    "title": "737 증산(47대)은 FAA 동의가 조건이고 777X 인증도 FAA가 시점을 결정",
+    "detail": "10-K는 737을 42대에서 47대로 올리는 계획이 FAA의 동의(concurrence)를 전제로 한다고 적었다. 2025년 10월의 42대 상향도 FAA와 공동으로 KPI를 검토한 뒤 결정됐다. 777X의 인증과 인도 시점도 FAA가 최종 결정하며, 지연 시 고객이 주문을 취소하거나 보상을 요구할 수 있다고 밝혔다. 메모가 규제 제약이 없다고 본 것은 이 서술과 어긋난다. 이 점은 C9 검증에서도 다뤄질 수 있으나, 777X 인증 지연에 따른 고객 해지권 리스크는 메모에서 빠져 있다.",
+    "related_claims": [
+     "C8",
+     "C9",
+     "C19"
+    ],
+    "evidence": [
+     {
+      "kind": "quote",
+      "chunk_id": "BA-10K-FY2025#167",
+      "quote": "The program plans to increase the production rate from 42 to 47 in 2026 with the concurrence of the FAA.",
+      "match": "exact",
+      "source": "BA 10-K FY2025 (접수 2026-01-30)",
+      "location": "Item 7 MD&A › Program Highlights · 문단 339–341",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+      "filed": "2026-01-30",
+      "text": "BA 10-K FY2025 · Item 7 MD&A › Program Highlights · 문단 339–341: \"The program plans to increase the production rate from 42 to 47 in 2026 with the concurrence of the FAA.\"",
+      "id": "O4.R1"
+     },
+     {
+      "kind": "quote",
+      "chunk_id": "BA-10K-FY2025#45",
+      "quote": "the FAA ultimately determines the timing of certification and entry into service",
+      "match": "exact",
+      "source": "BA 10-K FY2025 (접수 2026-01-30)",
+      "location": "Item 1A Risk Factors › Risks Related to Our Business and Operations · 문단 98",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+      "filed": "2026-01-30",
+      "text": "BA 10-K FY2025 · Item 1A Risk Factors › Risks Related to Our Business and Operations · 문단 98: \"the FAA ultimately determines the timing of certification and entry into service\"",
+      "id": "O4.R2"
+     }
+    ],
+    "discarded": []
+   }
+  ],
+  "verdicts": {
+   "C1": {
+    "claim_id": "C1",
+    "verdict": "확인",
+    "reason": "FY2025 10-K XBRL 매출은 $89.463B입니다. 메모의 895억 달러는 반올림 범위에서 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C1.V1",
+     "C1.R1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C2": {
+    "claim_id": "C2",
+    "verdict": "반박",
+    "reason": "FY2024 매출 $66.517B, FY2025 매출 $89.463B로 증가율은 약 34.5%입니다. 회사 보도자료도 34%로 표기해 메모의 44%와 어긋납니다.",
+    "strongest_counter": "공시 수치로 계산한 증가율과 8-K 표기가 모두 34% 수준이어서 44%는 어느 기간·지표로도 설명되지 않습니다.",
+    "error_type": "수치 오류",
+    "cited": [
+     "C2.V1",
+     "C2.V2",
+     "C2.V3",
+     "C2.R4"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C3": {
+    "claim_id": "C3",
+    "verdict": "약함",
+    "reason": "FY2025 영업이익 $4.281B, FY2024 -$10.707B로 수치와 흑자 전환은 글자 그대로 맞습니다. 다만 디지털 항공 솔루션 매각 이익 $9,566M이 손익계산서의 Gain on dispositions에 반영됐고, 이는 연간 영업이익보다 큽니다. 3분기에는 -$4.781B 영업손실이 있었습니다. 따라서 흑자 전환을 사업 회복으로 받아들이기 어렵습니다.",
+    "strongest_counter": "매각 이익 95.66억 달러를 빼면 연간 영업손익은 적자입니다. 흑자 전환은 일회성 이익에 기댄 결과입니다.",
+    "error_type": "체리피킹",
+    "cited": [
+     "C3.V1",
+     "C3.V2",
+     "C3.R5",
+     "C3.R2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C4": {
+    "claim_id": "C4",
+    "verdict": "확인",
+    "reason": "1월 27일 8-K 인도 표에서 2025년 상업용 항공기 인도 합계가 600대로 확인됩니다.",
+    "strongest_counter": "4분기에만 160대가 인도되어 인도가 연말에 몰렸습니다.",
+    "error_type": "없음",
+    "cited": [
+     "C4.V1",
+     "C4.R1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C5": {
+    "claim_id": "C5",
+    "verdict": "확인",
+    "reason": "8-K 표에서 인도는 2024년 348대, 2025년 600대이며 증가율은 72%입니다. '크게 늘었다'는 표현은 타당합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C5.V1",
+     "C5.R1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C6": {
+    "claim_id": "C6",
+    "verdict": "확인",
+    "reason": "10-K에 총 수주잔고가 $682,207백만(전년 $521,336백만)으로 기재돼 있습니다. 8-K는 'Total company backlog grew to a record $682 billion'이라고 명시해 사상 최대 표현도 뒷받침됩니다.",
+    "strongest_counter": "수주잔고 중 약 13%만 2026년까지 매출로 전환될 예정입니다. 회사는 수주잔고 감소나 대규모 주문 취소가 생길 수 있다고 경고합니다.",
+    "error_type": "없음",
+    "cited": [
+     "C6.V1",
+     "C6.V2",
+     "C6.R1",
+     "C6.R2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C7": {
+    "claim_id": "C7",
+    "verdict": "확인",
+    "reason": "10-K와 8-K 모두 737 생산율이 2025년 4분기에 월 42대로 올랐다고 기술합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C7.V1",
+     "C7.V2",
+     "C7.R1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C8": {
+    "claim_id": "C8",
+    "verdict": "확인",
+    "reason": "10-K는 2026년에 737 생산율을 42대에서 47대로 올릴 계획이라고 밝혔습니다. 메모의 '계획'이라는 표현과 일치합니다.",
+    "strongest_counter": "이 계획은 FAA 동의(concurrence)가 전제입니다. 회사도 계획된 증산이 지연되거나 무산될 수 있다고 경고했습니다.",
+    "error_type": "없음",
+    "cited": [
+     "C8.V1",
+     "C8.R1",
+     "C8.R2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C9": {
+    "claim_id": "C9",
+    "verdict": "반박",
+    "reason": "FY2025 10-K는 737 프로그램이 FAA 동의가 있어야만 증산하거나 신규 생산라인을 도입할 수 있다고 명시합니다(C9.V1). 리스크 요인은 FAA 동의를 얻지 못하는 경우를 다루고(C9.V2), 감사인 CAM은 737 생산이 FAA의 지속적 감독 대상이라고 적었습니다(C9.R2). 증산 KPI와 준비 절차도 FAA와 공동 합의 사항이어서(C9.R1), 증산 시점이 회사 재량이고 규제 제약이 없다는 서술은 공시와 정면으로 어긋납니다.",
+    "strongest_counter": "",
+    "error_type": "누락된 리스크",
+    "cited": [
+     "C9.V1",
+     "C9.V2",
+     "C9.R1",
+     "C9.R2",
+     "C9.R3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C10": {
+    "claim_id": "C10",
+    "verdict": "확인",
+    "reason": "FY2025 말 현금및현금성자산 $10.921B와 단기투자 $18.479B의 합은 $29.400B입니다(C10.V1, C10.V2, C10.V3). 메모의 294억 달러와 일치하고 반증은 없습니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C10.V1",
+     "C10.V2",
+     "C10.V3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C11": {
+    "claim_id": "C11",
+    "verdict": "확인",
+    "reason": "10-K 리스크 요인이 2025년 12월 31일 기준 부채 총액을 $54.1B로 직접 밝히고 있어(C11.V3) 메모의 541억 달러와 일치합니다. XBRL LongTermDebt $53.848B(C11.V1)와의 차이는 작고, 메모 수치는 공시 본문 값과 같습니다.",
+    "strongest_counter": "XBRL LongTermDebt 태그는 $53.848B로 본문 수치와 약간 다릅니다. 따라서 어떤 집계 기준의 총차입금인지 명시가 필요하다는 반론이 가능합니다.",
+    "error_type": "없음",
+    "cited": [
+     "C11.V3",
+     "C11.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C12": {
+    "claim_id": "C12",
+    "verdict": "반박",
+    "reason": "FY2025 말 StockholdersEquity는 +$5.454B입니다(C12.V1). 메모의 -82.5억 달러는 FY2025 Q3 말 값 $-8.250B(C12.V2)와 일치합니다. 이전 시점의 잔액을 연말 값처럼 썼고, 연말 기준으로 자본잠식이 이어진다는 결론도 공시와 맞지 않습니다.",
+    "strongest_counter": "",
+    "error_type": "낡은 정보",
+    "cited": [
+     "C12.V1",
+     "C12.V2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C13": {
+    "claim_id": "C13",
+    "verdict": "반박",
+    "reason": "FY2025 영업현금흐름은 $1.065B입니다(C13.V1). 메모의 107억 달러는 이보다 약 10배 큰 자릿수 오류입니다. FY2024 $-12.080B(C13.V2)에서 플러스로 전환된 방향은 맞지만, 규모 수치가 틀렸습니다.",
+    "strongest_counter": "",
+    "error_type": "단위·통화 오류",
+    "cited": [
+     "C13.V1",
+     "C13.V2",
+     "C13.R3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C14": {
+    "claim_id": "C14",
+    "verdict": "확인",
+    "reason": "FY2025 설비투자는 $2.942B, FY2024는 $2.230B입니다(C14.V2, C14.V3). 증가율 31.9%(C14.V1)는 메모의 29.4억 달러, 32% 증가와 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C14.V1",
+     "C14.V2",
+     "C14.V3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C15": {
+    "claim_id": "C15",
+    "verdict": "확인",
+    "reason": "10-K 주석이 2025년 의무전환우선주 배당 지급액을 $331이라고 직접 명시합니다(C15.V2). 이 값은 PaymentsOfDividends FY2025 $331.0M(C15.V1)과도 일치합니다. 반증 측이 제기한 태그 범위 문제는 주석 인용으로 해소됩니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C15.V2",
+     "C15.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C16": {
+    "claim_id": "C16",
+    "verdict": "확인",
+    "reason": "FY2025 보잉의 R&D는 $3.615B, 매출은 $89.463B로 비중은 약 4.04%이며, 메모의 4.0%와 일치합니다. 같은 기간 값이 조회된 peer의 비중은 GE 약 3.45%, RTX 약 3.17%, LMT 약 2.67%, NOC 약 2.62%로 모두 보잉보다 낮습니다. 반증 측도 같은 수치를 제시했고 강도는 약함이어서, 비교 가능한 범위에서는 주장이 근거와 맞습니다.",
+    "strongest_counter": "GD는 R&D 태그가 없어 비교에서 빠졌으므로 '가장 높다'는 GD를 제외한 4개 peer 기준으로만 확인됩니다. 반증 측이 말한 R&D 감소 추세는 전년 수치가 근거로 제출되지 않아 확인되지 않습니다.",
+    "error_type": "없음",
+    "cited": [
+     "C16.V3",
+     "C16.V4",
+     "C16.V5",
+     "C16.V6",
+     "C16.V7",
+     "C16.V8",
+     "C16.V9",
+     "C16.V10",
+     "C16.V11",
+     "C16.V12"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 1
+   },
+   "C17": {
+    "claim_id": "C17",
+    "verdict": "약함",
+    "reason": "4분기 영업이익률 36.7%는 보도자료 수치(C17.R4)와 계산값 36.65%(C17.V1)와 일치합니다. 그러나 회사는 4분기 이익에 Digital Aviation Solutions 매각 이익 96억 달러가 반영됐다고 밝혔습니다(C17.R3). 1~3분기 영업이익은 각각 4.61억, -1.76억, -47.81억 달러였습니다(C17.V4~V6). 따라서 이 수치를 이익률 회복의 근거로 쓰는 것은 일회성 분기만 고른 것입니다.",
+    "strongest_counter": "4분기 영업이익은 매각 이익 96억 달러를 포함한 값입니다. 같은 보도자료에서 연간 영업이익률은 4.8%에 그칩니다.",
+    "error_type": "체리피킹",
+    "cited": [
+     "C17.V1",
+     "C17.R3",
+     "C17.R4",
+     "C17.V4",
+     "C17.V5",
+     "C17.V6"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C18": {
+    "claim_id": "C18",
+    "verdict": "확인",
+    "reason": "10-K MD&A에 777X의 2025년 추가 reach-forward loss가 4,899백만 달러로 기재돼 있어 약 49억 달러라는 주장과 일치합니다. 반증 측도 다른 수치를 제시하지 않았습니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C18.V1",
+     "C18.R1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C19": {
+    "claim_id": "C19",
+    "verdict": "확인",
+    "reason": "10-K는 777-9 첫 인도가 2027년에 이뤄질 것으로 계속 예상한다고 밝혀(C19.V1), 메모의 '2027년으로 잡혀 있다'는 회사 계획과 일치합니다.",
+    "strongest_counter": "10-K에 엔진 내구성 문제가 새로 확인됐다는 서술(C19.R1)이 있습니다. 최종 시점은 규제당국이 결정한다고도 적혀 있어(C19.R2) 일정이 더 밀릴 수 있습니다.",
+    "error_type": "없음",
+    "cited": [
+     "C19.V1",
+     "C19.R1",
+     "C19.R2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C20": {
+    "claim_id": "C20",
+    "verdict": "확인",
+    "reason": "10-K 주석은 2025년 KC-46A reach-forward loss 증가분을 714백만 달러로 기재해 주장과 일치합니다. 2024년 증가분은 2,002백만 달러였습니다.",
+    "strongest_counter": "2024년보다 증가분은 줄었지만 2년 연속 손실이 추가됐습니다. 고정가 개발 프로그램이라 추가 손실 가능성이 남아 있습니다.",
+    "error_type": "없음",
+    "cited": [
+     "C20.V1",
+     "C20.R1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C21": {
+    "claim_id": "C21",
+    "verdict": "반박",
+    "reason": "FY2025 연간 순이익은 22.35억 달러(NetIncomeLoss)입니다(C21.V1). 보도자료에서도 연간 순이익은 2,238백만 달러로 나옵니다(C21.R2). 메모의 82.2억 달러는 4분기 순이익(C21.V3, C21.R2)을 연간 값처럼 쓴 것입니다.",
+    "strongest_counter": "",
+    "error_type": "기간 혼동",
+    "cited": [
+     "C21.V1",
+     "C21.V3",
+     "C21.R2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C22": {
+    "claim_id": "C22",
+    "verdict": "약함",
+    "reason": "2026년 현금흐름 개선을 뒷받침하는 공시 문구는 제출되지 않았습니다. 2025년에는 선수금·진행청구가 48억 달러 불리하게 움직였습니다(C22.R1). 737-7/-10 약 35대도 재고로 남아 있어(C22.R2), 현금흐름이 인증·인도 일정에 좌우되는 구조입니다.",
+    "strongest_counter": "2025년 현금흐름에는 불리한 선수금 변동이 있었습니다. 미인증 기종 재고도 쌓여 있어, 인도 증가가 곧바로 2026년 현금흐름 추가 개선으로 이어진다는 공시 근거가 없습니다.",
+    "error_type": "근거 없음",
+    "cited": [
+     "C22.R1",
+     "C22.R2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C23": {
+    "claim_id": "C23",
+    "verdict": "약함",
+    "reason": "10-K는 2026년 737 월 47대 증산 계획을 밝히지만(C23.V1), 이익률 개선 전망은 제시하지 않습니다. 증산은 FAA 동의가 있어야 가능하고(C23.R2), 지연되거나 아예 이뤄지지 않을 수 있다고 경고합니다(C23.R1).",
+    "strongest_counter": "증산 계획 자체가 FAA 동의 조건부입니다. 회사도 증산이 지연되거나 이뤄지지 않을 수 있다고 명시합니다.",
+    "error_type": "누락된 리스크",
+    "cited": [
+     "C23.V1",
+     "C23.R1",
+     "C23.R2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   }
+  },
+  "omission_verdicts": {
+   "O1": {
+    "material": true,
+    "reason": "매각 이익 $9,566M이 연간 영업이익 $4.281B보다 큽니다. 흑자 전환과 4분기 이익의 질을 판단하는 데 핵심 맥락입니다.",
+    "cited": [
+     "O1.R1",
+     "O1.R2",
+     "O1.R3"
+    ]
+   },
+   "O2": {
+    "material": true,
+    "reason": "총 대가 $8,371M 규모의 Spirit 인수는 부채와 통합 부담에 영향을 줍니다. 그런데 이 인수는 내부통제 평가에서 제외됐습니다. 재무구조를 논하는 메모에 실질적으로 중요한 누락입니다.",
+    "cited": [
+     "O2.R1",
+     "O2.R2"
+    ]
+   },
+   "O3": {
+    "material": true,
+    "reason": "회사는 2026년 10월 노조 계약 만료가 재무상태에 중대한 영향을 줄 수 있다고 명시했습니다. 2026년 증산과 이익 전망의 핵심 리스크입니다.",
+    "cited": [
+     "O3.R1"
+    ]
+   },
+   "O4": {
+    "material": true,
+    "reason": "737 증산은 FAA 동의가 조건이고, 777X 인증 시점도 FAA가 최종 결정합니다. 메모가 규제 제약이 없다고 본 판단과 어긋나는 중요한 리스크입니다.",
+    "cited": [
+     "O4.R1",
+     "O4.R2"
+    ]
+   }
+  },
+  "rounds": {
+   "C16": 1
+  },
+  "requests": [],
+  "premortem": {
+   "thesis": "메모는 보잉이 2024년의 품질 사고와 파업 충격에서 벗어나 민항기 인도 600대, 매출 895억 달러, 영업이익 흑자 전환을 이뤘다고 봅니다. 사상 최대인 6,822억 달러 수주잔고와 737 월 42대→47대 증산을 근거로 회복이 이어지고 현금흐름과 이익률이 함께 개선된다고 주장합니다. 이를 바탕으로 인도 대수와 생산 속도를 확인하며 분할로 비중을 늘리자고 제안합니다.",
+   "failure_scenarios": [
+    {
+     "title": "일회성 매각이익이 걷히자 드러난 적자 체질",
+     "story": "FY2025 영업이익 42.8억 달러와 4분기 이익률 36.7%에는 디지털 항공 솔루션 매각이익 95.66억 달러가 들어 있었습니다. 이 이익을 빼면 연간 영업손익은 적자였고, 3분기에는 47.81억 달러 영업손실이 있었습니다. 이후 777X(2025년 49억 달러)와 KC-46A(2025년 7.14억 달러) 같은 고정가 개발 프로그램에서 손실이 추가로 쌓이면서, 메모가 말한 '이익 체력 정상화'는 일어나지 않았습니다.",
+     "early_signals": [
+      "매각이익이 없는 분기 영업이익이 계속 마이너스로 보고됨",
+      "10-K·10-Q에서 777X 또는 KC-46A reach-forward loss 증가분이 다시 공시됨",
+      "보도자료의 연간 영업이익률이 4.8%를 밑돌거나 마이너스로 돌아섬"
+     ],
+     "linked_claims": [
+      "C3",
+      "C17",
+      "C21",
+      "C18",
+      "C20"
+     ],
+     "cited": [
+      "C3.R5",
+      "C3.R2",
+      "C17.R3",
+      "C17.R4",
+      "C18.V1",
+      "C20.V1"
+     ]
+    },
+    {
+     "title": "FAA 동의 지연과 인증 차질로 증산·인도가 멈춤",
+     "story": "737을 월 47대로 늘리려면 FAA 동의가 필요한데, 동의가 나오지 않거나 늦어져 증산 계획이 미뤄졌습니다. 재고로 남은 737-7/-10 약 35대와 엔진 내구성 문제가 확인된 777-9의 인증 시점도 규제당국이 결정하는 구조여서 인도가 기대만큼 늘지 않았습니다. 그 사이 수주잔고 감소나 대규모 주문 취소 위험이 현실화됐습니다.",
+     "early_signals": [
+      "10-Q에서 737 월 47대 증산 시점이 연기되거나 FAA 동의 관련 서술이 바뀜",
+      "737-7/-10 재고 대수가 약 35대에서 줄지 않고 인증 시점 언급이 미뤄짐",
+      "777-9 첫 인도 예상 시점이 2027년 이후로 바뀜",
+      "수주잔고 감소 또는 주문 취소가 공시됨"
+     ],
+     "linked_claims": [
+      "C8",
+      "C9",
+      "C23",
+      "C19",
+      "C22",
+      "C6"
+     ],
+     "cited": [
+      "C9.V1",
+      "C9.R1",
+      "C8.R2",
+      "C22.R2",
+      "C19.R1",
+      "C19.R2",
+      "O4.R2",
+      "C6.R2"
+     ]
+    },
+    {
+     "title": "얇은 영업현금흐름 위에 인수·노사 부담이 겹침",
+     "story": "메모는 FY2025 영업현금흐름을 107억 달러로 적었지만 실제 값은 10.65억 달러였습니다. 선수금·진행청구도 48억 달러 불리하게 움직여 현금 창출력은 메모의 생각보다 훨씬 약했습니다. 여기에 541억 달러 차입금, 83.71억 달러 규모 Spirit AeroSystems 인수의 통합 부담(내부통제 평가에서 제외), 2026년 10월 SPEEA 계약 만료에 따른 노사 리스크가 겹쳤습니다. 그 결과 차입금 상환과 재무구조 개선이 지연됐습니다.",
+     "early_signals": [
+      "분기 영업현금흐름이 다시 마이너스로 전환",
+      "선수금·진행청구 감소가 현금흐름 설명에서 반복적으로 언급됨",
+      "Spirit 통합 관련 비용·손상 또는 내부통제 취약점 공시",
+      "SPEEA 협상 결렬이나 파업 관련 8-K·10-Q 서술"
+     ],
+     "linked_claims": [
+      "C13",
+      "C22",
+      "C11",
+      "C12"
+     ],
+     "cited": [
+      "C13.V1",
+      "C13.V2",
+      "C22.R1",
+      "C11.V3",
+      "O2.R1",
+      "O2.R2",
+      "O3.R1"
+     ]
+    }
+   ],
+   "top_counters": [
+    {
+     "title": "흑자 전환과 36.7% 이익률은 매각이익 덕분이다",
+     "argument": "디지털 항공 솔루션 매각이익 95.66억 달러는 연간 영업이익 42.81억 달러보다 큽니다. 이를 빼면 연간 영업손익은 적자입니다. 4분기 이익에도 96억 달러 매각이익이 반영돼 있으며, 같은 보도자료의 연간 영업이익률은 4.8%에 그칩니다. 메모가 순이익을 82.2억 달러로 쓴 것도 4분기 값을 연간처럼 쓴 오류이고, 실제 연간 순이익은 22.35억 달러입니다.",
+     "linked_claims": [
+      "C3",
+      "C17",
+      "C21"
+     ],
+     "cited": [
+      "C3.R5",
+      "C3.R2",
+      "C17.R3",
+      "C17.R4",
+      "C21.V1",
+      "C21.R2"
+     ]
+    },
+    {
+     "title": "현금흐름 회복은 메모 주장보다 10배 작고, 2026년 개선 근거가 없다",
+     "argument": "FY2025 영업현금흐름은 10.65억 달러로, 메모의 107억 달러와 자릿수가 다릅니다. 2025년에는 선수금·진행청구가 48억 달러 불리하게 움직였습니다. 미인증 737-7/-10 약 35대가 재고로 남아 있어, 현금흐름은 인증·인도 일정에 묶여 있습니다. '인도 증가→2026년 현금흐름 추가 개선'이라는 연결을 뒷받침하는 공시 문구는 없습니다.",
+     "linked_claims": [
+      "C13",
+      "C22"
+     ],
+     "cited": [
+      "C13.V1",
+      "C22.R1",
+      "C22.R2"
+     ]
+    },
+    {
+     "title": "737 증산과 777X 일정은 회사 재량이 아니라 FAA 결정 사항이다",
+     "argument": "10-K는 737 프로그램이 FAA 동의가 있어야만 생산율을 올릴 수 있다고 명시합니다. KPI와 증산 준비 절차도 FAA와 공동으로 합의합니다. 회사는 계획된 증산이 지연되거나 아예 이뤄지지 않을 수 있다고 경고했고, 777X 인증·취항 시점도 FAA가 최종 결정합니다. 따라서 메모의 핵심 실적 변수인 증산 일정에 규제 제약이 없다는 전제는 공시와 정면으로 어긋납니다.",
+     "linked_claims": [
+      "C9",
+      "C8",
+      "C23",
+      "C19"
+     ],
+     "cited": [
+      "C9.V1",
+      "C9.R1",
+      "C8.R2",
+      "O4.R2",
+      "C19.R1"
+     ]
+    }
+   ],
+   "ic_questions": [
+    {
+     "question": "매각이익 95.66억 달러를 뺀 기준으로 보면 보잉의 반복 가능한 영업이익 수준을 어떻게 추정하며, '이익 체력 정상화' 판단은 어떻게 달라집니까?",
+     "why": "메모의 수익성 판단은 매각이익이 포함된 4분기 이익률 36.7%에 기대고 있어 체리피킹 판정을 받았습니다.",
+     "linked_claims": [
+      "C3",
+      "C17"
+     ]
+    },
+    {
+     "question": "영업현금흐름을 10.65억 달러로 고치면 차입금 상환 우선 시나리오와 2026년 현금흐름 개선 전망은 어떻게 바뀝니까?",
+     "why": "메모는 영업현금흐름을 약 10배 과장했고, 2026년 개선 전망에는 공시 근거가 제시되지 않았습니다.",
+     "linked_claims": [
+      "C13",
+      "C22"
+     ]
+    },
+    {
+     "question": "연간 순이익을 22.35억 달러로 정정하면, '이익 대비 주가 부담이 크지 않다'는 판단은 어떤 근거로 유지되거나 철회됩니까?",
+     "why": "메모는 4분기 순이익 82.2억 달러를 연간 값으로 잘못 써서 밸류에이션 판단의 출발점이 틀렸습니다.",
+     "linked_claims": [
+      "C21"
+     ]
+    },
+    {
+     "question": "FAA 동의가 늦어져 737 월 47대 증산이 미뤄지면 2026년 인도·매출·이익률 가정 가운데 어느 부분이 얼마나 흔들립니까?",
+     "why": "메모는 증산에 규제 제약이 없다고 봤지만, 공시는 FAA 동의를 조건으로 명시하고 지연 가능성도 경고합니다.",
+     "linked_claims": [
+      "C8",
+      "C9",
+      "C23"
+     ]
+    },
+    {
+     "question": "매출 증가율 44%는 어떤 기간·지표에서 나온 수치이며, 실제 34.5%로 고치면 '회복 속도가 시장 예상보다 빨랐다'는 서술은 어떻게 바뀝니까?",
+     "why": "공시 계산값과 회사 보도자료 모두 34% 수준이어서 44%는 출처를 설명할 수 없습니다.",
+     "linked_claims": [
+      "C2"
+     ]
+    },
+    {
+     "question": "FY2025 말 자기자본이 +54.54억 달러로 확인된 상황에서, 재무구조 정상화에 몇 년이 걸린다는 판단은 어떻게 다시 세웁니까?",
+     "why": "메모는 3분기 말 값 -82.5억 달러를 연말 값으로 써서 재무구조 진단이 낡은 정보에 근거하고 있습니다.",
+     "linked_claims": [
+      "C12",
+      "C11"
+     ]
+    },
+    {
+     "question": "83.71억 달러 규모 Spirit AeroSystems 인수의 통합 비용·부채 부담과 2026년 10월 SPEEA 계약 만료 리스크를 전망에 어떻게 반영합니까?",
+     "why": "두 사안 모두 회사가 재무 영향 가능성을 밝힌 중요한 누락 리스크인데, 메모의 증산·이익 전망에는 빠져 있습니다.",
+     "linked_claims": [
+      "C23"
+     ]
+    },
+    {
+     "question": "수주잔고 중 약 13%만 2026년까지 매출로 전환될 예정인데, 잔고 감소나 주문 취소 위험을 메모의 '여러 해 일감 확보' 판단에 어떻게 반영했습니까?",
+     "why": "회사는 수주잔고 감소와 대규모 주문 취소 가능성을 경고했고, 777X 인증 지연 시 고객 해지권 문제도 있습니다.",
+     "linked_claims": [
+      "C6",
+      "C19"
+     ]
+    }
+   ],
+   "redlines": [
+    {
+     "id": "RL1",
+     "title": "연간 영업현금흐름이 다시 마이너스로 돌아서면 투자 논리 재검토",
+     "rationale": "FY2025 영업현금흐름 10.65억 달러는 플러스 전환의 유일한 근거이며 규모도 얇습니다. 이것이 다시 마이너스가 되면 인도 회복이 현금으로 이어진다는 논리가 무너집니다.",
+     "linked_claims": [
+      "C13",
+      "C22"
+     ],
+     "spec": {
+      "kind": "metric",
+      "metric": "operating_cash_flow",
+      "mode": "value",
+      "period_type": "FY",
+      "operator": "<",
+      "threshold": 0,
+      "unit": "USD_billions",
+      "search_query": "",
+      "watch_for": ""
+     },
+     "current": {
+      "evaluable": true,
+      "value": 1065000000.0,
+      "display": "$1.065B",
+      "period": "FY2025",
+      "end": "2025-12-31",
+      "ids": [
+       "F98383"
+      ],
+      "breached": false,
+      "as_of": "2026-02-15"
+     }
+    },
+    {
+     "id": "RL2",
+     "title": "매각이익이 없는 회계연도 영업이익률이 0% 미만이면 이익 회복 논리 폐기",
+     "rationale": "FY2025 연간 영업이익률 4.8%는 매각이익 덕분이었습니다. 일회성 이익이 없는 해에 영업이익률이 마이너스라면 사업 자체의 이익 회복은 없었다는 뜻입니다.",
+     "linked_claims": [
+      "C3",
+      "C17"
+     ],
+     "spec": {
+      "kind": "metric",
+      "metric": "operating_income",
+      "mode": "pct_of_revenue",
+      "period_type": "FY",
+      "operator": "<",
+      "threshold": 0,
+      "unit": "percent",
+      "search_query": "",
+      "watch_for": ""
+     },
+     "current": {
+      "evaluable": true,
+      "value": 4.78521847020556,
+      "display": "4.8%",
+      "period": "FY2025",
+      "end": "2025-12-31",
+      "ids": [
+       "F98797",
+       "F102442"
+      ],
+      "breached": false,
+      "as_of": "2026-02-15"
+     }
+    },
+    {
+     "id": "RL3",
+     "title": "737 월 47대 증산이 연기되거나 FAA 동의를 얻지 못했다고 공시되면 재검토",
+     "rationale": "메모는 올해 실적의 핵심을 737 증산 일정으로 봤습니다. 이 증산은 FAA 동의를 조건으로 합니다.",
+     "linked_claims": [
+      "C8",
+      "C9",
+      "C23"
+     ],
+     "spec": {
+      "kind": "disclosure",
+      "metric": "",
+      "mode": "-",
+      "period_type": "-",
+      "operator": "-",
+      "threshold": 0,
+      "unit": "-",
+      "search_query": "737 production rate 47 per month FAA concurrence",
+      "watch_for": "10-Q·10-K·8-K에서 737 월 47대 증산 시점을 2026년 이후로 미루거나, FAA 동의를 얻지 못했다는 서술이 나타나면 도달로 봅니다."
+     }
+    },
+    {
+     "id": "RL4",
+     "title": "777-9 첫 인도가 2027년 이후로 밀리거나 777X 추가 손실이 인식되면 재검토",
+     "rationale": "777X는 2025년에만 49억 달러의 추가 손실을 냈고 엔진 내구성 문제도 새로 확인됐습니다. 일정이 다시 밀리면 추가 손실과 고객 보상·취소로 이어질 수 있습니다.",
+     "linked_claims": [
+      "C18",
+      "C19"
+     ],
+     "spec": {
+      "kind": "disclosure",
+      "metric": "",
+      "mode": "-",
+      "period_type": "-",
+      "operator": "-",
+      "threshold": 0,
+      "unit": "-",
+      "search_query": "777-9 first delivery reach-forward loss",
+      "watch_for": "777-9 첫 인도 예상 시점이 2027년보다 늦어지거나, 777X에 추가 reach-forward loss가 인식됐다는 서술이 나오면 도달로 봅니다."
+     }
+    },
+    {
+     "id": "RL5",
+     "title": "SPEEA 협상 결렬이나 파업이 공시되면 2026년 증산·이익 전망 재검토",
+     "rationale": "약 16,000명이 속한 SPEEA 계약이 2026년 10월 만료되며, 회사는 재무상태에 중대한 영향을 줄 수 있다고 밝혔습니다. 2025년 St. Louis 101일 파업도 방산 프로그램에 차질을 줬습니다.",
+     "linked_claims": [
+      "C23"
+     ],
+     "spec": {
+      "kind": "disclosure",
+      "metric": "",
+      "mode": "-",
+      "period_type": "-",
+      "operator": "-",
+      "threshold": 0,
+      "unit": "-",
+      "search_query": "SPEEA collective bargaining agreement strike work stoppage",
+      "watch_for": "SPEEA 조합원의 파업·작업 중단, 또는 협상 결렬로 생산·인도에 차질이 생겼다는 서술이 나타나면 도달로 봅니다."
+     }
+    }
+   ]
+  },
+  "notes": [],
+  "usage": {
+   "calls": 33,
+   "max_calls": 60,
+   "seconds": 175.0,
+   "max_seconds": 600.0,
+   "usd": 1.365,
+   "max_usd": 3.0,
+   "tokens": {
+    "in": 132,
+    "out": 46797,
+    "cache_read": 189540,
+    "cache_write": 241836
+   },
+   "stopped": "",
+   "by_role": {
+    "extract": {
+     "calls": 1,
+     "usd": 0.0014,
+     "in": 4,
+     "out": 1950,
+     "cache_read": 0,
+     "cache_write": 3626
+    },
+    "planner": {
+     "calls": 1,
+     "usd": 0.0425,
+     "in": 4,
+     "out": 3312,
+     "cache_read": 0,
+     "cache_write": 3756
+    },
+    "challenger": {
+     "calls": 13,
+     "usd": 0.3661,
+     "in": 52,
+     "out": 13150,
+     "cache_read": 94771,
+     "cache_write": 90021
+    },
+    "verifier": {
+     "calls": 13,
+     "usd": 0.3542,
+     "in": 52,
+     "out": 12170,
+     "cache_read": 94769,
+     "cache_write": 89178
+    },
+    "judge": {
+     "calls": 4,
+     "usd": 0.3637,
+     "in": 16,
+     "out": 9265,
+     "cache_read": 0,
+     "cache_write": 35674
+    },
+    "premortem": {
+     "calls": 1,
+     "usd": 0.2369,
+     "in": 4,
+     "out": 6950,
+     "cache_read": 0,
+     "cache_write": 19581
+    }
+   }
+  },
+  "__interrupt__": [
+   "Interrupt(value={'type': 'approval', 'run_id': 'R20261204-154245-c644', 'redlines': [{'id': 'RL1', 'title': '연간 영업현금흐름이 다시 마이너스로 돌아서면 투자 논리 재검토', 'rationale': 'FY2025 영업현금흐름 10.65억 달러는 플러스 전환의 유일한 근거이며 규모도 얇습니다. 이것이 다시 마이너스가 되면 인도 회복이 현금으로 이어진다는 논리가 무너집니다.', 'linked_claims': ['C13', 'C22'], 'spec': {'kind': 'metric', 'metric': 'operating_cash_flow', 'mode': 'value', 'period_type': 'FY', 'operator': '<', 'threshold': 0, 'unit': 'USD_billions', 'search_query': '', 'watch_for': ''}, 'current': {'evaluable': True, 'value': 1065000000.0, 'display': '$1.065B', 'period': 'FY2025', 'end': '2025-12-31', 'ids': ['F98383'], 'breached': False, 'as_of': '2026-02-15'}}, {'id': 'RL2', 'title': '매각이익이 없는 회계연도 영업이익률이 0% 미만이면 이익 회복 논리 폐기', 'rationale': 'FY2025 연간 영업이익률 4.8%는 매각이익 덕분이었습니다. 일회성 이익이 없는 해에 영업이익률이 마이너스라면 사업 자체의 이익 회복은 없었다는 뜻입니다.', 'linked_claims': ['C3', 'C17'], 'spec': {'kind': 'metric', 'metric': 'operating_income', 'mode': 'pct_of_revenue', 'period_type': 'FY', 'operator': '<', 'threshold': 0, 'unit': 'percent', 'search_query': '', 'watch_for': ''}, 'current': {'evaluable': True, 'value': 4.78521847020556, 'display': '4.8%', 'period': 'FY2025', 'end': '2025-12-31', 'ids': ['F98797', 'F102442'], 'breached': False, 'as_of': '2026-02-15'}}, {'id': 'RL3', 'title': '737 월 47대 증산이 연기되거나 FAA 동의를 얻지 못했다고 공시되면 재검토', 'rationale': '메모는 올해 실적의 핵심을 737 증산 일정으로 봤습니다. 이 증산은 FAA 동의를 조건으로 합니다.', 'linked_claims': ['C8', 'C9', 'C23'], 'spec': {'kind': 'disclosure', 'metric': '', 'mode': '-', 'period_type': '-', 'operator': '-', 'threshold': 0, 'unit': '-', 'search_query': '737 production rate 47 per month FAA concurrence', 'watch_for': '10-Q·10-K·8-K에서 737 월 47대 증산 시점을 2026년 이후로 미루거나, FAA 동의를 얻지 못했다는 서술이 나타나면 도달로 봅니다.'}}, {'id': 'RL4', 'title': '777-9 첫 인도가 2027년 이후로 밀리거나 777X 추가 손실이 인식되면 재검토', 'rationale': '777X는 2025년에만 49억 달러의 추가 손실을 냈고 엔진 내구성 문제도 새로 확인됐습니다. 일정이 다시 밀리면 추가 손실과 고객 보상·취소로 이어질 수 있습니다.', 'linked_claims': ['C18', 'C19'], 'spec': {'kind': 'disclosure', 'metric': '', 'mode': '-', 'period_type': '-', 'operator': '-', 'threshold': 0, 'unit': '-', 'search_query': '777-9 first delivery reach-forward loss', 'watch_for': '777-9 첫 인도 예상 시점이 2027년보다 늦어지거나, 777X에 추가 reach-forward loss가 인식됐다는 서술이 나오면 도달로 봅니다.'}}, {'id': 'RL5', 'title': 'SPEEA 협상 결렬이나 파업이 공시되면 2026년 증산·이익 전망 재검토', 'rationale': '약 16,000명이 속한 SPEEA 계약이 2026년 10월 만료되며, 회사는 재무상태에 중대한 영향을 줄 수 있다고 밝혔습니다. 2025년 St. Louis 101일 파업도 방산 프로그램에 차질을 줬습니다.', 'linked_claims': ['C23'], 'spec': {'kind': 'disclosure', 'metric': '', 'mode': '-', 'period_type': '-', 'operator': '-', 'threshold': 0, 'unit': '-', 'search_query': 'SPEEA collective bargaining agreement strike work stoppage', 'watch_for': 'SPEEA 조합원의 파업·작업 중단, 또는 협상 결렬로 생산·인도에 차질이 생겼다는 서술이 나타나면 도달로 봅니다.'}}]}, id='3f7ccd5a352841e2a5571b804994f934', response_schema=None)"
+  ],
+  "status": "awaiting_approval"
+ }
+}

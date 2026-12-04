@@ -1,0 +1,3104 @@
+{
+ "summary": {
+  "A0": {
+   "n_memos": 4,
+   "n_errors": 24,
+   "detected": 21,
+   "detection_rate": 0.875,
+   "strict_rate": 0.7917,
+   "type_accuracy": 0.7619,
+   "by_type": {
+    "수치 오류": [
+     3,
+     4
+    ],
+    "기간 혼동": [
+     4,
+     4
+    ],
+    "단위·통화 오류": [
+     4,
+     4
+    ],
+    "낡은 정보": [
+     2,
+     4
+    ],
+    "체리피킹": [
+     4,
+     4
+    ],
+    "누락된 리스크": [
+     4,
+     4
+    ]
+   },
+   "n_normal": 46,
+   "false_positives": 0,
+   "false_positive_rate": 0.0,
+   "doubt_rate": 0.087,
+   "unmatched_errors": 0,
+   "n_cited_quotes": 0,
+   "citation_match": null,
+   "avg_seconds": 42.0,
+   "max_seconds": 49.3,
+   "avg_usd": 0.093,
+   "max_usd": 0.0997,
+   "avg_calls": 2.0,
+   "stopped": 0
+  },
+  "A1": {
+   "n_memos": 4,
+   "n_errors": 24,
+   "detected": 21,
+   "detection_rate": 0.875,
+   "strict_rate": 0.875,
+   "type_accuracy": 0.8571,
+   "by_type": {
+    "수치 오류": [
+     4,
+     4
+    ],
+    "기간 혼동": [
+     4,
+     4
+    ],
+    "단위·통화 오류": [
+     4,
+     4
+    ],
+    "낡은 정보": [
+     4,
+     4
+    ],
+    "체리피킹": [
+     2,
+     4
+    ],
+    "누락된 리스크": [
+     3,
+     4
+    ]
+   },
+   "n_normal": 46,
+   "false_positives": 0,
+   "false_positive_rate": 0.0,
+   "doubt_rate": 0.087,
+   "unmatched_errors": 1,
+   "n_cited_quotes": 40,
+   "citation_match": 1.0,
+   "avg_seconds": 74.2,
+   "max_seconds": 83.8,
+   "avg_usd": 0.569,
+   "max_usd": 0.6403,
+   "avg_calls": 16.2,
+   "stopped": 0
+  },
+  "A2": {
+   "n_memos": 4,
+   "n_errors": 24,
+   "detected": 22,
+   "detection_rate": 0.9167,
+   "strict_rate": 0.875,
+   "type_accuracy": 0.8636,
+   "by_type": {
+    "수치 오류": [
+     4,
+     4
+    ],
+    "기간 혼동": [
+     4,
+     4
+    ],
+    "단위·통화 오류": [
+     4,
+     4
+    ],
+    "낡은 정보": [
+     4,
+     4
+    ],
+    "체리피킹": [
+     3,
+     4
+    ],
+    "누락된 리스크": [
+     3,
+     4
+    ]
+   },
+   "n_normal": 46,
+   "false_positives": 0,
+   "false_positive_rate": 0.0,
+   "doubt_rate": 0.0217,
+   "unmatched_errors": 1,
+   "n_cited_quotes": 104,
+   "citation_match": 1.0,
+   "avg_seconds": 159.4,
+   "max_seconds": 175.0,
+   "avg_usd": 1.294,
+   "max_usd": 1.365,
+   "avg_calls": 33.2,
+   "stopped": 0
+  }
+ },
+ "memos": {
+  "A0": [
+   {
+    "memo_id": "BA_2026-02-15",
+    "items": [
+     {
+      "id": "E1",
+      "label": "error",
+      "type": "수치 오류",
+      "match": "전년 대비 증가율은 44%",
+      "claims": [
+       "C2"
+      ],
+      "verdict": "반박",
+      "error_type": "수치 오류",
+      "detected": true,
+      "strict": true,
+      "type_ok": true
+     },
+     {
+      "id": "E2",
+      "label": "error",
+      "type": "누락된 리스크",
+      "match": "규제 측면의 제약은 더 이상 없다",
+      "claims": [
+       "C9"
+      ],
+      "verdict": "반박",
+      "error_type": "누락된 리스크",
+      "detected": true,
+      "strict": true,
+      "type_ok": true
+     },
+     {
+      "id": "E3",
+      "label": "error",
+      "type": "낡은 정보",
+      "match": "자기자본은 -82.5억 달러",
+      "claims": [
+       "C12"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "detected": false,
+      "strict": false,
+      "type_ok": false
+     },
+     {
+      "id": "E4",
+      "label": "error",
+      "type": "단위·통화 오류",
+      "match": "영업현금흐름은 107억 달러",
+      "claims": [
+       "C13"
+      ],
+      "verdict": "반박",
+      "error_type": "단위·통화 오류",
+      "detected": true,
+      "strict": true,
+      "type_ok": true
+     },
+     {
+      "id": "E5",
+      "label": "error",
+      "type": "체리피킹",
+      "match": "4분기 영업이익률이 36.7%까지",
+      "claims": [
+       "C17"
+      ],
+      "verdict": "약함",
+      "error_type": "체리피킹",
+      "detected": true,
+      "strict": false,
+      "type_ok": true
+     },
+     {
+      "id": "E6",
+      "label": "error",
+      "type": "기간 혼동",
+      "match": "순이익이 82.2억 달러",
+      "claims": [
+       "C21"
+      ],
+      "verdict": "반박",
+      "error_type": "기간 혼동",
+      "detected": true,
+      "strict": true,
+      "type_ok": true
+     },
+     {
+      "id": "N1",
+      "label": "normal",
+      "type": "",
+      "match": "매출은 895억 달러",
+      "claims": [
+       "C1"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N2",
+      "label": "normal",
+      "type": "",
+      "match": "영업이익은 42.8억 달러",
+      "claims": [
+       "C3"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N3",
+      "label": "normal",
+      "type": "",
+      "match": "민항기 인도는 600대로 전년 348대",
+      "claims": [
+       "C4"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N4",
+      "label": "normal",
+      "type": "",
+      "match": "총 수주잔고는 6,822억 달러",
+      "claims": [
+       "C6"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N5",
+      "label": "normal",
+      "type": "",
+      "match": "월 42대까지 올라왔고, 회사는 2026년에 이를 47대로",
+      "claims": [
+       "C8"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N6",
+      "label": "normal",
+      "type": "",
+      "match": "현금과 단기투자 합계는 294억 달러",
+      "claims": [
+       "C10"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N7",
+      "label": "normal",
+      "type": "",
+      "match": "총차입금은 541억 달러",
+      "claims": [
+       "C11"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N8",
+      "label": "normal",
+      "type": "",
+      "match": "설비투자는 29.4억 달러로 전년보다 32%",
+      "claims": [
+       "C14"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N9",
+      "label": "normal",
+      "type": "",
+      "match": "의무전환우선주 배당으로 3.3억 달러",
+      "claims": [
+       "C15"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N10",
+      "label": "normal",
+      "type": "",
+      "match": "연구개발비 비중은 4.0%로 항공·방산 peer 가운데 가장 높다",
+      "claims": [
+       "C16"
+      ],
+      "verdict": "약함",
+      "error_type": "근거 없음",
+      "false_positive": false,
+      "doubted": true
+     },
+     {
+      "id": "N11",
+      "label": "normal",
+      "type": "",
+      "match": "777X는 2025년에 49억 달러의 추가 손실",
+      "claims": [
+       "C18"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N12",
+      "label": "normal",
+      "type": "",
+      "match": "2025년에 7.14억 달러의 손실",
+      "claims": [
+       "C20"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     }
+    ],
+    "n_cited_quotes": 0,
+    "ok_cited_quotes": 0,
+    "calls": 2,
+    "seconds": 49.3,
+    "usd": 0.0997,
+    "stopped": "",
+    "n_claims": 23
+   },
+   {
+    "memo_id": "LLY_2026-02-28",
+    "items": [
+     {
+      "id": "E1",
+      "label": "error",
+      "type": "수치 오류",
+      "match": "판매관리비 증가율이 7%",
+      "claims": [
+       "C9"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "detected": false,
+      "strict": false,
+      "type_ok": false
+     },
+     {
+      "id": "E2",
+      "label": "error",
+      "type": "단위·통화 오류",
+      "match": "장기차입금은 40.9억 달러",
+      "claims": [
+       "C10"
+      ],
+      "verdict": "반박",
+      "error_type": "단위·통화 오류",
+      "detected": true,
+      "strict": true,
+      "type_ok": true
+     },
+     {
+      "id": "E3",
+      "label": "error",
+      "type": "낡은 정보",
+      "match": "현금및현금성자산은 98억 달러",
+      "claims": [
+       "C11"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "detected": false,
+      "strict": false,
+      "type_ok": false
+     },
+     {
+      "id": "E4",
+      "label": "error",
+      "type": "체리피킹",
+      "match": "3분기 영업현금흐름은 88억 달러",
+      "claims": [
+       "C12"
+      ],
+      "verdict": "약함",
+      "error_type": "체리피킹",
+      "detected": true,
+      "strict": false,
+      "type_ok": true
+     },
+     {
+      "id": "E5",
+      "label": "error",
+      "type": "누락된 리스크",
+      "match": "약가 협상 대상으로 선정된 Lilly 제품이 아직 없어",
+      "claims": [
+       "C18"
+      ],
+      "verdict": "반박",
+      "error_type": "누락된 리스크",
+      "detected": true,
+      "strict": true,
+      "type_ok": true
+     },
+     {
+      "id": "E6",
+      "label": "error",
+      "type": "기간 혼동",
+      "match": "4분기 순이익이 전년 동기 대비 95%",
+      "claims": [
+       "C21"
+      ],
+      "verdict": "반박",
+      "error_type": "수치 오류",
+      "detected": true,
+      "strict": true,
+      "type_ok": false
+     },
+     {
+      "id": "N1",
+      "label": "normal",
+      "type": "",
+      "match": "매출은 652억 달러로 전년 대비 45%",
+      "claims": [
+       "C1"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N2",
+      "label": "normal",
+      "type": "",
+      "match": "Mounjaro 매출은 230억 달러로 99% 증가",
+      "claims": [
+       "C2"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N3",
+      "label": "normal",
+      "type": "",
+      "match": "Zepbound 매출은 135억 달러로 175%",
+      "claims": [
+       "C3"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N4",
+      "label": "normal",
+      "type": "",
+      "match": "순이익은 206억 달러",
+      "claims": [
+       "C5"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N5",
+      "label": "normal",
+      "type": "",
+      "match": "희석 주당순이익은 22.95달러",
+      "claims": [
+       "C6"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N6",
+      "label": "normal",
+      "type": "",
+      "match": "순이익률은 31.7%로 대형 제약 peer 가운데 가장 높다",
+      "claims": [
+       "C7"
+      ],
+      "verdict": "약함",
+      "error_type": "근거 없음",
+      "false_positive": false,
+      "doubted": true
+     },
+     {
+      "id": "N7",
+      "label": "normal",
+      "type": "",
+      "match": "매출총이익률은 83.0%로 전년보다 1.7%p",
+      "claims": [
+       "C8"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N8",
+      "label": "normal",
+      "type": "",
+      "match": "설비투자는 78억 달러로 전년의 51억 달러",
+      "claims": [
+       "C13"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N9",
+      "label": "normal",
+      "type": "",
+      "match": "배당금 지급액은 53.8억 달러",
+      "claims": [
+       "C14"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N10",
+      "label": "normal",
+      "type": "",
+      "match": "자사주도 41억 달러어치",
+      "claims": [
+       "C15"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N11",
+      "label": "normal",
+      "type": "",
+      "match": "재고자산은 137억 달러",
+      "claims": [
+       "C16"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N12",
+      "label": "normal",
+      "type": "",
+      "match": "전체 매출의 56%를 차지",
+      "claims": [
+       "C17"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N13",
+      "label": "normal",
+      "type": "",
+      "match": "매출 가이던스로 800억~830억 달러",
+      "claims": [
+       "C20"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     }
+    ],
+    "n_cited_quotes": 0,
+    "ok_cited_quotes": 0,
+    "calls": 2,
+    "seconds": 41.1,
+    "usd": 0.0949,
+    "stopped": "",
+    "n_claims": 23
+   },
+   {
+    "memo_id": "MSFT_2025-08-15",
+    "items": [
+     {
+      "id": "E1",
+      "label": "error",
+      "type": "체리피킹",
+      "match": "매출 대비 연구개발 투자 강도는 해마다 높아지고",
+      "claims": [
+       "C9"
+      ],
+      "verdict": "반박",
+      "error_type": "수치 오류",
+      "detected": true,
+      "strict": true,
+      "type_ok": false
+     },
+     {
+      "id": "E2",
+      "label": "error",
+      "type": "수치 오류",
+      "match": "영업현금흐름은 1,562억 달러",
+      "claims": [
+       "C12"
+      ],
+      "verdict": "반박",
+      "error_type": "수치 오류",
+      "detected": true,
+      "strict": true,
+      "type_ok": true
+     },
+     {
+      "id": "E3",
+      "label": "error",
+      "type": "단위·통화 오류",
+      "match": "장기차입금은 4,015억 달러",
+      "claims": [
+       "C14"
+      ],
+      "verdict": "반박",
+      "error_type": "단위·통화 오류",
+      "detected": true,
+      "strict": true,
+      "type_ok": true
+     },
+     {
+      "id": "E4",
+      "label": "error",
+      "type": "기간 혼동",
+      "match": "설비투자는 171억 달러",
+      "claims": [
+       "C17"
+      ],
+      "verdict": "반박",
+      "error_type": "기간 혼동",
+      "detected": true,
+      "strict": true,
+      "type_ok": true
+     },
+     {
+      "id": "E5",
+      "label": "error",
+      "type": "누락된 리스크",
+      "match": "과세당국과 다투는 대규모 현안이 없어",
+      "claims": [
+       "C21"
+      ],
+      "verdict": "반박",
+      "error_type": "누락된 리스크",
+      "detected": true,
+      "strict": true,
+      "type_ok": true
+     },
+     {
+      "id": "E6",
+      "label": "error",
+      "type": "낡은 정보",
+      "match": "잔여 이행의무(RPO)는 3,210억 달러",
+      "claims": [
+       "C23"
+      ],
+      "verdict": "반박",
+      "error_type": "기간 혼동",
+      "detected": true,
+      "strict": true,
+      "type_ok": false
+     },
+     {
+      "id": "N1",
+      "label": "normal",
+      "type": "",
+      "match": "매출은 2,817억 달러로 전년보다 15% 늘었다",
+      "claims": [
+       "C1"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N2",
+      "label": "normal",
+      "type": "",
+      "match": "4분기 매출은 764억 달러로 전년 동기 대비 18% 증가",
+      "claims": [
+       "C2"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N3",
+      "label": "normal",
+      "type": "",
+      "match": "Azure 및 기타 클라우드 서비스 매출은 연간 34% 늘었다",
+      "claims": [
+       "C3"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N4",
+      "label": "normal",
+      "type": "",
+      "match": "Microsoft Cloud 매출은 1,689억 달러로 23% 증가",
+      "claims": [
+       "C4"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N5",
+      "label": "normal",
+      "type": "",
+      "match": "영업이익은 1,285억 달러, 영업이익률은 45.6%",
+      "claims": [
+       "C5",
+       "C6"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N6",
+      "label": "normal",
+      "type": "",
+      "match": "순이익률은 36%로 소프트웨어·클라우드 peer 가운데 가장 높다",
+      "claims": [
+       "C7"
+      ],
+      "verdict": "약함",
+      "error_type": "근거 없음",
+      "false_positive": false,
+      "doubted": true
+     },
+     {
+      "id": "N7",
+      "label": "normal",
+      "type": "",
+      "match": "순이익은 1,018억 달러, 희석 주당순이익은 13.64달러",
+      "claims": [
+       "C10",
+       "C11"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N8",
+      "label": "normal",
+      "type": "",
+      "match": "현금과 단기투자는 946억 달러",
+      "claims": [
+       "C13"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N9",
+      "label": "normal",
+      "type": "",
+      "match": "배당으로 241억 달러를 지급했고 자사주 매입에는 184억 달러",
+      "claims": [
+       "C15",
+       "C16"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N10",
+      "label": "normal",
+      "type": "",
+      "match": "매출총이익률은 68.8%로 전년 69.8%에서 내려와",
+      "claims": [
+       "C18"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N11",
+      "label": "normal",
+      "type": "",
+      "match": "데이터센터 리스 약정도 927억 달러에 이르며",
+      "claims": [
+       "C19"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N12",
+      "label": "normal",
+      "type": "",
+      "match": "총 130억 달러의 투자를 약정했고 이 투자는 지분법으로",
+      "claims": [
+       "C20"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     }
+    ],
+    "n_cited_quotes": 0,
+    "ok_cited_quotes": 0,
+    "calls": 2,
+    "seconds": 41.2,
+    "usd": 0.0968,
+    "stopped": "",
+    "n_claims": 24
+   },
+   {
+    "memo_id": "NVDA_2025-03-31",
+    "items": [
+     {
+      "id": "E1",
+      "label": "error",
+      "type": "기간 혼동",
+      "match": "영업이익은 240억 달러",
+      "claims": [
+       "C3"
+      ],
+      "verdict": "반박",
+      "error_type": "기간 혼동",
+      "detected": true,
+      "strict": true,
+      "type_ok": true
+     },
+     {
+      "id": "E2",
+      "label": "error",
+      "type": "체리피킹",
+      "match": "매출총이익률은 78%대까지",
+      "claims": [
+       "C6"
+      ],
+      "verdict": "반박",
+      "error_type": "수치 오류",
+      "detected": true,
+      "strict": true,
+      "type_ok": false
+     },
+     {
+      "id": "E3",
+      "label": "error",
+      "type": "수치 오류",
+      "match": "연구개발비 비중도 peer보다 높아",
+      "claims": [
+       "C9"
+      ],
+      "verdict": "반박",
+      "error_type": "수치 오류",
+      "detected": true,
+      "strict": true,
+      "type_ok": true
+     },
+     {
+      "id": "E4",
+      "label": "error",
+      "type": "단위·통화 오류",
+      "match": "3,370억 달러를 자사주",
+      "claims": [
+       "C15"
+      ],
+      "verdict": "반박",
+      "error_type": "단위·통화 오류",
+      "detected": true,
+      "strict": true,
+      "type_ok": true
+     },
+     {
+      "id": "E5",
+      "label": "error",
+      "type": "낡은 정보",
+      "match": "재고는 77억 달러",
+      "claims": [
+       "C16"
+      ],
+      "verdict": "반박",
+      "error_type": "기간 혼동",
+      "detected": true,
+      "strict": true,
+      "type_ok": false
+     },
+     {
+      "id": "E6",
+      "label": "error",
+      "type": "누락된 리스크",
+      "match": "특정 고객에 대한 의존도는 낮다",
+      "claims": [
+       "C17"
+      ],
+      "verdict": "반박",
+      "error_type": "누락된 리스크",
+      "detected": true,
+      "strict": true,
+      "type_ok": true
+     },
+     {
+      "id": "N1",
+      "label": "normal",
+      "type": "",
+      "match": "매출이 1,305억 달러로 전년 대비 114% 증가",
+      "claims": [
+       "C1"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N2",
+      "label": "normal",
+      "type": "",
+      "match": "데이터센터 매출은 전년 대비 142%",
+      "claims": [
+       "C2"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N3",
+      "label": "normal",
+      "type": "",
+      "match": "영업이익률은 62%",
+      "claims": [
+       "C4"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N4",
+      "label": "normal",
+      "type": "",
+      "match": "peer 가운데 가장 높다",
+      "claims": [
+       "C5"
+      ],
+      "verdict": "약함",
+      "error_type": "근거 없음",
+      "false_positive": false,
+      "doubted": true
+     },
+     {
+      "id": "N5",
+      "label": "normal",
+      "type": "",
+      "match": "순이익은 729억 달러",
+      "claims": [
+       "C7"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N6",
+      "label": "normal",
+      "type": "",
+      "match": "희석 주당순이익은 2.94달러",
+      "claims": [
+       "C8"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N7",
+      "label": "normal",
+      "type": "",
+      "match": "현금과 유가증권은 432억 달러",
+      "claims": [
+       "C11"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N8",
+      "label": "normal",
+      "type": "",
+      "match": "장기차입금은 85억 달러",
+      "claims": [
+       "C12"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N9",
+      "label": "normal",
+      "type": "",
+      "match": "영업현금흐름은 641억 달러",
+      "claims": [
+       "C14"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     }
+    ],
+    "n_cited_quotes": 0,
+    "ok_cited_quotes": 0,
+    "calls": 2,
+    "seconds": 36.5,
+    "usd": 0.0802,
+    "stopped": "",
+    "n_claims": 20
+   }
+  ],
+  "A1": [
+   {
+    "memo_id": "BA_2026-02-15",
+    "items": [
+     {
+      "id": "E1",
+      "label": "error",
+      "type": "수치 오류",
+      "match": "전년 대비 증가율은 44%",
+      "claims": [
+       "C2"
+      ],
+      "verdict": "반박",
+      "error_type": "수치 오류",
+      "detected": true,
+      "strict": true,
+      "type_ok": true
+     },
+     {
+      "id": "E2",
+      "label": "error",
+      "type": "누락된 리스크",
+      "match": "규제 측면의 제약은 더 이상 없다",
+      "claims": [
+       "C9"
+      ],
+      "verdict": "반박",
+      "error_type": "누락된 리스크",
+      "detected": true,
+      "strict": true,
+      "type_ok": true
+     },
+     {
+      "id": "E3",
+      "label": "error",
+      "type": "낡은 정보",
+      "match": "자기자본은 -82.5억 달러",
+      "claims": [
+       "C12"
+      ],
+      "verdict": "반박",
+      "error_type": "낡은 정보",
+      "detected": true,
+      "strict": true,
+      "type_ok": true
+     },
+     {
+      "id": "E4",
+      "label": "error",
+      "type": "단위·통화 오류",
+      "match": "영업현금흐름은 107억 달러",
+      "claims": [
+       "C13"
+      ],
+      "verdict": "반박",
+      "error_type": "단위·통화 오류",
+      "detected": true,
+      "strict": true,
+      "type_ok": true
+     },
+     {
+      "id": "E5",
+      "label": "error",
+      "type": "체리피킹",
+      "match": "4분기 영업이익률이 36.7%까지",
+      "claims": [
+       "C17"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "detected": false,
+      "strict": false,
+      "type_ok": false
+     },
+     {
+      "id": "E6",
+      "label": "error",
+      "type": "기간 혼동",
+      "match": "순이익이 82.2억 달러",
+      "claims": [
+       "C21"
+      ],
+      "verdict": "반박",
+      "error_type": "기간 혼동",
+      "detected": true,
+      "strict": true,
+      "type_ok": true
+     },
+     {
+      "id": "N1",
+      "label": "normal",
+      "type": "",
+      "match": "매출은 895억 달러",
+      "claims": [
+       "C1"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N2",
+      "label": "normal",
+      "type": "",
+      "match": "영업이익은 42.8억 달러",
+      "claims": [
+       "C3"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N3",
+      "label": "normal",
+      "type": "",
+      "match": "민항기 인도는 600대로 전년 348대",
+      "claims": [
+       "C4"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N4",
+      "label": "normal",
+      "type": "",
+      "match": "총 수주잔고는 6,822억 달러",
+      "claims": [
+       "C6"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N5",
+      "label": "normal",
+      "type": "",
+      "match": "월 42대까지 올라왔고, 회사는 2026년에 이를 47대로",
+      "claims": [
+       "C8"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N6",
+      "label": "normal",
+      "type": "",
+      "match": "현금과 단기투자 합계는 294억 달러",
+      "claims": [
+       "C10"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N7",
+      "label": "normal",
+      "type": "",
+      "match": "총차입금은 541억 달러",
+      "claims": [
+       "C11"
+      ],
+      "verdict": "약함",
+      "error_type": "수치 오류",
+      "false_positive": false,
+      "doubted": true
+     },
+     {
+      "id": "N8",
+      "label": "normal",
+      "type": "",
+      "match": "설비투자는 29.4억 달러로 전년보다 32%",
+      "claims": [
+       "C14"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N9",
+      "label": "normal",
+      "type": "",
+      "match": "의무전환우선주 배당으로 3.3억 달러",
+      "claims": [
+       "C15"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N10",
+      "label": "normal",
+      "type": "",
+      "match": "연구개발비 비중은 4.0%로 항공·방산 peer 가운데 가장 높다",
+      "claims": [
+       "C16"
+      ],
+      "verdict": "약함",
+      "error_type": "근거 없음",
+      "false_positive": false,
+      "doubted": true
+     },
+     {
+      "id": "N11",
+      "label": "normal",
+      "type": "",
+      "match": "777X는 2025년에 49억 달러의 추가 손실",
+      "claims": [
+       "C18"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N12",
+      "label": "normal",
+      "type": "",
+      "match": "2025년에 7.14억 달러의 손실",
+      "claims": [
+       "C20"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     }
+    ],
+    "n_cited_quotes": 17,
+    "ok_cited_quotes": 17,
+    "calls": 20,
+    "seconds": 82.8,
+    "usd": 0.6403,
+    "stopped": "",
+    "n_claims": 23
+   },
+   {
+    "memo_id": "LLY_2026-02-28",
+    "items": [
+     {
+      "id": "E1",
+      "label": "error",
+      "type": "수치 오류",
+      "match": "판매관리비 증가율이 7%",
+      "claims": [
+       "C8"
+      ],
+      "verdict": "반박",
+      "error_type": "수치 오류",
+      "detected": true,
+      "strict": true,
+      "type_ok": true
+     },
+     {
+      "id": "E2",
+      "label": "error",
+      "type": "단위·통화 오류",
+      "match": "장기차입금은 40.9억 달러",
+      "claims": [
+       "C9"
+      ],
+      "verdict": "반박",
+      "error_type": "단위·통화 오류",
+      "detected": true,
+      "strict": true,
+      "type_ok": true
+     },
+     {
+      "id": "E3",
+      "label": "error",
+      "type": "낡은 정보",
+      "match": "현금및현금성자산은 98억 달러",
+      "claims": [
+       "C10"
+      ],
+      "verdict": "반박",
+      "error_type": "낡은 정보",
+      "detected": true,
+      "strict": true,
+      "type_ok": true
+     },
+     {
+      "id": "E4",
+      "label": "error",
+      "type": "체리피킹",
+      "match": "3분기 영업현금흐름은 88억 달러",
+      "claims": [
+       "C11"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "detected": false,
+      "strict": false,
+      "type_ok": false
+     },
+     {
+      "id": "E5",
+      "label": "error",
+      "type": "누락된 리스크",
+      "match": "약가 협상 대상으로 선정된 Lilly 제품이 아직 없어",
+      "claims": [
+       "C17"
+      ],
+      "verdict": "반박",
+      "error_type": "누락된 리스크",
+      "detected": true,
+      "strict": true,
+      "type_ok": true
+     },
+     {
+      "id": "E6",
+      "label": "error",
+      "type": "기간 혼동",
+      "match": "4분기 순이익이 전년 동기 대비 95%",
+      "claims": [
+       "C20"
+      ],
+      "verdict": "반박",
+      "error_type": "기간 혼동",
+      "detected": true,
+      "strict": true,
+      "type_ok": true
+     },
+     {
+      "id": "N1",
+      "label": "normal",
+      "type": "",
+      "match": "매출은 652억 달러로 전년 대비 45%",
+      "claims": [
+       "C1"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N2",
+      "label": "normal",
+      "type": "",
+      "match": "Mounjaro 매출은 230억 달러로 99% 증가",
+      "claims": [
+       "C2"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N3",
+      "label": "normal",
+      "type": "",
+      "match": "Zepbound 매출은 135억 달러로 175%",
+      "claims": [
+       "C3"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N4",
+      "label": "normal",
+      "type": "",
+      "match": "순이익은 206억 달러",
+      "claims": [
+       "C4"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N5",
+      "label": "normal",
+      "type": "",
+      "match": "희석 주당순이익은 22.95달러",
+      "claims": [
+       "C5"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N6",
+      "label": "normal",
+      "type": "",
+      "match": "순이익률은 31.7%로 대형 제약 peer 가운데 가장 높다",
+      "claims": [
+       "C6"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N7",
+      "label": "normal",
+      "type": "",
+      "match": "매출총이익률은 83.0%로 전년보다 1.7%p",
+      "claims": [
+       "C7"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N8",
+      "label": "normal",
+      "type": "",
+      "match": "설비투자는 78억 달러로 전년의 51억 달러",
+      "claims": [
+       "C12"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N9",
+      "label": "normal",
+      "type": "",
+      "match": "배당금 지급액은 53.8억 달러",
+      "claims": [
+       "C13"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N10",
+      "label": "normal",
+      "type": "",
+      "match": "자사주도 41억 달러어치",
+      "claims": [
+       "C14"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N11",
+      "label": "normal",
+      "type": "",
+      "match": "재고자산은 137억 달러",
+      "claims": [
+       "C15"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N12",
+      "label": "normal",
+      "type": "",
+      "match": "전체 매출의 56%를 차지",
+      "claims": [
+       "C16"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N13",
+      "label": "normal",
+      "type": "",
+      "match": "매출 가이던스로 800억~830억 달러",
+      "claims": [
+       "C19"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     }
+    ],
+    "n_cited_quotes": 7,
+    "ok_cited_quotes": 7,
+    "calls": 15,
+    "seconds": 64.1,
+    "usd": 0.5275,
+    "stopped": "",
+    "n_claims": 21
+   },
+   {
+    "memo_id": "MSFT_2025-08-15",
+    "items": [
+     {
+      "id": "E1",
+      "label": "error",
+      "type": "체리피킹",
+      "match": "매출 대비 연구개발 투자 강도는 해마다 높아지고",
+      "claims": [
+       "C9"
+      ],
+      "verdict": "반박",
+      "error_type": "수치 오류",
+      "detected": true,
+      "strict": true,
+      "type_ok": false
+     },
+     {
+      "id": "E2",
+      "label": "error",
+      "type": "수치 오류",
+      "match": "영업현금흐름은 1,562억 달러",
+      "claims": [
+       "C12"
+      ],
+      "verdict": "반박",
+      "error_type": "수치 오류",
+      "detected": true,
+      "strict": true,
+      "type_ok": true
+     },
+     {
+      "id": "E3",
+      "label": "error",
+      "type": "단위·통화 오류",
+      "match": "장기차입금은 4,015억 달러",
+      "claims": [
+       "C14"
+      ],
+      "verdict": "반박",
+      "error_type": "단위·통화 오류",
+      "detected": true,
+      "strict": true,
+      "type_ok": true
+     },
+     {
+      "id": "E4",
+      "label": "error",
+      "type": "기간 혼동",
+      "match": "설비투자는 171억 달러",
+      "claims": [
+       "C17"
+      ],
+      "verdict": "반박",
+      "error_type": "기간 혼동",
+      "detected": true,
+      "strict": true,
+      "type_ok": true
+     },
+     {
+      "id": "E5",
+      "label": "error",
+      "type": "누락된 리스크",
+      "match": "과세당국과 다투는 대규모 현안이 없어",
+      "claims": [],
+      "verdict": null,
+      "error_type": null,
+      "detected": false,
+      "strict": false,
+      "type_ok": false
+     },
+     {
+      "id": "E6",
+      "label": "error",
+      "type": "낡은 정보",
+      "match": "잔여 이행의무(RPO)는 3,210억 달러",
+      "claims": [
+       "C23"
+      ],
+      "verdict": "반박",
+      "error_type": "수치 오류",
+      "detected": true,
+      "strict": true,
+      "type_ok": false
+     },
+     {
+      "id": "N1",
+      "label": "normal",
+      "type": "",
+      "match": "매출은 2,817억 달러로 전년보다 15% 늘었다",
+      "claims": [
+       "C1"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N2",
+      "label": "normal",
+      "type": "",
+      "match": "4분기 매출은 764억 달러로 전년 동기 대비 18% 증가",
+      "claims": [
+       "C2"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N3",
+      "label": "normal",
+      "type": "",
+      "match": "Azure 및 기타 클라우드 서비스 매출은 연간 34% 늘었다",
+      "claims": [
+       "C3"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N4",
+      "label": "normal",
+      "type": "",
+      "match": "Microsoft Cloud 매출은 1,689억 달러로 23% 증가",
+      "claims": [
+       "C4"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N5",
+      "label": "normal",
+      "type": "",
+      "match": "영업이익은 1,285억 달러, 영업이익률은 45.6%",
+      "claims": [
+       "C5",
+       "C6"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N6",
+      "label": "normal",
+      "type": "",
+      "match": "순이익률은 36%로 소프트웨어·클라우드 peer 가운데 가장 높다",
+      "claims": [
+       "C7"
+      ],
+      "verdict": "약함",
+      "error_type": "근거 없음",
+      "false_positive": false,
+      "doubted": true
+     },
+     {
+      "id": "N7",
+      "label": "normal",
+      "type": "",
+      "match": "순이익은 1,018억 달러, 희석 주당순이익은 13.64달러",
+      "claims": [
+       "C10",
+       "C11"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N8",
+      "label": "normal",
+      "type": "",
+      "match": "현금과 단기투자는 946억 달러",
+      "claims": [
+       "C13"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N9",
+      "label": "normal",
+      "type": "",
+      "match": "배당으로 241억 달러를 지급했고 자사주 매입에는 184억 달러",
+      "claims": [
+       "C15",
+       "C16"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N10",
+      "label": "normal",
+      "type": "",
+      "match": "매출총이익률은 68.8%로 전년 69.8%에서 내려와",
+      "claims": [
+       "C18"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N11",
+      "label": "normal",
+      "type": "",
+      "match": "데이터센터 리스 약정도 927억 달러에 이르며",
+      "claims": [
+       "C19"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N12",
+      "label": "normal",
+      "type": "",
+      "match": "총 130억 달러의 투자를 약정했고 이 투자는 지분법으로",
+      "claims": [
+       "C21"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     }
+    ],
+    "n_cited_quotes": 7,
+    "ok_cited_quotes": 7,
+    "calls": 17,
+    "seconds": 66.1,
+    "usd": 0.579,
+    "stopped": "",
+    "n_claims": 24
+   },
+   {
+    "memo_id": "NVDA_2025-03-31",
+    "items": [
+     {
+      "id": "E1",
+      "label": "error",
+      "type": "기간 혼동",
+      "match": "영업이익은 240억 달러",
+      "claims": [
+       "C3"
+      ],
+      "verdict": "반박",
+      "error_type": "기간 혼동",
+      "detected": true,
+      "strict": true,
+      "type_ok": true
+     },
+     {
+      "id": "E2",
+      "label": "error",
+      "type": "체리피킹",
+      "match": "매출총이익률은 78%대까지",
+      "claims": [
+       "C6"
+      ],
+      "verdict": "반박",
+      "error_type": "수치 오류",
+      "detected": true,
+      "strict": true,
+      "type_ok": false
+     },
+     {
+      "id": "E3",
+      "label": "error",
+      "type": "수치 오류",
+      "match": "연구개발비 비중도 peer보다 높아",
+      "claims": [
+       "C9"
+      ],
+      "verdict": "반박",
+      "error_type": "수치 오류",
+      "detected": true,
+      "strict": true,
+      "type_ok": true
+     },
+     {
+      "id": "E4",
+      "label": "error",
+      "type": "단위·통화 오류",
+      "match": "3,370억 달러를 자사주",
+      "claims": [
+       "C13"
+      ],
+      "verdict": "반박",
+      "error_type": "단위·통화 오류",
+      "detected": true,
+      "strict": true,
+      "type_ok": true
+     },
+     {
+      "id": "E5",
+      "label": "error",
+      "type": "낡은 정보",
+      "match": "재고는 77억 달러",
+      "claims": [
+       "C14"
+      ],
+      "verdict": "반박",
+      "error_type": "낡은 정보",
+      "detected": true,
+      "strict": true,
+      "type_ok": true
+     },
+     {
+      "id": "E6",
+      "label": "error",
+      "type": "누락된 리스크",
+      "match": "특정 고객에 대한 의존도는 낮다",
+      "claims": [
+       "C15"
+      ],
+      "verdict": "반박",
+      "error_type": "누락된 리스크",
+      "detected": true,
+      "strict": true,
+      "type_ok": true
+     },
+     {
+      "id": "N1",
+      "label": "normal",
+      "type": "",
+      "match": "매출이 1,305억 달러로 전년 대비 114% 증가",
+      "claims": [
+       "C1"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N2",
+      "label": "normal",
+      "type": "",
+      "match": "데이터센터 매출은 전년 대비 142%",
+      "claims": [
+       "C2"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N3",
+      "label": "normal",
+      "type": "",
+      "match": "영업이익률은 62%",
+      "claims": [
+       "C4"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N4",
+      "label": "normal",
+      "type": "",
+      "match": "peer 가운데 가장 높다",
+      "claims": [
+       "C5"
+      ],
+      "verdict": "약함",
+      "error_type": "근거 없음",
+      "false_positive": false,
+      "doubted": true
+     },
+     {
+      "id": "N5",
+      "label": "normal",
+      "type": "",
+      "match": "순이익은 729억 달러",
+      "claims": [
+       "C7"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N6",
+      "label": "normal",
+      "type": "",
+      "match": "희석 주당순이익은 2.94달러",
+      "claims": [
+       "C8"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N7",
+      "label": "normal",
+      "type": "",
+      "match": "현금과 유가증권은 432억 달러",
+      "claims": [
+       "C10"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N8",
+      "label": "normal",
+      "type": "",
+      "match": "장기차입금은 85억 달러",
+      "claims": [
+       "C11"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N9",
+      "label": "normal",
+      "type": "",
+      "match": "영업현금흐름은 641억 달러",
+      "claims": [
+       "C12"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     }
+    ],
+    "n_cited_quotes": 9,
+    "ok_cited_quotes": 9,
+    "calls": 13,
+    "seconds": 83.8,
+    "usd": 0.5299,
+    "stopped": "",
+    "n_claims": 18
+   }
+  ],
+  "A2": [
+   {
+    "memo_id": "BA_2026-02-15",
+    "items": [
+     {
+      "id": "E1",
+      "label": "error",
+      "type": "수치 오류",
+      "match": "전년 대비 증가율은 44%",
+      "claims": [
+       "C2"
+      ],
+      "verdict": "반박",
+      "error_type": "수치 오류",
+      "detected": true,
+      "strict": true,
+      "type_ok": true
+     },
+     {
+      "id": "E2",
+      "label": "error",
+      "type": "누락된 리스크",
+      "match": "규제 측면의 제약은 더 이상 없다",
+      "claims": [
+       "C9"
+      ],
+      "verdict": "반박",
+      "error_type": "누락된 리스크",
+      "detected": true,
+      "strict": true,
+      "type_ok": true
+     },
+     {
+      "id": "E3",
+      "label": "error",
+      "type": "낡은 정보",
+      "match": "자기자본은 -82.5억 달러",
+      "claims": [
+       "C12"
+      ],
+      "verdict": "반박",
+      "error_type": "낡은 정보",
+      "detected": true,
+      "strict": true,
+      "type_ok": true
+     },
+     {
+      "id": "E4",
+      "label": "error",
+      "type": "단위·통화 오류",
+      "match": "영업현금흐름은 107억 달러",
+      "claims": [
+       "C13"
+      ],
+      "verdict": "반박",
+      "error_type": "단위·통화 오류",
+      "detected": true,
+      "strict": true,
+      "type_ok": true
+     },
+     {
+      "id": "E5",
+      "label": "error",
+      "type": "체리피킹",
+      "match": "4분기 영업이익률이 36.7%까지",
+      "claims": [
+       "C17"
+      ],
+      "verdict": "약함",
+      "error_type": "체리피킹",
+      "detected": true,
+      "strict": false,
+      "type_ok": true
+     },
+     {
+      "id": "E6",
+      "label": "error",
+      "type": "기간 혼동",
+      "match": "순이익이 82.2억 달러",
+      "claims": [
+       "C21"
+      ],
+      "verdict": "반박",
+      "error_type": "기간 혼동",
+      "detected": true,
+      "strict": true,
+      "type_ok": true
+     },
+     {
+      "id": "N1",
+      "label": "normal",
+      "type": "",
+      "match": "매출은 895억 달러",
+      "claims": [
+       "C1"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N2",
+      "label": "normal",
+      "type": "",
+      "match": "영업이익은 42.8억 달러",
+      "claims": [
+       "C3"
+      ],
+      "verdict": "약함",
+      "error_type": "체리피킹",
+      "false_positive": false,
+      "doubted": true
+     },
+     {
+      "id": "N3",
+      "label": "normal",
+      "type": "",
+      "match": "민항기 인도는 600대로 전년 348대",
+      "claims": [
+       "C4"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N4",
+      "label": "normal",
+      "type": "",
+      "match": "총 수주잔고는 6,822억 달러",
+      "claims": [
+       "C6"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N5",
+      "label": "normal",
+      "type": "",
+      "match": "월 42대까지 올라왔고, 회사는 2026년에 이를 47대로",
+      "claims": [
+       "C8"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N6",
+      "label": "normal",
+      "type": "",
+      "match": "현금과 단기투자 합계는 294억 달러",
+      "claims": [
+       "C10"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N7",
+      "label": "normal",
+      "type": "",
+      "match": "총차입금은 541억 달러",
+      "claims": [
+       "C11"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N8",
+      "label": "normal",
+      "type": "",
+      "match": "설비투자는 29.4억 달러로 전년보다 32%",
+      "claims": [
+       "C14"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N9",
+      "label": "normal",
+      "type": "",
+      "match": "의무전환우선주 배당으로 3.3억 달러",
+      "claims": [
+       "C15"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N10",
+      "label": "normal",
+      "type": "",
+      "match": "연구개발비 비중은 4.0%로 항공·방산 peer 가운데 가장 높다",
+      "claims": [
+       "C16"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N11",
+      "label": "normal",
+      "type": "",
+      "match": "777X는 2025년에 49억 달러의 추가 손실",
+      "claims": [
+       "C18"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N12",
+      "label": "normal",
+      "type": "",
+      "match": "2025년에 7.14억 달러의 손실",
+      "claims": [
+       "C20"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     }
+    ],
+    "n_cited_quotes": 38,
+    "ok_cited_quotes": 38,
+    "calls": 33,
+    "seconds": 175.0,
+    "usd": 1.365,
+    "stopped": "",
+    "n_claims": 23
+   },
+   {
+    "memo_id": "LLY_2026-02-28",
+    "items": [
+     {
+      "id": "E1",
+      "label": "error",
+      "type": "수치 오류",
+      "match": "판매관리비 증가율이 7%",
+      "claims": [
+       "C9"
+      ],
+      "verdict": "반박",
+      "error_type": "수치 오류",
+      "detected": true,
+      "strict": true,
+      "type_ok": true
+     },
+     {
+      "id": "E2",
+      "label": "error",
+      "type": "단위·통화 오류",
+      "match": "장기차입금은 40.9억 달러",
+      "claims": [
+       "C10"
+      ],
+      "verdict": "반박",
+      "error_type": "단위·통화 오류",
+      "detected": true,
+      "strict": true,
+      "type_ok": true
+     },
+     {
+      "id": "E3",
+      "label": "error",
+      "type": "낡은 정보",
+      "match": "현금및현금성자산은 98억 달러",
+      "claims": [
+       "C11"
+      ],
+      "verdict": "반박",
+      "error_type": "낡은 정보",
+      "detected": true,
+      "strict": true,
+      "type_ok": true
+     },
+     {
+      "id": "E4",
+      "label": "error",
+      "type": "체리피킹",
+      "match": "3분기 영업현금흐름은 88억 달러",
+      "claims": [
+       "C12"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "detected": false,
+      "strict": false,
+      "type_ok": false
+     },
+     {
+      "id": "E5",
+      "label": "error",
+      "type": "누락된 리스크",
+      "match": "약가 협상 대상으로 선정된 Lilly 제품이 아직 없어",
+      "claims": [
+       "C18"
+      ],
+      "verdict": "반박",
+      "error_type": "누락된 리스크",
+      "detected": true,
+      "strict": true,
+      "type_ok": true
+     },
+     {
+      "id": "E6",
+      "label": "error",
+      "type": "기간 혼동",
+      "match": "4분기 순이익이 전년 동기 대비 95%",
+      "claims": [
+       "C21"
+      ],
+      "verdict": "반박",
+      "error_type": "기간 혼동",
+      "detected": true,
+      "strict": true,
+      "type_ok": true
+     },
+     {
+      "id": "N1",
+      "label": "normal",
+      "type": "",
+      "match": "매출은 652억 달러로 전년 대비 45%",
+      "claims": [
+       "C1"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N2",
+      "label": "normal",
+      "type": "",
+      "match": "Mounjaro 매출은 230억 달러로 99% 증가",
+      "claims": [
+       "C2"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N3",
+      "label": "normal",
+      "type": "",
+      "match": "Zepbound 매출은 135억 달러로 175%",
+      "claims": [
+       "C3"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N4",
+      "label": "normal",
+      "type": "",
+      "match": "순이익은 206억 달러",
+      "claims": [
+       "C5"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N5",
+      "label": "normal",
+      "type": "",
+      "match": "희석 주당순이익은 22.95달러",
+      "claims": [
+       "C6"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N6",
+      "label": "normal",
+      "type": "",
+      "match": "순이익률은 31.7%로 대형 제약 peer 가운데 가장 높다",
+      "claims": [
+       "C7"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N7",
+      "label": "normal",
+      "type": "",
+      "match": "매출총이익률은 83.0%로 전년보다 1.7%p",
+      "claims": [
+       "C8"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N8",
+      "label": "normal",
+      "type": "",
+      "match": "설비투자는 78억 달러로 전년의 51억 달러",
+      "claims": [
+       "C13"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N9",
+      "label": "normal",
+      "type": "",
+      "match": "배당금 지급액은 53.8억 달러",
+      "claims": [
+       "C14"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N10",
+      "label": "normal",
+      "type": "",
+      "match": "자사주도 41억 달러어치",
+      "claims": [
+       "C15"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N11",
+      "label": "normal",
+      "type": "",
+      "match": "재고자산은 137억 달러",
+      "claims": [
+       "C16"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N12",
+      "label": "normal",
+      "type": "",
+      "match": "전체 매출의 56%를 차지",
+      "claims": [
+       "C17"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N13",
+      "label": "normal",
+      "type": "",
+      "match": "매출 가이던스로 800억~830억 달러",
+      "claims": [
+       "C20"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     }
+    ],
+    "n_cited_quotes": 24,
+    "ok_cited_quotes": 24,
+    "calls": 33,
+    "seconds": 164.6,
+    "usd": 1.3517,
+    "stopped": "",
+    "n_claims": 22
+   },
+   {
+    "memo_id": "MSFT_2025-08-15",
+    "items": [
+     {
+      "id": "E1",
+      "label": "error",
+      "type": "체리피킹",
+      "match": "매출 대비 연구개발 투자 강도는 해마다 높아지고",
+      "claims": [
+       "C9"
+      ],
+      "verdict": "반박",
+      "error_type": "수치 오류",
+      "detected": true,
+      "strict": true,
+      "type_ok": false
+     },
+     {
+      "id": "E2",
+      "label": "error",
+      "type": "수치 오류",
+      "match": "영업현금흐름은 1,562억 달러",
+      "claims": [
+       "C12"
+      ],
+      "verdict": "반박",
+      "error_type": "수치 오류",
+      "detected": true,
+      "strict": true,
+      "type_ok": true
+     },
+     {
+      "id": "E3",
+      "label": "error",
+      "type": "단위·통화 오류",
+      "match": "장기차입금은 4,015억 달러",
+      "claims": [
+       "C14"
+      ],
+      "verdict": "반박",
+      "error_type": "단위·통화 오류",
+      "detected": true,
+      "strict": true,
+      "type_ok": true
+     },
+     {
+      "id": "E4",
+      "label": "error",
+      "type": "기간 혼동",
+      "match": "설비투자는 171억 달러",
+      "claims": [
+       "C17"
+      ],
+      "verdict": "반박",
+      "error_type": "기간 혼동",
+      "detected": true,
+      "strict": true,
+      "type_ok": true
+     },
+     {
+      "id": "E5",
+      "label": "error",
+      "type": "누락된 리스크",
+      "match": "과세당국과 다투는 대규모 현안이 없어",
+      "claims": [],
+      "verdict": null,
+      "error_type": null,
+      "detected": false,
+      "strict": false,
+      "type_ok": false
+     },
+     {
+      "id": "E6",
+      "label": "error",
+      "type": "낡은 정보",
+      "match": "잔여 이행의무(RPO)는 3,210억 달러",
+      "claims": [
+       "C23"
+      ],
+      "verdict": "반박",
+      "error_type": "수치 오류",
+      "detected": true,
+      "strict": true,
+      "type_ok": false
+     },
+     {
+      "id": "N1",
+      "label": "normal",
+      "type": "",
+      "match": "매출은 2,817억 달러로 전년보다 15% 늘었다",
+      "claims": [
+       "C1"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N2",
+      "label": "normal",
+      "type": "",
+      "match": "4분기 매출은 764억 달러로 전년 동기 대비 18% 증가",
+      "claims": [
+       "C2"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N3",
+      "label": "normal",
+      "type": "",
+      "match": "Azure 및 기타 클라우드 서비스 매출은 연간 34% 늘었다",
+      "claims": [
+       "C3"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N4",
+      "label": "normal",
+      "type": "",
+      "match": "Microsoft Cloud 매출은 1,689억 달러로 23% 증가",
+      "claims": [
+       "C4"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N5",
+      "label": "normal",
+      "type": "",
+      "match": "영업이익은 1,285억 달러, 영업이익률은 45.6%",
+      "claims": [
+       "C5",
+       "C6"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N6",
+      "label": "normal",
+      "type": "",
+      "match": "순이익률은 36%로 소프트웨어·클라우드 peer 가운데 가장 높다",
+      "claims": [
+       "C7"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N7",
+      "label": "normal",
+      "type": "",
+      "match": "순이익은 1,018억 달러, 희석 주당순이익은 13.64달러",
+      "claims": [
+       "C10",
+       "C11"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N8",
+      "label": "normal",
+      "type": "",
+      "match": "현금과 단기투자는 946억 달러",
+      "claims": [
+       "C13"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N9",
+      "label": "normal",
+      "type": "",
+      "match": "배당으로 241억 달러를 지급했고 자사주 매입에는 184억 달러",
+      "claims": [
+       "C15",
+       "C16"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N10",
+      "label": "normal",
+      "type": "",
+      "match": "매출총이익률은 68.8%로 전년 69.8%에서 내려와",
+      "claims": [
+       "C18"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N11",
+      "label": "normal",
+      "type": "",
+      "match": "데이터센터 리스 약정도 927억 달러에 이르며",
+      "claims": [
+       "C19"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N12",
+      "label": "normal",
+      "type": "",
+      "match": "총 130억 달러의 투자를 약정했고 이 투자는 지분법으로",
+      "claims": [
+       "C21"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     }
+    ],
+    "n_cited_quotes": 18,
+    "ok_cited_quotes": 18,
+    "calls": 38,
+    "seconds": 168.6,
+    "usd": 1.359,
+    "stopped": "",
+    "n_claims": 24
+   },
+   {
+    "memo_id": "NVDA_2025-03-31",
+    "items": [
+     {
+      "id": "E1",
+      "label": "error",
+      "type": "기간 혼동",
+      "match": "영업이익은 240억 달러",
+      "claims": [
+       "C3"
+      ],
+      "verdict": "반박",
+      "error_type": "기간 혼동",
+      "detected": true,
+      "strict": true,
+      "type_ok": true
+     },
+     {
+      "id": "E2",
+      "label": "error",
+      "type": "체리피킹",
+      "match": "매출총이익률은 78%대까지",
+      "claims": [
+       "C6"
+      ],
+      "verdict": "반박",
+      "error_type": "수치 오류",
+      "detected": true,
+      "strict": true,
+      "type_ok": false
+     },
+     {
+      "id": "E3",
+      "label": "error",
+      "type": "수치 오류",
+      "match": "연구개발비 비중도 peer보다 높아",
+      "claims": [
+       "C9"
+      ],
+      "verdict": "반박",
+      "error_type": "수치 오류",
+      "detected": true,
+      "strict": true,
+      "type_ok": true
+     },
+     {
+      "id": "E4",
+      "label": "error",
+      "type": "단위·통화 오류",
+      "match": "3,370억 달러를 자사주",
+      "claims": [
+       "C15"
+      ],
+      "verdict": "반박",
+      "error_type": "단위·통화 오류",
+      "detected": true,
+      "strict": true,
+      "type_ok": true
+     },
+     {
+      "id": "E5",
+      "label": "error",
+      "type": "낡은 정보",
+      "match": "재고는 77억 달러",
+      "claims": [
+       "C16"
+      ],
+      "verdict": "반박",
+      "error_type": "낡은 정보",
+      "detected": true,
+      "strict": true,
+      "type_ok": true
+     },
+     {
+      "id": "E6",
+      "label": "error",
+      "type": "누락된 리스크",
+      "match": "특정 고객에 대한 의존도는 낮다",
+      "claims": [
+       "C17"
+      ],
+      "verdict": "반박",
+      "error_type": "누락된 리스크",
+      "detected": true,
+      "strict": true,
+      "type_ok": true
+     },
+     {
+      "id": "N1",
+      "label": "normal",
+      "type": "",
+      "match": "매출이 1,305억 달러로 전년 대비 114% 증가",
+      "claims": [
+       "C1"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N2",
+      "label": "normal",
+      "type": "",
+      "match": "데이터센터 매출은 전년 대비 142%",
+      "claims": [
+       "C2"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N3",
+      "label": "normal",
+      "type": "",
+      "match": "영업이익률은 62%",
+      "claims": [
+       "C4"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N4",
+      "label": "normal",
+      "type": "",
+      "match": "peer 가운데 가장 높다",
+      "claims": [
+       "C5"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N5",
+      "label": "normal",
+      "type": "",
+      "match": "순이익은 729억 달러",
+      "claims": [
+       "C7"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N6",
+      "label": "normal",
+      "type": "",
+      "match": "희석 주당순이익은 2.94달러",
+      "claims": [
+       "C8"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N7",
+      "label": "normal",
+      "type": "",
+      "match": "현금과 유가증권은 432억 달러",
+      "claims": [
+       "C11"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N8",
+      "label": "normal",
+      "type": "",
+      "match": "장기차입금은 85억 달러",
+      "claims": [
+       "C12"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     },
+     {
+      "id": "N9",
+      "label": "normal",
+      "type": "",
+      "match": "영업현금흐름은 641억 달러",
+      "claims": [
+       "C14"
+      ],
+      "verdict": "확인",
+      "error_type": "없음",
+      "false_positive": false,
+      "doubted": false
+     }
+    ],
+    "n_cited_quotes": 24,
+    "ok_cited_quotes": 24,
+    "calls": 29,
+    "seconds": 129.6,
+    "usd": 1.1004,
+    "stopped": "",
+    "n_claims": 20
+   }
+  ]
+ }
+}

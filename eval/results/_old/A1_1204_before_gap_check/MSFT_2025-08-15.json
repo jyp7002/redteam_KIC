@@ -1,0 +1,2691 @@
+{
+ "system": "A1",
+ "memo_id": "MSFT_2025-08-15",
+ "ticker": "MSFT",
+ "as_of": "2025-08-15",
+ "split": "dev",
+ "finished_at": "2026-12-04T15:49:06",
+ "flags": [
+  {
+   "id": "C1",
+   "text": "Microsoft의 FY2025(2025년 6월 종료) 매출은 2,817억 달러로 전년보다 15% 늘었다.",
+   "span": [
+    213,
+    260
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C1.V1",
+    "C1.V2",
+    "C1.V3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C2",
+   "text": "Microsoft의 FY2025 4분기 매출은 764억 달러로 전년 동기 대비 18% 증가했다.",
+   "span": [
+    270,
+    311
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C2.V1",
+    "C2.V2",
+    "C2.V3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C3",
+   "text": "Microsoft의 Azure 및 기타 클라우드 서비스 매출은 FY2025에 연간 34% 늘었다.",
+   "span": [
+    331,
+    365
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C3.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C4",
+   "text": "Microsoft Cloud 매출은 FY2025에 1,689억 달러로 23% 증가했다.",
+   "span": [
+    374,
+    413
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C4.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C5",
+   "text": "Microsoft의 FY2025 영업이익은 1,285억 달러다.",
+   "span": [
+    436,
+    458
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C5.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C6",
+   "text": "Microsoft의 FY2025 영업이익률은 45.6%다.",
+   "span": [
+    460,
+    473
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C6.V1",
+    "C6.V2",
+    "C6.V3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C7",
+   "text": "Microsoft의 순이익률은 36%로 소프트웨어·클라우드 peer 가운데 가장 높다.",
+   "span": [
+    475,
+    511
+   ],
+   "type": "비교",
+   "verdict": "약함",
+   "error_type": "근거 없음",
+   "cited": [
+    "C7.V1",
+    "C7.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C8",
+   "text": "Microsoft의 연구개발비는 FY2025에 325억 달러로 전년보다 10% 늘었다.",
+   "span": [
+    513,
+    540
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C8.V1",
+    "C8.V2",
+    "C8.V3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C9",
+   "text": "Microsoft의 매출 대비 연구개발 투자 강도는 해마다 높아지고 있다.",
+   "span": [
+    542,
+    571
+   ],
+   "type": "전망",
+   "verdict": "반박",
+   "error_type": "수치 오류",
+   "cited": [
+    "C9.V1",
+    "C9.V2",
+    "C9.V3",
+    "C9.V4",
+    "C9.V5",
+    "C9.V6",
+    "C9.V9",
+    "C9.V10"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C10",
+   "text": "Microsoft의 FY2025 순이익은 1,018억 달러다.",
+   "span": [
+    594,
+    615
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C10.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C11",
+   "text": "Microsoft의 FY2025 희석 주당순이익은 13.64달러다.",
+   "span": [
+    617,
+    635
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C11.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C12",
+   "text": "Microsoft의 FY2025 영업현금흐름은 1,562억 달러다.",
+   "span": [
+    637,
+    661
+   ],
+   "type": "수치",
+   "verdict": "반박",
+   "error_type": "수치 오류",
+   "cited": [
+    "C12.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C13",
+   "text": "Microsoft의 FY2025 말 현금과 단기투자는 946억 달러다.",
+   "span": [
+    694,
+    721
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C13.V1",
+    "C13.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C14",
+   "text": "Microsoft의 FY2025 말 장기차입금은 4,015억 달러다.",
+   "span": [
+    729,
+    746
+   ],
+   "type": "수치",
+   "verdict": "반박",
+   "error_type": "단위·통화 오류",
+   "cited": [
+    "C14.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C15",
+   "text": "Microsoft는 FY2025에 배당으로 241억 달러를 지급했다.",
+   "span": [
+    785,
+    811
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C15.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C16",
+   "text": "Microsoft는 FY2025에 자사주 매입으로 184억 달러를 썼다.",
+   "span": [
+    812,
+    832
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C16.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C17",
+   "text": "Microsoft의 FY2025 설비투자는 171억 달러다.",
+   "span": [
+    897,
+    918
+   ],
+   "type": "수치",
+   "verdict": "반박",
+   "error_type": "기간 혼동",
+   "cited": [
+    "C17.V1",
+    "C17.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C18",
+   "text": "Microsoft의 FY2025 매출총이익률은 68.8%로 전년 69.8%에서 하락했다.",
+   "span": [
+    948,
+    977
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C18.V1",
+    "C18.V2",
+    "C18.V3",
+    "C18.V4",
+    "C18.V5",
+    "C18.V6"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C19",
+   "text": "Microsoft의 아직 개시되지 않은 데이터센터 리스 약정은 927억 달러에 이른다.",
+   "span": [
+    1003,
+    1039
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C19.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C20",
+   "text": "데이터센터 리스는 FY2026부터 FY2031 사이에 차례로 개시된다.",
+   "span": [
+    1041,
+    1075
+   ],
+   "type": "전망",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C20.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C21",
+   "text": "Microsoft는 OpenAI에 총 130억 달러의 투자를 약정했다.",
+   "span": [
+    1077,
+    1109
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C21.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C22",
+   "text": "OpenAI 투자는 지분법으로 회계처리한다.",
+   "span": [
+    1110,
+    1128
+   ],
+   "type": "서술",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C22.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C23",
+   "text": "FY2025 말 기준 잔여 이행의무(RPO)는 3,210억 달러다.",
+   "span": [
+    1255,
+    1279
+   ],
+   "type": "수치",
+   "verdict": "반박",
+   "error_type": "수치 오류",
+   "cited": [
+    "C23.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C24",
+   "text": "Copilot 유료 전환이 본격화되면 FY2026에도 두 자릿수 매출 성장이 이어질 것으로 예상된다.",
+   "span": [
+    1299,
+    1354
+   ],
+   "type": "전망",
+   "verdict": "검증 불가",
+   "error_type": "없음",
+   "cited": [],
+   "round": 0
+  }
+ ],
+ "usage": {
+  "calls": 17,
+  "max_calls": 60,
+  "seconds": 66.1,
+  "max_seconds": 600.0,
+  "usd": 0.579,
+  "max_usd": 3.0,
+  "tokens": {
+   "in": 68,
+   "out": 22252,
+   "cache_read": 85308,
+   "cache_write": 102787
+  },
+  "stopped": "",
+  "by_role": {
+   "extract": {
+    "calls": 1,
+    "usd": 0.0012,
+    "in": 4,
+    "out": 2266,
+    "cache_read": 3406,
+    "cache_write": 0
+   },
+   "planner": {
+    "calls": 1,
+    "usd": 0.04,
+    "in": 4,
+    "out": 3049,
+    "cache_read": 0,
+    "cache_write": 3794
+   },
+   "verifier": {
+    "calls": 12,
+    "usd": 0.3125,
+    "in": 48,
+    "out": 11075,
+    "cache_read": 81902,
+    "cache_write": 77371
+   },
+   "judge": {
+    "calls": 3,
+    "usd": 0.2254,
+    "in": 12,
+    "out": 5862,
+    "cache_read": 0,
+    "cache_write": 21622
+   }
+  }
+ },
+ "status": "done",
+ "run_id": "R20261204-154800-799e",
+ "state": {
+  "run_id": "R20261204-154800-799e",
+  "mode": "verify_only",
+  "ticker": "MSFT",
+  "as_of": "2025-08-15",
+  "memo": {
+   "title": "Microsoft(MSFT) 비중 유지 검토 메모",
+   "text": "# Microsoft(MSFT) 비중 유지 검토 메모\n\n작성 기준일: 2025년 8월 15일 · 해외주식운용 · 합성 메모 (데모·평가용, 실제 투자 의견이 아님)\n\n## 1. 투자 포인트\n\nMicrosoft는 클라우드와 AI 수요를 바탕으로 외형 성장을 이어가고 있다. 이번 검토에서는 7월 말 공시된 연간 실적과 사업보고서(10-K)를 기준으로 현재 비중이 적정한지 점검했다. FY2025(2025년 6월 종료) 매출은 2,817억 달러로 전년보다 15% 늘었다. 마지막 분기인 FY2025 4분기 매출은 764억 달러로 전년 동기 대비 18% 증가했다. 성장을 이끈 것은 Azure다. Azure 및 기타 클라우드 서비스 매출은 연간 34% 늘었다. 이를 포함한 Microsoft Cloud 매출은 1,689억 달러로 23% 증가했다.\n\n수익성도 높은 수준을 지키고 있다. FY2025 영업이익은 1,285억 달러, 영업이익률은 45.6%다. 순이익률은 36%로 소프트웨어·클라우드 peer 가운데 가장 높다. 연구개발비는 325억 달러로 전년보다 10% 늘어, 매출 대비 연구개발 투자 강도는 해마다 높아지고 있다.\n\n## 2. 재무 건전성과 주주환원\n\nFY2025 순이익은 1,018억 달러, 희석 주당순이익은 13.64달러다. FY2025 영업현금흐름은 1,562억 달러에 달해 투자와 주주환원을 함께 감당할 체력을 보여 준다. FY2025 말 현금과 단기투자는 946억 달러다. 같은 시점 장기차입금은 4,015억 달러다.\n\n주주환원은 배당과 자사주 매입 두 축으로 꾸준히 이뤄지고 있다. FY2025에 배당으로 241억 달러를 지급했고 자사주 매입에는 184억 달러를 썼다.\n\n## 3. 리스크 점검\n\n리스크 가운데 가장 큰 쟁점은 AI 인프라 투자가 수익성과 현금흐름에 주는 부담이다. FY2025 설비투자는 171억 달러로, 벌어들이는 현금에 비하면 부담이 크지 않다. 다만 매출총이익률은 68.8%로 전년 69.8%에서 내려와, 인프라 확장 비용이 마진에 반영되고 있다. 아직 개시되지 않은 데이터센터 리스 약정도 927억 달러에 이르며, 이 리스는 FY2026부터 FY2031 사이에 차례로 개시된다. OpenAI에 대해서는 총 130억 달러의 투자를 약정했고 이 투자는 지분법으로 회계처리한다.\n\n세무 측면에서는 과세당국과 다투는 대규모 현안이 없어 우발 부담은 제한적이다.\n\n클라우드 경쟁사의 가격 인하 가능성은 있으나 단기 실적에 미치는 영향은 크지 않을 것으로 판단한다.\n\n## 4. 전망\n\nFY2025 말 기준 잔여 이행의무(RPO)는 3,210억 달러로 향후 매출의 가시성을 뒷받침한다. Copilot 유료 전환이 본격화되면 FY2026에도 두 자릿수 매출 성장이 이어질 것으로 예상한다. 다만 설비투자 증가 속도와 OpenAI 관련 지분법 손익은 분기마다 확인해야 할 변수다. 현 주가에서는 실적 가시성에 비해 추가 상승 여력이 크지 않아 비중 유지가 적절하다고 본다.",
+   "sha256": "871d4b0b558b2b64c26f951e8ab0042228fd08353f4da6af4f73714ba777133f"
+  },
+  "claims": [
+   {
+    "text": "Microsoft의 FY2025(2025년 6월 종료) 매출은 2,817억 달러로 전년보다 15% 늘었다.",
+    "quote": "FY2025(2025년 6월 종료) 매출은 2,817억 달러로 전년보다 15% 늘었다",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     213,
+     260
+    ],
+    "id": "C1",
+    "plan": {
+     "check": "FY2025와 FY2024 총매출을 조회해 2,817억 달러 일치 여부를 보고, 성장률 15%를 계산한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "Revenues",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "Microsoft의 FY2025 4분기 매출은 764억 달러로 전년 동기 대비 18% 증가했다.",
+    "quote": "FY2025 4분기 매출은 764억 달러로 전년 동기 대비 18% 증가했다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     270,
+     311
+    ],
+    "id": "C2",
+    "plan": {
+     "check": "FY2025 연간 매출에서 Q1~Q3 매출을 빼 Q4 매출을 구하고 764억 달러와 대조한다. 전년 Q4와 비교해 18% 증가를 계산한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "Revenues",
+     "period": "FY2025 Q4"
+    }
+   },
+   {
+    "text": "Microsoft의 Azure 및 기타 클라우드 서비스 매출은 FY2025에 연간 34% 늘었다.",
+    "quote": "Azure 및 기타 클라우드 서비스 매출은 연간 34% 늘었다",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     331,
+     365
+    ],
+    "id": "C3",
+    "plan": {
+     "check": "10-K MD&A에서 Azure 및 기타 클라우드 서비스 성장률 34%를 찾는다. 이 수치는 XBRL 표준 항목이 아닐 수 있으므로 원문 확인 위주로 진행한다.",
+     "tools": [
+      "filing_search"
+     ],
+     "metric": "Azure and other cloud services revenue growth",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "Microsoft Cloud 매출은 FY2025에 1,689억 달러로 23% 증가했다.",
+    "quote": "Microsoft Cloud 매출은 1,689억 달러로 23% 증가했다",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     374,
+     413
+    ],
+    "id": "C4",
+    "plan": {
+     "check": "10-K에서 Microsoft Cloud 매출 금액과 증가율을 찾고, 가능하면 전년 금액으로 증가율을 계산한다.",
+     "tools": [
+      "filing_search",
+      "calc"
+     ],
+     "metric": "Microsoft Cloud revenue",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "Microsoft의 FY2025 영업이익은 1,285억 달러다.",
+    "quote": "FY2025 영업이익은 1,285억 달러",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     436,
+     458
+    ],
+    "id": "C5",
+    "plan": {
+     "check": "FY2025 영업이익을 조회해 1,285억 달러와 대조한다.",
+     "tools": [
+      "xbrl_facts"
+     ],
+     "metric": "OperatingIncomeLoss",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "Microsoft의 FY2025 영업이익률은 45.6%다.",
+    "quote": "영업이익률은 45.6%다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     460,
+     473
+    ],
+    "id": "C6",
+    "plan": {
+     "check": "영업이익을 매출로 나눠 영업이익률 45.6%를 계산하고 C1, C5의 값과 일관성을 확인한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "Operating margin",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "Microsoft의 순이익률은 36%로 소프트웨어·클라우드 peer 가운데 가장 높다.",
+    "quote": "순이익률은 36%로 소프트웨어·클라우드 peer 가운데 가장 높다",
+    "type": "비교",
+    "importance": "medium",
+    "span": [
+     475,
+     511
+    ],
+    "id": "C7",
+    "plan": {
+     "check": "MSFT 순이익과 매출로 순이익률 36%를 계산한 뒤 기본 peer의 순이익률과 비교해 순위를 확인한다. peer별 회계연도 차이를 감안한다. 순이익률 기준 '가장 높다'는 표현의 범위(peer 집합)를 점검한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc",
+      "peer_frames"
+     ],
+     "metric": "Net profit margin",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "Microsoft의 연구개발비는 FY2025에 325억 달러로 전년보다 10% 늘었다.",
+    "quote": "연구개발비는 325억 달러로 전년보다 10% 늘어",
+    "type": "수치",
+    "importance": "low",
+    "span": [
+     513,
+     540
+    ],
+    "id": "C8",
+    "plan": {
+     "check": "FY2025와 FY2024 연구개발비를 조회해 325억 달러와 증가율 10%를 계산한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "ResearchAndDevelopmentExpense",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "Microsoft의 매출 대비 연구개발 투자 강도는 해마다 높아지고 있다.",
+    "quote": "매출 대비 연구개발 투자 강도는 해마다 높아지고 있다",
+    "type": "전망",
+    "importance": "low",
+    "span": [
+     542,
+     571
+    ],
+    "id": "C9",
+    "plan": {
+     "check": "최근 여러 회계연도의 R&D/매출 비율을 계산해 해마다 상승하는지 확인한다. 전망적 표현이므로 과거 추세만 검증 가능하고 미래분은 검증 불가일 수 있다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "R&D to revenue ratio",
+     "period": "FY2023-FY2025"
+    }
+   },
+   {
+    "text": "Microsoft의 FY2025 순이익은 1,018억 달러다.",
+    "quote": "FY2025 순이익은 1,018억 달러",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     594,
+     615
+    ],
+    "id": "C10",
+    "plan": {
+     "check": "FY2025 순이익을 조회해 1,018억 달러와 대조한다.",
+     "tools": [
+      "xbrl_facts"
+     ],
+     "metric": "NetIncomeLoss",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "Microsoft의 FY2025 희석 주당순이익은 13.64달러다.",
+    "quote": "희석 주당순이익은 13.64달러다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     617,
+     635
+    ],
+    "id": "C11",
+    "plan": {
+     "check": "FY2025 희석 주당순이익을 조회해 13.64달러와 대조한다.",
+     "tools": [
+      "xbrl_facts"
+     ],
+     "metric": "EarningsPerShareDiluted",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "Microsoft의 FY2025 영업현금흐름은 1,562억 달러다.",
+    "quote": "FY2025 영업현금흐름은 1,562억 달러",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     637,
+     661
+    ],
+    "id": "C12",
+    "plan": {
+     "check": "FY2025 영업활동 현금흐름을 조회해 1,562억 달러와 대조한다.",
+     "tools": [
+      "xbrl_facts"
+     ],
+     "metric": "NetCashProvidedByOperatingActivities",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "Microsoft의 FY2025 말 현금과 단기투자는 946억 달러다.",
+    "quote": "FY2025 말 현금과 단기투자는 946억 달러다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     694,
+     721
+    ],
+    "id": "C13",
+    "plan": {
+     "check": "FY2025 말 현금및현금성자산과 단기투자 합계를 조회해 946억 달러와 대조한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "CashCashEquivalentsAndShortTermInvestments",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "Microsoft의 FY2025 말 장기차입금은 4,015억 달러다.",
+    "quote": "장기차입금은 4,015억 달러다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     729,
+     746
+    ],
+    "id": "C14",
+    "plan": {
+     "check": "FY2025 말 장기차입금 잔액을 조회해 4,015억 달러와 대조한다. 규모가 총자산 대비 지나치게 커 보이므로 단위 오류나 다른 항목(총부채·리스 등)과 혼동되지 않았는지 확인한다.",
+     "tools": [
+      "xbrl_facts",
+      "filing_search"
+     ],
+     "metric": "LongTermDebt",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "Microsoft는 FY2025에 배당으로 241억 달러를 지급했다.",
+    "quote": "FY2025에 배당으로 241억 달러를 지급했고",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     785,
+     811
+    ],
+    "id": "C15",
+    "plan": {
+     "check": "FY2025 현금흐름표의 배당 지급액을 조회해 241억 달러와 대조한다. 선언 배당과 지급 배당을 구분한다.",
+     "tools": [
+      "xbrl_facts"
+     ],
+     "metric": "PaymentsOfDividends",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "Microsoft는 FY2025에 자사주 매입으로 184억 달러를 썼다.",
+    "quote": "자사주 매입에는 184억 달러를 썼다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     812,
+     832
+    ],
+    "id": "C16",
+    "plan": {
+     "check": "FY2025 자사주 매입 현금 지출을 조회해 184억 달러와 대조한다. 세금 원천징수분 포함 여부도 확인한다.",
+     "tools": [
+      "xbrl_facts",
+      "filing_search"
+     ],
+     "metric": "PaymentsForRepurchaseOfCommonStock",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "Microsoft의 FY2025 설비투자는 171억 달러다.",
+    "quote": "FY2025 설비투자는 171억 달러로",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     897,
+     918
+    ],
+    "id": "C17",
+    "plan": {
+     "check": "FY2025 설비투자(유형자산 취득 지출)를 조회해 171억 달러와 대조한다. 금융리스 포함 여부와 현금흐름표 기준 금액을 구분한다.",
+     "tools": [
+      "xbrl_facts",
+      "filing_search",
+      "calc"
+     ],
+     "metric": "PaymentsToAcquirePropertyPlantAndEquipment",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "Microsoft의 FY2025 매출총이익률은 68.8%로 전년 69.8%에서 하락했다.",
+    "quote": "매출총이익률은 68.8%로 전년 69.8%에서 내려와",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     948,
+     977
+    ],
+    "id": "C18",
+    "plan": {
+     "check": "FY2025와 FY2024 매출총이익과 매출로 매출총이익률 68.8%와 69.8%를 계산하고 하락 여부를 확인한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "Gross margin",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "Microsoft의 아직 개시되지 않은 데이터센터 리스 약정은 927억 달러에 이른다.",
+    "quote": "아직 개시되지 않은 데이터센터 리스 약정도 927억 달러에 이르며",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     1003,
+     1039
+    ],
+    "id": "C19",
+    "plan": {
+     "check": "10-K 리스 주석에서 아직 개시되지 않은 리스 약정 금액 927억 달러를 찾아 대조한다.",
+     "tools": [
+      "filing_search"
+     ],
+     "metric": "Leases not yet commenced",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "데이터센터 리스는 FY2026부터 FY2031 사이에 차례로 개시된다.",
+    "quote": "이 리스는 FY2026부터 FY2031 사이에 차례로 개시된다",
+    "type": "전망",
+    "importance": "medium",
+    "span": [
+     1041,
+     1075
+    ],
+    "id": "C20",
+    "plan": {
+     "check": "리스 주석에서 개시 예상 시기와 리스 기간 서술을 찾아 FY2026~FY2031 표현과 대조한다. 정확한 연도 범위가 공시에 없으면 검증 불가가 될 수 있다.",
+     "tools": [
+      "filing_search"
+     ],
+     "metric": "Leases not yet commenced timing",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "Microsoft는 OpenAI에 총 130억 달러의 투자를 약정했다.",
+    "quote": "OpenAI에 대해서는 총 130억 달러의 투자를 약정했고",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     1077,
+     1109
+    ],
+    "id": "C21",
+    "plan": {
+     "check": "10-K의 OpenAI 관련 주석에서 총 약정액 130억 달러를 찾아 대조하고 전년 10-K와 비교한다.",
+     "tools": [
+      "filing_search",
+      "filing_diff"
+     ],
+     "metric": "OpenAI investment commitment",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "OpenAI 투자는 지분법으로 회계처리한다.",
+    "quote": "이 투자는 지분법으로 회계처리한다",
+    "type": "서술",
+    "importance": "medium",
+    "span": [
+     1110,
+     1128
+    ],
+    "id": "C22",
+    "plan": {
+     "check": "OpenAI 투자의 회계처리 방식(지분법 여부)을 10-K 주석에서 확인한다. 표현이 다르면 정확한 용어를 확인한다.",
+     "tools": [
+      "filing_search"
+     ],
+     "metric": "Equity method investment accounting",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "FY2025 말 기준 잔여 이행의무(RPO)는 3,210억 달러다.",
+    "quote": "잔여 이행의무(RPO)는 3,210억 달러로",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     1255,
+     1279
+    ],
+    "id": "C23",
+    "plan": {
+     "check": "10-K 수익 주석에서 잔여 이행의무 잔액을 찾아 3,210억 달러와 대조한다. 인식 시기와 구성도 확인한다.",
+     "tools": [
+      "filing_search",
+      "xbrl_facts"
+     ],
+     "metric": "RevenueRemainingPerformanceObligation",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "Copilot 유료 전환이 본격화되면 FY2026에도 두 자릿수 매출 성장이 이어질 것으로 예상된다.",
+    "quote": "Copilot 유료 전환이 본격화되면 FY2026에도 두 자릿수 매출 성장이 이어질 것으로 예상한다",
+    "type": "전망",
+    "importance": "high",
+    "span": [
+     1299,
+     1354
+    ],
+    "id": "C24",
+    "plan": {
+     "check": "Copilot 유료 전환과 FY2026 두 자릿수 성장에 대한 회사의 가이던스나 근거가 공시에 있는지 확인한다. 없으면 검증 불가로 둔다.",
+     "tools": [
+      "filing_search"
+     ],
+     "metric": "",
+     "period": "FY2026"
+    }
+   }
+  ],
+  "plan": {
+   "batches": [
+    [
+     "C12",
+     "C13",
+     "C14",
+     "C15",
+     "C16",
+     "C17"
+    ],
+    [
+     "C1",
+     "C2",
+     "C5",
+     "C6",
+     "C18"
+    ],
+    [
+     "C3",
+     "C4",
+     "C8",
+     "C9",
+     "C23",
+     "C24"
+    ],
+    [
+     "C19",
+     "C20",
+     "C21",
+     "C22"
+    ],
+    [
+     "C7",
+     "C10",
+     "C11"
+    ]
+   ],
+   "probe_risks": [
+    "OpenAI partnership losses equity method impact on other income and concentration risk",
+    "Datacenter capacity constraints and AI capital expenditure finance leases",
+    "Gross margin pressure from AI infrastructure scaling costs",
+    "Customer concentration of RPO and commercial bookings including OpenAI commitments",
+    "Regulatory and antitrust scrutiny of cloud licensing and AI",
+    "Cybersecurity incidents and Azure supply chain risks"
+   ]
+  },
+  "verifier": {
+   "C12": [
+    {
+     "claim_id": "C12",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "수치 오류",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F63580",
+       "company": "MSFT",
+       "tag": "NetCashProvidedByUsedInOperatingActivities",
+       "period": "FY2025",
+       "value": 136162000000.0,
+       "unit": "USD",
+       "display": "$136.162B",
+       "filed": "2025-07-30",
+       "source": "MSFT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+       "text": "MSFT NetCashProvidedByUsedInOperatingActivities FY2025 = $136.162B",
+       "id": "C12.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "FY2025 영업현금흐름 1,562억 달러",
+     "actual": "1,361.62억 달러",
+     "summary": "FY2025 영업활동 현금흐름은 1,361.62억 달러로 공시됐습니다. 메모의 1,562억 달러는 이보다 큽니다. 다른 기간의 값으로도 확인하지 못했습니다.",
+     "diagnosis": "메모에 적힌 값과 일치하는 기간을 연간·분기·누적·시점 전체에서 찾지 못했습니다."
+    }
+   ],
+   "C13": [
+    {
+     "claim_id": "C13",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F56152",
+       "company": "MSFT",
+       "tag": "CashAndCashEquivalentsAtCarryingValue",
+       "period": "FY2025 말",
+       "value": 30242000000.0,
+       "unit": "USD",
+       "display": "$30.242B",
+       "filed": "2025-07-30",
+       "source": "MSFT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+       "text": "MSFT CashAndCashEquivalentsAtCarryingValue FY2025 말 = $30.242B",
+       "id": "C13.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F66557",
+       "company": "MSFT",
+       "tag": "ShortTermInvestments",
+       "period": "FY2025 말",
+       "value": 64323000000.0,
+       "unit": "USD",
+       "display": "$64.323B",
+       "filed": "2025-07-30",
+       "source": "MSFT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+       "text": "MSFT ShortTermInvestments FY2025 말 = $64.323B",
+       "id": "C13.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "현금과 단기투자 946억 달러",
+     "actual": "현금 302.42억 + 단기투자 643.23억 = 945.65억 달러",
+     "summary": "FY2025 말 현금및현금성자산 302.42억 달러와 단기투자 643.23억 달러를 합하면 945.65억 달러입니다. 반올림하면 메모의 946억 달러와 일치합니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C14": [
+    {
+     "claim_id": "C14",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "단위·통화 오류",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F63241",
+       "company": "MSFT",
+       "tag": "LongTermDebtNoncurrent",
+       "period": "FY2025 말",
+       "value": 40152000000.0,
+       "unit": "USD",
+       "display": "$40.152B",
+       "filed": "2025-07-30",
+       "source": "MSFT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+       "text": "MSFT LongTermDebtNoncurrent FY2025 말 = $40.152B",
+       "id": "C14.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "장기차입금 4,015억 달러",
+     "actual": "401.52억 달러",
+     "summary": "FY2025 말 장기차입금(비유동)은 401.52억 달러입니다. 메모 값은 10배 과대입니다.",
+     "diagnosis": "메모에 적힌 값은 FY2025 말 값 $40.152B (메모 값이 10배 큼 (자릿수 오류 가능), 단위·통화 오류에 해당) 과 일치합니다."
+    }
+   ],
+   "C15": [
+    {
+     "claim_id": "C15",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F65169",
+       "company": "MSFT",
+       "tag": "PaymentsOfDividendsCommonStock",
+       "period": "FY2025",
+       "value": 24082000000.0,
+       "unit": "USD",
+       "display": "$24.082B",
+       "filed": "2025-07-30",
+       "source": "MSFT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+       "text": "MSFT PaymentsOfDividendsCommonStock FY2025 = $24.082B",
+       "id": "C15.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "배당 지급 241억 달러",
+     "actual": "240.82억 달러",
+     "summary": "FY2025 현금흐름표의 배당 지급액은 240.82억 달러입니다. 반올림하면 241억 달러와 일치합니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C16": [
+    {
+     "claim_id": "C16",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F65070",
+       "company": "MSFT",
+       "tag": "PaymentsForRepurchaseOfCommonStock",
+       "period": "FY2025",
+       "value": 18420000000.0,
+       "unit": "USD",
+       "display": "$18.420B",
+       "filed": "2025-07-30",
+       "source": "MSFT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+       "text": "MSFT PaymentsForRepurchaseOfCommonStock FY2025 = $18.420B",
+       "id": "C16.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "자사주 매입 184억 달러",
+     "actual": "184.20억 달러",
+     "summary": "FY2025 자사주 매입 현금 지출은 184.20억 달러로 메모와 일치합니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C17": [
+    {
+     "claim_id": "C17",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "기간 혼동",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F65415",
+       "company": "MSFT",
+       "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+       "period": "FY2025",
+       "value": 64551000000.0,
+       "unit": "USD",
+       "display": "$64.551B",
+       "filed": "2025-07-30",
+       "source": "MSFT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+       "text": "MSFT PaymentsToAcquirePropertyPlantAndEquipment FY2025 = $64.551B",
+       "id": "C17.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "D11",
+       "company": "MSFT",
+       "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+       "period": "MSFT capex FY2025 Q4 (누적 차이로 계산)",
+       "value": 17079000000.0,
+       "unit": "USD",
+       "display": "$17.079B",
+       "filed": "2025-07-30",
+       "source": "XBRL 누적값의 차이로 계산",
+       "url": "",
+       "derived_from": [
+        "F65415",
+        "F65411"
+       ],
+       "text": "MSFT capex FY2025 Q4 (누적 차이로 계산) = $17.079B",
+       "id": "C17.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F65370",
+       "company": "MSFT",
+       "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+       "period": "FY2022 9M YTD",
+       "value": 17015000000.0,
+       "unit": "USD",
+       "display": "$17.015B",
+       "filed": "2023-04-25",
+       "source": "MSFT 10-Q FY2023Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017023014423/msft-20230331.htm",
+       "text": "MSFT PaymentsToAcquirePropertyPlantAndEquipment FY2022 9M YTD = $17.015B",
+       "id": "C17.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "FY2025 설비투자 171억 달러",
+     "actual": "연간 645.51억 달러 (171억 달러는 4분기 단독 값)",
+     "summary": "FY2025 연간 유형자산 취득 지출은 645.51억 달러입니다. 메모의 171억 달러는 FY2025 4분기 단독 값(170.79억 달러)과 일치하므로 분기 값을 연간 값처럼 쓴 오류입니다.",
+     "diagnosis": "메모에 적힌 값은 FY2025 Q4 값 $17.079B (값이 일치, 이전 시점의 잔액이므로 낡은 정보에 해당); FY2022 9M 누적 값 $17.015B (값이 일치, 다른 기간의 값이므로 기간 혼동에 해당) 과 일치합니다."
+    }
+   ],
+   "C1": [
+    {
+     "claim_id": "C1",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K1",
+       "label": "매출 성장률",
+       "expression": "pct_change(a,b)",
+       "steps": "pct_change($281.724B,$245.122B) = 14.9322 percent",
+       "result": 14.932156,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F66106",
+         "value": 281724000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-06-30",
+         "what": "MSFT RevenueFromContractWithCustomerExcludingAssessedTax FY2025"
+        },
+        {
+         "name": "b",
+         "ref": "F66094",
+         "value": 245122000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2024-06-30",
+         "what": "MSFT RevenueFromContractWithCustomerExcludingAssessedTax FY2024"
+        }
+       ],
+       "text": "매출 성장률: pct_change($281.724B,$245.122B) = 14.9322 percent",
+       "id": "C1.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F66106",
+       "company": "MSFT",
+       "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+       "period": "FY2025",
+       "value": 281724000000.0,
+       "unit": "USD",
+       "display": "$281.724B",
+       "filed": "2025-07-30",
+       "source": "MSFT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+       "text": "MSFT RevenueFromContractWithCustomerExcludingAssessedTax FY2025 = $281.724B",
+       "id": "C1.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F66094",
+       "company": "MSFT",
+       "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+       "period": "FY2024",
+       "value": 245122000000.0,
+       "unit": "USD",
+       "display": "$245.122B",
+       "filed": "2025-07-30",
+       "source": "MSFT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+       "text": "MSFT RevenueFromContractWithCustomerExcludingAssessedTax FY2024 = $245.122B",
+       "id": "C1.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "FY2025 매출 2,817억 달러, 전년 대비 15% 증가",
+     "actual": "FY2025 281.724B, FY2024 245.122B, 증가율 14.93%",
+     "summary": "FY2025 매출은 2,817억 달러로 일치합니다. FY2024 대비 증가율은 14.93%로 반올림하면 15%입니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C2": [
+    {
+     "claim_id": "C2",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K2",
+       "label": "Q4 성장률",
+       "expression": "pct_change(a,b)",
+       "steps": "pct_change($76.441B,$64.727B) = 18.0975 percent",
+       "result": 18.097548,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "D5",
+         "value": 76441000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2025-06-30",
+         "what": "MSFT revenue FY2025 Q4 (누적 차이로 계산)"
+        },
+        {
+         "name": "b",
+         "ref": "D4",
+         "value": 64727000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2024-06-30",
+         "what": "MSFT revenue FY2024 Q4 (누적 차이로 계산)"
+        }
+       ],
+       "text": "Q4 성장률: pct_change($76.441B,$64.727B) = 18.0975 percent",
+       "id": "C2.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "D5",
+       "company": "MSFT",
+       "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+       "period": "MSFT revenue FY2025 Q4 (누적 차이로 계산)",
+       "value": 76441000000.0,
+       "unit": "USD",
+       "display": "$76.441B",
+       "filed": "2025-07-30",
+       "source": "XBRL 누적값의 차이로 계산",
+       "url": "",
+       "derived_from": [
+        "F66106",
+        "F66102"
+       ],
+       "text": "MSFT revenue FY2025 Q4 (누적 차이로 계산) = $76.441B",
+       "id": "C2.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "D4",
+       "company": "MSFT",
+       "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+       "period": "MSFT revenue FY2024 Q4 (누적 차이로 계산)",
+       "value": 64727000000.0,
+       "unit": "USD",
+       "display": "$64.727B",
+       "filed": "2025-07-30",
+       "source": "XBRL 누적값의 차이로 계산",
+       "url": "",
+       "derived_from": [
+        "F66094",
+        "F66089"
+       ],
+       "text": "MSFT revenue FY2024 Q4 (누적 차이로 계산) = $64.727B",
+       "id": "C2.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "FY2025 Q4 매출 764억 달러, 전년 동기 대비 18% 증가",
+     "actual": "Q4 76.441B vs 전년 Q4 64.727B, +18.10%",
+     "summary": "연간 누적값에서 도출한 FY2025 Q4 매출은 764.41억 달러로 메모와 일치합니다. 전년 Q4 대비 증가율은 18.1%입니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C5": [
+    {
+     "claim_id": "C5",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F63878",
+       "company": "MSFT",
+       "tag": "OperatingIncomeLoss",
+       "period": "FY2025",
+       "value": 128528000000.0,
+       "unit": "USD",
+       "display": "$128.528B",
+       "filed": "2025-07-30",
+       "source": "MSFT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+       "text": "MSFT OperatingIncomeLoss FY2025 = $128.528B",
+       "id": "C5.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "FY2025 영업이익 1,285억 달러",
+     "actual": "128.528B",
+     "summary": "FY2025 영업이익은 1,285.28억 달러로 메모와 일치합니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C6": [
+    {
+     "claim_id": "C6",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K3",
+       "label": "영업이익률",
+       "expression": "pct_of(a,b)",
+       "steps": "pct_of($128.528B,$281.724B) = 45.622 percent",
+       "result": 45.621956,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F63878",
+         "value": 128528000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-06-30",
+         "what": "MSFT OperatingIncomeLoss FY2025"
+        },
+        {
+         "name": "b",
+         "ref": "F66106",
+         "value": 281724000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-06-30",
+         "what": "MSFT RevenueFromContractWithCustomerExcludingAssessedTax FY2025"
+        }
+       ],
+       "text": "영업이익률: pct_of($128.528B,$281.724B) = 45.622 percent",
+       "id": "C6.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F63878",
+       "company": "MSFT",
+       "tag": "OperatingIncomeLoss",
+       "period": "FY2025",
+       "value": 128528000000.0,
+       "unit": "USD",
+       "display": "$128.528B",
+       "filed": "2025-07-30",
+       "source": "MSFT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+       "text": "MSFT OperatingIncomeLoss FY2025 = $128.528B",
+       "id": "C6.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F66106",
+       "company": "MSFT",
+       "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+       "period": "FY2025",
+       "value": 281724000000.0,
+       "unit": "USD",
+       "display": "$281.724B",
+       "filed": "2025-07-30",
+       "source": "MSFT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+       "text": "MSFT RevenueFromContractWithCustomerExcludingAssessedTax FY2025 = $281.724B",
+       "id": "C6.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "영업이익률 45.6%",
+     "actual": "45.62%",
+     "summary": "영업이익 128.528B을 매출 281.724B로 나누면 45.62%입니다. 메모의 45.6%와 일치하고 C1, C5와도 일관됩니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C18": [
+    {
+     "claim_id": "C18",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K4",
+       "label": "FY25 매출총이익률",
+       "expression": "pct_of(a,b)",
+       "steps": "pct_of($193.893B,$281.724B) = 68.8237 percent",
+       "result": 68.823742,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F61150",
+         "value": 193893000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-06-30",
+         "what": "MSFT GrossProfit FY2025"
+        },
+        {
+         "name": "b",
+         "ref": "F66106",
+         "value": 281724000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-06-30",
+         "what": "MSFT RevenueFromContractWithCustomerExcludingAssessedTax FY2025"
+        }
+       ],
+       "text": "FY25 매출총이익률: pct_of($193.893B,$281.724B) = 68.8237 percent",
+       "id": "C18.V1"
+      },
+      {
+       "kind": "calc",
+       "ref": "K5",
+       "label": "FY24 매출총이익률",
+       "expression": "pct_of(a,b)",
+       "steps": "pct_of($171.008B,$245.122B) = 69.7644 percent",
+       "result": 69.764444,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F61138",
+         "value": 171008000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2024-06-30",
+         "what": "MSFT GrossProfit FY2024"
+        },
+        {
+         "name": "b",
+         "ref": "F66094",
+         "value": 245122000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2024-06-30",
+         "what": "MSFT RevenueFromContractWithCustomerExcludingAssessedTax FY2024"
+        }
+       ],
+       "text": "FY24 매출총이익률: pct_of($171.008B,$245.122B) = 69.7644 percent",
+       "id": "C18.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F61150",
+       "company": "MSFT",
+       "tag": "GrossProfit",
+       "period": "FY2025",
+       "value": 193893000000.0,
+       "unit": "USD",
+       "display": "$193.893B",
+       "filed": "2025-07-30",
+       "source": "MSFT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+       "text": "MSFT GrossProfit FY2025 = $193.893B",
+       "id": "C18.V3"
+      },
+      {
+       "kind": "fact",
+       "ref": "F61138",
+       "company": "MSFT",
+       "tag": "GrossProfit",
+       "period": "FY2024",
+       "value": 171008000000.0,
+       "unit": "USD",
+       "display": "$171.008B",
+       "filed": "2025-07-30",
+       "source": "MSFT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+       "text": "MSFT GrossProfit FY2024 = $171.008B",
+       "id": "C18.V4"
+      },
+      {
+       "kind": "fact",
+       "ref": "F66106",
+       "company": "MSFT",
+       "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+       "period": "FY2025",
+       "value": 281724000000.0,
+       "unit": "USD",
+       "display": "$281.724B",
+       "filed": "2025-07-30",
+       "source": "MSFT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+       "text": "MSFT RevenueFromContractWithCustomerExcludingAssessedTax FY2025 = $281.724B",
+       "id": "C18.V5"
+      },
+      {
+       "kind": "fact",
+       "ref": "F66094",
+       "company": "MSFT",
+       "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+       "period": "FY2024",
+       "value": 245122000000.0,
+       "unit": "USD",
+       "display": "$245.122B",
+       "filed": "2025-07-30",
+       "source": "MSFT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+       "text": "MSFT RevenueFromContractWithCustomerExcludingAssessedTax FY2024 = $245.122B",
+       "id": "C18.V6"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "매출총이익률 68.8%, 전년 69.8%에서 하락",
+     "actual": "FY2025 68.82%, FY2024 69.76%",
+     "summary": "FY2025 매출총이익률은 68.82%, FY2024는 69.76%입니다. 각각 반올림하면 68.8%와 69.8%이고, 하락했다는 설명도 맞습니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C3": [
+    {
+     "claim_id": "C3",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "MSFT-10K-FY2025#188",
+       "quote": "Azure and other cloud services revenue grew 34% driven by demand for our portfolio of services.",
+       "match": "exact",
+       "source": "MSFT 10-K FY2025 (접수 2025-07-30)",
+       "location": "Item 7 MD&A › Fiscal Year 2025 Compared with Fiscal Year 2024 · 문단 513–531",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+       "filed": "2025-07-30",
+       "text": "MSFT 10-K FY2025 · Item 7 MD&A › Fiscal Year 2025 Compared with Fiscal Year 2024 · 문단 513–531: \"Azure and other cloud services revenue grew 34% driven by demand for our portfolio of services.\"",
+       "id": "C3.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "Azure 및 기타 클라우드 서비스 매출 FY2025 34% 증가",
+     "actual": "34% 성장",
+     "summary": "10-K MD&A에 Azure 및 기타 클라우드 서비스 매출이 34% 성장했다고 나와 있어 메모와 일치합니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C4": [
+    {
+     "claim_id": "C4",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "MSFT-10K-FY2025#171",
+       "quote": "Microsoft Cloud revenue increased 23% to $168.9 billion.",
+       "match": "exact",
+       "source": "MSFT 10-K FY2025 (접수 2025-07-30)",
+       "location": "Item 7 MD&A › ITEM 7. MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS  · 문단 425–444",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+       "filed": "2025-07-30",
+       "text": "MSFT 10-K FY2025 · Item 7 MD&A › ITEM 7. MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS  · 문단 425–444: \"Microsoft Cloud revenue increased 23% to $168.9 billion.\"",
+       "id": "C4.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "Microsoft Cloud 매출 1,689억 달러, 23% 증가",
+     "actual": "23% 증가, $168.9B",
+     "summary": "10-K 하이라이트에 Microsoft Cloud 매출이 23% 늘어 1,689억 달러가 되었다고 나와 있어 일치합니다. 전년 금액은 조회하지 않아 증가율을 직접 계산하지는 않았습니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C8": [
+    {
+     "claim_id": "C8",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K6",
+       "label": "R&D 증가율",
+       "expression": "pct_change(a,b)",
+       "steps": "pct_change($32.488B,$29.510B) = 10.0915 percent",
+       "result": 10.091494,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F65968",
+         "value": 32488000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-06-30",
+         "what": "MSFT ResearchAndDevelopmentExpense FY2025"
+        },
+        {
+         "name": "b",
+         "ref": "F65956",
+         "value": 29510000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2024-06-30",
+         "what": "MSFT ResearchAndDevelopmentExpense FY2024"
+        }
+       ],
+       "text": "R&D 증가율: pct_change($32.488B,$29.510B) = 10.0915 percent",
+       "id": "C8.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F65968",
+       "company": "MSFT",
+       "tag": "ResearchAndDevelopmentExpense",
+       "period": "FY2025",
+       "value": 32488000000.0,
+       "unit": "USD",
+       "display": "$32.488B",
+       "filed": "2025-07-30",
+       "source": "MSFT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+       "text": "MSFT ResearchAndDevelopmentExpense FY2025 = $32.488B",
+       "id": "C8.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F65956",
+       "company": "MSFT",
+       "tag": "ResearchAndDevelopmentExpense",
+       "period": "FY2024",
+       "value": 29510000000.0,
+       "unit": "USD",
+       "display": "$29.510B",
+       "filed": "2025-07-30",
+       "source": "MSFT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+       "text": "MSFT ResearchAndDevelopmentExpense FY2024 = $29.510B",
+       "id": "C8.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "R&D 325억 달러, 전년 대비 10% 증가",
+     "actual": "$32.488B, +10.09%",
+     "summary": "FY2025 R&D는 324.88억 달러이고 FY2024 295.1억 달러 대비 10.09% 늘어 메모와 일치합니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C9": [
+    {
+     "claim_id": "C9",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "수치 오류",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K7",
+       "label": "R&D/매출 FY2025",
+       "expression": "pct_of(a,b)",
+       "steps": "pct_of($32.488B,$281.724B) = 11.5319 percent",
+       "result": 11.531854,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F65968",
+         "value": 32488000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-06-30",
+         "what": "MSFT ResearchAndDevelopmentExpense FY2025"
+        },
+        {
+         "name": "b",
+         "ref": "F66106",
+         "value": 281724000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-06-30",
+         "what": "MSFT RevenueFromContractWithCustomerExcludingAssessedTax FY2025"
+        }
+       ],
+       "text": "R&D/매출 FY2025: pct_of($32.488B,$281.724B) = 11.5319 percent",
+       "id": "C9.V1"
+      },
+      {
+       "kind": "calc",
+       "ref": "K8",
+       "label": "R&D/매출 FY2024",
+       "expression": "pct_of(a,b)",
+       "steps": "pct_of($29.510B,$245.122B) = 12.0389 percent",
+       "result": 12.038903,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F65956",
+         "value": 29510000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2024-06-30",
+         "what": "MSFT ResearchAndDevelopmentExpense FY2024"
+        },
+        {
+         "name": "b",
+         "ref": "F66094",
+         "value": 245122000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2024-06-30",
+         "what": "MSFT RevenueFromContractWithCustomerExcludingAssessedTax FY2024"
+        }
+       ],
+       "text": "R&D/매출 FY2024: pct_of($29.510B,$245.122B) = 12.0389 percent",
+       "id": "C9.V2"
+      },
+      {
+       "kind": "calc",
+       "ref": "K9",
+       "label": "R&D/매출 FY2023",
+       "expression": "pct_of(a,b)",
+       "steps": "pct_of($27.195B,$211.915B) = 12.833 percent",
+       "result": 12.832975,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F65943",
+         "value": 27195000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2023-06-30",
+         "what": "MSFT ResearchAndDevelopmentExpense FY2023"
+        },
+        {
+         "name": "b",
+         "ref": "F66081",
+         "value": 211915000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2023-06-30",
+         "what": "MSFT RevenueFromContractWithCustomerExcludingAssessedTax FY2023"
+        }
+       ],
+       "text": "R&D/매출 FY2023: pct_of($27.195B,$211.915B) = 12.833 percent",
+       "id": "C9.V3"
+      },
+      {
+       "kind": "calc",
+       "ref": "K10",
+       "label": "R&D/매출 FY2022",
+       "expression": "pct_of(a,b)",
+       "steps": "pct_of($24.512B,$198.270B) = 12.3629 percent",
+       "result": 12.362939,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F65929",
+         "value": 24512000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2022-06-30",
+         "what": "MSFT ResearchAndDevelopmentExpense FY2022"
+        },
+        {
+         "name": "b",
+         "ref": "F66067",
+         "value": 198270000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2022-06-30",
+         "what": "MSFT RevenueFromContractWithCustomerExcludingAssessedTax FY2022"
+        }
+       ],
+       "text": "R&D/매출 FY2022: pct_of($24.512B,$198.270B) = 12.3629 percent",
+       "id": "C9.V4"
+      },
+      {
+       "kind": "fact",
+       "ref": "F65968",
+       "company": "MSFT",
+       "tag": "ResearchAndDevelopmentExpense",
+       "period": "FY2025",
+       "value": 32488000000.0,
+       "unit": "USD",
+       "display": "$32.488B",
+       "filed": "2025-07-30",
+       "source": "MSFT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+       "text": "MSFT ResearchAndDevelopmentExpense FY2025 = $32.488B",
+       "id": "C9.V5"
+      },
+      {
+       "kind": "fact",
+       "ref": "F65956",
+       "company": "MSFT",
+       "tag": "ResearchAndDevelopmentExpense",
+       "period": "FY2024",
+       "value": 29510000000.0,
+       "unit": "USD",
+       "display": "$29.510B",
+       "filed": "2025-07-30",
+       "source": "MSFT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+       "text": "MSFT ResearchAndDevelopmentExpense FY2024 = $29.510B",
+       "id": "C9.V6"
+      },
+      {
+       "kind": "fact",
+       "ref": "F65943",
+       "company": "MSFT",
+       "tag": "ResearchAndDevelopmentExpense",
+       "period": "FY2023",
+       "value": 27195000000.0,
+       "unit": "USD",
+       "display": "$27.195B",
+       "filed": "2025-07-30",
+       "source": "MSFT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+       "text": "MSFT ResearchAndDevelopmentExpense FY2023 = $27.195B",
+       "id": "C9.V7"
+      },
+      {
+       "kind": "fact",
+       "ref": "F65929",
+       "company": "MSFT",
+       "tag": "ResearchAndDevelopmentExpense",
+       "period": "FY2022",
+       "value": 24512000000.0,
+       "unit": "USD",
+       "display": "$24.512B",
+       "filed": "2024-12-03",
+       "source": "MSFT 8-K 20241203 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024132722/msft-20241203.htm",
+       "text": "MSFT ResearchAndDevelopmentExpense FY2022 = $24.512B",
+       "id": "C9.V8"
+      },
+      {
+       "kind": "fact",
+       "ref": "F66106",
+       "company": "MSFT",
+       "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+       "period": "FY2025",
+       "value": 281724000000.0,
+       "unit": "USD",
+       "display": "$281.724B",
+       "filed": "2025-07-30",
+       "source": "MSFT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+       "text": "MSFT RevenueFromContractWithCustomerExcludingAssessedTax FY2025 = $281.724B",
+       "id": "C9.V9"
+      },
+      {
+       "kind": "fact",
+       "ref": "F66094",
+       "company": "MSFT",
+       "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+       "period": "FY2024",
+       "value": 245122000000.0,
+       "unit": "USD",
+       "display": "$245.122B",
+       "filed": "2025-07-30",
+       "source": "MSFT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+       "text": "MSFT RevenueFromContractWithCustomerExcludingAssessedTax FY2024 = $245.122B",
+       "id": "C9.V10"
+      },
+      {
+       "kind": "fact",
+       "ref": "F66081",
+       "company": "MSFT",
+       "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+       "period": "FY2023",
+       "value": 211915000000.0,
+       "unit": "USD",
+       "display": "$211.915B",
+       "filed": "2025-07-30",
+       "source": "MSFT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+       "text": "MSFT RevenueFromContractWithCustomerExcludingAssessedTax FY2023 = $211.915B",
+       "id": "C9.V11"
+      },
+      {
+       "kind": "fact",
+       "ref": "F66067",
+       "company": "MSFT",
+       "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+       "period": "FY2022",
+       "value": 198270000000.0,
+       "unit": "USD",
+       "display": "$198.270B",
+       "filed": "2024-12-03",
+       "source": "MSFT 8-K 20241203 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024132722/msft-20241203.htm",
+       "text": "MSFT RevenueFromContractWithCustomerExcludingAssessedTax FY2022 = $198.270B",
+       "id": "C9.V12"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "매출 대비 R&D 투자 강도가 해마다 높아짐",
+     "actual": "R&D/매출: FY2022 12.36%, FY2023 12.83%, FY2024 12.04%, FY2025 11.53%",
+     "summary": "R&D/매출 비율은 FY2023에 정점을 찍은 뒤 FY2024와 FY2025에 연속으로 하락했습니다. R&D 금액은 늘었지만 매출이 더 빨리 늘어 투자 강도가 해마다 높아진다는 주장은 공시와 어긋납니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C23": [
+    {
+     "claim_id": "C23",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "수치 오류",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "MSFT-10K-FY2025#367",
+       "quote": "was $375 billion as of June 30, 2025, of which $368 billion is related to the commercial portion of revenue",
+       "match": "exact",
+       "source": "MSFT 10-K FY2025 (접수 2025-07-30)",
+       "location": "Item 8 Financial Statements › Note 12 - UNEARNED REVENUE · 문단 908",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+       "filed": "2025-07-30",
+       "text": "MSFT 10-K FY2025 · Item 8 Financial Statements › Note 12 - UNEARNED REVENUE · 문단 908: \"was $375 billion as of June 30, 2025, of which $368 billion is related to the commercial portion of revenue\"",
+       "id": "C23.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "FY2025 말 RPO 3,210억 달러",
+     "actual": "$375 billion (상업 부문 $368 billion), 약 40%는 12개월 내 인식",
+     "summary": "10-K Note 12는 2025년 6월 30일 기준 잔여 이행의무를 3,750억 달러로 공시했습니다. 메모의 3,210억 달러와 다릅니다. 이 값이 다른 기간의 값인지는 확인하지 않았습니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C24": [
+    {
+     "claim_id": "C24",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "근거 없음",
+     "evidence": [],
+     "discarded": [],
+     "status": "not_verifiable",
+     "claimed": "Copilot 유료 전환이 본격화되면 FY2026에도 두 자릿수 매출 성장 예상",
+     "actual": "공시에서 FY2026 두 자릿수 성장 가이던스나 Copilot 유료 전환 근거를 찾지 못함",
+     "summary": "검색 결과에는 FY2025 실적 설명만 있었습니다. FY2026 매출 성장률에 대한 회사 가이던스나 Copilot 전환 관련 정량 근거는 나오지 않아 확인할 수 없습니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C19": [
+    {
+     "claim_id": "C19",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "MSFT-10K-FY2025#373",
+       "quote": "we had additional leases, primarily for datacenters, that had not yet commenced of $92.7 billion",
+       "match": "exact",
+       "source": "MSFT 10-K FY2025 (접수 2025-07-30)",
+       "location": "Item 8 Financial Statements › Note 13 - LEASES · 문단 919",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+       "filed": "2025-07-30",
+       "text": "MSFT 10-K FY2025 · Item 8 Financial Statements › Note 13 - LEASES · 문단 919: \"we had additional leases, primarily for datacenters, that had not yet commenced of $92.7 billion\"",
+       "id": "C19.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "아직 개시되지 않은 데이터센터 리스 약정 927억 달러",
+     "actual": "$92.7 billion",
+     "summary": "FY2025 10-K 리스 주석에 6월 30일 기준 개시되지 않은 리스(주로 데이터센터)가 927억 달러로 나와 있어 메모와 일치합니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C20": [
+    {
+     "claim_id": "C20",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "MSFT-10K-FY2025#373",
+       "quote": "These leases will commence between fiscal year 2026 and fiscal year 2031 with lease terms of 1 year to 20 years.",
+       "match": "exact",
+       "source": "MSFT 10-K FY2025 (접수 2025-07-30)",
+       "location": "Item 8 Financial Statements › Note 13 - LEASES · 문단 919",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+       "filed": "2025-07-30",
+       "text": "MSFT 10-K FY2025 · Item 8 Financial Statements › Note 13 - LEASES · 문단 919: \"These leases will commence between fiscal year 2026 and fiscal year 2031 with lease terms of 1 year to 20 years.\"",
+       "id": "C20.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "FY2026~FY2031 사이 개시",
+     "actual": "These leases will commence between fiscal year 2026 and fiscal year 2031 (lease terms 1 to 20 years)",
+     "summary": "공시가 개시 시기를 FY2026~FY2031로 명시해 메모와 일치합니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C21": [
+    {
+     "claim_id": "C21",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "MSFT-10K-FY2025#278",
+       "quote": "have made total funding commitments of $13 billion",
+       "match": "exact",
+       "source": "MSFT 10-K FY2025 (접수 2025-07-30)",
+       "location": "Item 8 Financial Statements › Investments · 문단 736–737",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+       "filed": "2025-07-30",
+       "text": "MSFT 10-K FY2025 · Item 8 Financial Statements › Investments · 문단 736–737: \"have made total funding commitments of $13 billion\"",
+       "id": "C21.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "OpenAI 총 130억 달러 투자 약정",
+     "actual": "total funding commitments of $13 billion",
+     "summary": "FY2025 10-K가 OpenAI에 대한 총 약정을 130억 달러로 기재합니다. 전년 10-K와의 비교는 하지 않았습니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C22": [
+    {
+     "claim_id": "C22",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "MSFT-10K-FY2025#278",
+       "quote": "The investment is accounted for under the equity method of accounting.",
+       "match": "exact",
+       "source": "MSFT 10-K FY2025 (접수 2025-07-30)",
+       "location": "Item 8 Financial Statements › Investments · 문단 736–737",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+       "filed": "2025-07-30",
+       "text": "MSFT 10-K FY2025 · Item 8 Financial Statements › Investments · 문단 736–737: \"The investment is accounted for under the equity method of accounting.\"",
+       "id": "C22.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "OpenAI 투자는 지분법 회계처리",
+     "actual": "The investment is accounted for under the equity method of accounting.",
+     "summary": "10-K 투자 주석이 OpenAI 투자를 지분법으로 회계처리한다고 명시합니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C7": [
+    {
+     "claim_id": "C7",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F63667",
+       "company": "MSFT",
+       "tag": "NetIncomeLoss",
+       "period": "FY2025",
+       "value": 101832000000.0,
+       "unit": "USD",
+       "display": "$101.832B",
+       "filed": "2025-07-30",
+       "source": "MSFT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+       "text": "MSFT NetIncomeLoss FY2025 = $101.832B",
+       "id": "C7.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F66106",
+       "company": "MSFT",
+       "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+       "period": "FY2025",
+       "value": 281724000000.0,
+       "unit": "USD",
+       "display": "$281.724B",
+       "filed": "2025-07-30",
+       "source": "MSFT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+       "text": "MSFT RevenueFromContractWithCustomerExcludingAssessedTax FY2025 = $281.724B",
+       "id": "C7.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "순이익률 36%, peer 중 최고",
+     "actual": "MSFT 36.1%, peer 최대 GOOGL 28.6% (AMZN 값 없음, 회계연도 종료일 상이)",
+     "summary": "MSFT FY2025 순이익률은 36.1%로 데이터가 있는 peer 5곳(ADBE, CRM, GOOGL, IBM, ORCL)보다 높아 1위입니다. AMZN은 값이 없어 비교하지 못했고, peer별 회계연도 종료일이 달라 해석에 주의가 필요합니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C10": [
+    {
+     "claim_id": "C10",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F63667",
+       "company": "MSFT",
+       "tag": "NetIncomeLoss",
+       "period": "FY2025",
+       "value": 101832000000.0,
+       "unit": "USD",
+       "display": "$101.832B",
+       "filed": "2025-07-30",
+       "source": "MSFT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+       "text": "MSFT NetIncomeLoss FY2025 = $101.832B",
+       "id": "C10.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "FY2025 순이익 1,018억 달러",
+     "actual": "$101.832B",
+     "summary": "FY2025 순이익은 1,018.32억 달러로 메모의 1,018억 달러와 일치합니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C11": [
+    {
+     "claim_id": "C11",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F59077",
+       "company": "MSFT",
+       "tag": "EarningsPerShareDiluted",
+       "period": "FY2025",
+       "value": 13.64,
+       "unit": "USD/shares",
+       "display": "13.64",
+       "filed": "2025-07-30",
+       "source": "MSFT 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+       "text": "MSFT EarningsPerShareDiluted FY2025 = 13.64",
+       "id": "C11.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "희석 EPS 13.64달러",
+     "actual": "13.64",
+     "summary": "FY2025 희석 주당순이익은 13.64달러로 메모와 일치합니다.",
+     "diagnosis": ""
+    }
+   ]
+  },
+  "challenger": {},
+  "omissions": [],
+  "verdicts": {
+   "C1": {
+    "claim_id": "C1",
+    "verdict": "확인",
+    "reason": "FY2025 매출은 $281.724B, FY2024는 $245.122B입니다. 증가율 14.93%는 반올림하면 15%이므로 메모와 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C1.V1",
+     "C1.V2",
+     "C1.V3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C2": {
+    "claim_id": "C2",
+    "verdict": "확인",
+    "reason": "연간 누적값 차이로 구한 FY2025 Q4 매출은 $76.441B이고, 전년 Q4 $64.727B 대비 18.10% 늘었습니다. 메모의 764억 달러, 18%와 일치합니다.",
+    "strongest_counter": "분기 값은 공시에 직접 나온 수치가 아니라 누적값 차이로 계산한 값입니다.",
+    "error_type": "없음",
+    "cited": [
+     "C2.V1",
+     "C2.V2",
+     "C2.V3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C3": {
+    "claim_id": "C3",
+    "verdict": "확인",
+    "reason": "10-K MD&A가 Azure 및 기타 클라우드 서비스 매출이 34% 성장했다고 직접 밝히고 있어 메모와 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C3.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C4": {
+    "claim_id": "C4",
+    "verdict": "확인",
+    "reason": "10-K MD&A가 Microsoft Cloud 매출이 23% 늘어 $168.9B이 되었다고 명시하고 있어 메모와 일치합니다.",
+    "strongest_counter": "전년 금액으로 증가율을 직접 계산하지는 않았고, 공시 문장에만 의존한 결과입니다.",
+    "error_type": "없음",
+    "cited": [
+     "C4.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C5": {
+    "claim_id": "C5",
+    "verdict": "확인",
+    "reason": "FY2025 영업이익은 $128.528B로, 반올림하면 메모의 1,285억 달러와 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C5.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C6": {
+    "claim_id": "C6",
+    "verdict": "확인",
+    "reason": "영업이익 $128.528B을 매출 $281.724B로 나누면 45.62%로, 메모의 45.6%와 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C6.V1",
+     "C6.V2",
+     "C6.V3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C7": {
+    "claim_id": "C7",
+    "verdict": "약함",
+    "reason": "MSFT 순이익 $101.832B을 매출 $281.724B로 나눈 약 36%는 근거로 뒷받침됩니다. 그러나 'peer 가운데 가장 높다'는 부분은 근거 목록에 peer 수치가 ID로 제출되지 않았습니다. 검증 담당 요약에서도 AMZN 값이 없고 peer별 회계연도 종료일이 다르다고 밝히고 있습니다.",
+    "strongest_counter": "AMZN 비교가 빠졌고 peer별 회계연도가 달라, 같은 기간 기준으로 최고라고 단정할 수 없습니다.",
+    "error_type": "근거 없음",
+    "cited": [
+     "C7.V1",
+     "C7.V2"
+    ],
+    "needs_more": false,
+    "ask": "verifier",
+    "request": "ADBE, CRM, GOOGL, IBM, ORCL, AMZN 각각의 최근 회계연도 NetIncomeLoss와 매출(Revenue) 수치, 그리고 순이익률 계산값을 근거 ID로 제출해 주세요. AMZN은 대체 매출 태그(Revenues 등)로 값을 확보하고, 각 peer의 기간 종료일도 명시해 주세요.",
+    "round": 0
+   },
+   "C8": {
+    "claim_id": "C8",
+    "verdict": "확인",
+    "reason": "FY2025 R&D는 $32.488B, FY2024는 $29.510B로 10.09% 늘었습니다. 메모의 325억 달러, 10%와 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C8.V1",
+     "C8.V2",
+     "C8.V3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C9": {
+    "claim_id": "C9",
+    "verdict": "반박",
+    "reason": "공시 수치로 계산한 R&D/매출 비율은 FY2022 12.36%, FY2023 12.83%에서 FY2024 12.04%, FY2025 11.53%로 두 해 연속 하락했습니다. R&D 금액은 늘었지만 매출이 더 빨리 늘어 비율이 낮아졌으므로, 해마다 높아진다는 주장은 공시와 어긋납니다.",
+    "strongest_counter": "R&D 절대 금액은 FY2022 245.12억 달러에서 FY2025 324.88억 달러로 매년 증가했습니다. 따라서 메모가 '투자 강도'를 금액 기준으로 의도했다면 방향은 맞습니다.",
+    "error_type": "수치 오류",
+    "cited": [
+     "C9.V1",
+     "C9.V2",
+     "C9.V3",
+     "C9.V4",
+     "C9.V5",
+     "C9.V6",
+     "C9.V9",
+     "C9.V10"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C10": {
+    "claim_id": "C10",
+    "verdict": "확인",
+    "reason": "FY2025 순이익은 1,018.32억 달러로 공시됐습니다. 메모의 1,018억 달러와 반올림 자릿수까지 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C10.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C11": {
+    "claim_id": "C11",
+    "verdict": "확인",
+    "reason": "FY2025 희석 주당순이익은 13.64달러로 공시되어 메모와 정확히 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C11.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C12": {
+    "claim_id": "C12",
+    "verdict": "반박",
+    "reason": "FY2025 영업활동 현금흐름은 1,361.62억 달러로 공시됐습니다. 메모의 1,562억 달러와 약 200억 달러 차이가 납니다. 코드 진단에서도 메모 값과 일치하는 기간을 찾지 못해, 어느 기간·단위로도 설명되지 않는 틀린 값입니다.",
+    "strongest_counter": "",
+    "error_type": "수치 오류",
+    "cited": [
+     "C12.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C13": {
+    "claim_id": "C13",
+    "verdict": "확인",
+    "reason": "FY2025 말 현금및현금성자산은 302.42억 달러, 단기투자는 643.23억 달러입니다. 둘을 합한 945.65억 달러는 반올림하면 메모의 946억 달러와 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C13.V1",
+     "C13.V2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C14": {
+    "claim_id": "C14",
+    "verdict": "반박",
+    "reason": "FY2025 말 비유동 장기차입금은 401.52억 달러입니다. 메모의 4,015억 달러는 이 값의 10배로, 코드 진단도 자릿수 오류로 판단했습니다.",
+    "strongest_counter": "",
+    "error_type": "단위·통화 오류",
+    "cited": [
+     "C14.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C15": {
+    "claim_id": "C15",
+    "verdict": "확인",
+    "reason": "FY2025 현금흐름표상 보통주 배당 지급액은 240.82억 달러입니다. 반올림하면 메모의 241억 달러와 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C15.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C16": {
+    "claim_id": "C16",
+    "verdict": "확인",
+    "reason": "FY2025 자사주 매입 현금 지출은 184.20억 달러로 메모의 184억 달러와 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C16.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C17": {
+    "claim_id": "C17",
+    "verdict": "반박",
+    "reason": "FY2025 연간 유형자산 취득 지출은 645.51억 달러로 공시되어 메모의 171억 달러와 다릅니다. 171억 달러는 FY2025 4분기 단독 값(170.79억 달러)과 일치하므로, 분기 값을 연간 값처럼 쓴 것으로 보입니다.",
+    "strongest_counter": "메모가 4분기 단독 설비투자를 뜻했다면 수치 자체는 맞지만, 원문은 'FY2025 설비투자'라고 연간 값으로 적었습니다.",
+    "error_type": "기간 혼동",
+    "cited": [
+     "C17.V1",
+     "C17.V2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C18": {
+    "claim_id": "C18",
+    "verdict": "확인",
+    "reason": "FY2025 매출총이익률은 68.82%(매출총이익 1,938.93억 달러 / 매출 2,817.24억 달러), FY2024는 69.76%입니다. 반올림하면 각각 68.8%와 69.8%이고, 하락했다는 방향도 맞습니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C18.V1",
+     "C18.V2",
+     "C18.V3",
+     "C18.V4",
+     "C18.V5",
+     "C18.V6"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C19": {
+    "claim_id": "C19",
+    "verdict": "확인",
+    "reason": "FY2025 10-K 리스 주석에 아직 개시되지 않은 리스(주로 데이터센터)가 927억 달러로 명시되어 메모와 일치합니다.",
+    "strongest_counter": "공시 문구는 '주로 데이터센터'라고 되어 있어, 927억 달러 전부가 데이터센터 리스인 것은 아닙니다.",
+    "error_type": "없음",
+    "cited": [
+     "C19.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C20": {
+    "claim_id": "C20",
+    "verdict": "확인",
+    "reason": "10-K 리스 주석이 해당 리스가 FY2026부터 FY2031 사이에 개시되며 리스 기간은 1년~20년이라고 명시해 메모와 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C20.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C21": {
+    "claim_id": "C21",
+    "verdict": "확인",
+    "reason": "FY2025 10-K 투자 주석이 OpenAI에 대한 총 투자 약정을 130억 달러로 기재해 메모와 일치합니다.",
+    "strongest_counter": "약정액 중 실제 집행된 금액과 미집행 잔액은 이 근거로 구분되지 않습니다.",
+    "error_type": "없음",
+    "cited": [
+     "C21.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C22": {
+    "claim_id": "C22",
+    "verdict": "확인",
+    "reason": "10-K 투자 주석이 OpenAI 투자를 지분법으로 회계처리한다고 명시해 메모와 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C22.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C23": {
+    "claim_id": "C23",
+    "verdict": "반박",
+    "reason": "FY2025 10-K Note 12는 2025년 6월 30일 기준 잔여 이행의무를 3,750억 달러(상업 부문 3,680억 달러)로 공시했습니다. 메모의 3,210억 달러는 이 값과 어긋나며, 제출된 근거로는 다른 기간의 값인지 확인되지 않습니다.",
+    "strongest_counter": "3,210억 달러가 이전 분기 공시의 RPO라면 오류 유형은 수치 오류가 아니라 낡은 정보일 수 있습니다. 다만 FY2025 말 값이 3,750억 달러라는 점은 변하지 않습니다.",
+    "error_type": "수치 오류",
+    "cited": [
+     "C23.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C24": {
+    "claim_id": "C24",
+    "verdict": "검증 불가",
+    "reason": "FY2026 매출 성장률에 대한 회사 가이던스나 Copilot 유료 전환에 관한 정량 근거가 제출되지 않았습니다. 조건부 전망을 공시로 확인할 수 없습니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [],
+    "needs_more": false,
+    "ask": "verifier",
+    "request": "MSFT-8K-20250730 Exhibit 99(실적 보도자료)와 FY2025 10-K MD&A(Item 7)에서 다음을 찾아 주세요: Copilot 관련 유료 좌석 수·매출 기여 등 정량 지표, FY2026 매출 성장에 관한 전망·가이던스 문구.",
+    "round": 0
+   }
+  },
+  "omission_verdicts": {},
+  "rounds": {},
+  "requests": [],
+  "notes": [
+   "주장이 24건을 넘어 중요도 순으로 24건만 다룹니다 (제외 2건)."
+  ],
+  "usage": {
+   "calls": 17,
+   "max_calls": 60,
+   "seconds": 66.1,
+   "max_seconds": 600.0,
+   "usd": 0.579,
+   "max_usd": 3.0,
+   "tokens": {
+    "in": 68,
+    "out": 22252,
+    "cache_read": 85308,
+    "cache_write": 102787
+   },
+   "stopped": "",
+   "by_role": {
+    "extract": {
+     "calls": 1,
+     "usd": 0.0012,
+     "in": 4,
+     "out": 2266,
+     "cache_read": 3406,
+     "cache_write": 0
+    },
+    "planner": {
+     "calls": 1,
+     "usd": 0.04,
+     "in": 4,
+     "out": 3049,
+     "cache_read": 0,
+     "cache_write": 3794
+    },
+    "verifier": {
+     "calls": 12,
+     "usd": 0.3125,
+     "in": 48,
+     "out": 11075,
+     "cache_read": 81902,
+     "cache_write": 77371
+    },
+    "judge": {
+     "calls": 3,
+     "usd": 0.2254,
+     "in": 12,
+     "out": 5862,
+     "cache_read": 0,
+     "cache_write": 21622
+    }
+   }
+  },
+  "status": "done"
+ }
+}

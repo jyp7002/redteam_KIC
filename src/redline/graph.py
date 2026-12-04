@@ -69,7 +69,7 @@ class State(TypedDict, total=False):
 # ── 노드 ─────────────────────────────────────────────────────────────────────
 def planner_node(state: State) -> dict:
     rt = runtime.get(state["run_id"])
-    out = planner_agent.run(rt, state["memo"]["text"])
+    out = planner_agent.run(rt, state["memo"]["text"], preset=state.get("claims"))
     return {"claims": out["claims"], "plan": out["plan"], "notes": out["notes"]}
 
 
@@ -291,13 +291,16 @@ def _status(graph, run_id: str, state: dict) -> str:
 
 def start_run(memo_text: str, ticker: str, as_of: str, *, title: str | None = None, mode: str = "full",
               limits: config.Limits | None = None, llm: Any = None, graph: Any = None, run_id: str | None = None,
-              echo: Callable[[dict], None] | None = None, persist: bool = True, rt: runtime.Runtime | None = None) -> dict:
+              echo: Callable[[dict], None] | None = None, persist: bool = True, rt: runtime.Runtime | None = None,
+              claims: list[dict] | None = None) -> dict:
     """메모 1건을 처음부터 실행합니다. full 모드는 사람 승인 직전에서 멈춥니다 (status=awaiting_approval)."""
     rt = rt or runtime.create(ticker, as_of, run_id=run_id, limits=limits, llm=llm, persist=persist, echo=echo)
     graph = graph or app()
     init: State = {"run_id": rt.run_id, "mode": mode, "ticker": rt.ctx.ticker, "as_of": as_of,
                    "memo": {"title": title or memo_mod.title_of(memo_text), "text": memo_text,
                             "sha256": memo_mod.sha256(memo_text)}}
+    if claims:
+        init["claims"] = [dict(c) for c in claims]
     started = runtime.now_iso()
     if persist:
         _save_run(rt.run_id, init, "running", started)

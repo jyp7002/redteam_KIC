@@ -294,3 +294,18 @@ def test_latest_scope_keeps_the_earnings_release_before_the_10k(tmp_path):
     assert s.latest_scope("ACME", "2026-03-01") == ["ACME-10K-FY2025", "ACME-8K-20260128"]   # 10-K 12일 전의 실적 발표 포함
     assert s.latest_scope("ACME", "2026-06-01") == ["ACME-10K-FY2025", "ACME-8K-20260128", "ACME-10Q-FY2026Q1"]
     assert s.latest_scope("ACME", "2026-02-01") == ["ACME-10K-FY2024", "ACME-8K-20251030", "ACME-8K-20260128"]
+
+
+def test_word_memo_is_loaded_with_tables(tmp_path):
+    import docx
+    from redline import memo
+    d = docx.Document()
+    d.add_heading("A사 편입 메모", 1)
+    d.add_paragraph("FY2025 매출은 전년 대비 22% 성장했다.")
+    t = d.add_table(rows=1, cols=2)
+    t.rows[0].cells[0].text, t.rows[0].cells[1].text = "영업이익률", "17.2%"
+    path = tmp_path / "memo.docx"
+    d.save(path)
+    text = memo.load_memo(path.read_bytes(), "memo.docx")
+    assert "22% 성장" in text and "영업이익률 | 17.2%" in text
+    assert memo.find_span(text, "전년 대비 22% 성장") is not None

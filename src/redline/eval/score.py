@@ -5,7 +5,9 @@
 채점 규칙 (실행 전에 고정)
 - 대응: 키 항목의 구절과 결과 주장의 메모 내 위치가 겹치고, 주장 문장이 키 구절의 글자·숫자를 담고 있으면 같은 것으로 봅니다
   (한 문장에 주장이 여럿일 때 옆 주장의 판정이 섞이지 않게 함). 여러 주장이 대응하면 가장 무거운 판정(반박 > 약함 > 검증 불가 > 확인)을 씁니다.
-- 세 시스템은 같은 주장 분해 단계를 거치므로 대응 방식도 같습니다.
+- 해석 오류 2종(체리피킹·누락된 리스크)은 오류가 수치 자체가 아니라 그 문장이 내린 결론에 있습니다. 그래서 키 구절이 든 문장 안의
+  주장 전체를 대응시킵니다 (작성 규칙상 오류 항목은 다른 키 항목과 문장을 나누어 쓰지 않습니다). dev 실행 뒤, eval 실행 전에 추가한 규칙입니다.
+- 세 시스템은 메모마다 같은 주장 분해 결과를 쓰므로 대응도 같습니다.
 - 탐지: 사실 오류 4종(수치 오류·기간 혼동·단위·통화 오류·낡은 정보)은 '반박'일 때만,
   해석 오류 2종(체리피킹·누락된 리스크)은 '반박' 또는 '약함'일 때 탐지로 셉니다. '반박만' 기준도 함께 보고합니다.
 - 오탐: 정상 주장이 '반박'으로 판정된 경우. '약함'으로 판정된 비율은 따로 보고합니다.
@@ -56,10 +58,14 @@ def judge_item(text: str, item: dict, flags: list[dict]) -> dict:
     한 문장에 주장이 여럿이면 위치만으로는 옆 주장까지 잡히므로, 내용이 맞는 주장만 남깁니다.
     """
     span = memo_mod.find_span(text, item["match"])
-    cands = [(affinity(item["match"], f["text"] + " " + text[f["span"][0]:f["span"][1]] if _tight(span, f["span"]) else f["text"]), f)
-             for f in flags if f.get("span") and _overlaps(span, f["span"])]
-    best = max((a for a, _ in cands), default=0.0)
-    hits = [f for a, f in cands if a >= 0.3 and a >= 0.5 * best]
+    if item.get("type") in keys.SOFT:           # 해석 오류: 그 문장 안의 주장 전체
+        s, e = memo_mod.sentence_at(text, span)
+        hits = [f for f in flags if f.get("span") and min(e, f["span"][1]) - max(s, f["span"][0]) > 0.5 * (f["span"][1] - f["span"][0])]
+    else:
+        cands = [(affinity(item["match"], f["text"] + " " + text[f["span"][0]:f["span"][1]] if _tight(span, f["span"]) else f["text"]), f)
+                 for f in flags if f.get("span") and _overlaps(span, f["span"])]
+        best = max((a for a, _ in cands), default=0.0)
+        hits = [f for a, f in cands if a >= 0.3 and a >= 0.5 * best]
     worst = max(hits, key=lambda f: SEVERITY.get(f.get("verdict"), 0), default=None)
     return {"claims": [f["id"] for f in hits], "verdict": worst.get("verdict") if worst else None,
             "error_type": worst.get("error_type") if worst else None}

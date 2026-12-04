@@ -1,7 +1,7 @@
 """기준선 A0: 단일 프롬프트. 메모와 '문제점을 찾아라'만 주고, 도구도 공시도 주지 않습니다.
 
 공정한 비교를 위해
-- 주장 분해는 A1·A2 와 같은 단계를 그대로 씁니다 (같은 단위로 채점하기 위함).
+- 주장 분해는 A1·A2 와 같은 결과를 그대로 씁니다 (같은 단위로 채점하기 위함).
 - 판정에는 REDLINE 이 판정에 쓰는 것과 같은 모델을 씁니다. 차이가 모델이 아니라 구조(검색·도구·반증·판정 분리)에서 나오게 합니다.
 """
 from __future__ import annotations
@@ -28,10 +28,11 @@ SCHEMA = {
 SYSTEM = "당신은 투자 메모를 검토하는 애널리스트입니다. 메모의 문제점을 찾아 주세요. 매수·매도 의견은 내지 않습니다."
 
 
-def run(memo_text: str, ticker: str, as_of: str) -> dict:
+def run(memo_text: str, ticker: str, as_of: str, claims: list[dict] | None = None) -> dict:
     rt = runtime.create(ticker, as_of, persist=False)
     co = rt.ctx.company(ticker)
-    claims, _ = planner.extract_claims(rt, memo_text)
+    if claims is None:
+        claims, _ = planner.extract_claims(rt, memo_text)
     listing = "\n".join(f"- {c['id']}: {c['text']}" for c in claims)
     user = (f"다음은 {co['name']}({co['ticker']})에 대한 투자 메모입니다. 검토 기준일은 {as_of}입니다.\n\n"
             f"<memo>\n{memo_text}\n</memo>\n\n"

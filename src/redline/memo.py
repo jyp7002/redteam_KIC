@@ -63,6 +63,56 @@ def find_span(memo: str, quote: str) -> tuple[int, int] | None:
     return pos[i], pos[i + len(q) - 1] + 1
 
 
+_SENT_END = re.compile(r"(?<=[.!?])[\"'”’)\]]*\s+")
+
+
+def sentences(memo: str) -> list[tuple[int, int]]:
+    """메모 본문 문장의 (시작, 끝) 위치. 제목 줄(#)과 빈 줄은 뺍니다."""
+    out: list[tuple[int, int]] = []
+    pos = 0
+    for line in memo.split("\n"):
+        start, pos = pos, pos + len(line) + 1
+        body = line.strip()
+        if not body or body.startswith("#"):
+            continue
+        off = start + len(line) - len(line.lstrip())
+        last = 0
+        for m in _SENT_END.finditer(body):
+            if m.start() - last >= 2:
+                out.append((off + last, off + m.start()))
+            last = m.end()
+        if len(body) - last >= 2:
+            out.append((off + last, off + len(body)))
+    return out
+
+
+def sentence_at(memo: str, span: tuple[int, int]) -> tuple[int, int]:
+    """span 이 들어 있는 문장의 위치. 여러 문장에 걸치면 그 전체."""
+    hit = [(s, e) for s, e in sentences(memo) if min(e, span[1]) - max(s, span[0]) > 0]
+    return (min(s for s, _ in hit), max(e for _, e in hit)) if hit else tuple(span)
+
+
+def _bigrams(s: str) -> set[str]:
+    q, _ = _squash(s)
+    return {q[i:i + 2] for i in range(len(q) - 1)}
+
+
+def locate(memo: str, quote: str, floor: float = 0.7) -> tuple[tuple[int, int] | None, bool]:
+    """(위치, 글자 그대로 찾았는가). 모델이 구절을 조금 바꿔 적어 그대로는 못 찾으면, 글자가 가장 많이 겹치는 문장을 대신 가리킵니다."""
+    span = find_span(memo, quote)
+    if span:
+        return span, True
+    qb = _bigrams(quote)
+    if len(qb) < 4:
+        return None, False
+    best, share = None, 0.0
+    for s, e in sentences(memo):
+        got = len(qb & _bigrams(memo[s:e])) / len(qb)
+        if got > share:
+            best, share = (s, e), got
+    return (best, False) if share >= floor else (None, False)
+
+
 def title_of(memo: str, fallback: str = "투자 메모") -> str:
     for line in memo.splitlines():
         line = line.strip().lstrip("#").strip()

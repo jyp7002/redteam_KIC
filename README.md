@@ -95,6 +95,27 @@ pytest -q                                                                       
 | `REDLINE_ACCESS_CODE` | 설정하면 이 코드를 넣어야 새 실행을 시작할 수 있음 (공개 데모 보호) |
 | `REDLINE_DAILY_USD_CAP` | 하루 API 사용액 상한. 넘으면 새 실행을 받지 않음 |
 | `REDLINE_MODEL_<역할>` | 역할별 모델 교체 (`EXTRACT`, `PLANNER`, `VERIFIER`, `CHALLENGER`, `JUDGE`, `PREMORTEM`, `MONITOR`) |
+| `REDLINE_SNAPSHOT_URL`, `REDLINE_SNAPSHOT_TOKEN`, `REDLINE_SNAPSHOT_SHA256` | 서버가 켜질 때 스냅샷 묶음을 받아 올 주소, 읽기 토큰, 대조할 해시 (공개 데모용) |
+
+### 공개 데모 띄우기
+
+`Dockerfile` 은 스냅샷을 이미지에 넣지 않습니다. 컨테이너가 켜질 때 `REDLINE_SNAPSHOT_URL` 에서 묶음을 받아 풀고, `demo/runs/` 의 저장된 실행을 원장에 넣은 뒤 화면을 띄웁니다. API 키가 없으면 저장된 실행만 볼 수 있는 재현 모드로 동작합니다.
+
+```bash
+python -m redline.snapshot pack                      # dist/redline_snapshot.db.gz 와 SHA-256
+docker build -t redline . && docker run -p 7860:7860 -e REDLINE_SNAPSHOT_URL=... -e ANTHROPIC_API_KEY=... -e REDLINE_ACCESS_CODE=... redline
+```
+
+Hugging Face Spaces 에는 `deploy/hf_space.py` 가 한 번에 올립니다. 스냅샷은 비공개 데이터셋에 두고, Space 에는 git 이 추적하는 코드와 재현용 기록만 올립니다. 비밀값(API 키, 데이터셋 읽기 토큰, 실행 코드)은 저장소 밖의 파일에서 읽어 Space 비밀값으로 넣거나, Space 설정에서 직접 넣습니다.
+
+```bash
+hf auth login
+python deploy/hf_space.py --dry-run                  # 올라갈 파일 목록 확인
+python deploy/hf_space.py --secret ANTHROPIC_API_KEY=@<키 파일> --secret REDLINE_SNAPSHOT_TOKEN=@<토큰 파일> --secret REDLINE_ACCESS_CODE=@<코드 파일>
+python deploy/hf_space.py --skip-snapshot --public   # 공개로 전환
+```
+
+`REDLINE_DAILY_USD_CAP` 은 서버의 실행 기록으로 셉니다. 서버가 다시 켜지면 기록이 비워지므로, 데모용 API 키에는 제공자 쪽 사용 한도도 함께 걸어 두는 것이 안전합니다.
 
 ## 평가
 
@@ -138,7 +159,12 @@ src/redline/
   monitor.py            ⑥ Monitor
   llm.py                Claude 호출, 호출 · 시간 · 비용 한도
   eval/                 평가 도구 (키 검증, 기준선, 실행, 채점)
+  snapshot.py           스냅샷 묶기 · 받기
+  demo.py               재현용 실행 기록 내보내기 · 넣기
 eval/                   평가 메모, 정답 키, 결과
+demo/                   재현용 실행 기록 (모델 호출 없이 다시 보기)
+deploy/hf_space.py      Hugging Face Spaces 배포
+Dockerfile              데모 서버 이미지
 tests/                  단위 · 그래프 · 화면 테스트
 ```
 
@@ -160,6 +186,10 @@ Python 3.12 · LangGraph · Claude API (Anthropic Python SDK) · SQLite · Strea
 - 공시에 없는 사실(경쟁사 계획, 시장 전망, 뉴스)은 확인할 수 없고, 그런 주장은 '검증 불가'나 '약함'이 됩니다.
 - 정정 공시(10-K/A, 10-Q/A)는 수집하지 않았습니다.
 - 평가 메모는 합성이며 실제 투자 의견이 아닙니다.
+
+## 라이선스
+
+코드는 MIT 라이선스입니다 ([LICENSE](LICENSE)). 데이터, 모델, 라이브러리의 출처와 조건은 [NOTICE.md](NOTICE.md)에 있습니다.
 
 ## AI 도구 사용
 

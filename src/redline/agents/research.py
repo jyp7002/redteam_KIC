@@ -150,6 +150,8 @@ def _diagnose(rt: Runtime, raw: dict, ok: list[dict]) -> str:
         hits = facts.value_matches(rt.ctx, rt.ctx.ticker, metric, float(value), limit=2)
     except ToolError:
         return ""
+    exact = [h for h in hits if h["match"] == "값이 일치"]
+    hits = exact or hits[:1]
     notes = []
     have = {e.get("ref") for e in ok}
     for h in hits:

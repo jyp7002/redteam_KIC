@@ -138,19 +138,27 @@ def verdict_bar(counts: dict) -> str:
 
 
 def memo_html(text: str, claims: list[dict], verdicts: dict, selected: str | None) -> str:
-    spans = sorted([(c["span"][0], c["span"][1], c) for c in claims if c.get("span")], key=lambda x: x[0])
+    groups: list[list] = []                  # [시작, 끝, [주장…]]: 겹치는 구절은 하나로 묶음
+    for c in sorted([c for c in claims if c.get("span")], key=lambda c: c["span"][0]):
+        a, b = c["span"]
+        if groups and a < groups[-1][1]:
+            groups[-1][1] = max(groups[-1][1], b)
+            groups[-1][2].append(c)
+        else:
+            groups.append([a, b, [c]])
     out, pos = [], 0
-    for a, b, c in spans:
-        if a < pos:
-            continue                         # 겹치는 구절은 앞의 것만 표시
+    for a, b, cs in groups:
         out.append(esc(text[pos:a]))
-        v = verdicts.get(c["id"], {}).get("verdict", "")
-        cls = VERDICT_CLASS.get(v, "na") + (" sel" if c["id"] == selected else "")
-        out.append(f'<mark class="{cls}" title="{esc(c["id"])} {esc(v)}">{esc(text[a:b])}<sup>{esc(c["id"])}</sup></mark>')
+        vs = [verdicts.get(c["id"], {}).get("verdict", "검증 불가") for c in cs]
+        worst = min(vs, key=report.ORDER.index)
+        cls = VERDICT_CLASS.get(worst, "na") + (" sel" if any(c["id"] == selected for c in cs) else "")
+        ids = "·".join(c["id"] for c in cs)
+        tip = " / ".join(f"{c['id']} {v}" for c, v in zip(cs, vs))
+        out.append(f'<mark class="{cls}" title="{esc(tip)}">{esc(text[a:b])}<sup>{esc(ids)}</sup></mark>')
         pos = b
     out.append(esc(text[pos:]))
     lines = []
-    for line in "".join(out).split("\n"):
+    for line in "".join(out).split(chr(10)):
         if line.startswith("#"):
             lines.append(f"<h4>{line.lstrip('#').strip()}</h4>")
         elif line.strip():
@@ -311,13 +319,16 @@ def page_run():
         up = st.file_uploader("투자 메모 (PDF · Word · 텍스트)", type=["pdf", "docx", "txt", "md"])
         if up is not None and up.name != ss.memo_name:
             ss.memo_text, ss.memo_name = memo_mod.load_memo(up.getvalue(), up.name), up.name
-        ex = sorted((ROOT / "examples").glob("memo_*.md"))
-        if ex and st.button("예시 메모 불러오기 (합성 메모 · NVDA)", type="secondary"):
-            ss.memo_text, ss.memo_name = memo_mod.load_memo(ex[0].read_bytes(), ex[0].name), ex[0].name
-            key = ex[0].with_suffix(".key.json")
-            if key.exists():
-                k = json.loads(key.read_text(encoding="utf-8"))
+        ex = sorted((ROOT / "eval" / "memos" / "dev").glob("*.key.json"))
+        if ex:
+            c1, c2 = st.columns([3, 1])
+            pick = c1.selectbox("예시 메모 (합성 메모: 일부러 오류를 심어 둔 평가용)", ex, format_func=lambda f: f.name.replace(".key.json", "").replace("_", " · 기준일 "),
+                                label_visibility="collapsed")
+            if c2.button("예시 불러오기", use_container_width=True):
+                k = json.loads(pick.read_text(encoding="utf-8"))
+                ss.memo_text, ss.memo_name = memo_mod.load_memo((pick.parent / k["memo"]).read_bytes(), k["memo"]), k["memo"]
                 ss.ticker, ss.as_of = k["ticker"], date.fromisoformat(k["as_of"])
+                st.rerun()
         ss.memo_text = st.text_area("메모 본문", ss.memo_text, height=360, placeholder="메모를 올리거나 여기에 붙여 넣으세요.")
     with right:
         tickers = [t["ticker"] for t in snap["targets"]]

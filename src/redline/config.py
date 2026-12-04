@@ -78,6 +78,7 @@ def model_roles() -> dict[str, ModelSpec]:
         "judge": _spec("REDLINE_MODEL_JUDGE", "claude-opus-5-5", "high"),            # 검증 모델과 분리
         "premortem": _spec("REDLINE_MODEL_PREMORTEM", "claude-opus-5-5", "high"),
         "monitor": _spec("REDLINE_MODEL_MONITOR", "claude-sonnet-5-5", "medium"),    # 새 공시에서 레드라인 관련 문단 읽기
+        "baseline": _spec("REDLINE_MODEL_BASELINE", "claude-opus-5-5", "high"),      # 평가 기준선 A0 (단일 프롬프트)
     }
 
 

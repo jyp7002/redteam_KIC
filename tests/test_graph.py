@@ -241,3 +241,23 @@ def test_saved_run_can_be_exported_and_seeded_elsewhere(env, tmp_path, monkeypat
     con = store.ledger()
     assert con.execute("SELECT COUNT(*) FROM events WHERE run_id=?", (st["run_id"],)).fetchone()[0] > 5
     assert con.execute("SELECT COUNT(*) FROM ledger_redlines WHERE version_id=?", (vid,)).fetchone()[0] == len(st["ledger"]["redline_ids"])
+
+
+def test_corpus_connection_is_safe_across_threads(env):
+    """검증·반증 묶음이 동시에 조회해도 결과가 섞이지 않습니다 (연결은 스레드별)."""
+    import threading
+    con = store.corpus()
+    want = {r["fact_id"]: r["val"] for r in con.execute("SELECT fact_id, val FROM facts")}
+    bad = []
+
+    def work(k):
+        for i in range(300):
+            fid = list(want)[(i + k) % len(want)]
+            r = con.execute("SELECT val FROM facts WHERE fact_id=?", (fid,)).fetchone()
+            if r is None or r["val"] != want[fid]:
+                bad.append(fid)
+
+    threads = [threading.Thread(target=work, args=(k,)) for k in range(6)]
+    [t.start() for t in threads]
+    [t.join() for t in threads]
+    assert not bad

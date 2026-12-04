@@ -7,6 +7,8 @@ textColor = "#141a26"
 
 [server]
 headless = true
+# 내 PC 에서만 열립니다. 서버로 띄울 때는 --server.address 0.0.0.0 을 명시합니다 (Dockerfile 참고)
+address = "127.0.0.1"
 maxUploadSize = 10
 
 [browser]

@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import sqlite3
+import threading
 from pathlib import Path
 
 from . import config
@@ -87,8 +88,38 @@ def connect(path: Path | str | None = None, schema: str = CORPUS_SCHEMA, readonl
     return con
 
 
-def corpus(readonly: bool = True) -> sqlite3.Connection:
-    return connect(config.CORPUS_DB, CORPUS_SCHEMA, readonly=readonly)
+class PerThread:
+    """스레드마다 따로 여는 읽기 전용 연결.
+
+    검증과 반증 묶음은 여러 스레드에서 동시에 돕니다. sqlite3 연결 하나를 스레드들이 같이 쓰면
+    같은 SQL 의 준비된 문장을 서로 덮어써서 오류가 나거나 빈 결과가 돌아옵니다. 그래서 연결은 스레드별로 둡니다.
+    """
+
+    def __init__(self, opener):
+        self._open = opener
+        self._local = threading.local()
+
+    def _con(self) -> sqlite3.Connection:
+        con = getattr(self._local, "con", None)
+        if con is None:
+            con = self._local.con = self._open()
+        return con
+
+    def execute(self, sql: str, params=()):
+        return self._con().execute(sql, params)
+
+    def close(self):
+        con = getattr(self._local, "con", None)
+        if con is not None:
+            con.close()
+            self._local.con = None
+
+
+def corpus(readonly: bool = True) -> sqlite3.Connection | PerThread:
+    if not readonly:
+        return connect(config.CORPUS_DB, CORPUS_SCHEMA)
+    path = config.CORPUS_DB                     # 여는 시점의 경로를 고정
+    return PerThread(lambda: connect(path, CORPUS_SCHEMA, readonly=True))
 
 
 def ledger() -> sqlite3.Connection:

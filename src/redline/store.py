@@ -78,10 +78,10 @@ CREATE TABLE IF NOT EXISTS monitor_events (
 def connect(path: Path | str | None = None, schema: str = CORPUS_SCHEMA, readonly: bool = False) -> sqlite3.Connection:
     path = Path(path or config.CORPUS_DB)
     if readonly:
-        con = sqlite3.connect(f"file:{path.as_posix()}?mode=ro", uri=True, check_same_thread=False)
+        con = sqlite3.connect(f"file:{path.as_posix()}?mode=ro", uri=True, check_same_thread=False, timeout=30)
     else:
         path.parent.mkdir(parents=True, exist_ok=True)
-        con = sqlite3.connect(path, check_same_thread=False)
+        con = sqlite3.connect(path, check_same_thread=False, timeout=30)
         con.execute("PRAGMA journal_mode=WAL")
         con.executescript(schema)
     con.row_factory = sqlite3.Row

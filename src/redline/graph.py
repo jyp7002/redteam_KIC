@@ -256,7 +256,7 @@ def app():
         if _graph is None:
             from langgraph.checkpoint.sqlite import SqliteSaver
             config.DATA_DIR.mkdir(parents=True, exist_ok=True)
-            con = sqlite3.connect(config.DATA_DIR / "checkpoints.db", check_same_thread=False)
+            con = sqlite3.connect(config.DATA_DIR / "checkpoints.db", check_same_thread=False, timeout=30)
             _graph = build(SqliteSaver(con))
         return _graph
 

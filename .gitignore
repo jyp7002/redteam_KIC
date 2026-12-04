@@ -11,3 +11,6 @@ models/
 # 비밀값
 .env
 .streamlit/secrets.toml
+
+# 스냅샷 묶음
+dist/

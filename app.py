@@ -18,7 +18,7 @@ import streamlit as st
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "src"))
 
-from redline import config, graph, jobs, memo as memo_mod, monitor, redlines, report, runtime, store  # noqa: E402
+from redline import config, demo, graph, jobs, memo as memo_mod, monitor, redlines, report, runtime, store  # noqa: E402
 
 st.set_page_config(page_title="REDLINE · 투자 메모 레드팀 Agent", page_icon="🟥", layout="wide")
 
@@ -291,6 +291,15 @@ ss.setdefault("mon_job", None)
 ss.setdefault("memo_text", "")
 ss.setdefault("memo_name", "")
 
+
+
+@st.cache_resource
+def seed_demo_runs() -> list[str]:
+    """재현용 실행 기록(demo/runs)을 원장에 넣습니다. 프로세스에서 한 번만."""
+    return demo.seed()
+
+
+seed_demo_runs()
 snap = snapshot_info()
 runs = list_runs()
 

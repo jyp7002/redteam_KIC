@@ -220,3 +220,23 @@ def test_code_diagnoses_which_period_a_wrong_number_belongs_to(env):
     assert all(e["id"].startswith("C1.V") for e in f["evidence"])
     # 일치한 주장에는 진단을 붙이지 않음
     assert research._finding(rt, "verifier", {**raw, "status": "supported"}, "C1", 0, 0)["diagnosis"] == ""
+
+
+def test_saved_run_can_be_exported_and_seeded_elsewhere(env, tmp_path, monkeypatch):
+    """승인·감시까지 마친 실행을 JSON 으로 내보내, 빈 원장에 넣으면 같은 결과가 다시 보입니다 (재현 모드)."""
+    from redline import demo
+    st = graph.start_run(MEMO, "ACME", "2026-03-31", limits=LIM(), llm=env["llm"](), graph=env["graph"])
+    st = graph.resume_run(st["run_id"], {"approved": True, "approver": "tester"}, graph=env["graph"])
+    vid = st["ledger"]["version_id"]
+    rep = monitor.check(vid, "2026-05-31", llm=env["llm"]())
+    out = demo.export(st["run_id"], tmp_path / "demo")
+    monkeypatch.setattr(config, "LEDGER_DB", tmp_path / "other" / "ledger.db")     # 새 환경의 빈 원장
+    assert graph.load_run(st["run_id"]) is None
+    assert demo.seed(out.parent) == [st["run_id"]] and demo.seed(out.parent) == []   # 두 번째는 건너뜀
+    again = graph.load_run(st["run_id"])
+    assert again["verdicts"] == st["verdicts"] and again["ledger"]["version_id"] == vid
+    reps = monitor.reports(vid)
+    assert len(reps) == 1 and reps[0]["n_breached"] == rep["n_breached"]
+    con = store.ledger()
+    assert con.execute("SELECT COUNT(*) FROM events WHERE run_id=?", (st["run_id"],)).fetchone()[0] > 5
+    assert con.execute("SELECT COUNT(*) FROM ledger_redlines WHERE version_id=?", (vid,)).fetchone()[0] == len(st["ledger"]["redline_ids"])

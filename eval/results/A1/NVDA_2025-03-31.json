@@ -1,0 +1,2822 @@
+{
+ "system": "A1",
+ "memo_id": "NVDA_2025-03-31",
+ "ticker": "NVDA",
+ "as_of": "2025-03-31",
+ "split": "dev",
+ "finished_at": "2026-12-04T16:29:19",
+ "flags": [
+  {
+   "id": "C1",
+   "text": "NVIDIA의 FY2025(2025년 1월 종료) 매출은 1,305억 달러로 전년 대비 114% 증가했다.",
+   "span": [
+    130,
+    180
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C1.V1",
+    "C1.V2",
+    "C1.V3",
+    "C1.V4"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C2",
+   "text": "NVIDIA의 FY2025 데이터센터 매출은 전년 대비 142% 늘었다.",
+   "span": [
+    182,
+    205
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C2.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C3",
+   "text": "NVIDIA의 FY2025 영업이익은 240억 달러다.",
+   "span": [
+    232,
+    252
+   ],
+   "type": "수치",
+   "verdict": "반박",
+   "error_type": "기간 혼동",
+   "cited": [
+    "C3.V1",
+    "C3.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C4",
+   "text": "NVIDIA의 FY2025 영업이익률은 62%다.",
+   "span": [
+    254,
+    264
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C4.V1",
+    "C4.V2",
+    "C4.V3"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C5",
+   "text": "NVIDIA의 FY2025 영업이익률은 반도체 peer 가운데 가장 높다.",
+   "span": [
+    270,
+    284
+   ],
+   "type": "비교",
+   "verdict": "약함",
+   "error_type": "근거 없음",
+   "cited": [
+    "C5.V1",
+    "C5.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C6",
+   "text": "NVIDIA의 매출총이익률은 78%대까지 올랐다.",
+   "span": [
+    286,
+    303
+   ],
+   "type": "수치",
+   "verdict": "반박",
+   "error_type": "기간 혼동",
+   "cited": [
+    "C6.V1",
+    "C6.V2",
+    "C6.V3",
+    "C6.V10"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C7",
+   "text": "NVIDIA의 수익성 개선세가 이어지고 있다.",
+   "span": [
+    304,
+    320
+   ],
+   "type": "수치",
+   "verdict": "약함",
+   "error_type": "체리피킹",
+   "cited": [
+    "C7.V1",
+    "C7.V2",
+    "C7.V3",
+    "C7.V4",
+    "C7.V5",
+    "C7.V6",
+    "C7.V7",
+    "C7.V8"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C8",
+   "text": "NVIDIA의 FY2025 순이익은 729억 달러다.",
+   "span": [
+    322,
+    341
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C8.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C9",
+   "text": "NVIDIA의 FY2025 희석 주당순이익은 2.94달러다.",
+   "span": [
+    343,
+    359
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C9.V1",
+    "C9.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C10",
+   "text": "NVIDIA의 매출 대비 연구개발비 비중은 peer보다 높다.",
+   "span": [
+    363,
+    388
+   ],
+   "type": "비교",
+   "verdict": "반박",
+   "error_type": "수치 오류",
+   "cited": [
+    "C10.V1",
+    "C10.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C11",
+   "text": "NVIDIA의 기술 격차는 앞으로 더 벌어질 것이다.",
+   "span": [
+    389,
+    408
+   ],
+   "type": "전망",
+   "verdict": "약함",
+   "error_type": "근거 없음",
+   "cited": [
+    "C11.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C12",
+   "text": "NVIDIA의 FY2025 말 현금과 유가증권은 432억 달러다.",
+   "span": [
+    440,
+    457
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C12.V1",
+    "C12.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C13",
+   "text": "NVIDIA의 FY2025 말 장기차입금은 85억 달러다.",
+   "span": [
+    459,
+    472
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C13.V1",
+    "C13.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C14",
+   "text": "NVIDIA는 FY2025 말 순현금 상태다.",
+   "span": [
+    474,
+    481
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C14.V1",
+    "C14.V2",
+    "C14.V3",
+    "C14.V4"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C15",
+   "text": "NVIDIA의 FY2025 영업현금흐름은 641억 달러였다.",
+   "span": [
+    483,
+    507
+   ],
+   "type": "수치",
+   "verdict": "확인",
+   "error_type": "없음",
+   "cited": [
+    "C15.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C16",
+   "text": "NVIDIA는 FY2025에 자사주 매입으로 3,370억 달러를 사용했다.",
+   "span": [
+    515,
+    536
+   ],
+   "type": "수치",
+   "verdict": "반박",
+   "error_type": "단위·통화 오류",
+   "cited": [
+    "C16.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C17",
+   "text": "NVIDIA의 재고는 77억 달러 수준으로 안정적이다.",
+   "span": [
+    539,
+    561
+   ],
+   "type": "수치",
+   "verdict": "반박",
+   "error_type": "낡은 정보",
+   "cited": [
+    "C17.V1",
+    "C17.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C18",
+   "text": "NVIDIA의 재고 부담은 크지 않다.",
+   "span": [
+    562,
+    574
+   ],
+   "type": "서술",
+   "verdict": "약함",
+   "error_type": "누락된 리스크",
+   "cited": [
+    "C18.V1",
+    "C18.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C19",
+   "text": "NVIDIA의 고객 기반이 다변화되어 있어 특정 고객에 대한 의존도는 낮다.",
+   "span": [
+    591,
+    630
+   ],
+   "type": "서술",
+   "verdict": "반박",
+   "error_type": "누락된 리스크",
+   "cited": [
+    "C19.V1",
+    "C19.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C20",
+   "text": "중국 수출 규제의 영향은 이미 실적에 반영되어 있다.",
+   "span": [
+    633,
+    658
+   ],
+   "type": "서술",
+   "verdict": "약함",
+   "error_type": "누락된 리스크",
+   "cited": [
+    "C20.V1"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C21",
+   "text": "중국 수출 규제에 따른 추가 리스크는 제한적이다.",
+   "span": [
+    659,
+    672
+   ],
+   "type": "서술",
+   "verdict": "약함",
+   "error_type": "누락된 리스크",
+   "cited": [
+    "C21.V1",
+    "C21.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C22",
+   "text": "주요 경쟁사의 AI 가속기 양산은 2027년 이후로 늦어질 전망이다.",
+   "span": [
+    675,
+    713
+   ],
+   "type": "전망",
+   "verdict": "검증 불가",
+   "error_type": "없음",
+   "cited": [],
+   "round": 0
+  },
+  {
+   "id": "C23",
+   "text": "경쟁 압력은 당분간 크지 않다.",
+   "span": [
+    714,
+    730
+   ],
+   "type": "서술",
+   "verdict": "약함",
+   "error_type": "누락된 리스크",
+   "cited": [
+    "C23.V1",
+    "C23.V2"
+   ],
+   "round": 0
+  },
+  {
+   "id": "C24",
+   "text": "NVIDIA는 FY2026에도 매출총이익률이 70%대 중반을 유지할 것이다.",
+   "span": [
+    743,
+    781
+   ],
+   "type": "전망",
+   "verdict": "약함",
+   "error_type": "근거 없음",
+   "cited": [
+    "C24.V1",
+    "C24.V2",
+    "C24.V3"
+   ],
+   "round": 0
+  }
+ ],
+ "usage": {
+  "calls": 16,
+  "max_calls": 60,
+  "seconds": 86.9,
+  "max_seconds": 600.0,
+  "usd": 0.6622,
+  "max_usd": 3.0,
+  "tokens": {
+   "in": 56,
+   "out": 25733,
+   "cache_read": 70645,
+   "cache_write": 94167
+  },
+  "stopped": "",
+  "by_role": {
+   "planner": {
+    "calls": 1,
+    "usd": 0.0453,
+    "in": 4,
+    "out": 3595,
+    "cache_read": 0,
+    "cache_write": 3752
+   },
+   "verifier": {
+    "calls": 10,
+    "usd": 0.3018,
+    "in": 40,
+    "out": 12656,
+    "cache_read": 70645,
+    "cache_write": 67220
+   },
+   "judge": {
+    "calls": 3,
+    "usd": 0.3057,
+    "in": 12,
+    "out": 9482,
+    "cache_read": 0,
+    "cache_write": 23195
+   }
+  },
+  "shared_extract": {
+   "calls": 2,
+   "seconds": 8.2,
+   "usd": 0.0094
+  }
+ },
+ "status": "done",
+ "run_id": "R20261204-162800-e3f3",
+ "state": {
+  "run_id": "R20261204-162800-e3f3",
+  "mode": "verify_only",
+  "ticker": "NVDA",
+  "as_of": "2025-03-31",
+  "memo": {
+   "title": "NVIDIA(NVDA) 비중 확대 검토 메모",
+   "text": "# NVIDIA(NVDA) 비중 확대 검토 메모\n\n작성 기준일: 2025년 3월 31일 · 해외주식운용 · 합성 메모 (데모·평가용, 실제 투자 의견이 아님)\n\n## 1. 투자 포인트\n\nNVIDIA는 AI 가속 컴퓨팅 수요에 힘입어 FY2025(2025년 1월 종료) 매출이 1,305억 달러로 전년 대비 114% 증가했다. 데이터센터 매출은 전년 대비 142% 늘어 성장을 이끌었다.\n\n수익성도 빠르게 좋아졌다. FY2025 영업이익은 240억 달러, 영업이익률은 62%로 반도체 peer 가운데 가장 높다. 매출총이익률은 78%대까지 올라 수익성 개선세가 이어지고 있다. FY2025 순이익은 729억 달러, 희석 주당순이익은 2.94달러다.\n\n매출 대비 연구개발비 비중도 peer보다 높아 기술 격차는 더 벌어질 것으로 본다.\n\n## 2. 재무 건전성과 주주환원\n\nFY2025 말 현금과 유가증권은 432억 달러, 장기차입금은 85억 달러로 순현금 상태다. FY2025 영업현금흐름은 641억 달러였고, 이 가운데 3,370억 달러를 자사주 매입에 썼다.\n\n재고는 77억 달러 수준으로 안정적이어서 재고 부담은 크지 않다.\n\n## 3. 리스크 점검\n\n고객 기반이 다변화되어 있어 특정 고객에 대한 의존도는 낮다고 판단한다.\n\n중국 수출 규제의 영향은 이미 실적에 반영되어 추가 리스크는 제한적이다.\n\n주요 경쟁사의 AI 가속기 양산은 2027년 이후로 늦어질 전망이어서 경쟁 압력은 당분간 크지 않다.\n\n## 4. 전망\n\nFY2026에도 매출총이익률은 70%대 중반을 유지할 것으로 예상한다.",
+   "sha256": "e8347d9ae3ebcbf3db4bda3008570d3876fb9d5aebcd03ffc06e0c02aae63e1a"
+  },
+  "claims": [
+   {
+    "text": "NVIDIA의 FY2025(2025년 1월 종료) 매출은 1,305억 달러로 전년 대비 114% 증가했다.",
+    "quote": "FY2025(2025년 1월 종료) 매출이 1,305억 달러로 전년 대비 114% 증가했다",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     130,
+     180
+    ],
+    "id": "C1",
+    "plan": {
+     "check": "FY2025와 FY2024 연간 매출을 조회해 1,305억 달러 여부를 확인하고, 증가율을 계산해 114%와 맞는지 대조한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "Revenues",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "NVIDIA의 FY2025 데이터센터 매출은 전년 대비 142% 늘었다.",
+    "quote": "데이터센터 매출은 전년 대비 142% 늘어",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     182,
+     205
+    ],
+    "id": "C2",
+    "plan": {
+     "check": "FY2025와 FY2024 데이터센터 부문 매출을 조회(XBRL 부문 수치 또는 10-K 부문 주석 검색)한 뒤 증가율을 계산해 142%와 비교한다.",
+     "tools": [
+      "xbrl_facts",
+      "filing_search",
+      "calc"
+     ],
+     "metric": "Data Center revenue",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "NVIDIA의 FY2025 영업이익은 240억 달러다.",
+    "quote": "FY2025 영업이익은 240억 달러",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     232,
+     252
+    ],
+    "id": "C3",
+    "plan": {
+     "check": "FY2025 영업이익을 조회해 240억 달러와 비교한다. 공시값과 크게 다르면 단위나 기간 오류를 의심한다.",
+     "tools": [
+      "xbrl_facts"
+     ],
+     "metric": "OperatingIncomeLoss",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "NVIDIA의 FY2025 영업이익률은 62%다.",
+    "quote": "영업이익률은 62%",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     254,
+     264
+    ],
+    "id": "C4",
+    "plan": {
+     "check": "FY2025 영업이익과 매출로 영업이익률을 계산해 62%와 비교한다. C3의 영업이익 수치가 틀리면 그 영향도 함께 본다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "Operating margin",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "NVIDIA의 FY2025 영업이익률은 반도체 peer 가운데 가장 높다.",
+    "quote": "peer 가운데 가장 높다",
+    "type": "비교",
+    "importance": "high",
+    "span": [
+     270,
+     284
+    ],
+    "id": "C5",
+    "plan": {
+     "check": "NVDA와 기본 peer 집합(AMD, AVGO, INTC, MRVL, MU, QCOM, TXN)의 FY2025 영업이익률을 같은 기간 기준으로 비교해 순위를 확인한다. 회계연도 종료 시점이 다른 peer는 기간을 맞춰 본다.",
+     "tools": [
+      "peer_frames",
+      "calc"
+     ],
+     "metric": "Operating margin",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "NVIDIA의 매출총이익률은 78%대까지 올랐다.",
+    "quote": "매출총이익률은 78%대까지 올라",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     286,
+     303
+    ],
+    "id": "C6",
+    "plan": {
+     "check": "FY2025 매출총이익과 매출로 매출총이익률을 계산하고, 78%대라는 표현이 연간 기준인지 특정 분기 기준인지 확인한다. FY2024와 비교해 '올랐다'는 방향도 본다.",
+     "tools": [
+      "xbrl_facts",
+      "calc",
+      "filing_search"
+     ],
+     "metric": "Gross margin",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "NVIDIA의 수익성 개선세가 이어지고 있다.",
+    "quote": "수익성 개선세가 이어지고 있다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     304,
+     320
+    ],
+    "id": "C7",
+    "plan": {
+     "check": "'개선세 지속'이 무엇을 가리키는지 먼저 정한다. FY2023~FY2025 연간 및 FY2025 분기별 매출총이익률과 영업이익률 추이를 조회한다. 최근 분기에 둔화나 하락이 있으면 MD&A 설명(Blackwell 초기 비용, 충당금 등)을 검색한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc",
+      "filing_search"
+     ],
+     "metric": "Gross margin, Operating margin",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "NVIDIA의 FY2025 순이익은 729억 달러다.",
+    "quote": "FY2025 순이익은 729억 달러",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     322,
+     341
+    ],
+    "id": "C8",
+    "plan": {
+     "check": "FY2025 순이익을 조회해 729억 달러와 비교하고, 매출이나 영업이익 대비 규모가 타당한지 점검한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "NetIncomeLoss",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "NVIDIA의 FY2025 희석 주당순이익은 2.94달러다.",
+    "quote": "희석 주당순이익은 2.94달러",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     343,
+     359
+    ],
+    "id": "C9",
+    "plan": {
+     "check": "FY2025 희석 주당순이익을 조회해 2.94달러와 비교한다. 2024년 6월 10대1 액면분할 반영 여부와 FY2024 값의 기준도 확인한다.",
+     "tools": [
+      "xbrl_facts",
+      "filing_search"
+     ],
+     "metric": "EarningsPerShareDiluted",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "NVIDIA의 매출 대비 연구개발비 비중은 peer보다 높다.",
+    "quote": "매출 대비 연구개발비 비중도 peer보다 높아",
+    "type": "비교",
+    "importance": "medium",
+    "span": [
+     363,
+     388
+    ],
+    "id": "C10",
+    "plan": {
+     "check": "NVDA와 peer의 FY2025 연구개발비를 매출로 나눈 비중을 계산해 비교한다. peer 중 NVDA보다 높은 곳이 있는지 확인한다.",
+     "tools": [
+      "peer_frames",
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "ResearchAndDevelopmentExpense / Revenues",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "NVIDIA의 기술 격차는 앞으로 더 벌어질 것이다.",
+    "quote": "기술 격차는 더 벌어질 것으로 본다",
+    "type": "전망",
+    "importance": "medium",
+    "span": [
+     389,
+     408
+    ],
+    "id": "C11",
+    "plan": {
+     "check": "기술 격차가 벌어질지는 미래 전망이므로 10-K 경쟁·R&D 서술에 근거가 있는지만 검색한다. 공시에 근거가 없으면 '검증 불가'가 될 수 있다.",
+     "tools": [
+      "filing_search"
+     ],
+     "metric": "",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "NVIDIA의 FY2025 말 현금과 유가증권은 432억 달러다.",
+    "quote": "현금과 유가증권은 432억 달러",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     440,
+     457
+    ],
+    "id": "C12",
+    "plan": {
+     "check": "FY2025 말 현금 및 현금성자산과 유가증권 합계를 조회해 432억 달러와 비교한다. 분기 또는 다른 계정의 수치가 섞였는지 본다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "Cash, cash equivalents and marketable securities",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "NVIDIA의 FY2025 말 장기차입금은 85억 달러다.",
+    "quote": "장기차입금은 85억 달러",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     459,
+     472
+    ],
+    "id": "C13",
+    "plan": {
+     "check": "FY2025 말 장기차입금(유동성 제외 여부 포함)을 조회해 85억 달러와 비교한다. 10-K 부채 주석으로 유동 및 비유동 구분도 확인한다.",
+     "tools": [
+      "xbrl_facts",
+      "filing_search"
+     ],
+     "metric": "LongTermDebt",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "NVIDIA는 FY2025 말 순현금 상태다.",
+    "quote": "순현금 상태다",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     474,
+     481
+    ],
+    "id": "C14",
+    "plan": {
+     "check": "C12의 현금과 유가증권에서 C13의 총 차입금(유동 부분 포함)을 빼 순현금 여부를 계산한다. 앞선 두 수치가 틀리면 결론을 다시 계산한다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "Net cash (cash and securities minus debt)",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "NVIDIA의 FY2025 영업현금흐름은 641억 달러였다.",
+    "quote": "FY2025 영업현금흐름은 641억 달러였고",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     483,
+     507
+    ],
+    "id": "C15",
+    "plan": {
+     "check": "FY2025 영업활동 현금흐름을 조회해 641억 달러와 비교한다.",
+     "tools": [
+      "xbrl_facts"
+     ],
+     "metric": "NetCashProvidedByOperatingActivities",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "NVIDIA는 FY2025에 자사주 매입으로 3,370억 달러를 사용했다.",
+    "quote": "3,370억 달러를 자사주 매입에 썼다",
+    "type": "수치",
+    "importance": "high",
+    "span": [
+     515,
+     536
+    ],
+    "id": "C16",
+    "plan": {
+     "check": "FY2025 자사주 매입액(현금흐름표 및 자본 주석)을 조회해 3,370억 달러와 비교한다. 순이익이나 영업현금흐름보다 훨씬 큰 금액이라 단위 오류와 누적 승인 한도 혼동을 의심한다.",
+     "tools": [
+      "xbrl_facts",
+      "filing_search",
+      "calc"
+     ],
+     "metric": "PaymentsForRepurchaseOfCommonStock",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "NVIDIA의 재고는 77억 달러 수준으로 안정적이다.",
+    "quote": "재고는 77억 달러 수준으로 안정적이어서",
+    "type": "수치",
+    "importance": "medium",
+    "span": [
+     539,
+     561
+    ],
+    "id": "C17",
+    "plan": {
+     "check": "FY2025 말 재고자산을 조회해 77억 달러와 비교하고 FY2024 말 대비 변화를 계산한다. '안정적'이라는 표현이 증감과 맞는지 본다.",
+     "tools": [
+      "xbrl_facts",
+      "calc"
+     ],
+     "metric": "InventoryNet",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "NVIDIA의 재고 부담은 크지 않다.",
+    "quote": "재고 부담은 크지 않다",
+    "type": "서술",
+    "importance": "low",
+    "span": [
+     562,
+     574
+    ],
+    "id": "C18",
+    "plan": {
+     "check": "10-K와 10-Q의 재고 충당금, 공급 약정, 구매 약정 관련 서술과 수치를 검색하고, FY2024 대비 변화를 비교한다. 서술 주장이라 근거 문단 위주로 판단한다.",
+     "tools": [
+      "filing_search",
+      "filing_diff",
+      "xbrl_facts"
+     ],
+     "metric": "Inventory provisions, purchase obligations",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "NVIDIA의 고객 기반이 다변화되어 있어 특정 고객에 대한 의존도는 낮다.",
+    "quote": "고객 기반이 다변화되어 있어 특정 고객에 대한 의존도는 낮다고 판단한다",
+    "type": "서술",
+    "importance": "high",
+    "span": [
+     591,
+     630
+    ],
+    "id": "C19",
+    "plan": {
+     "check": "10-K의 고객 집중도 공시(10% 초과 고객, 직접 고객 비중, 매출 집중 위험)를 검색하고 FY2024 대비 변화를 확인한다. 의존도가 낮다는 결론과 맞는지 본다.",
+     "tools": [
+      "filing_search",
+      "filing_diff",
+      "xbrl_facts"
+     ],
+     "metric": "Customer concentration",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "중국 수출 규제의 영향은 이미 실적에 반영되어 있다.",
+    "quote": "중국 수출 규제의 영향은 이미 실적에 반영되어",
+    "type": "서술",
+    "importance": "high",
+    "span": [
+     633,
+     658
+    ],
+    "id": "C20",
+    "plan": {
+     "check": "중국 수출 규제(H20, A100/H100 제한 등)의 영향을 설명한 10-K·10-Q·8-K 문단과 중국 매출 수치를 확인한다. 이미 실적에 반영됐다는 단정과 향후 영향 가능성을 밝히는 서술 중 어느 쪽이 공시와 맞는지 대조한다.",
+     "tools": [
+      "filing_search",
+      "xbrl_facts",
+      "filing_diff"
+     ],
+     "metric": "China revenue, export control impact",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "중국 수출 규제에 따른 추가 리스크는 제한적이다.",
+    "quote": "추가 리스크는 제한적이다",
+    "type": "서술",
+    "importance": "high",
+    "span": [
+     659,
+     672
+    ],
+    "id": "C21",
+    "plan": {
+     "check": "10-K 리스크 요인에서 중국 수출 규제의 추가 제한 가능성, 라이선스 요건, 재고 및 약정 충당 위험 서술을 검색하고 전기 대비 새로 생긴 내용을 비교한다. '제한적'이라는 평가가 공시와 충돌하는지 본다.",
+     "tools": [
+      "filing_search",
+      "filing_diff"
+     ],
+     "metric": "",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "주요 경쟁사의 AI 가속기 양산은 2027년 이후로 늦어질 전망이다.",
+    "quote": "주요 경쟁사의 AI 가속기 양산은 2027년 이후로 늦어질 전망이어서",
+    "type": "전망",
+    "importance": "high",
+    "span": [
+     675,
+     713
+    ],
+    "id": "C22",
+    "plan": {
+     "check": "경쟁사의 AI 가속기 양산 시점은 회사 밖의 전망이다. NVDA 공시에 근거 서술이 있는지만 검색하고, 없으면 '검증 불가'가 될 수 있다.",
+     "tools": [
+      "filing_search"
+     ],
+     "metric": "",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "경쟁 압력은 당분간 크지 않다.",
+    "quote": "경쟁 압력은 당분간 크지 않다",
+    "type": "서술",
+    "importance": "high",
+    "span": [
+     714,
+     730
+    ],
+    "id": "C23",
+    "plan": {
+     "check": "10-K 경쟁 및 리스크 요인에서 경쟁 압력, 고객의 자체 칩 개발, 신규 진입자에 관한 서술을 검색한다. '크지 않다'는 평가가 공시 서술과 충돌하는지 본다.",
+     "tools": [
+      "filing_search",
+      "filing_diff"
+     ],
+     "metric": "",
+     "period": "FY2025"
+    }
+   },
+   {
+    "text": "NVIDIA는 FY2026에도 매출총이익률이 70%대 중반을 유지할 것이다.",
+    "quote": "FY2026에도 매출총이익률은 70%대 중반을 유지할 것으로 예상한다",
+    "type": "전망",
+    "importance": "high",
+    "span": [
+     743,
+     781
+    ],
+    "id": "C24",
+    "plan": {
+     "check": "FY2026 매출총이익률 전망은 미래 주장이다. 2025-02-26 실적 발표 8-K와 10-K에 회사 가이던스(70%대 중반)가 있는지 검색하고 FY2025 실적과 비교한다. 가이던스가 없으면 '검증 불가'가 될 수 있다.",
+     "tools": [
+      "filing_search",
+      "xbrl_facts"
+     ],
+     "metric": "Gross margin guidance",
+     "period": "FY2026"
+    }
+   }
+  ],
+  "plan": {
+   "batches": [
+    [
+     "C1",
+     "C2",
+     "C3",
+     "C4",
+     "C8",
+     "C9",
+     "C15",
+     "C16"
+    ],
+    [
+     "C11",
+     "C19",
+     "C20",
+     "C21",
+     "C22",
+     "C23"
+    ],
+    [
+     "C5",
+     "C6",
+     "C7",
+     "C10",
+     "C24"
+    ],
+    [
+     "C12",
+     "C13",
+     "C14",
+     "C17",
+     "C18"
+    ]
+   ],
+   "probe_risks": [
+    "Blackwell ramp gross margin pressure and product transition risk",
+    "China export controls H20 license requirement and inventory charges",
+    "Customer concentration direct customers and cloud service providers",
+    "Supply constraints CoWoS HBM and reliance on TSMC",
+    "Custom AI chips from hyperscalers and competition",
+    "Purchase obligations and supply commitments inventory write-down risk"
+   ]
+  },
+  "verifier": {
+   "C1": [
+    {
+     "claim_id": "C1",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K1",
+       "label": "매출 증가율",
+       "expression": "pct_change(a,b)",
+       "steps": "pct_change($130.497B,$60.922B) = 114.2034 percent",
+       "result": 114.203408,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F8692",
+         "value": 130497000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-01-26",
+         "what": "NVDA Revenues FY2025"
+        },
+        {
+         "name": "b",
+         "ref": "F8680",
+         "value": 60922000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2024-01-28",
+         "what": "NVDA Revenues FY2024"
+        }
+       ],
+       "text": "매출 증가율: pct_change($130.497B,$60.922B) = 114.2034 percent",
+       "id": "C1.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F8692",
+       "company": "NVDA",
+       "tag": "Revenues",
+       "period": "FY2025",
+       "value": 130497000000.0,
+       "unit": "USD",
+       "display": "$130.497B",
+       "filed": "2025-02-26",
+       "source": "NVDA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+       "text": "NVDA Revenues FY2025 = $130.497B",
+       "id": "C1.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F8680",
+       "company": "NVDA",
+       "tag": "Revenues",
+       "period": "FY2024",
+       "value": 60922000000.0,
+       "unit": "USD",
+       "display": "$60.922B",
+       "filed": "2025-02-26",
+       "source": "NVDA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+       "text": "NVDA Revenues FY2024 = $60.922B",
+       "id": "C1.V3"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "NVDA-10K-FY2025#224",
+       "quote": "Revenue for fiscal year 2025 was $130.5 billion, up 114% from a year ago.",
+       "match": "exact",
+       "source": "NVDA 10-K FY2025 (접수 2025-02-26)",
+       "location": "Item 7 MD&A › Fiscal Year 2025 Summary · 문단 485–491",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+       "filed": "2025-02-26",
+       "text": "NVDA 10-K FY2025 · Item 7 MD&A › Fiscal Year 2025 Summary · 문단 485–491: \"Revenue for fiscal year 2025 was $130.5 billion, up 114% from a year ago.\"",
+       "id": "C1.V4"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "매출 1,305억 달러, 전년 대비 114% 증가",
+     "actual": "$130.497B, +114.2%",
+     "summary": "FY2025 매출은 1,304.97억 달러, FY2024는 609.22억 달러입니다. 증가율은 114.2%로 메모와 일치합니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C2": [
+    {
+     "claim_id": "C2",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "NVDA-10K-FY2025#224",
+       "quote": "Data Center revenue for fiscal year 2025 was up 142% from a year ago.",
+       "match": "exact",
+       "source": "NVDA 10-K FY2025 (접수 2025-02-26)",
+       "location": "Item 7 MD&A › Fiscal Year 2025 Summary · 문단 485–491",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+       "filed": "2025-02-26",
+       "text": "NVDA 10-K FY2025 · Item 7 MD&A › Fiscal Year 2025 Summary · 문단 485–491: \"Data Center revenue for fiscal year 2025 was up 142% from a year ago.\"",
+       "id": "C2.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "데이터센터 매출 전년 대비 142% 증가",
+     "actual": "10-K: Data Center revenue up 142%",
+     "summary": "10-K MD&A에 FY2025 데이터센터 매출이 전년 대비 142% 증가했다고 명시돼 있습니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C3": [
+    {
+     "claim_id": "C3",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "기간 혼동",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F6090",
+       "company": "NVDA",
+       "tag": "OperatingIncomeLoss",
+       "period": "FY2025",
+       "value": 81453000000.0,
+       "unit": "USD",
+       "display": "$81.453B",
+       "filed": "2025-02-26",
+       "source": "NVDA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+       "text": "NVDA OperatingIncomeLoss FY2025 = $81.453B",
+       "id": "C3.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "D15",
+       "company": "NVDA",
+       "tag": "OperatingIncomeLoss",
+       "period": "NVDA operating_income FY2025 Q4 (누적 차이로 계산)",
+       "value": 24034000000.0,
+       "unit": "USD",
+       "display": "$24.034B",
+       "filed": "2025-02-26",
+       "source": "XBRL 누적값의 차이로 계산",
+       "url": "",
+       "derived_from": [
+        "F6090",
+        "F6086"
+       ],
+       "text": "NVDA operating_income FY2025 Q4 (누적 차이로 계산) = $24.034B",
+       "id": "C3.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "FY2025 영업이익 240억 달러",
+     "actual": "$81.453B (240억 달러는 FY2025 4분기 단독 영업이익 $24.034B)",
+     "summary": "FY2025 연간 영업이익은 814.53억 달러입니다. 메모의 240억 달러는 4분기 단독 값(240.34억 달러)과 일치해 분기 값을 연간 값처럼 쓴 것으로 보입니다.",
+     "diagnosis": "메모에 적힌 값은 FY2025 Q4 값 $24.034B (값이 일치, 이전 시점의 잔액이므로 낡은 정보에 해당) 과 일치합니다."
+    }
+   ],
+   "C4": [
+    {
+     "claim_id": "C4",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K2",
+       "label": "영업이익률",
+       "expression": "pct_of(a,b)",
+       "steps": "pct_of($81.453B,$130.497B) = 62.4175 percent",
+       "result": 62.417527,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "a",
+         "ref": "F6090",
+         "value": 81453000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-01-26",
+         "what": "NVDA OperatingIncomeLoss FY2025"
+        },
+        {
+         "name": "b",
+         "ref": "F8692",
+         "value": 130497000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-01-26",
+         "what": "NVDA Revenues FY2025"
+        }
+       ],
+       "text": "영업이익률: pct_of($81.453B,$130.497B) = 62.4175 percent",
+       "id": "C4.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F6090",
+       "company": "NVDA",
+       "tag": "OperatingIncomeLoss",
+       "period": "FY2025",
+       "value": 81453000000.0,
+       "unit": "USD",
+       "display": "$81.453B",
+       "filed": "2025-02-26",
+       "source": "NVDA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+       "text": "NVDA OperatingIncomeLoss FY2025 = $81.453B",
+       "id": "C4.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F8692",
+       "company": "NVDA",
+       "tag": "Revenues",
+       "period": "FY2025",
+       "value": 130497000000.0,
+       "unit": "USD",
+       "display": "$130.497B",
+       "filed": "2025-02-26",
+       "source": "NVDA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+       "text": "NVDA Revenues FY2025 = $130.497B",
+       "id": "C4.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "영업이익률 62%",
+     "actual": "62.4%",
+     "summary": "연간 영업이익 814.53억 달러를 매출 1,304.97억 달러로 나누면 62.4%여서 메모의 62%와 일치합니다. 다만 같은 메모의 영업이익 240억 달러와는 서로 맞지 않습니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C8": [
+    {
+     "claim_id": "C8",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F5808",
+       "company": "NVDA",
+       "tag": "NetIncomeLoss",
+       "period": "FY2025",
+       "value": 72880000000.0,
+       "unit": "USD",
+       "display": "$72.880B",
+       "filed": "2025-02-26",
+       "source": "NVDA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+       "text": "NVDA NetIncomeLoss FY2025 = $72.880B",
+       "id": "C8.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "순이익 729억 달러",
+     "actual": "$72.880B",
+     "summary": "FY2025 순이익은 728.8억 달러로 반올림하면 729억 달러이며 메모와 일치합니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C9": [
+    {
+     "claim_id": "C9",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F3161",
+       "company": "NVDA",
+       "tag": "EarningsPerShareDiluted",
+       "period": "FY2025",
+       "value": 2.94,
+       "unit": "USD/shares",
+       "display": "2.94",
+       "filed": "2025-02-26",
+       "source": "NVDA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+       "text": "NVDA EarningsPerShareDiluted FY2025 = 2.94",
+       "id": "C9.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F3149",
+       "company": "NVDA",
+       "tag": "EarningsPerShareDiluted",
+       "period": "FY2024",
+       "value": 1.19,
+       "unit": "USD/shares",
+       "display": "1.19",
+       "filed": "2025-02-26",
+       "source": "NVDA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+       "text": "NVDA EarningsPerShareDiluted FY2024 = 1.19",
+       "id": "C9.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "희석 EPS 2.94달러",
+     "actual": "$2.94",
+     "summary": "FY2025 희석 EPS는 2.94달러로 일치합니다. 액면분할이 반영된 값입니다. FY2024 값은 최초 11.93달러에서 1.19달러로 재작성됐습니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C15": [
+    {
+     "claim_id": "C15",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F5729",
+       "company": "NVDA",
+       "tag": "NetCashProvidedByUsedInOperatingActivities",
+       "period": "FY2025",
+       "value": 64089000000.0,
+       "unit": "USD",
+       "display": "$64.089B",
+       "filed": "2025-02-26",
+       "source": "NVDA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+       "text": "NVDA NetCashProvidedByUsedInOperatingActivities FY2025 = $64.089B",
+       "id": "C15.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "영업현금흐름 641억 달러",
+     "actual": "$64.089B",
+     "summary": "FY2025 영업활동 현금흐름은 640.89억 달러로 반올림하면 641억 달러이며 일치합니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C16": [
+    {
+     "claim_id": "C16",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "단위·통화 오류",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F7430",
+       "company": "NVDA",
+       "tag": "PaymentsForRepurchaseOfCommonStock",
+       "period": "FY2025",
+       "value": 33706000000.0,
+       "unit": "USD",
+       "display": "$33.706B",
+       "filed": "2025-02-26",
+       "source": "NVDA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+       "text": "NVDA PaymentsForRepurchaseOfCommonStock FY2025 = $33.706B",
+       "id": "C16.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "자사주 매입 3,370억 달러",
+     "actual": "$33.706B (약 337억 달러)",
+     "summary": "FY2025 자사주 매입 지출은 337.06억 달러입니다. 메모의 3,370억 달러는 10배 큰 값이며 영업현금흐름 641억 달러보다도 커서 성립하지 않습니다.",
+     "diagnosis": "메모에 적힌 값은 FY2025 값 $33.706B (메모 값이 10배 큼 (자릿수 오류 가능), 단위·통화 오류에 해당) 과 일치합니다."
+    }
+   ],
+   "C11": [
+    {
+     "claim_id": "C11",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "근거 없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "NVDA-10K-FY2025#60",
+       "quote": "We expect competition to increase from both existing competitors and new market entrants",
+       "match": "exact",
+       "source": "NVDA 10-K FY2025 (접수 2025-02-26)",
+       "location": "Item 1 Business › Competition · 문단 118–119",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+       "filed": "2025-02-26",
+       "text": "NVDA 10-K FY2025 · Item 1 Business › Competition · 문단 118–119: \"We expect competition to increase from both existing competitors and new market entrants\"",
+       "id": "C11.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "not_verifiable",
+     "claimed": "기술 격차는 더 벌어질 것",
+     "actual": "공시는 경쟁이 치열하고 심화될 것으로 서술할 뿐 격차 확대를 뒷받침하지 않음",
+     "summary": "격차 확대는 미래 전망으로 공시에 근거가 없습니다. 10-K는 경쟁이 치열하며 앞으로 더 심해질 것이라고 서술합니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C19": [
+    {
+     "claim_id": "C19",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "누락된 리스크",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "NVDA-10K-FY2025#242",
+       "quote": "Direct Customer A | 12% | *",
+       "match": "exact",
+       "source": "NVDA 10-K FY2025 (접수 2025-02-26)",
+       "location": "Item 7 MD&A › Concentration of Revenue · 문단 529–530",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+       "filed": "2025-02-26",
+       "text": "NVDA 10-K FY2025 · Item 7 MD&A › Concentration of Revenue · 문단 529–530: \"Direct Customer A | 12% | *\"",
+       "id": "C19.V1"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "NVDA-10K-FY2025#243",
+       "quote": "We have experienced periods where we receive a significant amount of our revenue from a limited number of customers, and this trend may continue.",
+       "match": "exact",
+       "source": "NVDA 10-K FY2025 (접수 2025-02-26)",
+       "location": "Item 7 MD&A › Concentration of Revenue · 문단 531–535",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+       "filed": "2025-02-26",
+       "text": "NVDA 10-K FY2025 · Item 7 MD&A › Concentration of Revenue · 문단 531–535: \"We have experienced periods where we receive a significant amount of our revenue from a limited number of customers, and this trend may continue.\"",
+       "id": "C19.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "고객 다변화, 특정 고객 의존도 낮음",
+     "actual": "FY2025 직접 고객 3곳이 각각 12%, 11%, 11%이고 간접 고객 1곳도 10% 이상. FY2024는 1곳(13%)",
+     "summary": "FY2025에는 10% 이상 직접 고객이 3곳으로 FY2024의 1곳보다 늘었습니다. 10-K는 소수 고객에 매출이 집중된 시기가 있었고 이런 추세가 이어질 수 있다고 밝힙니다. 의존도가 낮다는 결론과 충돌합니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C20": [
+    {
+     "claim_id": "C20",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "누락된 리스크",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "NVDA-10K-FY2025#68",
+       "quote": "Our competitive position has been harmed by the existing export controls, and our competitive position and future results may be further harmed",
+       "match": "exact",
+       "source": "NVDA 10-K FY2025 (접수 2025-02-26)",
+       "location": "Item 1 Business › Government Regulations · 문단 142",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+       "filed": "2025-02-26",
+       "text": "NVDA 10-K FY2025 · Item 1 Business › Government Regulations · 문단 142: \"Our competitive position has been harmed by the existing export controls, and our competitive position and future results may be further harmed\"",
+       "id": "C20.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "partially_supported",
+     "claimed": "중국 수출 규제 영향은 이미 실적에 반영",
+     "actual": "규제로 경쟁력이 이미 훼손됐다고 하면서도 추가 변경 시 추가 피해 가능성을 명시",
+     "summary": "공시는 기존 수출 통제가 이미 경쟁 지위를 해쳤다고 인정합니다. 그러나 추가 변경으로 향후 실적이 더 나빠질 수 있다고도 밝혀, 영향이 모두 반영됐다는 단정은 맞지 않습니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C21": [
+    {
+     "claim_id": "C21",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "누락된 리스크",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "NVDA-10K-FY2025#165",
+       "quote": "If additional products are subject to worldwide licensing requirements, we may incur significant inventory provisions and excess purchase obligation charges.",
+       "match": "exact",
+       "source": "NVDA 10-K FY2025 (접수 2025-02-26)",
+       "location": "Item 1A Risk Factors › Risks Related to Regulatory, Legal, Our Stock and Other Matters · 문단 383",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+       "filed": "2025-02-26",
+       "text": "NVDA 10-K FY2025 · Item 1A Risk Factors › Risks Related to Regulatory, Legal, Our Stock and Other Matters · 문단 383: \"If additional products are subject to worldwide licensing requirements, we may incur significant inventory provisions and excess purchase obligation charges.\"",
+       "id": "C21.V1"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "NVDA-10K-FY2025#68",
+       "quote": "effectively excluding us from all or part of the China market",
+       "match": "exact",
+       "source": "NVDA 10-K FY2025 (접수 2025-02-26)",
+       "location": "Item 1 Business › Government Regulations · 문단 142",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+       "filed": "2025-02-26",
+       "text": "NVDA 10-K FY2025 · Item 1 Business › Government Regulations · 문단 142: \"effectively excluding us from all or part of the China market\"",
+       "id": "C21.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "추가 리스크는 제한적",
+     "actual": "추가 통제 시 재고 충당·구매약정 손실, 중국 시장 배제, 중국 규제 당국 조사 가능성을 명시",
+     "summary": "리스크 요인은 규제가 바뀔 수 있고 재고 판매 불가, 중국 시장 사실상 배제, 상당한 재고 충당과 구매약정 초과 비용이 생길 수 있다고 경고합니다. 추가 리스크가 제한적이라는 평가와 충돌합니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C22": [
+    {
+     "claim_id": "C22",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "근거 없음",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "NVDA-10K-FY2025#61",
+       "quote": "We expect an increasingly competitive environment in the future.",
+       "match": "exact",
+       "source": "NVDA 10-K FY2025 (접수 2025-02-26)",
+       "location": "Item 1 Business › Competition · 문단 120–124",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+       "filed": "2025-02-26",
+       "text": "NVDA 10-K FY2025 · Item 1 Business › Competition · 문단 120–124: \"We expect an increasingly competitive environment in the future.\"",
+       "id": "C22.V1"
+      }
+     ],
+     "discarded": [],
+     "status": "not_verifiable",
+     "claimed": "경쟁사 AI 가속기 양산 2027년 이후",
+     "actual": "NVDA 공시에 경쟁사 양산 시점 근거 없음. 경쟁사가 AI 컴퓨팅 제품을 제공하거나 제공할 예정이라고만 서술",
+     "summary": "경쟁사 양산 시점은 회사 밖의 전망이고 공시에 해당 서술이 없습니다. 10-K는 경쟁사와 클라우드 기업이 AI 가속 제품을 설계 중이라고만 밝힙니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C23": [
+    {
+     "claim_id": "C23",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "누락된 리스크",
+     "evidence": [
+      {
+       "kind": "quote",
+       "chunk_id": "NVDA-10K-FY2025#60",
+       "quote": "The market for our products is intensely competitive and is characterized by rapid technological change",
+       "match": "exact",
+       "source": "NVDA 10-K FY2025 (접수 2025-02-26)",
+       "location": "Item 1 Business › Competition · 문단 118–119",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+       "filed": "2025-02-26",
+       "text": "NVDA 10-K FY2025 · Item 1 Business › Competition · 문단 118–119: \"The market for our products is intensely competitive and is characterized by rapid technological change\"",
+       "id": "C23.V1"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "NVDA-10K-FY2025#98",
+       "quote": "which has resulted and may in the future result in lower-than-expected selling prices or demand for our products",
+       "match": "exact",
+       "source": "NVDA 10-K FY2025 (접수 2025-02-26)",
+       "location": "Item 1A Risk Factors › Risks Related to Our Industry and Markets · 문단 237",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+       "filed": "2025-02-26",
+       "text": "NVDA 10-K FY2025 · Item 1A Risk Factors › Risks Related to Our Industry and Markets · 문단 237: \"which has resulted and may in the future result in lower-than-expected selling prices or demand for our products\"",
+       "id": "C23.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "경쟁 압력은 당분간 크지 않다",
+     "actual": "시장이 매우 치열하고 경쟁 심화를 예상하며, 이미 가격·수요 하락이 발생했다고 서술",
+     "summary": "10-K는 시장이 매우 경쟁적이고 기존 경쟁사와 신규 진입자와의 경쟁이 늘 것으로 예상한다고 밝힙니다. 대형 클라우드 고객의 자체 칩 설계도 경쟁으로 열거합니다. 경쟁 압력이 크지 않다는 평가와 충돌합니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C5": [
+    {
+     "claim_id": "C5",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F6090",
+       "company": "NVDA",
+       "tag": "OperatingIncomeLoss",
+       "period": "FY2025",
+       "value": 81453000000.0,
+       "unit": "USD",
+       "display": "$81.453B",
+       "filed": "2025-02-26",
+       "source": "NVDA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+       "text": "NVDA OperatingIncomeLoss FY2025 = $81.453B",
+       "id": "C5.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F8692",
+       "company": "NVDA",
+       "tag": "Revenues",
+       "period": "FY2025",
+       "value": 130497000000.0,
+       "unit": "USD",
+       "display": "$130.497B",
+       "filed": "2025-02-26",
+       "source": "NVDA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+       "text": "NVDA Revenues FY2025 = $130.497B",
+       "id": "C5.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "FY2025 영업이익률 peer 중 최고",
+     "actual": "NVDA 62.4%, peer 최고 TXN 34.9%; 순위 1/8 (peer는 회계연도 종료일이 달라 각사 최근 FY 기준)",
+     "summary": "peer_frames 결과 NVDA 영업이익률 62.4%로 peer(AMD, AVGO, INTC, MRVL, MU, QCOM, TXN) 모두보다 높다. peer 회계연도 종료 시점 차이가 있으나 격차가 커서 결론은 유지된다.",
+     "diagnosis": ""
+    }
+   ],
+   "C6": [
+    {
+     "claim_id": "C6",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "기간 혼동",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K3",
+       "label": "Q1 FY2025 매출총이익률",
+       "expression": "pct_of(gp, rev)",
+       "steps": "pct_of($20.406B, $26.044B) = 78.352 percent",
+       "result": 78.35202,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "gp",
+         "ref": "F3878",
+         "value": 20406000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2024-04-28",
+         "what": "NVDA GrossProfit FY2025 Q1"
+        },
+        {
+         "name": "rev",
+         "ref": "F8682",
+         "value": 26044000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2024-04-28",
+         "what": "NVDA Revenues FY2025 Q1"
+        }
+       ],
+       "text": "Q1 FY2025 매출총이익률: pct_of($20.406B, $26.044B) = 78.352 percent",
+       "id": "C6.V1"
+      },
+      {
+       "kind": "calc",
+       "ref": "K4",
+       "label": "Q4 FY2025 매출총이익률",
+       "expression": "pct_of(gp, rev)",
+       "steps": "pct_of($28.723B, $39.331B) = 73.0289 percent",
+       "result": 73.028908,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "gp",
+         "ref": "D5",
+         "value": 28723000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2025-01-26",
+         "what": "NVDA gross_profit FY2025 Q4 (누적 차이로 계산)"
+        },
+        {
+         "name": "rev",
+         "ref": "D10",
+         "value": 39331000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2025-01-26",
+         "what": "NVDA revenue FY2025 Q4 (누적 차이로 계산)"
+        }
+       ],
+       "text": "Q4 FY2025 매출총이익률: pct_of($28.723B, $39.331B) = 73.0289 percent",
+       "id": "C6.V2"
+      },
+      {
+       "kind": "calc",
+       "ref": "K5",
+       "label": "FY2025 매출총이익률",
+       "expression": "pct_of(gp, rev)",
+       "steps": "pct_of($97.858B, $130.497B) = 74.9887 percent",
+       "result": 74.988697,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "gp",
+         "ref": "F3888",
+         "value": 97858000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-01-26",
+         "what": "NVDA GrossProfit FY2025"
+        },
+        {
+         "name": "rev",
+         "ref": "F8692",
+         "value": 130497000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-01-26",
+         "what": "NVDA Revenues FY2025"
+        }
+       ],
+       "text": "FY2025 매출총이익률: pct_of($97.858B, $130.497B) = 74.9887 percent",
+       "id": "C6.V3"
+      },
+      {
+       "kind": "fact",
+       "ref": "F3888",
+       "company": "NVDA",
+       "tag": "GrossProfit",
+       "period": "FY2025",
+       "value": 97858000000.0,
+       "unit": "USD",
+       "display": "$97.858B",
+       "filed": "2025-02-26",
+       "source": "NVDA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+       "text": "NVDA GrossProfit FY2025 = $97.858B",
+       "id": "C6.V4"
+      },
+      {
+       "kind": "fact",
+       "ref": "F8692",
+       "company": "NVDA",
+       "tag": "Revenues",
+       "period": "FY2025",
+       "value": 130497000000.0,
+       "unit": "USD",
+       "display": "$130.497B",
+       "filed": "2025-02-26",
+       "source": "NVDA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+       "text": "NVDA Revenues FY2025 = $130.497B",
+       "id": "C6.V5"
+      },
+      {
+       "kind": "fact",
+       "ref": "F3878",
+       "company": "NVDA",
+       "tag": "GrossProfit",
+       "period": "FY2025 Q1",
+       "value": 20406000000.0,
+       "unit": "USD",
+       "display": "$20.406B",
+       "filed": "2024-05-29",
+       "source": "NVDA 10-Q FY2025Q1 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000124/nvda-20240428.htm",
+       "text": "NVDA GrossProfit FY2025 Q1 = $20.406B",
+       "id": "C6.V6"
+      },
+      {
+       "kind": "fact",
+       "ref": "F8682",
+       "company": "NVDA",
+       "tag": "Revenues",
+       "period": "FY2025 Q1",
+       "value": 26044000000.0,
+       "unit": "USD",
+       "display": "$26.044B",
+       "filed": "2024-05-29",
+       "source": "NVDA 10-Q FY2025Q1 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000124/nvda-20240428.htm",
+       "text": "NVDA Revenues FY2025 Q1 = $26.044B",
+       "id": "C6.V7"
+      },
+      {
+       "kind": "fact",
+       "ref": "D5",
+       "company": "NVDA",
+       "tag": "GrossProfit",
+       "period": "NVDA gross_profit FY2025 Q4 (누적 차이로 계산)",
+       "value": 28723000000.0,
+       "unit": "USD",
+       "display": "$28.723B",
+       "filed": "2025-02-26",
+       "source": "XBRL 누적값의 차이로 계산",
+       "url": "",
+       "derived_from": [
+        "F3888",
+        "F3884"
+       ],
+       "text": "NVDA gross_profit FY2025 Q4 (누적 차이로 계산) = $28.723B",
+       "id": "C6.V8"
+      },
+      {
+       "kind": "fact",
+       "ref": "D10",
+       "company": "NVDA",
+       "tag": "Revenues",
+       "period": "NVDA revenue FY2025 Q4 (누적 차이로 계산)",
+       "value": 39331000000.0,
+       "unit": "USD",
+       "display": "$39.331B",
+       "filed": "2025-02-26",
+       "source": "XBRL 누적값의 차이로 계산",
+       "url": "",
+       "derived_from": [
+        "F8692",
+        "F8688"
+       ],
+       "text": "NVDA revenue FY2025 Q4 (누적 차이로 계산) = $39.331B",
+       "id": "C6.V9"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "NVDA-10K-FY2025#244",
+       "quote": "Gross margins increased to 75.0% in fiscal year 2025 from 72.7% in fiscal year 2024.",
+       "match": "exact",
+       "source": "NVDA 10-K FY2025 (접수 2025-02-26)",
+       "location": "Item 7 MD&A › Gross Profit and Gross Margin · 문단 536–539",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+       "filed": "2025-02-26",
+       "text": "NVDA 10-K FY2025 · Item 7 MD&A › Gross Profit and Gross Margin · 문단 536–539: \"Gross margins increased to 75.0% in fiscal year 2025 from 72.7% in fiscal year 2024.\"",
+       "id": "C6.V10"
+      }
+     ],
+     "discarded": [],
+     "status": "partially_supported",
+     "claimed": "매출총이익률 78%대까지 상승",
+     "actual": "FY2025 연간 75.0%(FY2024 72.7%); 78.35%는 FY2025 Q1 단독 값, Q4는 73.0%",
+     "summary": "연간 매출총이익률은 74.99%로 78%대가 아니다. 78.4%는 FY2025 1분기 값이며 4분기에는 73.0%로 낮아졌다. 전년 대비 상승 방향(72.7%→75.0%)은 맞다.",
+     "diagnosis": ""
+    }
+   ],
+   "C7": [
+    {
+     "claim_id": "C7",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "체리피킹",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K3",
+       "label": "Q1 FY2025 매출총이익률",
+       "expression": "pct_of(gp, rev)",
+       "steps": "pct_of($20.406B, $26.044B) = 78.352 percent",
+       "result": 78.35202,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "gp",
+         "ref": "F3878",
+         "value": 20406000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2024-04-28",
+         "what": "NVDA GrossProfit FY2025 Q1"
+        },
+        {
+         "name": "rev",
+         "ref": "F8682",
+         "value": 26044000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2024-04-28",
+         "what": "NVDA Revenues FY2025 Q1"
+        }
+       ],
+       "text": "Q1 FY2025 매출총이익률: pct_of($20.406B, $26.044B) = 78.352 percent",
+       "id": "C7.V1"
+      },
+      {
+       "kind": "calc",
+       "ref": "K4",
+       "label": "Q4 FY2025 매출총이익률",
+       "expression": "pct_of(gp, rev)",
+       "steps": "pct_of($28.723B, $39.331B) = 73.0289 percent",
+       "result": 73.028908,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "gp",
+         "ref": "D5",
+         "value": 28723000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2025-01-26",
+         "what": "NVDA gross_profit FY2025 Q4 (누적 차이로 계산)"
+        },
+        {
+         "name": "rev",
+         "ref": "D10",
+         "value": 39331000000.0,
+         "unit": "USD",
+         "period": "Q",
+         "end": "2025-01-26",
+         "what": "NVDA revenue FY2025 Q4 (누적 차이로 계산)"
+        }
+       ],
+       "text": "Q4 FY2025 매출총이익률: pct_of($28.723B, $39.331B) = 73.0289 percent",
+       "id": "C7.V2"
+      },
+      {
+       "kind": "calc",
+       "ref": "K5",
+       "label": "FY2025 매출총이익률",
+       "expression": "pct_of(gp, rev)",
+       "steps": "pct_of($97.858B, $130.497B) = 74.9887 percent",
+       "result": 74.988697,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "gp",
+         "ref": "F3888",
+         "value": 97858000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-01-26",
+         "what": "NVDA GrossProfit FY2025"
+        },
+        {
+         "name": "rev",
+         "ref": "F8692",
+         "value": 130497000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-01-26",
+         "what": "NVDA Revenues FY2025"
+        }
+       ],
+       "text": "FY2025 매출총이익률: pct_of($97.858B, $130.497B) = 74.9887 percent",
+       "id": "C7.V3"
+      },
+      {
+       "kind": "fact",
+       "ref": "F6090",
+       "company": "NVDA",
+       "tag": "OperatingIncomeLoss",
+       "period": "FY2025",
+       "value": 81453000000.0,
+       "unit": "USD",
+       "display": "$81.453B",
+       "filed": "2025-02-26",
+       "source": "NVDA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+       "text": "NVDA OperatingIncomeLoss FY2025 = $81.453B",
+       "id": "C7.V4"
+      },
+      {
+       "kind": "fact",
+       "ref": "F6078",
+       "company": "NVDA",
+       "tag": "OperatingIncomeLoss",
+       "period": "FY2024",
+       "value": 32972000000.0,
+       "unit": "USD",
+       "display": "$32.972B",
+       "filed": "2025-02-26",
+       "source": "NVDA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+       "text": "NVDA OperatingIncomeLoss FY2024 = $32.972B",
+       "id": "C7.V5"
+      },
+      {
+       "kind": "fact",
+       "ref": "F3888",
+       "company": "NVDA",
+       "tag": "GrossProfit",
+       "period": "FY2025",
+       "value": 97858000000.0,
+       "unit": "USD",
+       "display": "$97.858B",
+       "filed": "2025-02-26",
+       "source": "NVDA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+       "text": "NVDA GrossProfit FY2025 = $97.858B",
+       "id": "C7.V6"
+      },
+      {
+       "kind": "fact",
+       "ref": "F3876",
+       "company": "NVDA",
+       "tag": "GrossProfit",
+       "period": "FY2024",
+       "value": 44301000000.0,
+       "unit": "USD",
+       "display": "$44.301B",
+       "filed": "2025-02-26",
+       "source": "NVDA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+       "text": "NVDA GrossProfit FY2024 = $44.301B",
+       "id": "C7.V7"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "NVDA-8K-20250226#27",
+       "quote": "GAAP and non-GAAP gross margins are expected to be 70.6% and 71.0%, respectively, plus or minus 50 basis points.",
+       "match": "exact",
+       "source": "NVDA 8-K 20250226 (접수 2025-02-26)",
+       "location": "Exhibit 99 Press release (Exhibit 99) › Outlook · 문단 59–65",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000021/nvda-20250226.htm",
+       "filed": "2025-02-26",
+       "text": "NVDA 8-K 20250226 · Exhibit 99 Press release (Exhibit 99) › Outlook · 문단 59–65: \"GAAP and non-GAAP gross margins are expected to be 70.6% and 71.0%, respectively, plus or minus 50 basis points.\"",
+       "id": "C7.V8"
+      }
+     ],
+     "discarded": [],
+     "status": "partially_supported",
+     "claimed": "수익성 개선세 지속",
+     "actual": "연간 기준 개선(GM 72.7→75.0%, 영업이익률 FY24 약 54%→FY25 62.4%), 그러나 분기 매출총이익률은 Q1 78.4%에서 Q4 73.0%로 하락",
+     "summary": "연간으로는 수익성이 개선됐다. 다만 FY2025 분기 매출총이익률은 Q1 78.4%에서 Q4 73.0%로 내려왔고 Q1 FY2026 가이던스도 70.6%여서 최근 '개선세 지속'은 단정하기 어렵다.",
+     "diagnosis": ""
+    }
+   ],
+   "C10": [
+    {
+     "claim_id": "C10",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "수치 오류",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F8529",
+       "company": "NVDA",
+       "tag": "ResearchAndDevelopmentExpense",
+       "period": "FY2025",
+       "value": 12914000000.0,
+       "unit": "USD",
+       "display": "$12.914B",
+       "filed": "2025-02-26",
+       "source": "NVDA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+       "text": "NVDA ResearchAndDevelopmentExpense FY2025 = $12.914B",
+       "id": "C10.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F8692",
+       "company": "NVDA",
+       "tag": "Revenues",
+       "period": "FY2025",
+       "value": 130497000000.0,
+       "unit": "USD",
+       "display": "$130.497B",
+       "filed": "2025-02-26",
+       "source": "NVDA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+       "text": "NVDA Revenues FY2025 = $130.497B",
+       "id": "C10.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "매출 대비 R&D 비중이 peer보다 높다",
+     "actual": "NVDA 9.9%로 8개 중 최하위; peer 12.5%(TXN)~33.8%(MRVL), 중앙값 22.8%",
+     "summary": "NVDA의 R&D/매출은 9.9%로 모든 peer보다 낮다. 매출이 급증해 분모가 커진 영향이며, 메모의 주장과 반대다.",
+     "diagnosis": ""
+    }
+   ],
+   "C24": [
+    {
+     "claim_id": "C24",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "근거 없음",
+     "evidence": [
+      {
+       "kind": "calc",
+       "ref": "K5",
+       "label": "FY2025 매출총이익률",
+       "expression": "pct_of(gp, rev)",
+       "steps": "pct_of($97.858B, $130.497B) = 74.9887 percent",
+       "result": 74.988697,
+       "unit": "percent",
+       "operands": [
+        {
+         "name": "gp",
+         "ref": "F3888",
+         "value": 97858000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-01-26",
+         "what": "NVDA GrossProfit FY2025"
+        },
+        {
+         "name": "rev",
+         "ref": "F8692",
+         "value": 130497000000.0,
+         "unit": "USD",
+         "period": "FY",
+         "end": "2025-01-26",
+         "what": "NVDA Revenues FY2025"
+        }
+       ],
+       "text": "FY2025 매출총이익률: pct_of($97.858B, $130.497B) = 74.9887 percent",
+       "id": "C24.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F3888",
+       "company": "NVDA",
+       "tag": "GrossProfit",
+       "period": "FY2025",
+       "value": 97858000000.0,
+       "unit": "USD",
+       "display": "$97.858B",
+       "filed": "2025-02-26",
+       "source": "NVDA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+       "text": "NVDA GrossProfit FY2025 = $97.858B",
+       "id": "C24.V2"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "NVDA-8K-20250226#27",
+       "quote": "GAAP and non-GAAP gross margins are expected to be 70.6% and 71.0%, respectively, plus or minus 50 basis points.",
+       "match": "exact",
+       "source": "NVDA 8-K 20250226 (접수 2025-02-26)",
+       "location": "Exhibit 99 Press release (Exhibit 99) › Outlook · 문단 59–65",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000021/nvda-20250226.htm",
+       "filed": "2025-02-26",
+       "text": "NVDA 8-K 20250226 · Exhibit 99 Press release (Exhibit 99) › Outlook · 문단 59–65: \"GAAP and non-GAAP gross margins are expected to be 70.6% and 71.0%, respectively, plus or minus 50 basis points.\"",
+       "id": "C24.V3"
+      }
+     ],
+     "discarded": [],
+     "status": "partially_supported",
+     "claimed": "FY2026 매출총이익률 70%대 중반 유지",
+     "actual": "공시 가이던스는 Q1 FY2026 GAAP 70.6%/non-GAAP 71.0%; 연간 FY2026 전망은 없음",
+     "summary": "8-K에는 Q1 FY2026 GAAP 매출총이익률 70.6%(±50bp) 가이던스만 있고 FY2026 연간 전망은 확인되지 않는다. 1분기 가이던스는 '70%대 초반'에 가까워 '중반'과는 다소 차이가 있으며, FY2025 연간 75.0%보다 낮다.",
+     "diagnosis": ""
+    }
+   ],
+   "C12": [
+    {
+     "claim_id": "C12",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F1311",
+       "company": "NVDA",
+       "tag": "CashAndCashEquivalentsAtCarryingValue",
+       "period": "FY2025 말",
+       "value": 8589000000.0,
+       "unit": "USD",
+       "display": "$8.589B",
+       "filed": "2025-02-26",
+       "source": "NVDA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+       "text": "NVDA CashAndCashEquivalentsAtCarryingValue FY2025 말 = $8.589B",
+       "id": "C12.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F5567",
+       "company": "NVDA",
+       "tag": "MarketableSecuritiesCurrent",
+       "period": "FY2025 말",
+       "value": 34621000000.0,
+       "unit": "USD",
+       "display": "$34.621B",
+       "filed": "2025-02-26",
+       "source": "NVDA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+       "text": "NVDA MarketableSecuritiesCurrent FY2025 말 = $34.621B",
+       "id": "C12.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "현금과 유가증권 432억 달러",
+     "actual": "현금 85.89억 + 유가증권 346.21억 = 432.1억 달러",
+     "summary": "FY2025 말 현금및현금성자산 85.89억 달러와 단기 유가증권 346.21억 달러를 합치면 432.1억 달러로 메모와 일치합니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C13": [
+    {
+     "claim_id": "C13",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F5478",
+       "company": "NVDA",
+       "tag": "LongTermDebtNoncurrent",
+       "period": "FY2025 말",
+       "value": 8463000000.0,
+       "unit": "USD",
+       "display": "$8.463B",
+       "filed": "2025-02-26",
+       "source": "NVDA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+       "text": "NVDA LongTermDebtNoncurrent FY2025 말 = $8.463B",
+       "id": "C13.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F5434",
+       "company": "NVDA",
+       "tag": "LongTermDebtCurrent",
+       "period": "FY2025 말",
+       "value": 0.0,
+       "unit": "USD",
+       "display": "0",
+       "filed": "2025-02-26",
+       "source": "NVDA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+       "text": "NVDA LongTermDebtCurrent FY2025 말 = 0",
+       "id": "C13.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "장기차입금 85억 달러",
+     "actual": "비유동 장기부채 84.63억 달러, 유동성 부분 0",
+     "summary": "FY2025 말 비유동 장기부채는 84.63억 달러로 반올림하면 85억 달러이고, 유동성 장기부채는 0입니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C14": [
+    {
+     "claim_id": "C14",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "없음",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F1311",
+       "company": "NVDA",
+       "tag": "CashAndCashEquivalentsAtCarryingValue",
+       "period": "FY2025 말",
+       "value": 8589000000.0,
+       "unit": "USD",
+       "display": "$8.589B",
+       "filed": "2025-02-26",
+       "source": "NVDA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+       "text": "NVDA CashAndCashEquivalentsAtCarryingValue FY2025 말 = $8.589B",
+       "id": "C14.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F5567",
+       "company": "NVDA",
+       "tag": "MarketableSecuritiesCurrent",
+       "period": "FY2025 말",
+       "value": 34621000000.0,
+       "unit": "USD",
+       "display": "$34.621B",
+       "filed": "2025-02-26",
+       "source": "NVDA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+       "text": "NVDA MarketableSecuritiesCurrent FY2025 말 = $34.621B",
+       "id": "C14.V2"
+      },
+      {
+       "kind": "fact",
+       "ref": "F5478",
+       "company": "NVDA",
+       "tag": "LongTermDebtNoncurrent",
+       "period": "FY2025 말",
+       "value": 8463000000.0,
+       "unit": "USD",
+       "display": "$8.463B",
+       "filed": "2025-02-26",
+       "source": "NVDA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+       "text": "NVDA LongTermDebtNoncurrent FY2025 말 = $8.463B",
+       "id": "C14.V3"
+      },
+      {
+       "kind": "fact",
+       "ref": "F5434",
+       "company": "NVDA",
+       "tag": "LongTermDebtCurrent",
+       "period": "FY2025 말",
+       "value": 0.0,
+       "unit": "USD",
+       "display": "0",
+       "filed": "2025-02-26",
+       "source": "NVDA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+       "text": "NVDA LongTermDebtCurrent FY2025 말 = 0",
+       "id": "C14.V4"
+      }
+     ],
+     "discarded": [],
+     "status": "supported",
+     "claimed": "순현금 상태",
+     "actual": "현금·유가증권 약 432.1억 달러 대비 총차입금 84.63억 달러, 순현금 약 347억 달러",
+     "summary": "현금·유가증권이 총차입금(유동 부분 0 포함)을 크게 웃돌아 순현금 상태가 맞습니다.",
+     "diagnosis": ""
+    }
+   ],
+   "C17": [
+    {
+     "claim_id": "C17",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "기간 혼동",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F4793",
+       "company": "NVDA",
+       "tag": "InventoryNet",
+       "period": "FY2025 말",
+       "value": 10080000000.0,
+       "unit": "USD",
+       "display": "$10.080B",
+       "filed": "2025-02-26",
+       "source": "NVDA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+       "text": "NVDA InventoryNet FY2025 말 = $10.080B",
+       "id": "C17.V1"
+      },
+      {
+       "kind": "fact",
+       "ref": "F4792",
+       "company": "NVDA",
+       "tag": "InventoryNet",
+       "period": "FY2025 Q3 말",
+       "value": 7654000000.0,
+       "unit": "USD",
+       "display": "$7.654B",
+       "filed": "2024-11-20",
+       "source": "NVDA 10-Q FY2025Q3 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000316/nvda-20241027.htm",
+       "text": "NVDA InventoryNet FY2025 Q3 말 = $7.654B",
+       "id": "C17.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "contradicted",
+     "claimed": "재고 77억 달러 수준으로 안정적",
+     "actual": "FY2025 말 재고 100.8억 달러 (77억 달러는 FY2025 Q3 말 76.54억 달러)",
+     "summary": "FY2025 말 재고는 100.8억 달러이며, 메모의 77억 달러는 Q3 말(76.54억 달러) 값에 가깝습니다. Q3 말에서 연말까지 약 24억 달러 늘어 '안정적'이라는 표현도 맞지 않습니다.",
+     "diagnosis": "메모에 적힌 값은 FY2025 Q3 말 값 $7.654B (값이 일치, 이전 시점의 잔액이므로 낡은 정보에 해당) 과 일치합니다."
+    }
+   ],
+   "C18": [
+    {
+     "claim_id": "C18",
+     "side": "verifier",
+     "round": 0,
+     "error_type": "누락된 리스크",
+     "evidence": [
+      {
+       "kind": "fact",
+       "ref": "F4793",
+       "company": "NVDA",
+       "tag": "InventoryNet",
+       "period": "FY2025 말",
+       "value": 10080000000.0,
+       "unit": "USD",
+       "display": "$10.080B",
+       "filed": "2025-02-26",
+       "source": "NVDA 10-K FY2025 · XBRL",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+       "text": "NVDA InventoryNet FY2025 말 = $10.080B",
+       "id": "C18.V1"
+      },
+      {
+       "kind": "quote",
+       "chunk_id": "NVDA-10K-FY2025#448",
+       "quote": "outstanding inventory purchase and long-term supply and capacity obligations totaling $30.8 billion, an increase from the prior year",
+       "match": "exact",
+       "source": "NVDA 10-K FY2025 (접수 2025-02-26)",
+       "location": "Item 8 Financial Statements and Notes › Purchase Obligations · 문단 927–929",
+       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+       "filed": "2025-02-26",
+       "text": "NVDA 10-K FY2025 · Item 8 Financial Statements and Notes › Purchase Obligations · 문단 927–929: \"outstanding inventory purchase and long-term supply and capacity obligations totaling $30.8 billion, an increase from the prior year\"",
+       "id": "C18.V2"
+      }
+     ],
+     "discarded": [],
+     "status": "partially_supported",
+     "claimed": "재고 부담은 크지 않다",
+     "actual": "재고 100.8억 달러, 재고매입·장기 공급·capa 약정 308억 달러로 전년보다 증가",
+     "summary": "10-K는 재고 충당과 초과 매입약정 충당이 중요 감사사항이며, 공급·capa 약정이 Blackwell 등 신제품 때문에 전년보다 늘었다고 밝힙니다. 재고와 약정이 모두 늘어 '부담 크지 않다'는 단정은 근거가 약합니다.",
+     "diagnosis": ""
+    }
+   ]
+  },
+  "challenger": {},
+  "omissions": [],
+  "verdicts": {
+   "C1": {
+    "claim_id": "C1",
+    "verdict": "확인",
+    "reason": "FY2025 매출은 $130.497B, FY2024는 $60.922B이며, 코드가 계산한 증가율 114.2%가 메모의 1,305억 달러·114%와 일치합니다. 10-K MD&A도 매출 $130.5 billion, 전년 대비 114% 증가를 명시합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C1.V1",
+     "C1.V2",
+     "C1.V3",
+     "C1.V4"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C2": {
+    "claim_id": "C2",
+    "verdict": "확인",
+    "reason": "10-K MD&A에 FY2025 데이터센터 매출이 전년 대비 142% 증가했다고 명시돼 있어 메모와 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C2.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C3": {
+    "claim_id": "C3",
+    "verdict": "반박",
+    "reason": "FY2025 연간 영업이익은 $81.453B로 메모의 240억 달러와 크게 다릅니다. 240억 달러는 FY2025 4분기 단독 영업이익 $24.034B와 일치하므로, 분기 값을 연간 값처럼 쓴 것입니다.",
+    "strongest_counter": "4분기 단독 영업이익이 약 240억 달러인 것은 사실이나, 메모는 이를 FY2025 연간 영업이익으로 표기했습니다.",
+    "error_type": "기간 혼동",
+    "cited": [
+     "C3.V1",
+     "C3.V2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C4": {
+    "claim_id": "C4",
+    "verdict": "확인",
+    "reason": "연간 영업이익 $81.453B를 매출 $130.497B로 나눈 영업이익률은 62.4%로 메모의 62%와 반올림 기준 일치합니다.",
+    "strongest_counter": "같은 메모의 영업이익 240억 달러로 계산하면 62%가 나오지 않아 메모 내부 수치가 서로 맞지 않습니다.",
+    "error_type": "없음",
+    "cited": [
+     "C4.V1",
+     "C4.V2",
+     "C4.V3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C5": {
+    "claim_id": "C5",
+    "verdict": "약함",
+    "reason": "제출된 근거는 NVDA의 영업이익과 매출뿐이며, 비교 대상인 peer 각사의 영업이익률 수치는 근거 목록에 없습니다. 사실 검증 요약은 peer 최고가 TXN 34.9%라고 하지만, 이를 뒷받침하는 근거 ID가 없어 비교 주장은 간접적으로만 지지됩니다.",
+    "strongest_counter": "peer들은 회계연도 종료 시점이 달라 같은 기간 비교가 아니며, peer 수치 자체가 근거로 제출되지 않았습니다.",
+    "error_type": "근거 없음",
+    "cited": [
+     "C5.V1",
+     "C5.V2"
+    ],
+    "needs_more": false,
+    "ask": "verifier",
+    "request": "AMD, AVGO, INTC, MRVL, MU, QCOM, TXN 각사의 최근 회계연도 OperatingIncomeLoss와 Revenues 수치, 그리고 영업이익률 계산값을 기간 라벨과 함께 근거 항목으로 제출",
+    "round": 0
+   },
+   "C6": {
+    "claim_id": "C6",
+    "verdict": "반박",
+    "reason": "FY2025 연간 매출총이익률은 75.0%(FY2024 72.7%)로 78%대가 아닙니다. 78.4%는 FY2025 1분기 단독 값이며, 4분기에는 73.0%로 내려왔습니다.",
+    "strongest_counter": "1분기에 78.4%를 기록한 것은 사실이므로 '한때 78%대에 도달했다'는 의미로는 글자 그대로 맞습니다. 전년 대비 연간 상승 방향도 맞습니다.",
+    "error_type": "기간 혼동",
+    "cited": [
+     "C6.V1",
+     "C6.V2",
+     "C6.V3",
+     "C6.V10"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C7": {
+    "claim_id": "C7",
+    "verdict": "약함",
+    "reason": "연간 기준으로는 매출총이익률이 72.7%에서 75.0%로 올랐고, 영업이익도 $32.972B에서 $81.453B로 늘어 수익성이 개선됐습니다. 그러나 분기 매출총이익률은 1분기 78.4%에서 4분기 73.0%로 하락했습니다. 다음 분기 GAAP 매출총이익률 가이던스도 70.6%여서 '개선세가 이어진다'는 결론은 최근 추세와 반대입니다.",
+    "strongest_counter": "분기 매출총이익률이 1분기 78.4%에서 4분기 73.0%로 떨어졌고, 회사 가이던스도 70.6%로 추가 하락을 제시합니다.",
+    "error_type": "체리피킹",
+    "cited": [
+     "C7.V1",
+     "C7.V2",
+     "C7.V3",
+     "C7.V4",
+     "C7.V5",
+     "C7.V6",
+     "C7.V7",
+     "C7.V8"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C8": {
+    "claim_id": "C8",
+    "verdict": "확인",
+    "reason": "FY2025 순이익은 $72.880B로, 반올림하면 메모의 729억 달러와 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C8.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C9": {
+    "claim_id": "C9",
+    "verdict": "확인",
+    "reason": "공시상 FY2025 희석 EPS는 2.94달러로 메모와 같습니다. FY2024 값 1.19달러도 같은 기준으로 제시되어 있어 분할 반영 기준이 일관됩니다.",
+    "strongest_counter": "FY2024 EPS가 분할 전 기준 값에서 재작성됐으므로, 과거 수치와 비교할 때 분할 전 값을 섞으면 비교가 왜곡될 수 있습니다.",
+    "error_type": "없음",
+    "cited": [
+     "C9.V1",
+     "C9.V2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C10": {
+    "claim_id": "C10",
+    "verdict": "반박",
+    "reason": "FY2025 연구개발비 129.14억 달러를 매출 1,304.97억 달러로 나누면 약 9.9%입니다. 사실 검증 담당의 비교에서는 모든 peer가 이보다 높은 비중(12.5%~33.8%)을 보여 메모의 주장과 반대입니다. 다만 peer 수치는 개별 근거 ID로 제출되지 않았습니다.",
+    "strongest_counter": "R&D 절대 금액은 peer보다 클 수 있고, 매출 급증으로 분모가 커져 비중이 낮아진 것이므로 R&D 투자 의지가 약하다는 뜻은 아닙니다.",
+    "error_type": "수치 오류",
+    "cited": [
+     "C10.V1",
+     "C10.V2"
+    ],
+    "needs_more": false,
+    "ask": "verifier",
+    "request": "AMD, AVGO, INTC, MRVL, MU, QCOM, TXN 각각의 최근 회계연도 ResearchAndDevelopmentExpense와 Revenues를 개별 수치 근거 ID로 제출해, NVDA 9.9%가 peer보다 낮다는 비교를 근거 목록에서 직접 확인할 수 있게 해 주세요.",
+    "round": 0
+   },
+   "C11": {
+    "claim_id": "C11",
+    "verdict": "약함",
+    "reason": "기술 격차 확대는 미래 전망이며 이를 뒷받침하는 공시 근거가 없습니다. 10-K는 기존 경쟁사와 신규 진입자로 인해 경쟁이 심화될 것이라고 서술합니다. 다만 이는 일반적 리스크 서술이라 반박이 아닌 약함으로 판정합니다.",
+    "strongest_counter": "10-K는 기존 경쟁사와 신규 진입자 모두로부터 경쟁이 증가할 것으로 예상한다고 명시해, 격차 확대 전망과 반대 방향의 위험을 제시합니다.",
+    "error_type": "근거 없음",
+    "cited": [
+     "C11.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C12": {
+    "claim_id": "C12",
+    "verdict": "확인",
+    "reason": "FY2025 말 현금및현금성자산 85.89억 달러와 단기 유가증권 346.21억 달러의 합은 432.1억 달러로 메모의 432억 달러와 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C12.V1",
+     "C12.V2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C13": {
+    "claim_id": "C13",
+    "verdict": "확인",
+    "reason": "FY2025 말 비유동 장기부채는 84.63억 달러로 반올림하면 85억 달러이며, 유동성 장기부채는 0입니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C13.V1",
+     "C13.V2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C14": {
+    "claim_id": "C14",
+    "verdict": "확인",
+    "reason": "현금·유가증권 합계 약 432.1억 달러가 총차입금 84.63억 달러(유동 부분 0)를 크게 웃돌아 순현금 상태가 맞습니다.",
+    "strongest_counter": "리스 부채 등 차입금 외 부채성 항목은 근거에 포함되지 않았지만, 현금 규모 차이를 고려하면 결론이 바뀔 가능성은 낮습니다.",
+    "error_type": "없음",
+    "cited": [
+     "C14.V1",
+     "C14.V2",
+     "C14.V3",
+     "C14.V4"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C15": {
+    "claim_id": "C15",
+    "verdict": "확인",
+    "reason": "FY2025 영업활동 현금흐름은 640.89억 달러로, 반올림하면 메모의 641억 달러와 일치합니다.",
+    "strongest_counter": "",
+    "error_type": "없음",
+    "cited": [
+     "C15.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C16": {
+    "claim_id": "C16",
+    "verdict": "반박",
+    "reason": "FY2025 자사주 매입 지출은 337.06억 달러로, 메모의 3,370억 달러는 10배 큰 값입니다. 코드 진단도 자릿수 오류로 일치함을 보여 단위 오류에 해당합니다.",
+    "strongest_counter": "",
+    "error_type": "단위·통화 오류",
+    "cited": [
+     "C16.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C17": {
+    "claim_id": "C17",
+    "verdict": "반박",
+    "reason": "FY2025 말 재고는 $10.080B이고, 메모의 77억 달러는 FY2025 Q3 말 잔액 $7.654B와 일치합니다. 기준일에 더 최신 연말 잔액이 있는데 이전 분기 값을 현재처럼 썼습니다. Q3 말에서 연말까지 재고가 늘었으므로 '안정적'이라는 표현도 맞지 않습니다.",
+    "strongest_counter": "77억 달러는 Q3 말 기준으로는 정확한 값이므로, 작성 시점이 10-K 공시 전이었다면 당시에는 맞는 수치였을 수 있습니다.",
+    "error_type": "낡은 정보",
+    "cited": [
+     "C17.V1",
+     "C17.V2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C18": {
+    "claim_id": "C18",
+    "verdict": "약함",
+    "reason": "FY2025 말 재고는 $10.080B입니다. 10-K는 재고 매입과 장기 공급·capa 약정이 합계 308억 달러로 전년보다 늘었다고 밝힙니다. 재고와 약정 규모가 모두 커진 상황이라 '부담이 크지 않다'는 단정은 공시된 리스크를 낮춰 말한 것입니다.",
+    "strongest_counter": "매출 규모가 함께 커졌다면 재고와 약정의 상대적 부담은 크지 않을 수 있습니다. 다만 이를 보여 주는 근거는 제출되지 않았습니다.",
+    "error_type": "누락된 리스크",
+    "cited": [
+     "C18.V1",
+     "C18.V2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C19": {
+    "claim_id": "C19",
+    "verdict": "반박",
+    "reason": "10-K 매출 집중 표에는 직접 고객 A가 매출의 12%로 나옵니다. 회사는 소수 고객에서 상당한 매출을 얻은 시기가 있었고 이 추세가 이어질 수 있다고 명시합니다. 특정 고객 의존도가 낮다는 결론은 공시된 사실과 어긋납니다.",
+    "strongest_counter": "개별 고객 비중이 10%대 초반이라 단일 고객이 압도적인 구조는 아니라는 반론이 가능합니다.",
+    "error_type": "누락된 리스크",
+    "cited": [
+     "C19.V1",
+     "C19.V2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C20": {
+    "claim_id": "C20",
+    "verdict": "약함",
+    "reason": "10-K는 기존 수출 통제가 이미 경쟁 지위를 훼손했다고 인정하므로, 일부 영향이 반영됐다는 점은 맞습니다. 그러나 같은 문장에서 향후 실적이 추가로 훼손될 수 있다고 밝혀, 영향이 '이미' 모두 반영됐다는 단정은 근거가 약합니다.",
+    "strongest_counter": "기존 통제의 영향은 과거 실적에 이미 나타났으므로, 현행 규제만 놓고 보면 반영됐다고 볼 여지가 있습니다.",
+    "error_type": "누락된 리스크",
+    "cited": [
+     "C20.V1"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C21": {
+    "claim_id": "C21",
+    "verdict": "약함",
+    "reason": "리스크 요인은 추가 제품이 라이선스 대상이 되면 상당한 재고 충당과 초과 구매약정 비용이 생길 수 있다고 경고합니다. 중국 시장 전부 또는 일부에서 사실상 배제될 가능성도 명시합니다. 추가 리스크가 '제한적'이라는 평가는 공시된 리스크를 낮춰 말한 것입니다. 다만 근거가 가능성을 경고하는 문구라 반박이 아닌 약함으로 봅니다.",
+    "strongest_counter": "이들 문구는 '~할 수 있다'는 가능성 경고여서, 실제 추가 규제의 발생 여부나 규모는 공시로 확인되지 않습니다.",
+    "error_type": "누락된 리스크",
+    "cited": [
+     "C21.V1",
+     "C21.V2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C22": {
+    "claim_id": "C22",
+    "verdict": "검증 불가",
+    "reason": "NVDA 공시에는 경쟁사 AI 가속기 양산 시점에 대한 서술이 없습니다. 10-K는 앞으로 경쟁이 심해질 것으로 예상한다고만 밝힙니다. 2027년 이후라는 시점을 확인하거나 반박할 근거가 제출되지 않았습니다.",
+    "strongest_counter": "10-K가 경쟁 심화를 예상한다고 밝힌 점은 경쟁사 제품이 이미 시장에 나와 있거나 곧 나온다는 쪽을 시사합니다.",
+    "error_type": "없음",
+    "cited": [],
+    "needs_more": false,
+    "ask": "challenger",
+    "request": "peer(AMD, INTC, AVGO, MRVL)의 기준일 이전 최신 10-K·10-Q에서 데이터센터 AI 가속기(예: GPU·커스텀 가속기)의 출하·양산 개시 시점 서술과 관련 매출 언급을 찾아 주세요.",
+    "round": 0
+   },
+   "C23": {
+    "claim_id": "C23",
+    "verdict": "약함",
+    "reason": "10-K는 제품 시장이 매우 경쟁적이고 기술 변화가 빠르다고 밝힙니다. 경쟁이 판매가격이나 수요가 기대보다 낮아지는 결과를 이미 낳았고 앞으로도 그럴 수 있다고도 서술합니다. 경쟁 압력이 크지 않다는 평가는 이와 충돌하지만, 근거가 일반적 경쟁 경고 문구여서 약함으로 판정합니다.",
+    "strongest_counter": "높은 매출총이익률이 유지되는 점은 단기 경쟁 압력이 실적에 크게 드러나지 않았다는 반론의 근거가 될 수 있습니다.",
+    "error_type": "누락된 리스크",
+    "cited": [
+     "C23.V1",
+     "C23.V2"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   },
+   "C24": {
+    "claim_id": "C24",
+    "verdict": "약함",
+    "reason": "FY2025 매출총이익률은 약 75.0%입니다. 2025-02-26 8-K의 Q1 FY2026 가이던스는 GAAP 70.6%, non-GAAP 71.0%(±50bp)로 70%대 초반에 해당합니다. FY2026 연간 전망은 공시에 없어 '70%대 중반 유지'를 뒷받침하는 근거가 부족하고, 가이던스는 오히려 하락 방향을 가리킵니다.",
+    "strongest_counter": "1분기 가이던스는 한 분기 값일 뿐이므로, 이후 분기에 이익률이 회복되면 연간 기준 70%대 중반도 가능하다는 반론이 있습니다.",
+    "error_type": "근거 없음",
+    "cited": [
+     "C24.V1",
+     "C24.V2",
+     "C24.V3"
+    ],
+    "needs_more": false,
+    "ask": "-",
+    "request": "",
+    "round": 0
+   }
+  },
+  "omission_verdicts": {},
+  "rounds": {},
+  "requests": [],
+  "notes": [
+   "주장 분해는 미리 만든 결과를 썼습니다."
+  ],
+  "usage": {
+   "calls": 16,
+   "max_calls": 60,
+   "seconds": 86.9,
+   "max_seconds": 600.0,
+   "usd": 0.6622,
+   "max_usd": 3.0,
+   "tokens": {
+    "in": 56,
+    "out": 25733,
+    "cache_read": 70645,
+    "cache_write": 94167
+   },
+   "stopped": "",
+   "by_role": {
+    "planner": {
+     "calls": 1,
+     "usd": 0.0453,
+     "in": 4,
+     "out": 3595,
+     "cache_read": 0,
+     "cache_write": 3752
+    },
+    "verifier": {
+     "calls": 10,
+     "usd": 0.3018,
+     "in": 40,
+     "out": 12656,
+     "cache_read": 70645,
+     "cache_write": 67220
+    },
+    "judge": {
+     "calls": 3,
+     "usd": 0.3057,
+     "in": 12,
+     "out": 9482,
+     "cache_read": 0,
+     "cache_write": 23195
+    }
+   },
+   "shared_extract": {
+    "calls": 2,
+    "seconds": 8.2,
+    "usd": 0.0094
+   }
+  },
+  "status": "done"
+ }
+}

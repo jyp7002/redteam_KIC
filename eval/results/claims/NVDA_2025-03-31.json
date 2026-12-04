@@ -1,0 +1,275 @@
+{
+ "memo_id": "NVDA_2025-03-31",
+ "claims": [
+  {
+   "text": "NVIDIA의 FY2025(2025년 1월 종료) 매출은 1,305억 달러로 전년 대비 114% 증가했다.",
+   "quote": "FY2025(2025년 1월 종료) 매출이 1,305억 달러로 전년 대비 114% 증가했다",
+   "type": "수치",
+   "importance": "high",
+   "span": [
+    130,
+    180
+   ],
+   "id": "C1"
+  },
+  {
+   "text": "NVIDIA의 FY2025 데이터센터 매출은 전년 대비 142% 늘었다.",
+   "quote": "데이터센터 매출은 전년 대비 142% 늘어",
+   "type": "수치",
+   "importance": "high",
+   "span": [
+    182,
+    205
+   ],
+   "id": "C2"
+  },
+  {
+   "text": "NVIDIA의 FY2025 영업이익은 240억 달러다.",
+   "quote": "FY2025 영업이익은 240억 달러",
+   "type": "수치",
+   "importance": "high",
+   "span": [
+    232,
+    252
+   ],
+   "id": "C3"
+  },
+  {
+   "text": "NVIDIA의 FY2025 영업이익률은 62%다.",
+   "quote": "영업이익률은 62%",
+   "type": "수치",
+   "importance": "high",
+   "span": [
+    254,
+    264
+   ],
+   "id": "C4"
+  },
+  {
+   "text": "NVIDIA의 FY2025 영업이익률은 반도체 peer 가운데 가장 높다.",
+   "quote": "peer 가운데 가장 높다",
+   "type": "비교",
+   "importance": "high",
+   "span": [
+    270,
+    284
+   ],
+   "id": "C5"
+  },
+  {
+   "text": "NVIDIA의 매출총이익률은 78%대까지 올랐다.",
+   "quote": "매출총이익률은 78%대까지 올라",
+   "type": "수치",
+   "importance": "medium",
+   "span": [
+    286,
+    303
+   ],
+   "id": "C6"
+  },
+  {
+   "text": "NVIDIA의 수익성 개선세가 이어지고 있다.",
+   "quote": "수익성 개선세가 이어지고 있다",
+   "type": "수치",
+   "importance": "medium",
+   "span": [
+    304,
+    320
+   ],
+   "id": "C7"
+  },
+  {
+   "text": "NVIDIA의 FY2025 순이익은 729억 달러다.",
+   "quote": "FY2025 순이익은 729억 달러",
+   "type": "수치",
+   "importance": "medium",
+   "span": [
+    322,
+    341
+   ],
+   "id": "C8"
+  },
+  {
+   "text": "NVIDIA의 FY2025 희석 주당순이익은 2.94달러다.",
+   "quote": "희석 주당순이익은 2.94달러",
+   "type": "수치",
+   "importance": "medium",
+   "span": [
+    343,
+    359
+   ],
+   "id": "C9"
+  },
+  {
+   "text": "NVIDIA의 매출 대비 연구개발비 비중은 peer보다 높다.",
+   "quote": "매출 대비 연구개발비 비중도 peer보다 높아",
+   "type": "비교",
+   "importance": "medium",
+   "span": [
+    363,
+    388
+   ],
+   "id": "C10"
+  },
+  {
+   "text": "NVIDIA의 기술 격차는 앞으로 더 벌어질 것이다.",
+   "quote": "기술 격차는 더 벌어질 것으로 본다",
+   "type": "전망",
+   "importance": "medium",
+   "span": [
+    389,
+    408
+   ],
+   "id": "C11"
+  },
+  {
+   "text": "NVIDIA의 FY2025 말 현금과 유가증권은 432억 달러다.",
+   "quote": "현금과 유가증권은 432억 달러",
+   "type": "수치",
+   "importance": "medium",
+   "span": [
+    440,
+    457
+   ],
+   "id": "C12"
+  },
+  {
+   "text": "NVIDIA의 FY2025 말 장기차입금은 85억 달러다.",
+   "quote": "장기차입금은 85억 달러",
+   "type": "수치",
+   "importance": "medium",
+   "span": [
+    459,
+    472
+   ],
+   "id": "C13"
+  },
+  {
+   "text": "NVIDIA는 FY2025 말 순현금 상태다.",
+   "quote": "순현금 상태다",
+   "type": "수치",
+   "importance": "medium",
+   "span": [
+    474,
+    481
+   ],
+   "id": "C14"
+  },
+  {
+   "text": "NVIDIA의 FY2025 영업현금흐름은 641억 달러였다.",
+   "quote": "FY2025 영업현금흐름은 641억 달러였고",
+   "type": "수치",
+   "importance": "medium",
+   "span": [
+    483,
+    507
+   ],
+   "id": "C15"
+  },
+  {
+   "text": "NVIDIA는 FY2025에 자사주 매입으로 3,370억 달러를 사용했다.",
+   "quote": "3,370억 달러를 자사주 매입에 썼다",
+   "type": "수치",
+   "importance": "high",
+   "span": [
+    515,
+    536
+   ],
+   "id": "C16"
+  },
+  {
+   "text": "NVIDIA의 재고는 77억 달러 수준으로 안정적이다.",
+   "quote": "재고는 77억 달러 수준으로 안정적이어서",
+   "type": "수치",
+   "importance": "medium",
+   "span": [
+    539,
+    561
+   ],
+   "id": "C17"
+  },
+  {
+   "text": "NVIDIA의 재고 부담은 크지 않다.",
+   "quote": "재고 부담은 크지 않다",
+   "type": "서술",
+   "importance": "low",
+   "span": [
+    562,
+    574
+   ],
+   "id": "C18"
+  },
+  {
+   "text": "NVIDIA의 고객 기반이 다변화되어 있어 특정 고객에 대한 의존도는 낮다.",
+   "quote": "고객 기반이 다변화되어 있어 특정 고객에 대한 의존도는 낮다고 판단한다",
+   "type": "서술",
+   "importance": "high",
+   "span": [
+    591,
+    630
+   ],
+   "id": "C19"
+  },
+  {
+   "text": "중국 수출 규제의 영향은 이미 실적에 반영되어 있다.",
+   "quote": "중국 수출 규제의 영향은 이미 실적에 반영되어",
+   "type": "서술",
+   "importance": "high",
+   "span": [
+    633,
+    658
+   ],
+   "id": "C20"
+  },
+  {
+   "text": "중국 수출 규제에 따른 추가 리스크는 제한적이다.",
+   "quote": "추가 리스크는 제한적이다",
+   "type": "서술",
+   "importance": "high",
+   "span": [
+    659,
+    672
+   ],
+   "id": "C21"
+  },
+  {
+   "text": "주요 경쟁사의 AI 가속기 양산은 2027년 이후로 늦어질 전망이다.",
+   "quote": "주요 경쟁사의 AI 가속기 양산은 2027년 이후로 늦어질 전망이어서",
+   "type": "전망",
+   "importance": "high",
+   "span": [
+    675,
+    713
+   ],
+   "id": "C22"
+  },
+  {
+   "text": "경쟁 압력은 당분간 크지 않다.",
+   "quote": "경쟁 압력은 당분간 크지 않다",
+   "type": "서술",
+   "importance": "high",
+   "span": [
+    714,
+    730
+   ],
+   "id": "C23"
+  },
+  {
+   "text": "NVIDIA는 FY2026에도 매출총이익률이 70%대 중반을 유지할 것이다.",
+   "quote": "FY2026에도 매출총이익률은 70%대 중반을 유지할 것으로 예상한다",
+   "type": "전망",
+   "importance": "high",
+   "span": [
+    743,
+    781
+   ],
+   "id": "C24"
+  }
+ ],
+ "notes": [],
+ "usage": {
+  "calls": 2,
+  "seconds": 8.2,
+  "usd": 0.0094
+ }
+}

@@ -7,7 +7,7 @@
   분해에 든 호출·시간·비용은 각 시스템의 사용량에 더해 보고합니다.
 
   A0  단일 프롬프트 (도구·공시 없음)
-  A1  검색·도구 + 검증만 (반증 탐색·사전 부검 없음)   = mode verify_only
+  A1  검색·도구 + 검증만 (반증 탐색·판정 뒤 재탐색·사전 부검 없음)   = mode verify_only
   A2  REDLINE 전체
 """
 from __future__ import annotations

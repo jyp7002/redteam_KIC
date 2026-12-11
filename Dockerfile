@@ -7,9 +7,10 @@ ENV PYTHONUNBUFFERED=1 PYTHONIOENCODING=utf-8 PIP_NO_CACHE_DIR=1 \
     REDLINE_DATA_DIR=/app/data REDLINE_MODEL_DIR=/app/models HOME=/app
 
 WORKDIR /app
-COPY pyproject.toml README.md ./
+# 평가를 돌린 환경과 같은 버전으로 설치합니다
+COPY pyproject.toml README.md constraints.txt ./
 COPY src ./src
-RUN pip install -e .
+RUN pip install -e . -c constraints.txt
 
 # 임베딩 모델을 이미지에 넣어 첫 검색이 느리지 않게 합니다
 RUN python -m redline.snapshot model

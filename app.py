@@ -20,7 +20,7 @@ import streamlit as st
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "src"))
 
-from redline import config, demo, graph, jobs, memo as memo_mod, monitor, redlines, report, runtime, store  # noqa: E402
+from redline import config, demo, graph, jobs, memo as memo_mod, monitor, redlines, report, runtime, snapshot, store  # noqa: E402
 
 st.set_page_config(page_title="REDLINE · 투자 메모 레드팀 Agent", page_icon="🟥", layout="wide")
 
@@ -321,8 +321,21 @@ def warm_tables() -> bool:
     return True
 
 
+@st.cache_resource(show_spinner="공시 스냅샷을 받아 오는 중입니다…", ttl=120)
+def ensure_snapshot() -> bool:
+    """서버가 켜질 때 스냅샷을 받지 못했으면(일시적인 접속 실패 등) 화면을 열 때 다시 받아 봅니다. 실패하면 2분 뒤에 다시 시도합니다."""
+    if config.CORPUS_DB.exists() or not os.environ.get("REDLINE_SNAPSHOT_URL", "").strip():
+        return config.CORPUS_DB.exists()
+    try:
+        return snapshot.fetch()
+    except (Exception, SystemExit) as e:  # noqa: BLE001
+        print(f"스냅샷 받기 실패: {type(e).__name__}: {e}", flush=True)
+        return False
+
+
 seed_demo_runs()
 warm_tables()
+ensure_snapshot()
 snap = snapshot_info()
 runs = list_runs()
 
@@ -370,7 +383,10 @@ with st.sidebar:
                 unsafe_allow_html=True)
 
 if snap is None:
-    st.error("공시 스냅샷이 없습니다. 먼저 `python -m redline.sec.ingest` 와 `python -m redline.index.build` 를 실행하세요.")
+    if os.environ.get("REDLINE_SNAPSHOT_URL", "").strip():
+        st.error("공시 스냅샷을 받아 오지 못했습니다. 잠시 뒤 새로 고침해 주세요.")
+    else:
+        st.error("공시 스냅샷이 없습니다. 먼저 `python -m redline.sec.ingest` 와 `python -m redline.index.build` 를 실행하세요.")
     st.stop()
 
 state = graph.load_run(ss.run_id) if ss.run_id else None

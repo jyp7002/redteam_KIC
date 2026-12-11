@@ -34,7 +34,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SNAPSHOT = ROOT / "dist" / "redline_snapshot.db.gz"
 
 # Dockerfile 의 COPY 대상과 같게 유지합니다 (README.md 는 설정 머리말을 붙여 따로 만듭니다)
-SPACE_FILES = ("Dockerfile", ".dockerignore", "pyproject.toml", "NOTICE.md", "LICENSE", "app.py", ".streamlit/config.toml")
+SPACE_FILES = ("Dockerfile", ".dockerignore", "pyproject.toml", "constraints.txt", "NOTICE.md", "LICENSE", "app.py", ".streamlit/config.toml")
 SPACE_DIRS = ("src/", "eval/memos/dev/", "demo/")
 SECRET_NAMES = ("ANTHROPIC_API_KEY", "REDLINE_SNAPSHOT_TOKEN", "REDLINE_ACCESS_CODE")
 

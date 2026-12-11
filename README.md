@@ -62,7 +62,7 @@ Python 3.12 이상이 필요합니다.
 ```bash
 # 1. 설치
 python -m venv .venv && source .venv/bin/activate        # Windows: .venv\Scripts\activate
-pip install -e ".[dev]"
+pip install -e ".[dev]"                                  # 평가 때와 같은 버전으로: -c constraints.txt 를 덧붙임
 
 # 2. 키와 연락처 (저장소에는 적지 않습니다)
 export ANTHROPIC_API_KEY=...                              # 또는 REDLINE_ANTHROPIC_KEY_FILE=<키 파일 경로>

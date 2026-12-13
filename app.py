@@ -141,11 +141,12 @@ def live_ready() -> tuple[bool, str]:
 
 def gate(where: str) -> bool:
     """공개 데모 보호: REDLINE_ACCESS_CODE 가 설정돼 있으면 코드를 넣어야 모델을 호출하는 실행을 시작할 수 있습니다."""
-    need = os.environ.get("REDLINE_ACCESS_CODE", "")
+    need = os.environ.get("REDLINE_ACCESS_CODE", "").strip()
     if not need or ss.get("unlocked"):
         return True
+    # 붙여 넣을 때 따라온 앞뒤 공백·줄바꿈 때문에 맞는 코드가 거절되지 않도록 양쪽 모두 다듬어 비교합니다.
     code = st.text_input("실행 코드", type="password", key=f"code_{where}",
-                         help="공개 데모에서는 안내받은 코드가 있어야 새 실행을 시작할 수 있습니다. 저장된 실행은 코드 없이 볼 수 있습니다.")
+                         help="공개 데모에서는 안내받은 코드가 있어야 새 실행을 시작할 수 있습니다. 저장된 실행은 코드 없이 볼 수 있습니다.").strip()
     if code and hmac.compare_digest(code.encode(), need.encode()):
         ss.unlocked = True
         return True

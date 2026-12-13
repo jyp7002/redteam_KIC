@@ -43,7 +43,7 @@ def test_access_code_gates_new_runs(monkeypatch):
     """공개 데모 보호: 실행 코드가 맞아야 '검토 시작'이 열립니다."""
     from streamlit.testing.v1 import AppTest
     monkeypatch.setenv("ANTHROPIC_API_KEY", "test-key")
-    monkeypatch.setenv("REDLINE_ACCESS_CODE", "open-sesame")
+    monkeypatch.setenv("REDLINE_ACCESS_CODE", "open-sesame\n")  # 비밀값을 붙여 넣을 때 줄바꿈이 따라온 경우
     at = AppTest.from_file(APP, default_timeout=60)
     at.session_state["memo_text"] = "메모"
     at.run()
@@ -51,5 +51,5 @@ def test_access_code_gates_new_runs(monkeypatch):
     assert start().disabled
     at.text_input(key="code_run").set_value("wrong").run()
     assert start().disabled and at.error
-    at.text_input(key="code_run").set_value("open-sesame").run()
+    at.text_input(key="code_run").set_value(" open-sesame ").run()  # 입력에 공백이 따라와도 통과
     assert not start().disabled and not at.exception

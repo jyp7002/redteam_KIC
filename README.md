@@ -148,6 +148,8 @@ python -m redline.eval.score --split eval --detail
 
 ```
 app.py                  Streamlit 화면
+app.css                 화면 스타일 (색 · 서체는 기획서 · 발표 자료와 같음)
+static/                 화면 서체 (Pretendard, JetBrains Mono · SIL OFL 1.1)
 src/redline/
   graph.py              LangGraph 상태 그래프 (실행 · 승인 · 재개)
   agents/               planner, research(검증 · 반증 도구 루프), judge, premortem, prompts, schemas

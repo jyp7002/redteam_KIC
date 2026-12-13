@@ -1,6 +1,7 @@
 """REDLINE 화면 (Streamlit).  실행:  streamlit run app.py
 
 메모 업로드 → 실시간 진행(호출 도구 표시) → 판정 보드(원문 위치·수식·반론) → 승인 → 새 공시 투입 시 레드라인 재점검.
+화면 스타일은 app.css, 서체는 static/ 에 있습니다 (기획서·발표 자료와 같은 색과 서체).
 """
 from __future__ import annotations
 
@@ -23,55 +24,21 @@ sys.path.insert(0, str(ROOT / "src"))
 
 from redline import config, demo, graph, jobs, memo as memo_mod, monitor, redlines, report, runtime, snapshot, store  # noqa: E402
 
-st.set_page_config(page_title="REDLINE · 투자 메모 레드팀 Agent", page_icon="🟥", layout="wide")
+st.set_page_config(page_title="REDLINE · 투자 메모 레드팀 Agent", page_icon="🟥", layout="wide", initial_sidebar_state="collapsed")
 
 VERDICT_CLASS = {"확인": "ok", "약함": "weak", "반박": "no", "검증 불가": "na"}
-VERDICT_COLOR = {"확인": "#3aa37a", "약함": "#e0a23a", "반박": "#d7263d", "검증 불가": "#aab2bf"}
-AGENT_KO = {"planner": "① Planner", "extract": "① Planner", "extract_check": "① Planner", "verifier": "② Verifier", "challenger": "③ Challenger",
-            "judge": "④ Judge", "premortem": "⑤ Pre-mortem", "approval": "사람 · 승인", "ledger": "원장", "monitor": "⑥ Monitor",
+VERDICT_BADGE = {"확인": "green", "약함": "orange", "반박": "red", "검증 불가": "gray"}     # 위젯 라벨 안의 색 표지
+AGENT_KO = {"planner": "Planner", "extract": "Planner", "extract_check": "Planner", "verifier": "Verifier", "challenger": "Challenger",
+            "judge": "Judge", "premortem": "Pre-mortem", "approval": "사람 · 승인", "ledger": "원장", "monitor": "Monitor",
             "run": "실행"}
+AGENT_NO = {"planner": 1, "extract": 1, "extract_check": 1, "verifier": 2, "challenger": 3, "judge": 4, "premortem": 5, "monitor": 6}   # 여섯 Agent 의 번호
+ROLE_NOTE = {"extract": "주장 분해", "extract_check": "누락 점검", "planner": "검증 계획"}                  # 사용량 표에서 같은 담당의 호출을 구분
 STATUS_KO = {"running": "실행 중", "awaiting_approval": "승인 대기", "done": "승인 완료", "rejected": "반려", "error": "오류"}
+STATUS_CLASS = {"done": "ok", "awaiting_approval": "weak", "rejected": "na", "error": "no"}
 UNIT_KO = {"percent": "%", "USD_billions": "십억 달러", "USD_millions": "백만 달러", "ratio": "배", "count": "건"}
 PAGES = ["메모 · 실행", "판정 보드", "반박 리포트 · 질문지", "레드라인 · 승인", "감시", "실행 기록"]
 
-CSS = """
-<style>
-:root{--navy:#14223f;--red:#d7263d;--ink2:#414b5b;--muted:#7a8496;--line:#e1e5eb;--g50:#eff1f4}
-.block-container{padding-top:3.4rem;max-width:1500px}
-.brand{font-weight:800;font-size:1.55rem;letter-spacing:.04em;color:var(--navy)}
-.brand i{display:inline-block;width:.62em;height:.62em;background:var(--red);margin-right:.4em}
-.tag{color:var(--muted);font-size:.86rem;margin-top:-.2rem}
-.chip{display:inline-block;padding:1px 9px;border-radius:999px;font-size:.78rem;font-weight:700;color:#fff;vertical-align:middle}
-.chip.ok{background:#3aa37a}.chip.weak{background:#e0a23a}.chip.no{background:#d7263d}.chip.na{background:#aab2bf}
-.chip.line{background:#fff;color:var(--ink2);border:1px solid var(--line);font-weight:600}
-.memo{border:1px solid var(--line);border-radius:10px;padding:18px 22px;line-height:1.95;font-size:.95rem;background:#fff}
-.memo h4{margin:.9em 0 .2em;font-size:1rem;color:var(--navy)}
-.memo mark{padding:2px 3px;border-radius:3px;color:inherit}
-.memo mark.ok{background:#e3f4ec;border-bottom:2px solid #3aa37a}.memo mark.weak{background:#fbf0dc;border-bottom:2px solid #e0a23a}
-.memo mark.no{background:#fde3e6;border-bottom:2px solid #d7263d}.memo mark.na{background:#eef0f3;border-bottom:2px solid #aab2bf}
-.memo mark.sel{outline:2px solid var(--navy)}
-.memo sup{font-size:.68rem;font-weight:700;color:var(--navy);margin-left:1px}
-.bar{display:flex;height:10px;border-radius:6px;overflow:hidden;background:var(--g50);margin:.35rem 0 .2rem}
-.card{border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-bottom:10px;background:#fff}
-.card h5{margin:0 0 6px;font-size:.98rem}
-.q{border-left:3px solid var(--navy);padding:4px 0 4px 12px;margin:8px 0 2px;font-size:.92rem;color:#1d2636}
-.src{color:var(--muted);font-size:.8rem;margin:0 0 8px 15px}
-.src a{color:var(--red);text-decoration:none;font-weight:600}
-.fx{font-family:ui-monospace,Consolas,monospace;background:var(--g50);border-radius:6px;padding:6px 10px;font-size:.84rem;margin:6px 0}
-.dt{color:var(--muted);font-size:.78rem;font-weight:700;letter-spacing:.02em;margin-top:10px}
-.steps{display:flex;gap:6px;margin:.4rem 0 .8rem}
-.step{flex:1;border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:.8rem;background:#fff}
-.step b{display:block;font-size:.84rem;color:var(--navy)}
-.step.run{border-color:var(--red);box-shadow:inset 3px 0 0 var(--red)}.step.done{background:#f3faf6;border-color:#bfe3d0}
-.step.wait{color:#9aa3b2}.step.wait b{color:#9aa3b2}
-.feed{font-size:.82rem;line-height:1.7}.feed .t{color:var(--muted);font-family:ui-monospace,Consolas,monospace;margin-right:6px}
-.feed .a{display:inline-block;min-width:92px;font-weight:700;color:var(--navy)}
-.feed .tool{color:var(--ink2);padding-left:14px}.feed .bad{color:var(--red)}
-.rl{border-left:4px solid var(--red);padding:8px 12px;background:#fdf0f1;border-radius:0 8px 8px 0;margin:6px 0}
-.small{color:var(--muted);font-size:.8rem}
-</style>
-"""
-st.html(CSS)
+st.html(f"<style>{(ROOT / 'app.css').read_text(encoding='utf-8')}</style>")
 
 
 # ── 데이터 접근 ──────────────────────────────────────────────────────────────
@@ -181,6 +148,7 @@ def guess_as_of(text: str, lo: date, hi: date) -> date | None:
 # ── 작은 그리기 도구 ─────────────────────────────────────────────────────────
 KST = timezone(timedelta(hours=9))
 AS_OF_MIN = date(2023, 6, 1)  # 고를 수 있는 가장 이른 기준일
+PERSON = '<i class="me"></i>'     # 사람 단계 표시 (app.css 가 그립니다)
 
 
 def kst(ts: str, fmt: str = "%H:%M:%S") -> str:
@@ -195,15 +163,41 @@ def esc(s) -> str:
     return html.escape(str(s))
 
 
+def md_plain(s: str) -> str:
+    """위젯 라벨(Markdown)에 넣는 본문: 기호가 서식이나 수식으로 해석되지 않게 합니다."""
+    return re.sub(r"([\\`*_\[\]$~<>|])", r"\\\1", s)
+
+
 def chip(verdict: str) -> str:
     return f'<span class="chip {VERDICT_CLASS.get(verdict, "na")}">{esc(verdict)}</span>'
 
 
-def verdict_bar(counts: dict) -> str:
-    total = sum(counts.values()) or 1
-    segs = "".join(f'<i style="width:{counts.get(k, 0) / total * 100:.1f}%;background:{VERDICT_COLOR[k]}"></i>' for k in report.ORDER)
-    legend = " &nbsp; ".join(f'<span class="small"><b style="color:{VERDICT_COLOR[k]}">●</b> {k} {counts.get(k, 0)}</span>' for k in report.ORDER)
-    return f'<div class="bar">{segs}</div>{legend}'
+def cids(ids) -> str:
+    """연결된 주장 번호 꼬리표."""
+    return "".join(f'<span class="chip cid">{esc(x)}</span>' for x in ids or [])
+
+
+def sec(title: str, no: str = "", sub: str = "") -> str:
+    """구역 제목: [번호] 제목 설명."""
+    return ('<div class="sec">' + (f'<span class="no">{esc(no)}</span>' if no else "") + f'<div class="h2">{esc(title)}</div>'
+            + (f"<small>{esc(sub)}</small>" if sub else "") + "</div>")
+
+
+def run_header_html(s: dict, started: str | None) -> str:
+    """실행 머리: 메모 제목 · 대상 · 기준일 · 상태와 판정 점수판."""
+    c, u = report.counts(s), s.get("usage") or {}
+    status = s.get("status", "")
+    tiles = f'<div class="sb"><b>{len(s["claims"])}</b><span>주장</span></div>' + "".join(
+        f'<div class="sb {VERDICT_CLASS[k]}"><b>{c.get(k, 0)}</b><span>{k}</span></div>' for k in report.ORDER)
+    when = f" · {kst(started, '%Y-%m-%d %H:%M')} KST" if started else ""
+    stopped = f' · <em>한도 도달: {esc(u["stopped"])}</em>' if u.get("stopped") else ""
+    only = '<span class="chip line">검증 전용</span>' if s.get("mode") == "verify_only" else ""
+    return (f'<div class="rh"><div class="rh-l"><div class="eyebrow">{esc(s["run_id"])}{when}</div>'
+            f'<div class="h1">{esc(s["memo"]["title"])}</div>'
+            f'<div class="rh-m"><span class="chip tk">{esc(s["ticker"])}</span><span class="chip line">기준일 {esc(s["as_of"])}</span>'
+            f'<span class="chip {STATUS_CLASS.get(status, "line")}">{esc(STATUS_KO.get(status, status))}</span>{only}</div></div>'
+            f'<div class="rh-r"><div class="sbs">{tiles}</div>'
+            f'<div class="use">LLM {u.get("calls", 0)}회 · {u.get("seconds", 0):.0f}초 · ${u.get("usd", 0):.2f}{stopped}</div></div></div>')
 
 
 def memo_html(text: str, claims: list[dict], verdicts: dict, selected: str | None) -> str:
@@ -229,24 +223,30 @@ def memo_html(text: str, claims: list[dict], verdicts: dict, selected: str | Non
     lines = []
     for line in "".join(out).split(chr(10)):
         if line.startswith("#"):
-            lines.append(f"<h4>{line.lstrip('#').strip()}</h4>")
+            lines.append(f'<div class="mh{"" if lines else " t"}">{line.lstrip("#").strip()}</div>')
         elif line.strip():
             lines.append(f"<div>{line}</div>")
-    return f'<div class="memo">{"".join(lines)}</div>'
+    legend = "".join(f'<span><i class="{VERDICT_CLASS[k]}"></i>{k}</span>' for k in report.ORDER)
+    return f'<div class="memo"><div class="memo-h"><b>메모 원문</b><div class="legend">{legend}</div></div>{"".join(lines)}</div>'
+
+
+def quote_html(quote: str, source: str, location: str, url: str | None, eid: str = "") -> str:
+    link = f' · <a href="{esc(url)}" target="_blank">원문 ↗</a>' if url else ""
+    tag = f'<span class="id">{esc(eid)}</span>' if eid else ""
+    return (f'<div class="ev quote"><span class="kd">원문 인용</span>“{esc(quote)}”'
+            f'<div class="src">{tag}{esc(source)} · {esc(location)}{link}</div></div>')
 
 
 def evidence_html(e: dict) -> str:
     if e["kind"] == "quote":
-        link = f' · <a href="{esc(e["url"])}" target="_blank">원문 ↗</a>' if e.get("url") else ""
-        return (f'<div class="q">“{esc(e["quote"])}”</div>'
-                f'<div class="src"><code>{esc(e["id"])}</code> {esc(e["source"])} · {esc(e["location"])}{link}</div>')
+        return quote_html(e["quote"], e["source"], e["location"], e.get("url"), e["id"])
     if e["kind"] == "calc":
         ops = " · ".join(f'{esc(o["name"])} = {esc(o["what"])}' for o in e.get("operands", []) if o.get("what"))
-        return (f'<div class="fx">{esc(e["label"])}<br><b>{esc(e["steps"])}</b></div>'
-                f'<div class="src"><code>{esc(e["id"])}</code> 코드 계산 · {ops}</div>')
+        return (f'<div class="ev calc"><span class="kd">코드 계산</span><div class="fx"><span>{esc(e["label"])}</span><br>{esc(e["steps"])}</div>'
+                f'<div class="src"><span class="id">{esc(e["id"])}</span>{ops}</div></div>')
     link = f' · <a href="{esc(e["url"])}" target="_blank">공시 ↗</a>' if e.get("url") else ""
-    return (f'<div class="fx">{esc(e["text"])}</div>'
-            f'<div class="src"><code>{esc(e["id"])}</code> {esc(e["source"])} · 접수 {esc(e.get("filed") or "-")}{link}</div>')
+    return (f'<div class="ev fact"><span class="kd">공시 수치</span><div class="fx">{esc(e["text"])}</div>'
+            f'<div class="src"><span class="id">{esc(e["id"])}</span>{esc(e["source"])} · 접수 {esc(e.get("filed") or "-")}{link}</div></div>')
 
 
 def budget_of(events: list[dict], live: bool) -> dict:
@@ -260,7 +260,8 @@ def budget_of(events: list[dict], live: bool) -> dict:
     return {"calls": len(llm), "usd": usd, "seconds": secs, "tools": sum(1 for e in events if e.get("type") == "tool")}
 
 
-def steps_html(events: list[dict]) -> str:
+def steps_html(events: list[dict], preview: bool = False) -> str:
+    """여섯 단계의 진행 상태. 검증과 반증은 병렬로 돌기 때문에 한 묶음으로 그립니다. preview: 실행 전에 순서만 보여 줄 때."""
     status = {k: "wait" for k in ("planner", "verifier", "challenger", "judge", "premortem", "approval")}
     detail = {k: "" for k in status}
     open_batches: dict[str, set] = {"verifier": set(), "challenger": set()}
@@ -281,30 +282,42 @@ def steps_html(events: list[dict]) -> str:
         elif a in status:
             status[a] = {"start": "run", "progress": "run", "loop": "run", "waiting": "run", "done": "done", "decided": "done"}.get(s, status[a])
             detail[a] = e.get("text", "")[:44]
-    names = [("planner", "① Planner", "주장 분해 · 계획"), ("verifier", "② Verifier", "사실 검증"),
-             ("challenger", "③ Challenger", "반증 탐색"), ("judge", "④ Judge", "판정"),
-             ("premortem", "⑤ Pre-mortem", "사전 부검"), ("approval", "사람 · 승인", "결정 대기")]
-    return '<div class="steps">' + "".join(
-        f'<div class="step {status[k]}"><b>{n}</b>{esc(detail[k] or d)}</div>' for k, n, d in names) + "</div>"
+
+    def node(k: str, no: str, name: str, d: str) -> str:
+        s = "pre" if preview else status[k]
+        dot = "✓" if s == "done" else no
+        return f'<div class="node {s}"><span class="dot">{dot}</span><div><b>{name}</b><small>{esc(detail[k] or d)}</small></div></div>'
+
+    link = '<span class="link"></span>'
+    return ('<div class="steps">' + node("planner", "1", "Planner", "주장 분해 · 검증 계획") + link
+            + '<div class="par">' + node("verifier", "2", "Verifier", "사실 검증") + node("challenger", "3", "Challenger", "반증 탐색") + "</div>" + link
+            + node("judge", "4", "Judge", "판정 · 근거 부족 시 재탐색") + link + node("premortem", "5", "Pre-mortem", "사전 부검 · 레드라인 제안") + link
+            + node("approval", PERSON, "사람 · 승인", "승인해야 원장 기록 · 감시 시작") + "</div>")
 
 
 def feed_html(events: list[dict], limit: int = 60) -> str:
     rows = []
     for e in events[-limit:][::-1]:
-        t = kst(e["ts"])
-        a = AGENT_KO.get(e.get("agent", ""), e.get("agent", ""))
         k = e.get("type")
         if k == "stage":
-            rows.append(f'<div><span class="t">{t}</span><span class="a">{esc(a)}</span>{esc(e.get("text", ""))}</div>')
+            cls, body = "", esc(e.get("text", ""))
         elif k == "tool":
-            cls = "tool" if e.get("ok") else "tool bad"
-            rows.append(f'<div class="{cls}"><span class="t">{t}</span><span class="a">{esc(a)}</span>'
-                        f'<code>{esc(e["name"])}</code> {esc(e.get("summary", ""))}</div>')
+            cls, body = ("tool" if e.get("ok") else "tool bad"), f'<span class="fn">{esc(e["name"])}</span>{esc(e.get("summary", ""))}'
         elif k == "llm" and not e.get("ok"):
-            rows.append(f'<div class="tool bad"><span class="t">{t}</span><span class="a">{esc(a)}</span>모델 호출 오류: {esc(e.get("error", ""))[:160]}</div>')
+            cls, body = "tool bad", "모델 호출 오류: " + esc(e.get("error", ""))[:160]
         elif k == "note":
-            rows.append(f'<div class="tool"><span class="t">{t}</span><span class="a">{esc(a)}</span>※ {esc(e.get("text", ""))}</div>')
+            cls, body = "tool", "※ " + esc(e.get("text", ""))
+        else:
+            continue
+        rows.append(f'<div class="r {cls}"><span class="t">{kst(e["ts"])}</span>'
+                    f'<span class="a">{esc(AGENT_KO.get(e.get("agent", ""), e.get("agent", "")))}</span><span class="x">{body}</span></div>')
     return '<div class="feed">' + "".join(rows) + "</div>"
+
+
+def gauge(label: str, value: str, limit: str, ratio: float) -> str:
+    cls = " over" if ratio >= 1 else " warn" if ratio >= 0.85 else ""
+    return (f'<div class="g{cls}"><div class="gl"><span>{label}</span><b>{value}<small> / {limit}</small></b></div>'
+            f'<div class="gb"><i style="width:{min(1.0, ratio) * 100:.1f}%"></i></div></div>')
 
 
 def progress_block(events: list[dict], live: bool, limits: config.Limits | None = None, usage: dict | None = None):
@@ -313,11 +326,11 @@ def progress_block(events: list[dict], live: bool, limits: config.Limits | None 
     if usage and usage.get("seconds"):      # 저장된 실행: 기록 간격에는 사람의 승인을 기다린 시간이 섞이므로, 실행이 잰 값을 씁니다
         b["seconds"] = usage["seconds"]
     st.html(steps_html(events))
-    c1, c2, c3, c4 = st.columns(4)
-    c1.progress(min(1.0, b["calls"] / lim.max_llm_calls), text=f"LLM 호출 {b['calls']} / {lim.max_llm_calls}회")
-    c2.progress(min(1.0, b["seconds"] / lim.max_seconds), text=f"경과 {b['seconds']:.0f} / {lim.max_seconds:.0f}초")
-    c3.progress(min(1.0, b["usd"] / lim.max_usd), text=f"비용 ${b['usd']:.2f} / ${lim.max_usd:.2f}")
-    c4.markdown(f"<span class='small'>도구 호출 {b['tools']}회 · 계산·기준일·인용 일치는 코드가 강제</span>", unsafe_allow_html=True)
+    st.html('<div class="gauges">'
+            + gauge("LLM 호출", str(b["calls"]), f"{lim.max_llm_calls}회", b["calls"] / lim.max_llm_calls)
+            + gauge("경과", f"{b['seconds']:.0f}", f"{lim.max_seconds:.0f}초", b["seconds"] / lim.max_seconds)
+            + gauge("비용", f"${b['usd']:.2f}", f"${lim.max_usd:.2f}", b["usd"] / lim.max_usd)
+            + f'<div class="g note"><b>도구 호출 {b["tools"]}회</b><br>계산·기준일·인용 일치는 코드가 강제</div></div>')
     with st.container(height=380):
         st.html(feed_html(events))
 
@@ -330,7 +343,6 @@ ss.setdefault("job_id", None)
 ss.setdefault("mon_job", None)
 ss.setdefault("memo_text", "")
 ss.setdefault("memo_name", "")
-
 
 
 @st.cache_resource
@@ -383,62 +395,74 @@ if "linked" not in ss:
     if qp.get("claim"):
         ss.sel_claim = qp["claim"]
 
-with st.sidebar:
-    st.html('<div class="brand"><i></i>REDLINE</div><div class="tag">투자 메모를 반박하는 레드팀 AI Agent</div>')
-    st.divider()
+# ── 상단 바: 이름 · 실행 선택 · 새 검토 · 공시 스냅샷 ─────────────────────────
+with st.container(key="topbar"):
+    c_brand, c_run, c_new, c_meta = st.columns([3.2, 4.4, 1.3, 3.1], vertical_alignment="center")
+    c_brand.html('<div class="brand"><i></i><b>REDLINE</b><span>투자 메모를 반박하는<br>레드팀 AI Agent</span></div>')
     options = [None] + [r["run_id"] for r in runs]
     labels = {None: "＋ 새 검토"} | {r["run_id"]: f"{r['ticker']} · {r['as_of']} · {STATUS_KO.get(r['status'], r['status'])} · {kst(r['started_at'], '%m-%d %H:%M')}" for r in runs}
     if ss.run_id not in options:
         options.insert(1, ss.run_id)
         labels[ss.run_id] = f"{ss.run_id} (진행 중)"
-    picked = st.selectbox("실행 선택", options, index=options.index(ss.run_id), format_func=lambda x: labels[x])
+    picked = c_run.selectbox("실행 선택", options, index=options.index(ss.run_id), format_func=lambda x: labels[x], label_visibility="collapsed")
     if picked != ss.run_id:
         ss.run_id, ss.page = picked, (PAGES[1] if picked else PAGES[0])
         st.rerun()
-    st.divider()
+    if c_new.button("새 검토", icon=":material/add:", disabled=ss.run_id is None, use_container_width=True):
+        ss.run_id, ss.page = None, PAGES[0]
+        st.rerun()
     if snap:
-        st.markdown(f"**공시 스냅샷** <span class='small'>(재현 가능)</span>", unsafe_allow_html=True)
-        st.markdown(
-            f"<span class='small'>대상 {len(snap['targets'])}개사 + peer {snap['n_companies'] - len(snap['targets'])}개사<br>"
-            f"공시 {snap['n_filings']:,}건 · 문단 {snap['n_chunks']:,}개 · 재무수치 {snap['n_facts']:,}건<br>"
-            f"접수일 {snap['min_filed']} ~ {snap['max_filed']}<br>수집 {snap['meta'].get('snapshot_at', '-')[:10]} · SEC EDGAR (공개 자료)</span>",
-            unsafe_allow_html=True)
-    st.divider()
-    st.markdown("<span class='small'>매수·매도 의견을 내지 않습니다. 메모의 주장이 공개 공시로 뒷받침되는지 점검하고, 최종 판단은 사람이 합니다.</span>",
-                unsafe_allow_html=True)
+        c_meta.html(f'<div class="meta"><b>공시 스냅샷</b><span class="pill">재현 가능</span><br>'
+                    f'<span class="m">SEC EDGAR · 수집 {esc(snap["meta"].get("snapshot_at", "-")[:10])} · 공시 {snap["n_filings"]:,}건</span></div>')
+
+shell = st.container(key="shell")
 
 if snap is None:
-    if os.environ.get("REDLINE_SNAPSHOT_URL", "").strip():
-        st.error("공시 스냅샷을 받아 오지 못했습니다. 잠시 뒤 새로 고침해 주세요.")
-    else:
-        st.error("공시 스냅샷이 없습니다. 먼저 `python -m redline.sec.ingest` 와 `python -m redline.index.build` 를 실행하세요.")
+    with shell:
+        if os.environ.get("REDLINE_SNAPSHOT_URL", "").strip():
+            st.error("공시 스냅샷을 받아 오지 못했습니다. 잠시 뒤 새로 고침해 주세요.")
+        else:
+            st.error("공시 스냅샷이 없습니다. 먼저 `python -m redline.sec.ingest` 와 `python -m redline.index.build` 를 실행하세요.")
     st.stop()
 
 state = graph.load_run(ss.run_id) if ss.run_id else None
 job = jobs.get(ss.job_id)
 running = bool(job and not job.done and job.job_id == ss.run_id)
 
-page = st.segmented_control("화면", PAGES, key="page", label_visibility="collapsed") or PAGES[0]
+with shell:
+    if state is not None and state.get("claims"):
+        st.html(run_header_html(state, next((r["started_at"] for r in runs if r["run_id"] == ss.run_id), None)))
+    # 화면 탭은 실행을 골랐을 때만 보입니다. 새 검토에는 첫 화면뿐입니다.
+    page = (st.segmented_control("화면", PAGES, key="page", label_visibility="collapsed") or PAGES[0]) if ss.run_id is not None else PAGES[0]
 
 
 # ── 화면 1: 메모 · 실행 ──────────────────────────────────────────────────────
 def page_run():
     if running or (job and job.job_id == ss.run_id and job.done and (job.error or state is None)):
-        st.subheader("Agent 실행 중" if running else "실행 종료")
+        st.html(sec("Agent 실행 중" if running else "실행 종료",
+                    sub="여섯 단계가 순서대로 진행됩니다. 끝나면 판정 보드로 넘어갑니다." if running else ""))
         live_panel()
         return
     if state is not None:
-        st.subheader(state["memo"]["title"])
-        c = report.counts(state)
-        st.html(f"<span class='chip line'>{esc(state['ticker'])}</span> <span class='chip line'>기준일 {esc(state['as_of'])}</span> "
-                f"<span class='chip line'>{esc(STATUS_KO.get(state.get('status', ''), state.get('status', '')))}</span>" + verdict_bar(c))
-        st.caption("저장된 실행의 진행 기록입니다 (재현 모드: 모델을 다시 호출하지 않습니다).")
+        st.html(sec("진행 기록", sub="저장된 실행의 진행 기록입니다 (재현 모드: 모델을 다시 호출하지 않습니다)."))
         progress_block(load_events(ss.run_id), live=False, usage=state.get("usage"))
         return
 
-    st.subheader("투자 메모를 올리고 기준일을 정하면, Agent가 주장마다 공시 근거를 찾아 판정합니다")
-    left, right = st.columns([3, 2], gap="large")
-    with left:
+    st.html('<div class="hero"><div class="k">새 검토</div>'
+            '<div class="h1">투자 메모를 올리고 기준일을 정하면, Agent가 주장마다 공시 근거를 찾아 판정합니다</div></div>')
+    st.html(steps_html([], preview=True))
+    saved = [r for r in runs if r["status"] in ("done", "awaiting_approval")]
+    if saved:
+        with st.container(key="saved"):
+            c1, c2 = st.columns([6, 1.5], vertical_alignment="center")
+            c1.html(f"<div class='tx'><b>결과부터 보려면</b> 저장된 실행 <b>{esc(saved[0]['ticker'])} · 기준일 {esc(saved[0]['as_of'])}</b>을 여세요. "
+                    "모델을 다시 호출하지 않고 판정 보드, 반박 리포트, 레드라인 감시까지 그대로 볼 수 있습니다.</div>")
+            if c2.button("저장된 실행 열기", icon=":material/arrow_forward:", use_container_width=True):
+                ss.run_id, ss.page = saved[0]["run_id"], PAGES[1]
+                st.rerun()
+    left, right = st.columns([3, 2], gap="medium")
+    with left, st.container(border=True, key="box_memo"):
+        st.html('<div class="boxh"><span>1</span>메모</div>')
         up = st.file_uploader("투자 메모 (PDF · Word · 텍스트)", type=["pdf", "docx", "txt", "md"])
         if up is not None and up.name != ss.memo_name:
             ss.memo_text, ss.memo_name = memo_mod.load_memo(up.getvalue(), up.name), up.name
@@ -460,8 +484,9 @@ def page_run():
                 ss.memo_text, ss.memo_name = memo_mod.load_memo((pick.parent / k["memo"]).read_bytes(), k["memo"]), k["memo"]
                 ss.ticker, ss.as_of = k["ticker"], date.fromisoformat(k["as_of"])
                 st.rerun()
-        ss.memo_text = st.text_area("메모 본문", ss.memo_text, height=360, placeholder="메모를 올리거나 여기에 붙여 넣으세요.")
-    with right:
+        ss.memo_text = st.text_area("메모 본문", ss.memo_text, height=330, placeholder="메모를 올리거나 여기에 붙여 넣으세요.")
+    with right, st.container(border=True, key="box_setup"):
+        st.html('<div class="boxh"><span>2</span>대상과 기준일</div>')
         tickers = [t["ticker"] for t in snap["targets"]]
         names = {t["ticker"]: t["name"] for t in snap["targets"]}
         if ss.get("ticker") not in tickers:
@@ -478,8 +503,8 @@ def page_run():
         if in_memo and in_memo != ticker:
             st.warning(f"메모 본문에는 {in_memo}가 가장 많이 나오는데 대상 기업은 {ticker}로 골라져 있습니다. 대상 기업을 확인해 주세요.")
         rf = recent_filings(ticker, as_of.isoformat())
-        st.markdown("<span class='small'>기준일 시점의 최근 정기 공시: " + (", ".join(f"{r['filing_key']} ({r['filed_date']})" for r in rf) or "없음")
-                    + "</span>", unsafe_allow_html=True)
+        st.markdown("<span class='small'>기준일 시점의 최근 정기 공시: <span class='m'>" + (", ".join(f"{r['filing_key']} ({r['filed_date']})" for r in rf) or "없음")
+                    + "</span></span>", unsafe_allow_html=True)
         mode = st.radio("실행 범위", ["full", "verify_only"], horizontal=True,
                         format_func=lambda m: {"full": "전체 (검증 ∥ 반증 → 판정 → 사전 부검)", "verify_only": "검증 전용"}[m])
         lim = config.Limits()
@@ -516,7 +541,7 @@ def live_panel():
 # ── 화면 2: 판정 보드 ────────────────────────────────────────────────────────
 def need_state() -> bool:
     if state is None or not state.get("claims"):
-        st.info("왼쪽에서 실행을 고르거나 새 검토를 시작하세요." if not running else "실행이 끝나면 여기에 결과가 나타납니다.")
+        st.info("위에서 실행을 고르거나 새 검토를 시작하세요." if not running else "실행이 끝나면 여기에 결과가 나타납니다.")
         return False
     return True
 
@@ -526,44 +551,43 @@ def page_board():
         return
     claims, verdicts = state["claims"], state.get("verdicts", {})
     ev = report.evidence_index(state)
-    counts = report.counts(state)
-    u = state.get("usage") or {}
-    top = st.columns([5, 2])
-    top[0].html(f"<b style='font-size:1.15rem'>{esc(state['memo']['title'])}</b> &nbsp;<span class='chip line'>{esc(state['ticker'])}</span> "
-                f"<span class='chip line'>기준일 {esc(state['as_of'])}</span><br><span class='small'>주장 {len(claims)}건</span>" + verdict_bar(counts))
-    top[1].html(f"<div class='small' style='text-align:right'>LLM {u.get('calls', 0)}회 · {u.get('seconds', 0):.0f}초 · ${u.get('usd', 0):.2f}"
-                + (f"<br><b style='color:#d7263d'>한도 도달</b>: {esc(u['stopped'])}" if u.get("stopped") else "") + "</div>")
     order = sorted(claims, key=lambda c: (report.ORDER.index(verdicts.get(c["id"], {}).get("verdict", "검증 불가")), int(c["id"][1:])))
     ids = [c["id"] for c in order]
     by_id = {c["id"]: c for c in claims}
-    left, right = st.columns([5, 6], gap="large")
+
+    def claim_label(i: str) -> str:
+        v = verdicts.get(i, {}).get("verdict")
+        text = by_id[i]["text"]
+        return f":{VERDICT_BADGE.get(v, 'gray')}-badge[{v or '-'}] **{i}** {md_plain(text if len(text) <= 62 else text[:60] + '…')}"
+
+    left, right = st.columns([5, 6], gap="medium")
     with right:
         pick = st.pills("판정", report.ORDER, selection_mode="multi", default=None, label_visibility="collapsed")
         shown = [i for i in ids if not pick or verdicts.get(i, {}).get("verdict") in pick] or ids
         if ss.get("sel_claim") not in shown:
             ss.sel_claim = shown[0]
-        with st.container(height=300):
-            sel = st.radio("주장", shown, label_visibility="collapsed", key="sel_claim",
-                           format_func=lambda i: f"{report.MARK.get(verdicts.get(i, {}).get('verdict', ''), '⚪')} {i} · {verdicts.get(i, {}).get('verdict', '-')} · {by_id[i]['text'][:58]}")
+        with st.container(height=310):
+            sel = st.radio("주장", shown, label_visibility="collapsed", key="sel_claim", format_func=claim_label)
     with left:
+        st.html(sec("판정 보드", no="결과물 1", sub="주장을 고르면 근거 원문의 위치, 수식, 반론을 봅니다."))
         st.html(memo_html(state["memo"]["text"], claims, verdicts, sel))
-        st.caption("색 표시는 판정 등급입니다. 오른쪽에서 주장을 고르면 근거 원문의 위치, 수식, 반론을 한 화면에서 봅니다.")
     with right:
         c, v = by_id[sel], verdicts.get(sel, {})
-        err = f" <span class='chip line'>{esc(v['error_type'])}</span>" if v.get("error_type") not in (None, "없음") else ""
-        rounds = f" <span class='chip line'>재탐색 {v['round']}회</span>" if v.get("round") else ""
-        body = [f"<div class='card'><h5>{chip(v.get('verdict', '-'))} <code>{esc(sel)}</code> {esc(c['type'])}{err}{rounds}</h5>"
-                f"<div>{esc(c['text'])}</div>", f"<div class='dt'>판정 이유</div><div>{esc(v.get('reason', ''))}</div>"]
+        err = f"<span class='chip line'>{esc(v['error_type'])}</span>" if v.get("error_type") not in (None, "없음") else ""
+        rounds = f"<span class='chip line'>재탐색 {v['round']}회</span>" if v.get("round") else ""
+        body = [f"<div class='card'><div class='ct'>{chip(v.get('verdict', '-'))}<span class='chip cid'>{esc(sel)}</span>"
+                f"<span class='ty'>{esc(c['type'])}</span>{err}{rounds}</div><div class='claim'>{esc(c['text'])}</div>",
+                f"<div class='dt'>판정 이유</div><div class='tx'>{esc(v.get('reason', ''))}</div>"]
         if v.get("strongest_counter"):
-            body.append(f"<div class='dt'>가장 강한 반론</div><div>{esc(v['strongest_counter'])}</div>")
+            body.append(f"<div class='dt'>가장 강한 반론</div><div class='tx'>{esc(v['strongest_counter'])}</div>")
         cited = [ev[i] for i in v.get("cited", []) if i in ev]
         if cited:
             body.append("<div class='dt'>근거 (원문 일치·기준일·계산을 코드가 확인한 것만)</div>" + "".join(evidence_html(e) for e in cited))
         if v.get("discarded"):
-            body.append("<div class='dt'>판정 폐기</div><div>인용한 근거가 검사를 통과하지 못해 '검증 불가'로 처리했습니다.</div>")
+            body.append("<div class='dt'>판정 폐기</div><div class='tx'>인용한 근거가 검사를 통과하지 못해 '검증 불가'로 처리했습니다.</div>")
         st.html("".join(body) + "</div>")
         with st.expander("두 담당이 따로 제출한 내용 (서로의 결과는 보지 못함)"):
-            for side, name in (("verifier", "② Verifier · 사실 검증"), ("challenger", "③ Challenger · 반증 탐색")):
+            for side, name in (("verifier", "Verifier · 사실 검증"), ("challenger", "Challenger · 반증 탐색")):
                 for f in (state.get(side) or {}).get(sel, []):
                     head = f"**{name}**" + (f" · 재탐색 {f['round']}회차" if f.get("round") else "")
                     tag = judge_tag(f)
@@ -596,31 +620,32 @@ def page_report():
         return
     if pm.get("incomplete"):
         st.warning(f"사전 부검을 마치지 못했습니다: {pm['incomplete']}")
-    a, b = st.columns([6, 5], gap="large")
+    a, b = st.columns([6, 5], gap="medium")
     with a:
-        st.markdown("#### ② 반박 리포트")
+        st.html(sec("반박 리포트", no="결과물 2"))
         if pm.get("thesis"):
-            st.html(f"<div class='card'><div class='dt' style='margin-top:0'>메모의 투자 논리</div>{esc(pm['thesis'])}</div>")
+            st.html(f"<div class='thesis'><div class='dt'>메모의 투자 논리</div><div class='tx'>{esc(pm['thesis'])}</div></div>")
         for i, t in enumerate(pm.get("top_counters") or [], 1):
-            rel = " ".join(f"<span class='chip line'>{esc(x)}</span>" for x in t.get("linked_claims", []))
-            st.html(f"<div class='card'><h5>반론 {i}. {esc(t['title'])} {rel}</h5><div>{esc(t['argument'])}</div>"
-                    + "".join(evidence_html(ev[x]) for x in t["cited"] if x in ev) + "</div>")
+            st.html(f"<div class='card'><div class='ct'><span class='num'>반론 {i:02d}</span>{esc(t['title'])} {cids(t.get('linked_claims'))}</div>"
+                    f"<div class='tx'>{esc(t['argument'])}</div>" + "".join(evidence_html(ev[x]) for x in t["cited"] if x in ev) + "</div>")
         oms = [o for o in state.get("omissions") or [] if (state.get("omission_verdicts") or {}).get(o["id"], {}).get("material")]
         if oms:
-            st.markdown("##### 메모가 다루지 않은 리스크")
+            st.html(sec("메모가 다루지 않은 리스크"))
             for o in oms:
-                st.html(f"<div class='card'><h5>{esc(o['title'])}</h5><div>{esc(o['detail'])}</div>"
+                st.html(f"<div class='card'><div class='ct'>{esc(o['title'])}</div><div class='tx'>{esc(o['detail'])}</div>"
                         + "".join(evidence_html(e) for e in o["evidence"][:3]) + "</div>")
+        st.download_button("결과 문서 내려받기 (Markdown)", report.to_markdown(state), file_name=f"REDLINE_{state['run_id']}.md", icon=":material/download:")
     with b:
-        st.markdown("#### 실패 시나리오 <span class='small'>3년 뒤 이 투자가 실패했다면</span>", unsafe_allow_html=True)
+        st.html(sec("실패 시나리오", sub="3년 뒤 이 투자가 실패했다면"))
         for s_ in pm.get("failure_scenarios") or []:
             sig = "".join(f"<li>{esc(x)}</li>" for x in s_["early_signals"])
-            st.html(f"<div class='card'><h5>{esc(s_['title'])}</h5><div>{esc(s_['story'])}</div><div class='dt'>조기 경보</div><ul style='margin:.2rem 0 0 1rem'>{sig}</ul></div>")
-        st.markdown("#### ③ 심의 질문지")
-        for i, q in enumerate(pm.get("ic_questions") or [], 1):
-            rel = " ".join(f"<span class='chip line'>{esc(x)}</span>" for x in q.get("linked_claims", []))
-            st.html(f"<div class='card'><b>{i}. {esc(q['question'])}</b> {rel}<div class='small' style='margin-top:4px'>{esc(q['why'])}</div></div>")
-    st.download_button("결과 문서 내려받기 (Markdown)", report.to_markdown(state), file_name=f"REDLINE_{state['run_id']}.md")
+            st.html(f"<div class='card'><div class='ct'>{esc(s_['title'])}</div><div class='tx'>{esc(s_['story'])}</div>"
+                    f"<div class='dt'>조기 경보</div><ul>{sig}</ul></div>")
+        st.html(sec("심의 질문지", no="결과물 3"))
+        qs = "".join(f"<div class='qa'><span class='n'>{i:02d}</span><div><b>{esc(q['question'])}</b> {cids(q.get('linked_claims'))}"
+                     f"<small>{esc(q['why'])}</small></div></div>" for i, q in enumerate(pm.get("ic_questions") or [], 1))
+        if qs:
+            st.html(f"<div class='card'>{qs}</div>")
 
 
 # ── 화면 4: 레드라인 · 승인 ──────────────────────────────────────────────────
@@ -631,10 +656,10 @@ def page_approval():
     lines = pm.get("redlines") or []
     led = state.get("ledger") or {}
     status = state.get("status")
-    st.markdown("#### ④ 레드라인 <span class='small'>투자 논리가 깨졌다고 볼 측정 가능한 조건. Agent는 제안만 하고, 확정은 사람이 합니다.</span>",
-                unsafe_allow_html=True)
+    st.html(sec("레드라인", no="결과물 4", sub="투자 논리가 깨졌다고 볼 측정 가능한 조건. Agent는 제안만 하고, 확정은 사람이 합니다."))
     if led.get("version_id"):
-        st.success(f"승인 완료 · 원장 버전 {led['version_id']} · {kst(led['approved_at'], '%Y-%m-%d %H:%M')} (KST) · 레드라인 {len(led['redline_ids'])}건 감시 중")
+        st.html(f"<div class='banner ok'><b>승인 완료</b><span>원장 버전 <span class='m'>{esc(led['version_id'])}</span></span>"
+                f"<span>{kst(led['approved_at'], '%Y-%m-%d %H:%M')} (KST)</span><span>레드라인 {len(led['redline_ids'])}건 감시 중</span></div>")
     elif status == "rejected":
         st.warning("반려된 실행입니다. 원장에 기록되지 않았고 감시도 시작되지 않았습니다.")
     if not lines:
@@ -646,14 +671,15 @@ def page_approval():
         edited = []
         for r in lines:
             spec, cur = r["spec"], r.get("current") or {}
-            cols = st.columns([0.6, 6, 2.2])
+            cols = st.columns([0.45, 6.4, 2.2], vertical_alignment="center")
             keep = cols[0].checkbox("채택", value=True, key=f"keep_{r['id']}", disabled=not editable, label_visibility="collapsed")
-            kind = "코드 재계산" if spec["kind"] == "metric" else "새 공시 본문 확인"
-            now = f" · 현재 <b>{esc(cur['display'])}</b> ({esc(cur['period'])})" if cur.get("evaluable") else ""
-            rel = " ".join(f"<span class='chip line'>{esc(x)}</span>" for x in r.get("linked_claims", []))
-            cols[1].html(f"<div class='rl'><b>{esc(r['title'])}</b> {rel}<br><span class='small'>{kind} · {esc(redlines.condition_text(spec))}{now}</span>"
-                         f"<br><span class='small'>{esc(r['rationale'])}</span>"
-                         + (f"<br><span class='small' style='color:#d7263d'>주의: {esc(r['note'])}</span>" if r.get("note") else "") + "</div>")
+            kind = "<span class='kd2'>코드 재계산</span>" if spec["kind"] == "metric" else "<span class='kd2 q'>새 공시 본문 확인</span>"
+            now = f"<span class='now'>현재 <b>{esc(cur['display'])}</b> ({esc(cur['period'])})</span>" if cur.get("evaluable") else ""
+            cond = redlines.condition_text(spec)
+            cols[1].html(f"<div class='rl'><div class='ct'>{esc(r['title'])} {cids(r.get('linked_claims'))}</div>"
+                         f"<div class='cond'>{kind}<span class='{'m' if len(cond) <= 30 else 'w'}'>{esc(cond)}</span>{now}</div>"
+                         f"<div class='why'>{esc(r['rationale'])}</div>"
+                         + (f"<div class='warn'>주의: {esc(r['note'])}</div>" if r.get("note") else "") + "</div>")
             th = spec["threshold"]
             if spec.get("operator") in redlines.OPS:
                 th = cols[2].number_input(f"임계값 ({spec['operator']} · {UNIT_KO.get(spec['unit'], spec['unit'])})", value=float(spec["threshold"]), key=f"th_{r['id']}",
@@ -667,7 +693,7 @@ def page_approval():
                     v = state["verdicts"][c["id"]]
                     responses[c["id"]] = st.text_input(f"{c['id']} · {v['verdict']} · {c['text'][:70]}", key=f"resp_{c['id']}", disabled=not editable,
                                                        placeholder="수용 / 보완 예정 / 반론에 대한 답변")
-        cc = st.columns([3, 2, 2])
+        cc = st.columns([3, 2, 2], vertical_alignment="bottom")
         approver = cc[0].text_input("승인자", value="", placeholder="이름 또는 직함", disabled=not editable)
         ok_ = cc[1].form_submit_button("승인하고 감시 시작", type="primary", disabled=not editable, use_container_width=True)
         no_ = cc[2].form_submit_button("반려", disabled=not editable, use_container_width=True)
@@ -689,7 +715,7 @@ def page_monitor():
         st.info("승인된 실행만 감시할 수 있습니다. '레드라인 · 승인' 화면에서 승인하세요.")
         return
     vid = led["version_id"]
-    st.markdown(f"#### ⑥ 레드라인 감시 <span class='small'>원장 버전 {esc(vid)} · 승인 당시 기준일 {esc(state['as_of'])}</span>", unsafe_allow_html=True)
+    st.html(sec("레드라인 감시", no="Agent 6", sub=f"원장 버전 {vid} · 승인 당시 기준일 {state['as_of']}"))
     mj = jobs.get(ss.mon_job)
     if mj and not mj.done:
         st.markdown("**새 공시로 재점검 중**")
@@ -698,7 +724,7 @@ def page_monitor():
     con = store.corpus()
     nxt = monitor.next_filing_dates(con, state["ticker"], state["as_of"])
     con.close()
-    c1, c2 = st.columns([4, 2])
+    c1, c2 = st.columns([4, 2], vertical_alignment="bottom")
     if nxt:
         opt = c1.selectbox("새 공시 투입 (스냅샷에 들어 있는, 승인 이후 접수된 공시)", nxt,
                            format_func=lambda f: f"{f['filing_key']} · {f['filed_date']} 접수 (이 날짜까지의 공시로 재점검)")
@@ -721,21 +747,23 @@ def page_monitor():
     for rep in reps:
         hit = rep["n_breached"]
         with st.container(border=True):
-            st.markdown(f"**{rep['base_as_of']} → {rep['as_of']}** · 새 공시 " + ", ".join(f"`{f['filing_key']}`" for f in rep["new_filings"])
-                        + f" · LLM {rep['usage']['calls']}회 ${rep['usage']['usd']:.2f}")
-            (st.error if hit else st.success)(f"레드라인 {len(rep['results'])}건 중 {hit}건 도달" if hit else "도달한 레드라인이 없습니다.")
+            st.html(f"<div class='mon-h'><b>{esc(rep['base_as_of'])} → {esc(rep['as_of'])}</b><span>새 공시</span>"
+                    + cids(f["filing_key"] for f in rep["new_filings"])
+                    + f"<span class='use'>LLM {rep['usage']['calls']}회 · ${rep['usage']['usd']:.2f}</span></div>"
+                    + (f"<div class='banner bad'><b>레드라인 {len(rep['results'])}건 중 {hit}건 도달</b></div>" if hit
+                       else "<div class='banner ok'><b>도달한 레드라인이 없습니다.</b></div>"))
             for r in rep["results"]:
-                mark = "🔴 도달" if r["breached"] else "🟢 이상 없음"
-                body = f"<div class='card'><h5>{mark} · {esc(r['title'])}</h5><div>{esc(r.get('explanation', ''))}</div>"
+                mark = "<span class='chip no'>도달</span>" if r["breached"] else "<span class='chip ok'>이상 없음</span>"
+                body = f"<div class='card'><div class='ct'>{mark}{esc(r['title'])}</div><div class='tx'>{esc(r.get('explanation', ''))}</div>"
                 if r.get("quote"):
-                    link = f' · <a href="{esc(r["url"])}" target="_blank">원문 ↗</a>' if r.get("url") else ""
-                    body += f"<div class='q'>“{esc(r['quote'])}”</div><div class='src'>{esc(r.get('source', ''))} · {esc(r.get('location', ''))}{link}</div>"
+                    body += quote_html(r["quote"], r.get("source", ""), r.get("location", ""), r.get("url"))
                 st.html(body + "</div>")
             if rep["rechecks"]:
-                st.markdown("**연결된 주장 재검증** (새 기준일의 공시로 다시 검증·판정)")
+                st.html(sec("연결된 주장 재검증", sub="새 기준일의 공시로 다시 검증·판정"))
                 for x in rep["rechecks"]:
-                    st.html(f"<div class='card'><h5><code>{esc(x['claim_id'])}</code> {chip(x['before'])} → {chip(x['after'])}</h5>"
-                            f"<div class='small'>{esc(x['claim_text'])}</div><div style='margin-top:6px'>{esc(x['reason'])}</div>"
+                    st.html(f"<div class='card'><div class='ct'><span class='chip cid'>{esc(x['claim_id'])}</span>{chip(x['before'])}"
+                            f"<span class='ty'>→</span>{chip(x['after'])}</div>"
+                            f"<div class='small'>{esc(x['claim_text'])}</div><div class='tx' style='margin-top:6px'>{esc(x['reason'])}</div>"
                             + "".join(evidence_html(e) for e in x.get("evidence", [])[:4]) + "</div>")
 
 
@@ -757,28 +785,43 @@ def page_log():
         return
     events = list(job.events) if running else load_events(ss.run_id)
     u = (state or {}).get("usage") or {}
-    st.markdown("#### 실행 기록 <span class='small'>모든 모델 호출과 도구 호출이 남습니다</span>", unsafe_allow_html=True)
+    st.html(sec("실행 기록", sub="모든 모델 호출과 도구 호출이 남습니다"))
     if u.get("by_role"):
-        rows = [{"역할": AGENT_KO.get(k, k), "호출": v["calls"], "입력 토큰": v["in"] + v["cache_read"] + v["cache_write"],
-                 "캐시 읽기": v["cache_read"], "출력 토큰": v["out"], "비용($)": round(v["usd"], 3)} for k, v in u["by_role"].items()]
-        st.dataframe(rows, hide_index=True, use_container_width=True)
+        total = sum(v["usd"] for v in u["by_role"].values()) or 1.0
+        rows = "".join(
+            f"<tr><td><span class='rn'>{AGENT_NO.get(k, '')}</span>{esc(AGENT_KO.get(k, k))}" + (f"<small>{ROLE_NOTE[k]}</small>" if k in ROLE_NOTE else "") + "</td>"
+            f"<td>{v['calls']}</td><td>{v['in'] + v['cache_read'] + v['cache_write']:,}</td><td>{v['cache_read']:,}</td><td>{v['out']:,}</td>"
+            f"<td><span class='bar'><i style='width:{v['usd'] / total * 100:.0f}%'></i></span>${v['usd']:.3f}</td></tr>"
+            for k, v in u["by_role"].items())
+        vs = list(u["by_role"].values())
+        foot = (f"<tr><td>합계</td><td>{sum(v['calls'] for v in vs)}</td><td>{sum(v['in'] + v['cache_read'] + v['cache_write'] for v in vs):,}</td>"
+                f"<td>{sum(v['cache_read'] for v in vs):,}</td><td>{sum(v['out'] for v in vs):,}</td><td>${sum(v['usd'] for v in vs):.3f}</td></tr>")
+        st.html("<table class='tbl'><thead><tr><th>담당</th><th>호출</th><th>입력 토큰</th><th>캐시 읽기</th><th>출력 토큰</th><th>비용</th></tr></thead>"
+                f"<tbody>{rows}</tbody><tfoot>{foot}</tfoot></table>")
     table = []
     for e in events:
         k = e.get("type")
+        who = AGENT_KO.get(e.get("agent", ""), e.get("agent", ""))
+        ms = f"{e['ms']:,}" if isinstance(e.get("ms"), (int, float)) else ""
         if k == "tool":
-            table.append({"시각": kst(e["ts"]), "담당": AGENT_KO.get(e.get("agent", ""), e.get("agent", "")), "종류": "도구", "이름": e["name"],
-                          "내용": e.get("summary", ""), "인수": json.dumps(e.get("args", {}), ensure_ascii=False)[:300], "ms": e.get("ms")})
+            table.append({"시각": kst(e["ts"]), "담당": who, "종류": "도구", "이름": e["name"],
+                          "내용": e.get("summary", ""), "인수": json.dumps(e.get("args", {}), ensure_ascii=False)[:300], "ms": ms})
         elif k == "llm":
-            table.append({"시각": kst(e["ts"]), "담당": AGENT_KO.get(e.get("agent", ""), e.get("agent", "")), "종류": "모델", "이름": e.get("model", ""),
+            table.append({"시각": kst(e["ts"]), "담당": who, "종류": "모델", "이름": e.get("model", ""),
                           "내용": (f"{e.get('label', '')} · 입력 {e.get('in', 0) + e.get('cache_read', 0) + e.get('cache_write', 0):,} · 출력 {e.get('out', 0):,} · ${e.get('usd', 0):.3f}"
-                                   if e.get("ok") else f"오류: {e.get('error', '')[:120]}"), "인수": "", "ms": e.get("ms")})
+                                   if e.get("ok") else f"오류: {e.get('error', '')[:120]}"), "인수": "", "ms": ms})
         elif k in ("stage", "note"):
-            table.append({"시각": kst(e["ts"]), "담당": AGENT_KO.get(e.get("agent", ""), e.get("agent", "")), "종류": "단계", "이름": e.get("status", ""),
-                          "내용": e.get("text", ""), "인수": "", "ms": None})
-    st.dataframe(table, hide_index=True, use_container_width=True, height=520)
+            table.append({"시각": kst(e["ts"]), "담당": who, "종류": "단계", "이름": e.get("status", ""),
+                          "내용": e.get("text", ""), "인수": "", "ms": ""})
+    st.dataframe(table, hide_index=True, width="stretch", height=520)
     if state and state.get("notes"):
         st.markdown("**처리 메모**\n" + "\n".join(f"- {n}" for n in state["notes"]))
 
 
-{PAGES[0]: page_run, PAGES[1]: page_board, PAGES[2]: page_report, PAGES[3]: page_approval, PAGES[4]: page_monitor,
- PAGES[5]: page_log}[page]()
+with shell:
+    {PAGES[0]: page_run, PAGES[1]: page_board, PAGES[2]: page_report, PAGES[3]: page_approval, PAGES[4]: page_monitor,
+     PAGES[5]: page_log}[page]()
+    st.html(f'<div class="foot"><div><b>매수·매도 의견을 내지 않습니다.</b> 메모의 주장이 공개 공시로 뒷받침되는지 점검하고, 최종 판단은 사람이 합니다.</div>'
+            f'<div class="r"><b>공시 스냅샷</b> 대상 {len(snap["targets"])}개사 + peer {snap["n_companies"] - len(snap["targets"])}개사 · '
+            f'공시 {snap["n_filings"]:,}건 · 문단 {snap["n_chunks"]:,}개 · 재무수치 {snap["n_facts"]:,}건<br>'
+            f'접수일 {esc(snap["min_filed"])} ~ {esc(snap["max_filed"])} · 수집 {esc(snap["meta"].get("snapshot_at", "-")[:10])} · SEC EDGAR (공개 자료)</div></div>')

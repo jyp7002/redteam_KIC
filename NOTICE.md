@@ -45,6 +45,15 @@
 | pytest (개발용) | 9.2.0 | MIT |
 | SQLite | Python 내장 | Public Domain |
 
+## 서체
+
+화면에 쓰는 서체 파일을 `static/` 에 함께 둡니다. 둘 다 SIL Open Font License 1.1 이며, 라이선스 전문은 같은 폴더에 있습니다.
+
+| 서체 | 용도 | 저작권 | 라이선스 |
+|---|---|---|---|
+| Pretendard | 화면 본문과 제목 | Kil Hyung-jin (orioncactus/pretendard) | SIL OFL 1.1 (`static/OFL-Pretendard.txt`) |
+| JetBrains Mono | 숫자, 수식, 식별자 | The JetBrains Mono Project Authors | SIL OFL 1.1 (`static/OFL-JetBrainsMono.txt`) |
+
 ## AI 도구 사용
 
 코드, 문서, 평가 메모 작성에 Claude Code (Anthropic) 를 사용했습니다.

@@ -15,7 +15,8 @@ RUN pip install -e . -c constraints.txt
 # 임베딩 모델을 이미지에 넣어 첫 검색이 느리지 않게 합니다
 RUN python -m redline.snapshot model
 
-COPY app.py NOTICE.md LICENSE ./
+COPY app.py app.css NOTICE.md LICENSE ./
+COPY static ./static
 COPY .streamlit ./.streamlit
 COPY eval/memos/dev ./eval/memos/dev
 COPY demo ./demo

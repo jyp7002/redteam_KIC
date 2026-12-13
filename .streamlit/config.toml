@@ -1,15 +1,62 @@
+# 색과 서체는 기획서·발표 자료와 같습니다. 화면 요소의 모양은 app.css 에 있습니다.
 [theme]
 base = "light"
 primaryColor = "#d7263d"
 backgroundColor = "#ffffff"
-secondaryBackgroundColor = "#f4f6f9"
+secondaryBackgroundColor = "#f5f6f8"
 textColor = "#141a26"
+borderColor = "#e1e5eb"
+showWidgetBorder = true
+baseRadius = "8px"
+font = "Pretendard, 'Malgun Gothic', sans-serif"
+headingFont = "Pretendard, 'Malgun Gothic', sans-serif"
+codeFont = "JBMono, Consolas, monospace"
+linkColor = "#d7263d"
+redColor = "#d7263d"
+orangeColor = "#e09f2f"
+greenColor = "#1f9d6b"
+grayColor = "#9aa3b2"
+redBackgroundColor = "#fdf0f1"
+orangeBackgroundColor = "#fff6e3"
+greenBackgroundColor = "#e9f6f0"
+grayBackgroundColor = "#f1f3f6"
+redTextColor = "#c81e34"
+orangeTextColor = "#9a5b00"
+greenTextColor = "#0f7a53"
+grayTextColor = "#5b6577"
+
+# 서체 파일은 static/ 에 함께 둡니다 (SIL OFL 1.1, static/OFL-*.txt)
+[[theme.fontFaces]]
+family = "Pretendard"
+url = "app/static/Pretendard-Regular.woff2"
+weight = 400
+[[theme.fontFaces]]
+family = "Pretendard"
+url = "app/static/Pretendard-Medium.woff2"
+weight = 500
+[[theme.fontFaces]]
+family = "Pretendard"
+url = "app/static/Pretendard-SemiBold.woff2"
+weight = 600
+[[theme.fontFaces]]
+family = "Pretendard"
+url = "app/static/Pretendard-Bold.woff2"
+weight = 700
+[[theme.fontFaces]]
+family = "Pretendard"
+url = "app/static/Pretendard-ExtraBold.woff2"
+weight = 800
+[[theme.fontFaces]]
+family = "JBMono"
+url = "app/static/JetBrainsMono-Medium.woff2"
+weight = 500
 
 [server]
 headless = true
 # 내 PC 에서만 열립니다. 서버로 띄울 때는 --server.address 0.0.0.0 을 명시합니다 (Dockerfile 참고)
 address = "127.0.0.1"
 maxUploadSize = 10
+enableStaticServing = true
 
 [browser]
 gatherUsageStats = false

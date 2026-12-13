@@ -26,7 +26,7 @@ header[data-testid="stHeader"]{display:none}
 .meta b{color:#fff;font-weight:600}
 .meta .m{font-family:"Pretendard",sans-serif;font-size:11.5px;font-variant-numeric:tabular-nums;letter-spacing:0}
 .meta .pill{display:inline-block;border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:0 8px;margin-left:6px;font-size:10.5px;color:rgba(255,255,255,.85)}
-.st-key-topbar [data-baseweb="select"]>div{background:#fff!important;border-color:transparent!important}
+.st-key-topbar [data-testid="stSelectbox"] [role="group"]{background:#fff!important;border-color:transparent!important}
 .st-key-topbar .stButton button{background:transparent!important;border-color:rgba(255,255,255,.32)!important;color:#fff!important}
 .st-key-topbar .stButton button:hover{background:rgba(255,255,255,.12)!important;border-color:rgba(255,255,255,.55)!important}
 .st-key-topbar .stButton button:disabled{opacity:.38}
@@ -250,3 +250,9 @@ header[data-testid="stHeader"]{display:none}
   .steps{flex-wrap:wrap;gap:8px}.steps .link{display:none}.par{flex-basis:100%;margin:4px 0 0}
   .gauges{grid-template-columns:1fr 1fr}
 }
+
+/* ── 입력 칸 초점: 빨강은 판정(반박)에만 쓰고, 초점 테두리는 파랑 ── */
+[data-testid="stTextAreaRootElement"]:focus-within,[data-testid="stTextInputRootElement"]:focus-within,
+[data-testid="stDateInputField"]:focus-within,[data-testid="stNumberInputContainer"]:focus-within,
+.st-key-shell [data-testid="stSelectbox"] [role="group"]:focus-within{border-color:var(--blue)!important}
+input[type="password"]::-ms-reveal{display:none}

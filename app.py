@@ -9,6 +9,7 @@ import html
 import importlib
 import json
 import os
+import re
 import sys
 import threading
 import time
@@ -155,8 +156,31 @@ def gate(where: str) -> bool:
     return False
 
 
+def guess_target(text: str, tickers: list[str]) -> str | None:
+    """메모 본문에 가장 자주 나오는 대상 기업 티커 (같으면 먼저 나온 쪽). 하나도 안 나오면 None."""
+    best = None
+    for t in tickers:
+        hits = [m.start() for m in re.finditer(rf"(?<![A-Za-z]){re.escape(t)}(?![A-Za-z])", text)]
+        if hits and (best is None or (len(hits), -hits[0]) > best[0]):
+            best = ((len(hits), -hits[0]), t)
+    return best[1] if best else None
+
+
+def guess_as_of(text: str, lo: date, hi: date) -> date | None:
+    """메모에 적힌 기준일 ('기준일: 2025년 8월 15일', '기준일 2025-08-15' 꼴). 고를 수 있는 범위 밖이거나 없으면 None."""
+    m = re.search(r"기준일[^\d\n]{0,10}(\d{4})\s*[년./-]\s*(\d{1,2})\s*[월./-]\s*(\d{1,2})", text)
+    if not m:
+        return None
+    try:
+        d = date(*map(int, m.groups()))
+    except ValueError:
+        return None
+    return d if lo <= d <= hi else None
+
+
 # ── 작은 그리기 도구 ─────────────────────────────────────────────────────────
 KST = timezone(timedelta(hours=9))
+AS_OF_MIN = date(2023, 6, 1)  # 고를 수 있는 가장 이른 기준일
 
 
 def kst(ts: str, fmt: str = "%H:%M:%S") -> str:
@@ -418,6 +442,14 @@ def page_run():
         up = st.file_uploader("투자 메모 (PDF · Word · 텍스트)", type=["pdf", "docx", "txt", "md"])
         if up is not None and up.name != ss.memo_name:
             ss.memo_text, ss.memo_name = memo_mod.load_memo(up.getvalue(), up.name), up.name
+            # 올린 메모에서 대상 기업과 기준일을 읽어 오른쪽 칸을 미리 채웁니다 (사람이 바꿀 수 있습니다).
+            found_t = guess_target(ss.memo_text, [t["ticker"] for t in snap["targets"]])
+            found_d = guess_as_of(ss.memo_text, AS_OF_MIN, date.fromisoformat(snap["max_filed"]))
+            if found_t:
+                ss.ticker = found_t
+            if found_d:
+                ss.as_of = found_d
+            ss.prefilled = (up.name, found_t, found_d.isoformat() if found_d else None)
         ex = sorted((ROOT / "eval" / "memos" / "dev").glob("*.key.json"))
         if ex:
             c1, c2 = st.columns([3, 1])
@@ -436,8 +468,15 @@ def page_run():
             ss.ticker = tickers[0]
         ss.setdefault("as_of", date.fromisoformat(snap["max_filed"]))
         ticker = st.selectbox("대상 기업 (MVP: 미국 상장 비금융 6개사)", tickers, key="ticker", format_func=lambda t: f"{t} · {names[t]}")
-        as_of = st.date_input("기준일 (이 날짜 이후 접수된 공시는 Agent가 볼 수 없습니다)", key="as_of", min_value=date(2023, 6, 1),
+        as_of = st.date_input("기준일 (이 날짜 이후 접수된 공시는 Agent가 볼 수 없습니다)", key="as_of", min_value=AS_OF_MIN,
                               max_value=date.fromisoformat(snap["max_filed"]))
+        pre = ss.get("prefilled")
+        if pre and pre[0] == ss.memo_name and (pre[1] or pre[2]):
+            got = " · ".join(x for x in (f"대상 기업 {pre[1]}" if pre[1] else "", f"기준일 {pre[2]}" if pre[2] else "") if x)
+            st.markdown(f"<span class='small'>올린 메모에서 읽어 채웠습니다: {esc(got)}. 맞는지 확인해 주세요.</span>", unsafe_allow_html=True)
+        in_memo = guess_target(ss.memo_text, tickers)
+        if in_memo and in_memo != ticker:
+            st.warning(f"메모 본문에는 {in_memo}가 가장 많이 나오는데 대상 기업은 {ticker}로 골라져 있습니다. 대상 기업을 확인해 주세요.")
         rf = recent_filings(ticker, as_of.isoformat())
         st.markdown("<span class='small'>기준일 시점의 최근 정기 공시: " + (", ".join(f"{r['filing_key']} ({r['filed_date']})" for r in rf) or "없음")
                     + "</span>", unsafe_allow_html=True)

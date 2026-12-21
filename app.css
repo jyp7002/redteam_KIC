@@ -256,3 +256,6 @@ header[data-testid="stHeader"]{display:none}
 [data-testid="stDateInputField"]:focus-within,[data-testid="stNumberInputContainer"]:focus-within,
 .st-key-shell [data-testid="stSelectbox"] [role="group"]:focus-within{border-color:var(--blue)!important}
 input[type="password"]::-ms-reveal{display:none}
+
+/* ── 다시 그리는 동안 흐려지지 않게: 실행 중 화면은 1초마다 다시 그리는데, 서버가 바쁘면 Streamlit 이 아직 새로 받지 못한 요소를 흐리게 둡니다 ── */
+[data-stale="true"]{opacity:1!important;transition:none!important}
